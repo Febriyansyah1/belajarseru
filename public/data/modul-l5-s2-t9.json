@@ -1,0 +1,53 @@
+{
+  "id": "l5-s2-t9",
+  "title": "Gurun Pasir",
+  "titleEn": "Sandy Desert",
+  "introId": "Ayo baca dan pahami cerita tentang Gurun Pasir!",
+  "items": [
+    {
+      "id": "l5-s2-t9-1",
+      "en": "Sandy Desert",
+      "idWord": "Gurun Pasir",
+      "sentence": "Camels can walk across hot deserts without water for days.",
+      "sentenceId": "Unta bisa berjalan melintasi gurun panas tanpa air berhari-hari.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%AA</text></svg>"
+    },
+    {
+      "id": "l5-s2-t9-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about sandy desert together.",
+      "sentenceId": "Pertama, kita belajar tentang gurun pasir bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8D</text></svg>"
+    },
+    {
+      "id": "l5-s2-t9-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s2-t9-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Camels ___ walk across hot deserts without water for days.",
+      "answer": "can",
+      "options": [
+        "can",
+        "is",
+        "has",
+        "does"
+      ],
+      "tip": "💡 Gunakan \"can\" untuk menyatakan kemampuan."
+    }
+  ]
+}

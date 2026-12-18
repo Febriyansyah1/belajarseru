@@ -1,0 +1,53 @@
+{
+  "id": "l5-s8-t12",
+  "title": "Warisan Budaya",
+  "titleEn": "Cultural Heritage",
+  "introId": "Ayo baca dan pahami cerita tentang Warisan Budaya!",
+  "items": [
+    {
+      "id": "l5-s8-t12-1",
+      "en": "Cultural Heritage",
+      "idWord": "Warisan Budaya",
+      "sentence": "Traditional music keeps our rich culture alive.",
+      "sentenceId": "Musik tradisional menjaga budaya kita yang kaya tetap hidup.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%81</text></svg>"
+    },
+    {
+      "id": "l5-s8-t12-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about cultural heritage together.",
+      "sentenceId": "Pertama, kita belajar tentang warisan budaya bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%9B%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s8-t12-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s8-t12-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Traditional music ___ our rich culture alive.",
+      "answer": "keeps",
+      "options": [
+        "keep",
+        "keeps",
+        "kept",
+        "keeping"
+      ],
+      "tip": "💡 Subjek tunggal \"Traditional music\" memakai \"keeps\"."
+    }
+  ]
+}

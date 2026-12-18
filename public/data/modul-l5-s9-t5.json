@@ -1,0 +1,53 @@
+{
+  "id": "l5-s9-t5",
+  "title": "Sup Hangat",
+  "titleEn": "Warm Soup",
+  "introId": "Ayo baca dan pahami cerita tentang Sup Hangat!",
+  "items": [
+    {
+      "id": "l5-s9-t5-1",
+      "en": "Warm Soup",
+      "idWord": "Sup Hangat",
+      "sentence": "Mom simmered the vegetable soup for twenty minutes.",
+      "sentenceId": "Ibu merebus sup sayuran dengan api kecil selama dua puluh menit.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%B2</text></svg>"
+    },
+    {
+      "id": "l5-s9-t5-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about warm soup together.",
+      "sentenceId": "Pertama, kita belajar tentang sup hangat bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%B3</text></svg>"
+    },
+    {
+      "id": "l5-s9-t5-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s9-t5-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Mom ___ the vegetable soup for twenty minutes.",
+      "answer": "simmered",
+      "options": [
+        "simmer",
+        "simmered",
+        "simmering",
+        "simmers"
+      ],
+      "tip": "💡 Gunakan \"simmered\" untuk kegiatan memasak yang sudah selesai."
+    }
+  ]
+}

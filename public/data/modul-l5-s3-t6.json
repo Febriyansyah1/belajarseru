@@ -1,0 +1,53 @@
+{
+  "id": "l5-s3-t6",
+  "title": "Gunung Berapi",
+  "titleEn": "Volcano Eruption",
+  "introId": "Ayo baca dan pahami cerita tentang Gunung Berapi!",
+  "items": [
+    {
+      "id": "l5-s3-t6-1",
+      "en": "Volcano Eruption",
+      "idWord": "Gunung Berapi",
+      "sentence": "Hot lava flows out when a volcano erupts.",
+      "sentenceId": "Lava panas mengalir keluar saat gunung berapi meletus.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8B</text></svg>"
+    },
+    {
+      "id": "l5-s3-t6-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about volcano eruption together.",
+      "sentenceId": "Pertama, kita belajar tentang gunung berapi bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%AC</text></svg>"
+    },
+    {
+      "id": "l5-s3-t6-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s3-t6-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Hot lava ___ out when a volcano erupts.",
+      "answer": "flows",
+      "options": [
+        "flow",
+        "flows",
+        "flowed",
+        "flowing"
+      ],
+      "tip": "💡 Subjek tunggal \"Hot lava\" memakai \"flows\"."
+    }
+  ]
+}

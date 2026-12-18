@@ -1,0 +1,53 @@
+{
+  "id": "l5-s4-t1",
+  "title": "Lomba Lari",
+  "titleEn": "Running Race",
+  "introId": "Ayo baca dan pahami cerita tentang Lomba Lari!",
+  "items": [
+    {
+      "id": "l5-s4-t1-1",
+      "en": "Running Race",
+      "idWord": "Lomba Lari",
+      "sentence": "She ran faster than anyone and won the gold medal.",
+      "sentenceId": "Dia berlari lebih cepat dari siapa pun dan memenangkan medali emas.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%83</text></svg>"
+    },
+    {
+      "id": "l5-s4-t1-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about running race together.",
+      "sentenceId": "Pertama, kita belajar tentang lomba lari bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%85</text></svg>"
+    },
+    {
+      "id": "l5-s4-t1-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s4-t1-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "She ___ faster than anyone and won the gold medal.",
+      "answer": "ran",
+      "options": [
+        "run",
+        "ran",
+        "running",
+        "runs"
+      ],
+      "tip": "💡 Bentuk lampau dari \"run\" adalah \"ran\"."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "l5-s5-t2",
+  "title": "Konser Musik",
+  "titleEn": "Music Concert",
+  "introId": "Ayo baca dan pahami cerita tentang Konser Musik!",
+  "items": [
+    {
+      "id": "l5-s5-t2-1",
+      "en": "Music Concert",
+      "idWord": "Konser Musik",
+      "sentence": "The young guitarist played a cheerful melody on stage.",
+      "sentenceId": "Gitaris muda itu memainkan melodi ceria di atas panggung.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%B8</text></svg>"
+    },
+    {
+      "id": "l5-s5-t2-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about music concert together.",
+      "sentenceId": "Pertama, kita belajar tentang konser musik bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%A8</text></svg>"
+    },
+    {
+      "id": "l5-s5-t2-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s5-t2-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "The young guitarist ___ a cheerful melody on stage.",
+      "answer": "played",
+      "options": [
+        "play",
+        "played",
+        "playing",
+        "plays"
+      ],
+      "tip": "💡 Gunakan \"played\" untuk konser yang sudah berlangsung."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "l5-s4-t5",
+  "title": "Kerja Sama Tim",
+  "titleEn": "Teamwork Spirit",
+  "introId": "Ayo baca dan pahami cerita tentang Kerja Sama Tim!",
+  "items": [
+    {
+      "id": "l5-s4-t5-1",
+      "en": "Teamwork Spirit",
+      "idWord": "Kerja Sama Tim",
+      "sentence": "Good players pass the ball and support each other.",
+      "sentenceId": "Pemain yang baik mengoper bola dan saling mendukung.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    },
+    {
+      "id": "l5-s4-t5-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about teamwork spirit together.",
+      "sentenceId": "Pertama, kita belajar tentang kerja sama tim bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%85</text></svg>"
+    },
+    {
+      "id": "l5-s4-t5-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s4-t5-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Good players ___ the ball and support each other.",
+      "answer": "pass",
+      "options": [
+        "pass",
+        "passes",
+        "passed",
+        "passing"
+      ],
+      "tip": "💡 Subjek jamak \"Good players\" memakai \"pass\"."
+    }
+  ]
+}

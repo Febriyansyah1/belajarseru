@@ -1,0 +1,53 @@
+{
+  "id": "l5-s1-t9",
+  "title": "Ulang Tahun Kejutan",
+  "titleEn": "Surprise Birthday",
+  "introId": "Ayo baca dan pahami cerita tentang Ulang Tahun Kejutan!",
+  "items": [
+    {
+      "id": "l5-s1-t9-1",
+      "en": "Surprise Birthday",
+      "idWord": "Ulang Tahun Kejutan",
+      "sentence": "My friends hid behind the sofa and shouted surprise.",
+      "sentenceId": "Teman-temanku bersembunyi di balik sofa dan berteriak kejutan.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%82</text></svg>"
+    },
+    {
+      "id": "l5-s1-t9-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about surprise birthday together.",
+      "sentenceId": "Pertama, kita belajar tentang ulang tahun kejutan bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%B3</text></svg>"
+    },
+    {
+      "id": "l5-s1-t9-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s1-t9-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "My friends ___ behind the sofa and shouted surprise.",
+      "answer": "hid",
+      "options": [
+        "hide",
+        "hid",
+        "hiding",
+        "hides"
+      ],
+      "tip": "💡 Bentuk lampau dari \"hide\" adalah \"hid\"."
+    }
+  ]
+}

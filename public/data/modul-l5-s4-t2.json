@@ -1,0 +1,53 @@
+{
+  "id": "l5-s4-t2",
+  "title": "Sepak Bola",
+  "titleEn": "Soccer Match",
+  "introId": "Ayo baca dan pahami cerita tentang Sepak Bola!",
+  "items": [
+    {
+      "id": "l5-s4-t2-1",
+      "en": "Soccer Match",
+      "idWord": "Sepak Bola",
+      "sentence": "Our team scored two goals in the second half.",
+      "sentenceId": "Tim kami mencetak dua gol di babak kedua.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%BD</text></svg>"
+    },
+    {
+      "id": "l5-s4-t2-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about soccer match together.",
+      "sentenceId": "Pertama, kita belajar tentang sepak bola bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%85</text></svg>"
+    },
+    {
+      "id": "l5-s4-t2-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s4-t2-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Our team ___ two goals in the second half.",
+      "answer": "scored",
+      "options": [
+        "score",
+        "scored",
+        "scoring",
+        "scores"
+      ],
+      "tip": "💡 Gunakan \"scored\" untuk pertandingan yang sudah selesai."
+    }
+  ]
+}

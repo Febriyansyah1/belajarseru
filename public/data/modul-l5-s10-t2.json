@@ -1,0 +1,53 @@
+{
+  "id": "l5-s10-t2",
+  "title": "Permainan Catur",
+  "titleEn": "Chess Game",
+  "introId": "Ayo baca dan pahami cerita tentang Permainan Catur!",
+  "items": [
+    {
+      "id": "l5-s10-t2-1",
+      "en": "Chess Game",
+      "idWord": "Permainan Catur",
+      "sentence": "Each chess piece moves in a special pattern.",
+      "sentenceId": "Setiap bidak catur bergerak dengan pola khusus.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%99%9F%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s10-t2-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about chess game together.",
+      "sentenceId": "Pertama, kita belajar tentang permainan catur bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%A9</text></svg>"
+    },
+    {
+      "id": "l5-s10-t2-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s10-t2-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Each chess piece ___ in a special pattern.",
+      "answer": "moves",
+      "options": [
+        "move",
+        "moves",
+        "moved",
+        "moving"
+      ],
+      "tip": "💡 Subjek tunggal \"Each chess piece\" memakai \"moves\"."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "l5-s7-t4",
+  "title": "Terumbu Karang",
+  "titleEn": "Coral Reefs",
+  "introId": "Ayo baca dan pahami cerita tentang Terumbu Karang!",
+  "items": [
+    {
+      "id": "l5-s7-t4-1",
+      "en": "Coral Reefs",
+      "idWord": "Terumbu Karang",
+      "sentence": "Colorful fish live safely among the coral reefs.",
+      "sentenceId": "Ikan warna-warni hidup aman di antara terumbu karang.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%A0</text></svg>"
+    },
+    {
+      "id": "l5-s7-t4-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about coral reefs together.",
+      "sentenceId": "Pertama, kita belajar tentang terumbu karang bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%BF</text></svg>"
+    },
+    {
+      "id": "l5-s7-t4-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s7-t4-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Colorful fish ___ safely among the coral reefs.",
+      "answer": "live",
+      "options": [
+        "live",
+        "lives",
+        "lived",
+        "living"
+      ],
+      "tip": "💡 Subjek jamak \"Colorful fish\" memakai \"live\"."
+    }
+  ]
+}

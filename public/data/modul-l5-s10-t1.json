@@ -1,0 +1,53 @@
+{
+  "id": "l5-s10-t1",
+  "title": "Teka-Teki Logika",
+  "titleEn": "Logic Puzzles",
+  "introId": "Ayo baca dan pahami cerita tentang Teka-Teki Logika!",
+  "items": [
+    {
+      "id": "l5-s10-t1-1",
+      "en": "Logic Puzzles",
+      "idWord": "Teka-Teki Logika",
+      "sentence": "Solving puzzles sharpens our memory and focus.",
+      "sentenceId": "Memecahkan teka-teki mengasah ingatan dan fokus kita.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%A9</text></svg>"
+    },
+    {
+      "id": "l5-s10-t1-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about logic puzzles together.",
+      "sentenceId": "Pertama, kita belajar tentang teka-teki logika bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%A9</text></svg>"
+    },
+    {
+      "id": "l5-s10-t1-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s10-t1-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Solving puzzles ___ our memory and focus.",
+      "answer": "sharpens",
+      "options": [
+        "sharpen",
+        "sharpens",
+        "sharpened",
+        "sharpening"
+      ],
+      "tip": "💡 Frasa tunggal \"Solving puzzles\" memakai \"sharpens\"."
+    }
+  ]
+}

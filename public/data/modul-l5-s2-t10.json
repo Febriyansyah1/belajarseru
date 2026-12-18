@@ -1,0 +1,53 @@
+{
+  "id": "l5-s2-t10",
+  "title": "Kutub Utara",
+  "titleEn": "Arctic Pole",
+  "introId": "Ayo baca dan pahami cerita tentang Kutub Utara!",
+  "items": [
+    {
+      "id": "l5-s2-t10-1",
+      "en": "Arctic Pole",
+      "idWord": "Kutub Utara",
+      "sentence": "Polar bears have thick fur to stay warm in snow.",
+      "sentenceId": "Beruang kutub punya bulu tebal agar tetap hangat di salju.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%A7</text></svg>"
+    },
+    {
+      "id": "l5-s2-t10-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about arctic pole together.",
+      "sentenceId": "Pertama, kita belajar tentang kutub utara bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8D</text></svg>"
+    },
+    {
+      "id": "l5-s2-t10-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s2-t10-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Polar bears ___ thick fur to stay warm in snow.",
+      "answer": "have",
+      "options": [
+        "have",
+        "has",
+        "is",
+        "was"
+      ],
+      "tip": "💡 Subjek jamak \"Polar bears\" memakai \"have\"."
+    }
+  ]
+}

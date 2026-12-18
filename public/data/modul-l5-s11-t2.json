@@ -1,0 +1,53 @@
+{
+  "id": "l5-s11-t2",
+  "title": "Menulis Cerita",
+  "titleEn": "Story Writing",
+  "introId": "Ayo baca dan pahami cerita tentang Menulis Cerita!",
+  "items": [
+    {
+      "id": "l5-s11-t2-1",
+      "en": "Story Writing",
+      "idWord": "Menulis Cerita",
+      "sentence": "Every great story needs a beginning, middle, and ending.",
+      "sentenceId": "Setiap cerita hebat membutuhkan awal, tengah, dan akhir.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%8D%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s11-t2-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about story writing together.",
+      "sentenceId": "Pertama, kita belajar tentang menulis cerita bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    },
+    {
+      "id": "l5-s11-t2-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s11-t2-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Every great story ___ a beginning, middle, and ending.",
+      "answer": "needs",
+      "options": [
+        "need",
+        "needs",
+        "needed",
+        "needing"
+      ],
+      "tip": "💡 Subjek tunggal \"Every great story\" memakai \"needs\"."
+    }
+  ]
+}

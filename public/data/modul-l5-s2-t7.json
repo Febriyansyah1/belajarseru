@@ -1,0 +1,53 @@
+{
+  "id": "l5-s2-t7",
+  "title": "Festival Lentera",
+  "titleEn": "Lantern Festival",
+  "introId": "Ayo baca dan pahami cerita tentang Festival Lentera!",
+  "items": [
+    {
+      "id": "l5-s2-t7-1",
+      "en": "Lantern Festival",
+      "idWord": "Festival Lentera",
+      "sentence": "Hundreds of glowing lanterns floated into the night sky.",
+      "sentenceId": "Ratusan lentera bercahaya melayang ke langit malam.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%AE</text></svg>"
+    },
+    {
+      "id": "l5-s2-t7-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about lantern festival together.",
+      "sentenceId": "Pertama, kita belajar tentang festival lentera bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8D</text></svg>"
+    },
+    {
+      "id": "l5-s2-t7-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s2-t7-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Hundreds of glowing lanterns ___ into the night sky.",
+      "answer": "floated",
+      "options": [
+        "float",
+        "floats",
+        "floated",
+        "floating"
+      ],
+      "tip": "💡 Gunakan \"floated\" untuk menceritakan festival yang sudah terjadi."
+    }
+  ]
+}

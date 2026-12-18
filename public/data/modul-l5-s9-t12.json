@@ -1,0 +1,53 @@
+{
+  "id": "l5-s9-t12",
+  "title": "Berbagi Makanan",
+  "titleEn": "Sharing Food",
+  "introId": "Ayo baca dan pahami cerita tentang Berbagi Makanan!",
+  "items": [
+    {
+      "id": "l5-s9-t12-1",
+      "en": "Sharing Food",
+      "idWord": "Berbagi Makanan",
+      "sentence": "Sharing homemade snacks makes recess time more fun.",
+      "sentenceId": "Berbagi camilan buatan rumah membuat waktu istirahat lebih seru.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%B1</text></svg>"
+    },
+    {
+      "id": "l5-s9-t12-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about sharing food together.",
+      "sentenceId": "Pertama, kita belajar tentang berbagi makanan bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%B3</text></svg>"
+    },
+    {
+      "id": "l5-s9-t12-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s9-t12-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Sharing homemade snacks ___ recess time more fun.",
+      "answer": "makes",
+      "options": [
+        "make",
+        "makes",
+        "made",
+        "making"
+      ],
+      "tip": "💡 Frasa tunggal \"Sharing homemade snacks\" memakai \"makes\"."
+    }
+  ]
+}

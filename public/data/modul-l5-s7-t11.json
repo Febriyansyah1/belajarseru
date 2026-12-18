@@ -1,0 +1,53 @@
+{
+  "id": "l5-s7-t11",
+  "title": "Kupu-Kupu Indah",
+  "titleEn": "Beautiful Butterflies",
+  "introId": "Ayo baca dan pahami cerita tentang Kupu-Kupu Indah!",
+  "items": [
+    {
+      "id": "l5-s7-t11-1",
+      "en": "Beautiful Butterflies",
+      "idWord": "Kupu-Kupu Indah",
+      "sentence": "Caterpillars grow and transform into lovely butterflies.",
+      "sentenceId": "Ulat tumbuh dan berubah menjadi kupu-kupu yang indah.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%8B</text></svg>"
+    },
+    {
+      "id": "l5-s7-t11-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we learn about beautiful butterflies together.",
+      "sentenceId": "Pertama, kita belajar tentang kupu-kupu indah bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%BF</text></svg>"
+    },
+    {
+      "id": "l5-s7-t11-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English words with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kosakata bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s7-t11-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can tell this story clearly to our friends.",
+      "sentenceId": "Akhirnya, kita bisa menceritakan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Caterpillars ___ and transform into lovely butterflies.",
+      "answer": "grow",
+      "options": [
+        "grow",
+        "grows",
+        "grew",
+        "growing"
+      ],
+      "tip": "💡 Subjek jamak \"Caterpillars\" memakai \"grow\"."
+    }
+  ]
+}
