@@ -30,12 +30,13 @@ const GRAMMAR_QUESTIONS = [
   },
 ];
 
-export default function GrammarQuiz({ childName = 'Teman', onComplete }) {
+export default function GrammarQuiz({ questions, childName = 'Teman', onComplete }) {
+  const activeQuestions = Array.isArray(questions) && questions.length > 0 ? questions : GRAMMAR_QUESTIONS;
   const [qIndex, setQIndex] = useState(0);
   const [shakeOpt, setShakeOpt] = useState(null);
   const [showTip, setShowTip] = useState(false);
 
-  const q = GRAMMAR_QUESTIONS[qIndex];
+  const q = activeQuestions[qIndex];
 
   const handlePick = async (opt) => {
     if (showTip) return;
@@ -49,12 +50,12 @@ export default function GrammarQuiz({ childName = 'Teman', onComplete }) {
       ]);
       setTimeout(() => {
         setShowTip(false);
-        if (qIndex + 1 < GRAMMAR_QUESTIONS.length) {
+        if (qIndex + 1 < activeQuestions.length) {
           setQIndex((prev) => prev + 1);
         } else if (onComplete) {
           onComplete(3);
         }
-      }, 900);
+      }, 2500);
     } else {
       setShakeOpt(opt);
       playBoing();
@@ -66,7 +67,7 @@ export default function GrammarQuiz({ childName = 'Teman', onComplete }) {
     <div className="w-full max-w-xl mx-auto text-center">
       <div className="mb-3">
         <span className="inline-block bg-white/90 border-2 border-teal-300 rounded-full px-4 py-1 text-xs font-bold text-teal-700">
-          📐 Tata Bahasa ({qIndex + 1}/{GRAMMAR_QUESTIONS.length})
+          📐 Tata Bahasa ({qIndex + 1}/{activeQuestions.length})
         </span>
       </div>
 

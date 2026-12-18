@@ -21,8 +21,8 @@ export default function StoryLearn({ items = [], childName = 'Teman', onAllLearn
     for (let i = 0; i < storyItems.length; i += 1) {
       setActiveIdx(i);
       const line = storyItems[i].sentence || `${storyItems[i].en} means ${storyItems[i].idWord}.`;
-      await speak(line, { lang: 'en-US', rate: 0.75, pitch: 1.2 });
-      await new Promise((r) => setTimeout(r, 450));
+      await speak(line, { lang: 'en-US', rate: 0.76, pitch: 1.2 });
+      await new Promise((r) => setTimeout(r, 500));
     }
     setActiveIdx(-1);
     setHasListened(true);
@@ -38,7 +38,7 @@ export default function StoryLearn({ items = [], childName = 'Teman', onAllLearn
           className="rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-8 px-5 py-2 text-white font-bold text-sm flex items-center gap-2 active:translate-y-1 active:border-b-4 cursor-pointer shadow-md"
         >
           <Volume2 className="w-5 h-5" />
-          Dengarkan Cerita
+          Putar Cerita
         </button>
 
         <button

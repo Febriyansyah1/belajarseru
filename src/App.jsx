@@ -741,6 +741,7 @@ export default function App() {
               />
             ) : mode === 'grammar' ? (
               <GrammarQuiz
+                questions={moduleData.grammar}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => setMode('story-order')}
               />

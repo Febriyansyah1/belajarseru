@@ -49,7 +49,7 @@ export default function StoryOrder({ items = [], childName = 'Teman', onComplete
       playDing();
       confetti({ particleCount: 40, spread: 60, origin: { y: 0.65 } });
       await speakSequence([
-        ...storySlice.map((s) => ({ text: s.sentence || s.en, lang: 'en-US', rate: 0.75 })),
+        ...storySlice.map((s) => ({ text: s.sentence || s.en, lang: 'en-US', rate: 0.76 })),
         { text: `Luar biasa, ${childName}!`, lang: 'id-ID', rate: 0.9 },
       ]);
       if (onComplete) onComplete(3);
