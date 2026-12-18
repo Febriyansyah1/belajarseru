@@ -1,0 +1,53 @@
+{
+  "id": "l5-s18-t5",
+  "title": "Stan Limun",
+  "titleEn": "Lemonade Stand",
+  "introId": "Ayo baca dan pahami cerita tentang Stan Limun!",
+  "items": [
+    {
+      "id": "l5-s18-t5-1",
+      "en": "Lemonade Stand",
+      "idWord": "Stan Limun",
+      "sentence": "Two friends opened a sunny lemonade stand on Saturday.",
+      "sentenceId": "Dua sahabat membuka stan limun yang cerah pada hari Sabtu.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%8B</text></svg>"
+    },
+    {
+      "id": "l5-s18-t5-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore lemonade stand together.",
+      "sentenceId": "Pertama, kita menjelajahi stan limun bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%B0</text></svg>"
+    },
+    {
+      "id": "l5-s18-t5-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s18-t5-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Two friends ___ a sunny lemonade stand on Saturday.",
+      "answer": "opened",
+      "options": [
+        "open",
+        "opened",
+        "opening",
+        "opens"
+      ],
+      "tip": "💡 Gunakan \"opened\" untuk kejadian hari Sabtu lalu."
+    }
+  ]
+}

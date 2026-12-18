@@ -1,0 +1,53 @@
+{
+  "id": "l5-s21-t8",
+  "title": "Jujur Selalu",
+  "titleEn": "Always Honest",
+  "introId": "Ayo baca dan pahami cerita tentang Jujur Selalu!",
+  "items": [
+    {
+      "id": "l5-s21-t8-1",
+      "en": "Always Honest",
+      "idWord": "Jujur Selalu",
+      "sentence": "Telling the truth builds strong trust among friends.",
+      "sentenceId": "Mengatakan kebenaran membangun kepercayaan kuat di antara teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%8E</text></svg>"
+    },
+    {
+      "id": "l5-s21-t8-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore always honest together.",
+      "sentenceId": "Pertama, kita menjelajahi jujur selalu bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    },
+    {
+      "id": "l5-s21-t8-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s21-t8-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Telling the truth ___ strong trust among friends.",
+      "answer": "builds",
+      "options": [
+        "build",
+        "builds",
+        "built",
+        "building"
+      ],
+      "tip": "💡 Frasa tunggal \"Telling the truth\" memakai \"builds\"."
+    }
+  ]
+}

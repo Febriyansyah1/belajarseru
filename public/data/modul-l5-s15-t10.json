@@ -1,0 +1,53 @@
+{
+  "id": "l5-s15-t10",
+  "title": "Termometer Suhu",
+  "titleEn": "Temperature Gauge",
+  "introId": "Ayo baca dan pahami cerita tentang Termometer Suhu!",
+  "items": [
+    {
+      "id": "l5-s15-t10-1",
+      "en": "Temperature Gauge",
+      "idWord": "Termometer Suhu",
+      "sentence": "A thermometer measures how hot or cold the air is.",
+      "sentenceId": "Termometer mengukur seberapa panas atau dingin udara.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%A1%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s15-t10-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore temperature gauge together.",
+      "sentenceId": "Pertama, kita menjelajahi termometer suhu bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%A6%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s15-t10-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s15-t10-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "A thermometer ___ how hot or cold the air is.",
+      "answer": "measures",
+      "options": [
+        "measure",
+        "measures",
+        "measured",
+        "measuring"
+      ],
+      "tip": "💡 Subjek tunggal \"A thermometer\" memakai \"measures\"."
+    }
+  ]
+}

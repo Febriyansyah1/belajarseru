@@ -1,0 +1,53 @@
+{
+  "id": "l5-s12-t10",
+  "title": "Galaksi Bima Sakti",
+  "titleEn": "Milky Way",
+  "introId": "Ayo baca dan pahami cerita tentang Galaksi Bima Sakti!",
+  "items": [
+    {
+      "id": "l5-s12-t10-1",
+      "en": "Milky Way",
+      "idWord": "Galaksi Bima Sakti",
+      "sentence": "Billions of stars shine inside our Milky Way galaxy.",
+      "sentenceId": "Miliaran bintang bersinar di dalam galaksi Bima Sakti kita.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8C</text></svg>"
+    },
+    {
+      "id": "l5-s12-t10-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore milky way together.",
+      "sentenceId": "Pertama, kita menjelajahi galaksi bima sakti bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%80</text></svg>"
+    },
+    {
+      "id": "l5-s12-t10-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s12-t10-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Billions of stars ___ inside our Milky Way galaxy.",
+      "answer": "shine",
+      "options": [
+        "shine",
+        "shines",
+        "shone",
+        "shining"
+      ],
+      "tip": "💡 Subjek jamak \"Billions of stars\" memakai \"shine\"."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "l5-s13-t8",
+  "title": "Kuda Laut",
+  "titleEn": "Seahorse",
+  "introId": "Ayo baca dan pahami cerita tentang Kuda Laut!",
+  "items": [
+    {
+      "id": "l5-s13-t8-1",
+      "en": "Seahorse",
+      "idWord": "Kuda Laut",
+      "sentence": "Seahorses hold onto sea grass with their curly tails.",
+      "sentenceId": "Kuda laut berpegangan pada lamun dengan ekornya yang melingkar.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%B4</text></svg>"
+    },
+    {
+      "id": "l5-s13-t8-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore seahorse together.",
+      "sentenceId": "Pertama, kita menjelajahi kuda laut bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8A</text></svg>"
+    },
+    {
+      "id": "l5-s13-t8-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s13-t8-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Seahorses ___ onto sea grass with their curly tails.",
+      "answer": "hold",
+      "options": [
+        "hold",
+        "holds",
+        "held",
+        "holding"
+      ],
+      "tip": "💡 Subjek jamak \"Seahorses\" memakai \"hold\"."
+    }
+  ]
+}

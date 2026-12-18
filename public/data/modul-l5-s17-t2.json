@@ -1,0 +1,53 @@
+{
+  "id": "l5-s17-t2",
+  "title": "Paru-Paru Sehat",
+  "titleEn": "Healthy Lungs",
+  "introId": "Ayo baca dan pahami cerita tentang Paru-Paru Sehat!",
+  "items": [
+    {
+      "id": "l5-s17-t2-1",
+      "en": "Healthy Lungs",
+      "idWord": "Paru-Paru Sehat",
+      "sentence": "Deep breaths fill your lungs with fresh oxygen.",
+      "sentenceId": "Napas dalam mengisi paru-parumu dengan oksigen segar.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AB%81</text></svg>"
+    },
+    {
+      "id": "l5-s17-t2-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore healthy lungs together.",
+      "sentenceId": "Pertama, kita menjelajahi paru-paru sehat bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A9%BA</text></svg>"
+    },
+    {
+      "id": "l5-s17-t2-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s17-t2-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Deep breaths ___ your lungs with fresh oxygen.",
+      "answer": "fill",
+      "options": [
+        "fill",
+        "fills",
+        "filled",
+        "filling"
+      ],
+      "tip": "💡 Subjek jamak \"Deep breaths\" memakai \"fill\"."
+    }
+  ]
+}

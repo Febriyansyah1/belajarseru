@@ -1,0 +1,53 @@
+{
+  "id": "l5-s19-t8",
+  "title": "Rambu Lalu Lintas",
+  "titleEn": "Traffic Signs",
+  "introId": "Ayo baca dan pahami cerita tentang Rambu Lalu Lintas!",
+  "items": [
+    {
+      "id": "l5-s19-t8-1",
+      "en": "Traffic Signs",
+      "idWord": "Rambu Lalu Lintas",
+      "sentence": "Red traffic lights tell drivers to stop safely.",
+      "sentenceId": "Lampu lalu lintas merah memberi tahu pengemudi untuk berhenti dengan aman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%A6</text></svg>"
+    },
+    {
+      "id": "l5-s19-t8-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore traffic signs together.",
+      "sentenceId": "Pertama, kita menjelajahi rambu lalu lintas bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%88%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s19-t8-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s19-t8-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Red traffic lights ___ drivers to stop safely.",
+      "answer": "tell",
+      "options": [
+        "tell",
+        "tells",
+        "told",
+        "telling"
+      ],
+      "tip": "💡 Subjek jamak \"Red traffic lights\" memakai \"tell\"."
+    }
+  ]
+}

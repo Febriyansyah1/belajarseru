@@ -1,0 +1,53 @@
+{
+  "id": "l5-s15-t4",
+  "title": "Salju Pertama",
+  "titleEn": "First Snow",
+  "introId": "Ayo baca dan pahami cerita tentang Salju Pertama!",
+  "items": [
+    {
+      "id": "l5-s15-t4-1",
+      "en": "First Snow",
+      "idWord": "Salju Pertama",
+      "sentence": "Soft white snowflakes covered the quiet mountain town.",
+      "sentenceId": "Kepingan salju putih lembut menutupi kota pegunungan yang tenang.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9D%84%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s15-t4-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore first snow together.",
+      "sentenceId": "Pertama, kita menjelajahi salju pertama bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%A6%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s15-t4-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s15-t4-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Soft white snowflakes ___ the quiet mountain town.",
+      "answer": "covered",
+      "options": [
+        "cover",
+        "covered",
+        "covering",
+        "covers"
+      ],
+      "tip": "💡 Gunakan \"covered\" untuk kejadian yang sudah berlalu."
+    }
+  ]
+}

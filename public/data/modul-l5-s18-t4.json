@@ -1,0 +1,53 @@
+{
+  "id": "l5-s18-t4",
+  "title": "Membuat Anggaran",
+  "titleEn": "Making a Budget",
+  "introId": "Ayo baca dan pahami cerita tentang Membuat Anggaran!",
+  "items": [
+    {
+      "id": "l5-s18-t4-1",
+      "en": "Making a Budget",
+      "idWord": "Membuat Anggaran",
+      "sentence": "A simple budget helps you track your pocket money.",
+      "sentenceId": "Anggaran sederhana membantumu mencatat uang sakumu.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%92</text></svg>"
+    },
+    {
+      "id": "l5-s18-t4-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore making a budget together.",
+      "sentenceId": "Pertama, kita menjelajahi membuat anggaran bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%B0</text></svg>"
+    },
+    {
+      "id": "l5-s18-t4-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s18-t4-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "A simple budget ___ you track your pocket money.",
+      "answer": "helps",
+      "options": [
+        "help",
+        "helps",
+        "helped",
+        "helping"
+      ],
+      "tip": "💡 Subjek tunggal \"A simple budget\" memakai \"helps\"."
+    }
+  ]
+}

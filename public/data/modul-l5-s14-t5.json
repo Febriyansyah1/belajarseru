@@ -1,0 +1,53 @@
+{
+  "id": "l5-s14-t5",
+  "title": "Kanguru Australia",
+  "titleEn": "Australian Kangaroo",
+  "introId": "Ayo baca dan pahami cerita tentang Kanguru Australia!",
+  "items": [
+    {
+      "id": "l5-s14-t5-1",
+      "en": "Australian Kangaroo",
+      "idWord": "Kanguru Australia",
+      "sentence": "Kangaroos carry their tiny babies in a warm pouch.",
+      "sentenceId": "Kanguru membawa bayinya yang mungil di dalam kantong hangat.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%98</text></svg>"
+    },
+    {
+      "id": "l5-s14-t5-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore australian kangaroo together.",
+      "sentenceId": "Pertama, kita menjelajahi kanguru australia bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%BE</text></svg>"
+    },
+    {
+      "id": "l5-s14-t5-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s14-t5-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Kangaroos ___ their tiny babies in a warm pouch.",
+      "answer": "carry",
+      "options": [
+        "carry",
+        "carries",
+        "carried",
+        "carrying"
+      ],
+      "tip": "💡 Subjek jamak \"Kangaroos\" memakai \"carry\"."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "l5-s16-t2",
+  "title": "Rumah Ramah Lingkungan",
+  "titleEn": "Eco House",
+  "introId": "Ayo baca dan pahami cerita tentang Rumah Ramah Lingkungan!",
+  "items": [
+    {
+      "id": "l5-s16-t2-1",
+      "en": "Eco House",
+      "idWord": "Rumah Ramah Lingkungan",
+      "sentence": "Green roofs keep houses cool during hot summer days.",
+      "sentenceId": "Atap hijau menjaga rumah tetap sejuk saat hari musim panas.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%A1</text></svg>"
+    },
+    {
+      "id": "l5-s16-t2-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore eco house together.",
+      "sentenceId": "Pertama, kita menjelajahi rumah ramah lingkungan bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%97%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s16-t2-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s16-t2-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Green roofs ___ houses cool during hot summer days.",
+      "answer": "keep",
+      "options": [
+        "keep",
+        "keeps",
+        "kept",
+        "keeping"
+      ],
+      "tip": "💡 Subjek jamak \"Green roofs\" memakai \"keep\"."
+    }
+  ]
+}

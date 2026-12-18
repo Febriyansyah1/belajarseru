@@ -1,0 +1,53 @@
+{
+  "id": "l5-s21-t3",
+  "title": "Berbagi Tugas",
+  "titleEn": "Sharing Duties",
+  "introId": "Ayo baca dan pahami cerita tentang Berbagi Tugas!",
+  "items": [
+    {
+      "id": "l5-s21-t3-1",
+      "en": "Sharing Duties",
+      "idWord": "Berbagi Tugas",
+      "sentence": "Cleaning the classroom together finishes the job faster.",
+      "sentenceId": "Membersihkan kelas bersama menyelesaikan pekerjaan lebih cepat.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%B9</text></svg>"
+    },
+    {
+      "id": "l5-s21-t3-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore sharing duties together.",
+      "sentenceId": "Pertama, kita menjelajahi berbagi tugas bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    },
+    {
+      "id": "l5-s21-t3-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s21-t3-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Cleaning the classroom together ___ the job faster.",
+      "answer": "finishes",
+      "options": [
+        "finish",
+        "finishes",
+        "finished",
+        "finishing"
+      ],
+      "tip": "💡 Frasa tunggal \"Cleaning the classroom together\" memakai \"finishes\"."
+    }
+  ]
+}

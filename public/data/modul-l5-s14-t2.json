@@ -1,0 +1,53 @@
+{
+  "id": "l5-s14-t2",
+  "title": "Gajah Pintar",
+  "titleEn": "Smart Elephant",
+  "introId": "Ayo baca dan pahami cerita tentang Gajah Pintar!",
+  "items": [
+    {
+      "id": "l5-s14-t2-1",
+      "en": "Smart Elephant",
+      "idWord": "Gajah Pintar",
+      "sentence": "Elephants use their long trunks to drink and shower.",
+      "sentenceId": "Gajah menggunakan belalai panjangnya untuk minum dan mandi.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%98</text></svg>"
+    },
+    {
+      "id": "l5-s14-t2-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore smart elephant together.",
+      "sentenceId": "Pertama, kita menjelajahi gajah pintar bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%BE</text></svg>"
+    },
+    {
+      "id": "l5-s14-t2-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s14-t2-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Elephants ___ their long trunks to drink and shower.",
+      "answer": "use",
+      "options": [
+        "use",
+        "uses",
+        "used",
+        "using"
+      ],
+      "tip": "💡 Subjek jamak \"Elephants\" memakai \"use\"."
+    }
+  ]
+}

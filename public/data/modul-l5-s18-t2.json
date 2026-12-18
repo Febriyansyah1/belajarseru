@@ -1,0 +1,53 @@
+{
+  "id": "l5-s18-t2",
+  "title": "Kebutuhan vs Keinginan",
+  "titleEn": "Needs vs Wants",
+  "introId": "Ayo baca dan pahami cerita tentang Kebutuhan vs Keinginan!",
+  "items": [
+    {
+      "id": "l5-s18-t2-1",
+      "en": "Needs vs Wants",
+      "idWord": "Kebutuhan vs Keinginan",
+      "sentence": "Smart shoppers buy what they need before what they want.",
+      "sentenceId": "Pembeli cerdas membeli apa yang dibutuhkan sebelum yang diinginkan.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%96%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s18-t2-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore needs vs wants together.",
+      "sentenceId": "Pertama, kita menjelajahi kebutuhan vs keinginan bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%B0</text></svg>"
+    },
+    {
+      "id": "l5-s18-t2-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s18-t2-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Smart shoppers ___ what they need before what they want.",
+      "answer": "buy",
+      "options": [
+        "buy",
+        "buys",
+        "bought",
+        "buying"
+      ],
+      "tip": "💡 Subjek jamak \"Smart shoppers\" memakai \"buy\"."
+    }
+  ]
+}

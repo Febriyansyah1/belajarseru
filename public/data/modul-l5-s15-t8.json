@@ -1,0 +1,53 @@
+{
+  "id": "l5-s15-t8",
+  "title": "Awan Cumulus",
+  "titleEn": "Cumulus Clouds",
+  "introId": "Ayo baca dan pahami cerita tentang Awan Cumulus!",
+  "items": [
+    {
+      "id": "l5-s15-t8-1",
+      "en": "Cumulus Clouds",
+      "idWord": "Awan Cumulus",
+      "sentence": "Fluffy white clouds look like soft cotton in the sky.",
+      "sentenceId": "Awan putih lembut terlihat seperti kapas halus di langit.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%98%81%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s15-t8-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore cumulus clouds together.",
+      "sentenceId": "Pertama, kita menjelajahi awan cumulus bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%A6%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s15-t8-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s15-t8-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Fluffy white clouds ___ like soft cotton in the sky.",
+      "answer": "look",
+      "options": [
+        "look",
+        "looks",
+        "looked",
+        "looking"
+      ],
+      "tip": "💡 Subjek jamak \"Fluffy white clouds\" memakai \"look\"."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "l5-s19-t11",
+  "title": "Truk Pemadam",
+  "titleEn": "Fire Truck",
+  "introId": "Ayo baca dan pahami cerita tentang Truk Pemadam!",
+  "items": [
+    {
+      "id": "l5-s19-t11-1",
+      "en": "Fire Truck",
+      "idWord": "Truk Pemadam",
+      "sentence": "Firefighters drive red trucks quickly to help people.",
+      "sentenceId": "Pemadam kebakaran mengendarai truk merah dengan cepat untuk menolong orang.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%92</text></svg>"
+    },
+    {
+      "id": "l5-s19-t11-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore fire truck together.",
+      "sentenceId": "Pertama, kita menjelajahi truk pemadam bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%88%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s19-t11-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s19-t11-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Firefighters ___ red trucks quickly to help people.",
+      "answer": "drive",
+      "options": [
+        "drive",
+        "drives",
+        "drove",
+        "driving"
+      ],
+      "tip": "💡 Subjek jamak \"Firefighters\" memakai \"drive\"."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "l5-s21-t4",
+  "title": "Meminta Maaf",
+  "titleEn": "Saying Sorry",
+  "introId": "Ayo baca dan pahami cerita tentang Meminta Maaf!",
+  "items": [
+    {
+      "id": "l5-s21-t4-1",
+      "en": "Saying Sorry",
+      "idWord": "Meminta Maaf",
+      "sentence": "Saying sorry sincerely helps mend a broken friendship.",
+      "sentenceId": "Meminta maaf dengan tulus membantu memperbaiki persahabatan.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%90</text></svg>"
+    },
+    {
+      "id": "l5-s21-t4-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore saying sorry together.",
+      "sentenceId": "Pertama, kita menjelajahi meminta maaf bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    },
+    {
+      "id": "l5-s21-t4-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s21-t4-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Saying sorry sincerely ___ mend a broken friendship.",
+      "answer": "helps",
+      "options": [
+        "help",
+        "helps",
+        "helped",
+        "helping"
+      ],
+      "tip": "💡 Frasa tunggal \"Saying sorry sincerely\" memakai \"helps\"."
+    }
+  ]
+}

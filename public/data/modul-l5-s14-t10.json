@@ -1,0 +1,53 @@
+{
+  "id": "l5-s14-t10",
+  "title": "Orangutan Kalimantan",
+  "titleEn": "Borneo Orangutan",
+  "introId": "Ayo baca dan pahami cerita tentang Orangutan Kalimantan!",
+  "items": [
+    {
+      "id": "l5-s14-t10-1",
+      "en": "Borneo Orangutan",
+      "idWord": "Orangutan Kalimantan",
+      "sentence": "Orangutans swing gracefully from branch to branch.",
+      "sentenceId": "Orangutan berayun dengan anggun dari dahan ke dahan.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%A7</text></svg>"
+    },
+    {
+      "id": "l5-s14-t10-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore borneo orangutan together.",
+      "sentenceId": "Pertama, kita menjelajahi orangutan kalimantan bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%BE</text></svg>"
+    },
+    {
+      "id": "l5-s14-t10-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s14-t10-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Orangutans ___ gracefully from branch to branch.",
+      "answer": "swing",
+      "options": [
+        "swing",
+        "swings",
+        "swung",
+        "swinging"
+      ],
+      "tip": "💡 Subjek jamak \"Orangutans\" memakai \"swing\"."
+    }
+  ]
+}
