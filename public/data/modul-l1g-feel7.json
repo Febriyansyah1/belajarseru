@@ -1,0 +1,56 @@
+{
+  "id": "l1g-feel7",
+  "title": "Perasaan 7",
+  "titleEn": "Feelings 7",
+  "introId": "Ayo belajar perasaan 7 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "sad",
+      "en": "Sad",
+      "idWord": "Sedih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😢</text></svg>"
+    },
+    {
+      "id": "angry",
+      "en": "Angry",
+      "idWord": "Marah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😠</text></svg>"
+    },
+    {
+      "id": "mad",
+      "en": "Mad",
+      "idWord": "Kesal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😠</text></svg>"
+    },
+    {
+      "id": "shy",
+      "en": "Shy",
+      "idWord": "Malu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😊</text></svg>"
+    },
+    {
+      "id": "tired",
+      "en": "Tired",
+      "idWord": "Lelah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😫</text></svg>"
+    },
+    {
+      "id": "yawn",
+      "en": "Yawn",
+      "idWord": "Menguap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥱</text></svg>"
+    },
+    {
+      "id": "awe",
+      "en": "Wow",
+      "idWord": "Kagum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤩</text></svg>"
+    },
+    {
+      "id": "sure",
+      "en": "Sure",
+      "idWord": "Yakin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👍</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2c-repair",
+  "title": "Perbaikan",
+  "titleEn": "Repair",
+  "introId": "Ayo belajar perbaikan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "fix",
+      "en": "Fix",
+      "idWord": "Perbaiki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔧</text></svg>"
+    },
+    {
+      "id": "nail",
+      "en": "Nail",
+      "idWord": "Paku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔩</text></svg>"
+    },
+    {
+      "id": "hammer",
+      "en": "Hammer",
+      "idWord": "Palu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔨</text></svg>"
+    },
+    {
+      "id": "saw",
+      "en": "Saw",
+      "idWord": "Gergaji",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪚</text></svg>"
+    },
+    {
+      "id": "tape",
+      "en": "Tape",
+      "idWord": "Lakban",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩹</text></svg>"
+    },
+    {
+      "id": "paint",
+      "en": "Paint",
+      "idWord": "Cat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎨</text></svg>"
+    },
+    {
+      "id": "brush",
+      "en": "Brush",
+      "idWord": "Kuas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖌️</text></svg>"
+    },
+    {
+      "id": "new",
+      "en": "New",
+      "idWord": "Baru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    }
+  ]
+}

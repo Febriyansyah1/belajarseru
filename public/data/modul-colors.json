@@ -1,0 +1,56 @@
+{
+  "id": "colors",
+  "title": "Warna-Warni",
+  "titleEn": "Colors",
+  "introId": "Saat ini kita belajar bahasa Inggris tentang warna-warni pelangi!",
+  "items": [
+    {
+      "id": "red",
+      "en": "Red",
+      "idWord": "Merah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><circle cx='64' cy='64' r='50' fill='%23ef4444' stroke='%23991b1b' stroke-width='6'/></svg>"
+    },
+    {
+      "id": "blue",
+      "en": "Blue",
+      "idWord": "Biru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><circle cx='64' cy='64' r='50' fill='%233b82f6' stroke='%231e40af' stroke-width='6'/></svg>"
+    },
+    {
+      "id": "yellow",
+      "en": "Yellow",
+      "idWord": "Kuning",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><circle cx='64' cy='64' r='50' fill='%23facc15' stroke='%23a16207' stroke-width='6'/></svg>"
+    },
+    {
+      "id": "green",
+      "en": "Green",
+      "idWord": "Hijau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><circle cx='64' cy='64' r='50' fill='%2322c55e' stroke='%23166534' stroke-width='6'/></svg>"
+    },
+    {
+      "id": "orange",
+      "en": "Orange",
+      "idWord": "Oranye",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><circle cx='64' cy='64' r='50' fill='%23f97316' stroke='%239a3412' stroke-width='6'/></svg>"
+    },
+    {
+      "id": "purple",
+      "en": "Purple",
+      "idWord": "Ungu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><circle cx='64' cy='64' r='50' fill='%23a855f7' stroke='%236b21a8' stroke-width='6'/></svg>"
+    },
+    {
+      "id": "pink",
+      "en": "Pink",
+      "idWord": "Merah Muda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><circle cx='64' cy='64' r='50' fill='%23ec4899' stroke='%239d174d' stroke-width='6'/></svg>"
+    },
+    {
+      "id": "brown",
+      "en": "Brown",
+      "idWord": "Cokelat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><circle cx='64' cy='64' r='50' fill='%2392400e' stroke='%23451a03' stroke-width='6'/></svg>"
+    }
+  ]
+}

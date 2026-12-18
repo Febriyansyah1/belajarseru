@@ -1,0 +1,56 @@
+{
+  "id": "l2f-cold",
+  "title": "Es & Dingin",
+  "titleEn": "Cold",
+  "introId": "Ayo belajar es & dingin dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "cold",
+      "en": "Cold",
+      "idWord": "Dingin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥶</text></svg>"
+    },
+    {
+      "id": "cool",
+      "en": "Cool",
+      "idWord": "Sejuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍃</text></svg>"
+    },
+    {
+      "id": "ice",
+      "en": "Ice",
+      "idWord": "Es",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "snow",
+      "en": "Snow",
+      "idWord": "Salju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❄️</text></svg>"
+    },
+    {
+      "id": "hail",
+      "en": "Hail",
+      "idWord": "Hujan Es",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "sled",
+      "en": "Sled",
+      "idWord": "Kereta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛷</text></svg>"
+    },
+    {
+      "id": "ski",
+      "en": "Ski",
+      "idWord": "Ski",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎿</text></svg>"
+    },
+    {
+      "id": "coat",
+      "en": "Coat",
+      "idWord": "Mantel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧥</text></svg>"
+    }
+  ]
+}

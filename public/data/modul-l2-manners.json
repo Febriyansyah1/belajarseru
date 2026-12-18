@@ -1,0 +1,56 @@
+{
+  "id": "l2-manners",
+  "title": "Sopan Santun",
+  "titleEn": "Manners",
+  "introId": "Ayo belajar sopan santun dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "hi",
+      "en": "Hi",
+      "idWord": "Hai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👋</text></svg>"
+    },
+    {
+      "id": "bye",
+      "en": "Bye",
+      "idWord": "Dadah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙋</text></svg>"
+    },
+    {
+      "id": "yes",
+      "en": "Yes",
+      "idWord": "Ya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👍</text></svg>"
+    },
+    {
+      "id": "no",
+      "en": "No",
+      "idWord": "Tidak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙅</text></svg>"
+    },
+    {
+      "id": "sorry",
+      "en": "Sorry",
+      "idWord": "Maaf",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥺</text></svg>"
+    },
+    {
+      "id": "please",
+      "en": "Please",
+      "idWord": "Tolong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫶</text></svg>"
+    },
+    {
+      "id": "thank",
+      "en": "Thank",
+      "idWord": "Terima Kasih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙏</text></svg>"
+    },
+    {
+      "id": "share",
+      "en": "Share",
+      "idWord": "Berbagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤝</text></svg>"
+    }
+  ]
+}

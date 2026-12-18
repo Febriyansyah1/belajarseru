@@ -1,0 +1,56 @@
+{
+  "id": "jewelry-gifts",
+  "title": "Hadiah & Hiasan",
+  "titleEn": "Gifts",
+  "introId": "Ayo belajar hadiah & hiasan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "gift",
+      "en": "Gift",
+      "idWord": "Kado",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎁</text></svg>"
+    },
+    {
+      "id": "ring",
+      "en": "Ring",
+      "idWord": "Cincin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💍</text></svg>"
+    },
+    {
+      "id": "crown",
+      "en": "Crown",
+      "idWord": "Mahkota",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👑</text></svg>"
+    },
+    {
+      "id": "gem",
+      "en": "Gem",
+      "idWord": "Permata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💎</text></svg>"
+    },
+    {
+      "id": "ribbon",
+      "en": "Ribbon",
+      "idWord": "Pita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎀</text></svg>"
+    },
+    {
+      "id": "balloon",
+      "en": "Balloon",
+      "idWord": "Balon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎈</text></svg>"
+    },
+    {
+      "id": "flower",
+      "en": "Bouquet",
+      "idWord": "Buket Bunga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💐</text></svg>"
+    },
+    {
+      "id": "card",
+      "en": "Card",
+      "idWord": "Kartu Ucapan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💌</text></svg>"
+    }
+  ]
+}

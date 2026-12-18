@@ -1,0 +1,56 @@
+{
+  "id": "l2b-sports2",
+  "title": "Olahraga 2",
+  "titleEn": "Sports 2",
+  "introId": "Ayo belajar olahraga 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "goal",
+      "en": "Goal",
+      "idWord": "Gol",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥅</text></svg>"
+    },
+    {
+      "id": "race",
+      "en": "Race",
+      "idWord": "Balap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏁</text></svg>"
+    },
+    {
+      "id": "pass",
+      "en": "Pass",
+      "idWord": "Oper",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚽</text></svg>"
+    },
+    {
+      "id": "hit",
+      "en": "Hit",
+      "idWord": "Pukul",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏏</text></svg>"
+    },
+    {
+      "id": "bat",
+      "en": "Bat",
+      "idWord": "Pemukul",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚾</text></svg>"
+    },
+    {
+      "id": "net",
+      "en": "Net",
+      "idWord": "Jaring",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥅</text></svg>"
+    },
+    {
+      "id": "cup",
+      "en": "Trophy",
+      "idWord": "Piala",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏆</text></svg>"
+    },
+    {
+      "id": "gold",
+      "en": "Medal",
+      "idWord": "Medali",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥇</text></svg>"
+    }
+  ]
+}

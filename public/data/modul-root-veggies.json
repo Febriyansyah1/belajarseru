@@ -1,0 +1,56 @@
+{
+  "id": "root-veggies",
+  "title": "Umbi & Sayur",
+  "titleEn": "Root Veggies",
+  "introId": "Ayo belajar umbi & sayur dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "carrot",
+      "en": "Carrot",
+      "idWord": "Wortel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥕</text></svg>"
+    },
+    {
+      "id": "potato",
+      "en": "Potato",
+      "idWord": "Kentang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥔</text></svg>"
+    },
+    {
+      "id": "sweet-potato",
+      "en": "Sweet Potato",
+      "idWord": "Ubi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍠</text></svg>"
+    },
+    {
+      "id": "onion",
+      "en": "Onion",
+      "idWord": "Bawang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧅</text></svg>"
+    },
+    {
+      "id": "garlic",
+      "en": "Garlic",
+      "idWord": "Bawang Putih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧄</text></svg>"
+    },
+    {
+      "id": "corn",
+      "en": "Corn",
+      "idWord": "Jagung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌽</text></svg>"
+    },
+    {
+      "id": "broccoli",
+      "en": "Broccoli",
+      "idWord": "Brokoli",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥦</text></svg>"
+    },
+    {
+      "id": "cucumber",
+      "en": "Cucumber",
+      "idWord": "Timun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥒</text></svg>"
+    }
+  ]
+}

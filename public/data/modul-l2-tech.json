@@ -1,0 +1,56 @@
+{
+  "id": "l2-tech",
+  "title": "Alat Modern",
+  "titleEn": "Gadgets",
+  "introId": "Ayo belajar alat modern dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "phone",
+      "en": "Phone",
+      "idWord": "HP",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📱</text></svg>"
+    },
+    {
+      "id": "laptop",
+      "en": "Laptop",
+      "idWord": "Laptop",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💻</text></svg>"
+    },
+    {
+      "id": "camera",
+      "en": "Camera",
+      "idWord": "Kamera",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📷</text></svg>"
+    },
+    {
+      "id": "radio",
+      "en": "Radio",
+      "idWord": "Radio",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📻</text></svg>"
+    },
+    {
+      "id": "mouse",
+      "en": "Mouse",
+      "idWord": "Tetikus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖱️</text></svg>"
+    },
+    {
+      "id": "cable",
+      "en": "Cable",
+      "idWord": "Kabel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔌</text></svg>"
+    },
+    {
+      "id": "screen",
+      "en": "Screen",
+      "idWord": "Layar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖥️</text></svg>"
+    },
+    {
+      "id": "wifi",
+      "en": "Wi-Fi",
+      "idWord": "Wi-Fi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📶</text></svg>"
+    }
+  ]
+}

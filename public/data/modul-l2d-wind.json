@@ -1,0 +1,56 @@
+{
+  "id": "l2d-wind",
+  "title": "Hari Berangin",
+  "titleEn": "Windy Day",
+  "introId": "Ayo belajar hari berangin dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "wind",
+      "en": "Wind",
+      "idWord": "Angin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💨</text></svg>"
+    },
+    {
+      "id": "kite",
+      "en": "Kite",
+      "idWord": "Layangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪁</text></svg>"
+    },
+    {
+      "id": "leaf",
+      "en": "Leaf",
+      "idWord": "Daun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍃</text></svg>"
+    },
+    {
+      "id": "flag",
+      "en": "Flag",
+      "idWord": "Bendera",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚩</text></svg>"
+    },
+    {
+      "id": "sail",
+      "en": "Sail",
+      "idWord": "Layar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛵</text></svg>"
+    },
+    {
+      "id": "mill",
+      "en": "Mill",
+      "idWord": "Kincir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌀</text></svg>"
+    },
+    {
+      "id": "cool",
+      "en": "Cool",
+      "idWord": "Sejuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌬️</text></svg>"
+    },
+    {
+      "id": "fly",
+      "en": "Fly",
+      "idWord": "Terbang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🕊️</text></svg>"
+    }
+  ]
+}

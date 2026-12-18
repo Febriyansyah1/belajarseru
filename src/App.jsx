@@ -1,0 +1,895 @@
+import React, { useState, useEffect, useCallback } from 'react';
+import { Play, BookOpen, HelpCircle, Sparkles, Volume2, Gamepad2, Lock, ArrowLeft } from 'lucide-react';
+import Header from './components/Header';
+import Mascot from './components/Mascot';
+import ModuleCard from './components/ModuleCard';
+import LearningPath from './components/LearningPath';
+import LearnGrid from './components/LearnGrid';
+import CatchGame from './components/CatchGame';
+import QuizGrid from './components/QuizGrid';
+import MemoryMatch from './components/MemoryMatch';
+import AutoFlashcard from './components/AutoFlashcard';
+import ShadowMatch from './components/ShadowMatch';
+import WordScramble from './components/WordScramble';
+import SentenceBuilder from './components/SentenceBuilder';
+import FillBlank from './components/FillBlank';
+import ConversationLearn from './components/ConversationLearn';
+import QuickReply from './components/QuickReply';
+import DialogOrder from './components/DialogOrder';
+import StoryLearn from './components/StoryLearn';
+import ReadingComp from './components/ReadingComp';
+import GrammarQuiz from './components/GrammarQuiz';
+import StoryOrder from './components/StoryOrder';
+import CelebrationScreen from './components/CelebrationScreen';
+import ParentReportModal from './components/ParentReportModal';
+import ProfileSetupModal from './components/ProfileSetupModal';
+import { subscribeSpeaking, speak, stopSpeech } from './utils/speech';
+import { playPop, playSparkle } from './utils/sfx';
+import { startBgm, toggleBgmMute, getBgmMuted } from './utils/bgm';
+import { cacheModule, fetchCachedJson } from './utils/cacheManager';
+import { enterFullscreen, toggleFullscreen, requestWakeLock, setupBackGuard } from './utils/screenLock';
+import { getProgress, recordModuleCompletion, resetProgress } from './utils/progress';
+import { getProfile } from './utils/profile';
+
+export default function App() {
+  const [screen, setScreen] = useState('start'); // 'start' | 'home' | 'module' | 'celebration'
+  const [modules, setModules] = useState([]);
+  const [activeModule, setActiveModule] = useState(null);
+  const [moduleData, setModuleData] = useState(null);
+  const [mode, setMode] = useState('learn'); // 'learn' | 'game' | 'quiz'
+  const [unlockedStage, setUnlockedStage] = useState('learn'); // 'learn' | 'game' | 'quiz'
+  const [isSpeaking, setIsSpeaking] = useState(false);
+  const [progress, setProgress] = useState(() => getProgress());
+  const [quizProgress, setQuizProgress] = useState(0);
+  const [starsEarned, setStarsEarned] = useState(3);
+  const [repeatSignal, setRepeatSignal] = useState(0);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+  const [isBgmMuted, setIsBgmMuted] = useState(() => getBgmMuted());
+  const [parentOpen, setParentOpen] = useState(false);
+  const [profile, setProfile] = useState(() => getProfile());
+  const [showProfileSetup, setShowProfileSetup] = useState(false);
+  const [selectedCategory, setSelectedCategory] = useState(null);
+  const [selectedLevel, setSelectedLevel] = useState('all');
+  const [loadingModule, setLoadingModule] = useState(false);
+
+  useEffect(() => {
+    const unsub = subscribeSpeaking(setIsSpeaking);
+    return unsub;
+  }, []);
+
+  useEffect(() => {
+    const onFsChange = () => setIsFullscreen(Boolean(document.fullscreenElement));
+    document.addEventListener('fullscreenchange', onFsChange);
+    return () => document.removeEventListener('fullscreenchange', onFsChange);
+  }, []);
+
+  useEffect(() => {
+    fetch('/data/modules.json')
+      .then((res) => res.json())
+      .then((data) => setModules(data))
+      .catch(() => setModules([]));
+  }, []);
+
+  useEffect(() => {
+    if (screen === 'start') return undefined;
+    return setupBackGuard(() => {
+      if (screen === 'module' || screen === 'celebration') {
+        stopSpeech();
+        setScreen('home');
+      }
+    });
+  }, [screen]);
+
+  const handleStartApp = async () => {
+    playPop();
+    startBgm();
+    await enterFullscreen();
+    await requestWakeLock();
+    if (!profile) {
+      setShowProfileSetup(true);
+      return;
+    }
+    speak(`Halo ${profile.name}! Ayo belajar bersama!`, { lang: 'id-ID', rate: 0.95, pitch: 1.22 });
+    setScreen('home');
+  };
+
+  const handleSelectModule = async (mod) => {
+    playPop();
+    setLoadingModule(true);
+    setActiveModule(mod);
+    try {
+      const data = await fetchCachedJson(mod.dataUrl);
+      const imageUrls = (data.items || []).map((item) => item.image);
+      cacheModule(mod.id, mod.dataUrl, imageUrls);
+      setModuleData(data);
+      setMode('learn');
+      setUnlockedStage('learn');
+      setQuizProgress(0);
+      setScreen('module');
+    } catch {
+      // Ignore load error
+    } finally {
+      setLoadingModule(false);
+    }
+  };
+
+  const handleQuizComplete = useCallback(
+    (earned) => {
+      setStarsEarned(earned);
+      const updated = recordModuleCompletion(activeModule?.id || 'animals', earned, '🌟');
+      setProgress(updated);
+      setScreen('celebration');
+    },
+    [activeModule]
+  );
+
+  const handleReplay = () => {
+    playPop();
+    setQuizProgress(0);
+    setMode('quiz');
+    setScreen('module');
+  };
+
+  const handleGoHome = () => {
+    stopSpeech();
+    playPop();
+    setScreen('home');
+  };
+
+  return (
+    <div className="min-h-screen w-full bg-gradient-to-b from-sky-100 via-amber-50 to-emerald-50 relative overflow-hidden flex flex-col">
+      {/* Decorative soft clouds & stars */}
+      <svg
+        className="pointer-events-none fixed top-6 left-4 w-28 h-16 text-white/70 animate-float-slow"
+        viewBox="0 0 120 64"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path d="M25 56h70a18 18 0 0 0 3-35.7A24 24 0 0 0 52 14a20 20 0 0 0-27 18.7A14 14 0 0 0 25 56z" />
+      </svg>
+      <svg
+        className="pointer-events-none fixed top-12 right-6 w-24 h-14 text-white/60 animate-float-slow"
+        viewBox="0 0 120 64"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path d="M25 56h70a18 18 0 0 0 3-35.7A24 24 0 0 0 52 14a20 20 0 0 0-27 18.7A14 14 0 0 0 25 56z" />
+      </svg>
+
+      {screen !== 'start' && (
+        <>
+          <Header
+            stars={progress.stars}
+            progressPercent={quizProgress}
+            showProgress={screen === 'module' && mode === 'quiz'}
+            showHome={true}
+            onHome={() => {
+              if (screen === 'home' && !selectedCategory) {
+                stopSpeech();
+                playPop();
+                setScreen('start');
+              } else if (screen === 'home' && selectedCategory) {
+                playPop();
+                setSelectedCategory(null);
+                setSelectedLevel('all');
+              } else {
+                handleGoHome();
+              }
+            }}
+            showAudioBtn={screen === 'module' && mode === 'quiz'}
+            onRepeatAudio={() => setRepeatSignal((s) => s + 1)}
+            isBgmMuted={isBgmMuted}
+            onToggleBgm={() => setIsBgmMuted(toggleBgmMute())}
+            isFullscreen={isFullscreen}
+            onToggleFullscreen={toggleFullscreen}
+            onOpenParent={() => setParentOpen(true)}
+          />
+          {isBgmMuted && (
+            <div className="w-full max-w-md mx-auto px-3 mb-1 z-20">
+              <div className="bg-amber-100 border-2 border-amber-400 rounded-full px-4 py-1 text-center text-xs font-bold text-amber-900 shadow-xs">
+                🔇 Musik sedang dimatikan. Ketuk ikon 🎵 di atas atau keraskan volume perangkat ya!
+              </div>
+            </div>
+          )}
+        </>
+      )}
+
+      <main className="flex-1 w-full max-w-4xl mx-auto px-4 py-4 flex flex-col items-center justify-center z-10">
+        {screen === 'start' && (
+          <div className="text-center max-w-md mx-auto animate-pop-in">
+            <div className="flex justify-center mb-4">
+              <Mascot isSpeaking={isSpeaking} size="lg" />
+            </div>
+            <div className="inline-flex items-center gap-1.5 bg-white/90 border-2 border-amber-300 rounded-full px-4 py-1 text-amber-700 font-bold text-sm mb-3 shadow-xs">
+              <Sparkles className="w-4 h-4 text-amber-500" />
+              Belajar Bahasa Lebih Seru!
+            </div>
+            <h1 className="text-5xl sm:text-6xl font-bold text-sky-600 drop-shadow-xs tracking-tight">
+              Belajar<span className="text-amber-500">Seru</span>
+            </h1>
+            <p className="text-slate-600 font-semibold text-lg mt-3 mb-4">
+              Main, dengar, dan kuasai kosakata bahasa Inggris & Mandarin dengan cara yang ceria!
+            </p>
+            {modules.length > 0 && (
+              <div className="mb-6 flex flex-wrap items-center justify-center gap-2 text-xs sm:text-sm font-bold">
+                <span className="bg-sky-100 text-sky-800 border-2 border-sky-300 rounded-full px-3.5 py-1">
+                  📚 {modules.length} Tema • {(modules.length * 8).toLocaleString('id-ID')}+ Kosakata
+                </span>
+                <span className="bg-emerald-100 text-emerald-800 border-2 border-emerald-300 rounded-full px-3.5 py-1">
+                  🛡️ Tanpa Iklan • Tanpa Install
+                </span>
+              </div>
+            )}
+            <button
+              type="button"
+              onClick={handleStartApp}
+              className="w-full sm:w-auto rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-8 px-10 py-4 text-white font-bold text-2xl flex items-center justify-center gap-3 mx-auto shadow-lg animate-bounce active:translate-y-1 active:border-b-4 hover:scale-105 transition-all cursor-pointer"
+            >
+              <Play className="w-7 h-7 fill-white" />
+              MULAI BELAJAR
+            </button>
+
+            <div className="mt-5 inline-flex items-center gap-2 bg-amber-100/90 border-2 border-amber-300 rounded-2xl px-4 py-2 text-xs sm:text-sm font-bold text-amber-900">
+              <span>🔊 Pastikan volume HP/laptop sudah dikeraskan ya!</span>
+              <button
+                type="button"
+                onClick={() => {
+                  playSparkle();
+                  speak('Halo! Suaranya sudah terdengar jelas?', { lang: 'id-ID', rate: 0.95, pitch: 1.22 });
+                }}
+                className="bg-amber-400 hover:bg-amber-500 text-amber-950 px-3 py-1 rounded-full border-2 border-amber-600 cursor-pointer flex items-center gap-1 shrink-0"
+              >
+                <Volume2 className="w-3.5 h-3.5" />
+                Tes Suara
+              </button>
+            </div>
+          </div>
+        )}
+
+        {screen === 'home' && (() => {
+          const categoriesMap = new Map();
+          modules.forEach((m) => {
+            if (!categoriesMap.has(m.category)) {
+              categoriesMap.set(m.category, {
+                id: m.category,
+                title: m.categoryTitle || m.category,
+                icon: m.categoryIcon || '📚',
+                count: 0,
+              });
+            }
+            categoriesMap.get(m.category).count += 1;
+          });
+          const categories = Array.from(categoriesMap.values());
+          const categoryModules = modules.filter((m) => m.category === selectedCategory);
+
+          return (
+            <div className="w-full max-w-2xl mx-auto animate-pop-in">
+              <div className="flex items-center gap-3 mb-6 bg-white/80 border-3 border-sky-200 rounded-3xl p-4 shadow-xs">
+                <Mascot isSpeaking={isSpeaking} />
+                <div className="flex-1">
+                  <h2 className="text-2xl font-bold text-slate-800">
+                    {selectedCategory
+                      ? categoriesMap.get(selectedCategory)?.title || 'Pilih Modul'
+                      : `Halo ${profile?.name || 'Teman'}! Pilih Kategori`}
+                  </h2>
+                  <p className="text-slate-600 text-sm font-semibold">
+                    {selectedCategory
+                      ? 'Ketuk salah satu modul di bawah ini untuk mulai bermain!'
+                      : 'Pilih kelompok belajar yang ingin kamu mainkan hari ini!'}
+                  </p>
+                </div>
+                {selectedCategory && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playPop();
+                      setSelectedCategory(null);
+                      setSelectedLevel('all');
+                    }}
+                    className="rounded-full bg-sky-100 border-2 border-sky-300 px-3.5 py-1.5 text-xs font-bold text-sky-700 flex items-center gap-1 hover:bg-sky-200 cursor-pointer shrink-0"
+                  >
+                    <ArrowLeft className="w-3.5 h-3.5" />
+                    Kategori
+                  </button>
+                )}
+              </div>
+
+              {loadingModule ? (
+                <div className="text-center py-12 text-sky-600 font-bold text-xl">
+                  Menyiapkan modul...
+                </div>
+              ) : !selectedCategory ? (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {categories.map((cat) => {
+                    const isMathSoon = cat.id === 'math';
+                    return (
+                      <button
+                        key={cat.id}
+                        type="button"
+                        disabled={isMathSoon}
+                        onClick={() => {
+                          if (isMathSoon) return;
+                          playPop();
+                          setSelectedCategory(cat.id);
+                        }}
+                        className={`relative rounded-3xl border-4 border-b-8 bg-white/95 p-5 text-left shadow-md transition-all flex items-center gap-4 ${
+                          isMathSoon
+                            ? 'border-slate-300 opacity-70 cursor-not-allowed'
+                            : 'border-sky-400 animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 cursor-pointer'
+                        }`}
+                      >
+                        {isMathSoon && (
+                          <span className="absolute top-3 right-3 bg-slate-200 text-slate-600 text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-slate-300">
+                            Segera Hadir
+                          </span>
+                        )}
+                        <div className="w-16 h-16 rounded-2xl bg-sky-100 border-2 border-sky-200 flex items-center justify-center text-4xl shrink-0 overflow-hidden">
+                          {cat.id === 'english' ? (
+                            <svg viewBox="0 0 60 40" className="w-12 h-8 rounded shadow-xs">
+                              <rect width="60" height="40" fill="#012169" />
+                              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" strokeWidth="7" />
+                              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" strokeWidth="4" />
+                              <path d="M30,0 V40 M0,20 H60" stroke="#fff" strokeWidth="10" />
+                              <path d="M30,0 V40 M0,20 H60" stroke="#C8102E" strokeWidth="6" />
+                            </svg>
+                          ) : cat.id === 'mandarin' ? (
+                            <svg viewBox="0 0 60 40" className="w-12 h-8 rounded shadow-xs">
+                              <rect width="60" height="40" fill="#DE2910" />
+                              <polygon points="12,6 14,12 20,12 15,15 17,21 12,17 7,21 9,15 4,12 10,12" fill="#FFDE00" />
+                            </svg>
+                          ) : (
+                            cat.icon
+                          )}
+                        </div>
+                        <div>
+                          <h3 className="text-xl font-bold text-slate-800">{cat.title}</h3>
+                          <p className="text-xs font-bold text-sky-600 mt-0.5">
+                            {isMathSoon
+                              ? 'Segera Hadir'
+                              : `${cat.count} Tema • ${(cat.count * 8).toLocaleString('id-ID')}+ Kosakata`}
+                          </p>
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              ) : (
+                (() => {
+                  const levels = Array.from(
+                    new Set(categoryModules.map((m) => m.level || 'Umum'))
+                  ).sort((a, b) => a.localeCompare(b));
+                  const filteredMods =
+                    selectedLevel === 'all'
+                      ? categoryModules
+                      : categoryModules.filter((m) => (m.level || 'Umum') === selectedLevel);
+
+                  return (
+                    <div className="space-y-4">
+                      {levels.length > 1 && (
+                        <div className="flex flex-wrap items-center gap-2">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              playPop();
+                              setSelectedLevel('all');
+                            }}
+                            className={`rounded-full px-4 py-1.5 text-xs sm:text-sm font-bold border-2 transition-all cursor-pointer ${
+                              selectedLevel === 'all'
+                                ? 'bg-sky-500 text-white border-sky-600 shadow-sm'
+                                : 'bg-white/90 text-sky-700 border-sky-300 hover:bg-sky-50'
+                            }`}
+                          >
+                            Semua ({categoryModules.length})
+                          </button>
+                          {levels.map((lvl) => (
+                            <button
+                              key={lvl}
+                              type="button"
+                              onClick={() => {
+                                playPop();
+                                setSelectedLevel(lvl);
+                              }}
+                              className={`rounded-full px-4 py-1.5 text-xs sm:text-sm font-bold border-2 transition-all cursor-pointer ${
+                                selectedLevel === lvl
+                                  ? 'bg-amber-400 text-amber-950 border-amber-500 shadow-sm'
+                                  : 'bg-white/90 text-slate-700 border-sky-300 hover:bg-amber-50'
+                              }`}
+                            >
+                              🌟 {lvl}
+                            </button>
+                          ))}
+                        </div>
+                      )}
+
+                      <LearningPath
+                        modules={filteredMods}
+                        completedModules={progress.completedModules}
+                        onSelectModule={handleSelectModule}
+                      />
+                    </div>
+                  );
+                })()
+              )}
+            </div>
+          );
+        })()}
+
+        {screen === 'module' && moduleData && (
+          <div className="w-full flex flex-col items-center gap-5 animate-pop-in">
+            {/* Mascot & Mode Toggle */}
+            <div className="w-full max-w-2xl flex flex-col sm:flex-row items-center justify-between gap-3 bg-white/85 border-3 border-sky-200 rounded-3xl p-3.5 shadow-xs">
+              <div className="flex items-center gap-3">
+                <Mascot isSpeaking={isSpeaking} />
+                <div>
+                  <h2 className="text-xl font-bold text-slate-800 leading-tight">
+                    {moduleData.title} ({moduleData.titleEn})
+                  </h2>
+                  <p className="text-xs font-semibold text-slate-500">
+                    {mode === 'learn'
+                      ? 'Ketuk semua gambar untuk mendengar suaranya!'
+                      : mode === 'scramble'
+                      ? 'Dengarkan dan susun hurufnya menjadi kata yang benar!'
+                      : mode === 'sentence'
+                      ? 'Susun potongan kata menjadi kalimat yang benar!'
+                      : mode === 'fill'
+                      ? 'Pilih kata yang tepat untuk melengkapi kalimat!'
+                      : mode === 'game'
+                      ? 'Tangkap hewan yang bergerak sesuai suara!'
+                      : 'Dengarkan suara lalu pilih gambar yang tepat!'}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap justify-center bg-sky-100 p-1 rounded-2xl border-2 border-sky-300 gap-1">
+                <button
+                  type="button"
+                  onClick={() => {
+                    stopSpeech();
+                    playPop();
+                    setMode('learn');
+                  }}
+                  className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                    mode === 'learn'
+                      ? 'bg-white text-sky-700 shadow-sm'
+                      : 'text-sky-700/70 hover:text-sky-800'
+                  }`}
+                >
+                  <BookOpen className="w-3.5 h-3.5" />
+                  Belajar
+                </button>
+                {activeModule?.level?.includes('Level 5') ? (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('reading-comp');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'reading-comp'
+                          ? 'bg-purple-400 text-white shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      🧠 Paham Bacaan
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('grammar');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'grammar'
+                          ? 'bg-teal-400 text-white shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      📐 Tata Bahasa
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('story-order');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'story-order'
+                          ? 'bg-indigo-400 text-white shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      📜 Susun Cerita
+                    </button>
+                  </>
+                ) : activeModule?.level?.includes('Level 4') ? (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('reply');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'reply'
+                          ? 'bg-purple-400 text-white shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      💬 Balas
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('dialog');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'dialog'
+                          ? 'bg-indigo-400 text-white shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      🗨️ Susun Dialog
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('fill');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'fill'
+                          ? 'bg-teal-400 text-white shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      ✍️ Lengkapi
+                    </button>
+                  </>
+                ) : activeModule?.level?.includes('Level 3') ? (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('sentence');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'sentence'
+                          ? 'bg-indigo-400 text-white shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      🧩 Susun Kata
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('fill');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'fill'
+                          ? 'bg-teal-400 text-white shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      ✍️ Lengkapi
+                    </button>
+                  </>
+                ) : (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('memory');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'memory'
+                          ? 'bg-purple-400 text-white shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      🃏 Memori
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('auto');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'auto'
+                          ? 'bg-emerald-400 text-white shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      ▶️ Otomatis
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        stopSpeech();
+                        playPop();
+                        setMode('shadow');
+                      }}
+                      className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                        mode === 'shadow'
+                          ? 'bg-amber-400 text-amber-950 shadow-sm'
+                          : 'text-sky-700/70 hover:text-sky-800'
+                      }`}
+                    >
+                      👤 Siluet
+                    </button>
+                    {!activeModule?.level?.includes('Level 1') && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          stopSpeech();
+                          playPop();
+                          setMode('scramble');
+                        }}
+                        className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all cursor-pointer ${
+                          mode === 'scramble'
+                            ? 'bg-indigo-400 text-white shadow-sm'
+                            : 'text-sky-700/70 hover:text-sky-800'
+                        }`}
+                      >
+                        🔤 Susun Huruf
+                      </button>
+                    )}
+                  </>
+                )}
+                <button
+                  type="button"
+                  disabled={unlockedStage === 'learn'}
+                  onClick={() => {
+                    if (unlockedStage === 'learn') return;
+                    stopSpeech();
+                    playPop();
+                    setMode('game');
+                  }}
+                  className={`rounded-full px-3.5 py-1.5 text-sm font-bold flex items-center gap-1.5 transition-all ${
+                    unlockedStage === 'learn'
+                      ? 'text-slate-400 opacity-60 cursor-not-allowed'
+                      : mode === 'game'
+                      ? 'bg-pink-400 text-white shadow-sm cursor-pointer'
+                      : 'text-sky-700/70 hover:text-sky-800 cursor-pointer'
+                  }`}
+                >
+                  {unlockedStage === 'learn' ? <Lock className="w-3.5 h-3.5" /> : <Gamepad2 className="w-4 h-4" />}
+                  Game
+                </button>
+                <button
+                  type="button"
+                  disabled={unlockedStage !== 'quiz'}
+                  onClick={() => {
+                    if (unlockedStage !== 'quiz') return;
+                    stopSpeech();
+                    playPop();
+                    setQuizProgress(0);
+                    setMode('quiz');
+                  }}
+                  className={`rounded-full px-3.5 py-1.5 text-sm font-bold flex items-center gap-1.5 transition-all ${
+                    unlockedStage !== 'quiz'
+                      ? 'text-slate-400 opacity-60 cursor-not-allowed'
+                      : mode === 'quiz'
+                      ? 'bg-amber-400 text-amber-950 shadow-sm cursor-pointer'
+                      : 'text-sky-700/70 hover:text-sky-800 cursor-pointer'
+                  }`}
+                >
+                  {unlockedStage !== 'quiz' ? <Lock className="w-3.5 h-3.5" /> : <HelpCircle className="w-4 h-4" />}
+                  Kuis
+                </button>
+              </div>
+            </div>
+
+            {mode === 'learn' ? (
+              activeModule?.level?.includes('Level 5') ? (
+                <StoryLearn
+                  items={moduleData.items}
+                  childName={profile?.name || 'Teman'}
+                  onAllLearned={() => {
+                    setUnlockedStage('game');
+                    setMode('reading-comp');
+                  }}
+                />
+              ) : activeModule?.level?.includes('Level 4') ? (
+                <ConversationLearn
+                  items={moduleData.items}
+                  childName={profile?.name || 'Teman'}
+                  onAllLearned={() => {
+                    setUnlockedStage('game');
+                    setMode('reply');
+                  }}
+                />
+              ) : (
+                <LearnGrid
+                  items={moduleData.items}
+                  childName={profile?.name || 'Teman'}
+                  isPhraseMode={!activeModule?.level?.includes('Level 1')}
+                  speechLang={moduleData.lang || 'en-US'}
+                  isSpeaking={isSpeaking}
+                  onWordLearned={setProgress}
+                  onAllLearned={() => {
+                    setUnlockedStage('game');
+                    if (activeModule?.level?.includes('Level 3')) {
+                      setMode('sentence');
+                    } else {
+                      setMode('auto');
+                    }
+                  }}
+                />
+              )
+            ) : mode === 'reading-comp' ? (
+              <ReadingComp
+                items={moduleData.items}
+                childName={profile?.name || 'Teman'}
+                onComplete={() => setMode('grammar')}
+              />
+            ) : mode === 'grammar' ? (
+              <GrammarQuiz
+                childName={profile?.name || 'Teman'}
+                onComplete={() => setMode('story-order')}
+              />
+            ) : mode === 'story-order' ? (
+              <StoryOrder
+                items={moduleData.items}
+                childName={profile?.name || 'Teman'}
+                onComplete={() => {
+                  setUnlockedStage('quiz');
+                  setQuizProgress(0);
+                  setMode('quiz');
+                }}
+              />
+            ) : mode === 'reply' ? (
+              <QuickReply
+                items={moduleData.items}
+                childName={profile?.name || 'Teman'}
+                onComplete={() => setMode('dialog')}
+              />
+            ) : mode === 'dialog' ? (
+              <DialogOrder
+                items={moduleData.items}
+                childName={profile?.name || 'Teman'}
+                onComplete={() => setMode('fill')}
+              />
+            ) : mode === 'auto' ? (
+              <AutoFlashcard
+                items={moduleData.items}
+                onComplete={() => {
+                  setMode('game');
+                }}
+              />
+            ) : mode === 'game' ? (
+              <CatchGame
+                items={moduleData.items}
+                childName={profile?.name || 'Teman'}
+                isSpeaking={isSpeaking}
+                onComplete={() => {
+                  setMode('memory');
+                }}
+              />
+            ) : mode === 'memory' ? (
+              <MemoryMatch
+                items={moduleData.items}
+                childName={profile?.name || 'Teman'}
+                onComplete={() => {
+                  setMode('shadow');
+                }}
+              />
+            ) : mode === 'shadow' ? (
+              <ShadowMatch
+                items={moduleData.items}
+                childName={profile?.name || 'Teman'}
+                onComplete={() => {
+                  const isLevel1 = activeModule?.level?.includes('Level 1');
+                  if (!isLevel1) {
+                    setMode('scramble');
+                  } else {
+                    setUnlockedStage('quiz');
+                    setQuizProgress(0);
+                    setMode('quiz');
+                  }
+                }}
+              />
+            ) : mode === 'scramble' ? (
+              <WordScramble
+                items={moduleData.items}
+                childName={profile?.name || 'Teman'}
+                onComplete={() => {
+                  setUnlockedStage('quiz');
+                  setQuizProgress(0);
+                  setMode('quiz');
+                }}
+              />
+            ) : mode === 'sentence' ? (
+              <SentenceBuilder
+                items={moduleData.items}
+                childName={profile?.name || 'Teman'}
+                onComplete={() => {
+                  setMode('fill');
+                }}
+              />
+            ) : mode === 'fill' ? (
+              <FillBlank
+                items={moduleData.items}
+                childName={profile?.name || 'Teman'}
+                onComplete={() => {
+                  setUnlockedStage('quiz');
+                  setQuizProgress(0);
+                  setMode('quiz');
+                }}
+              />
+            ) : (
+              <QuizGrid
+                moduleData={moduleData}
+                childName={profile?.name || 'Teman'}
+                isSpeaking={isSpeaking}
+                onProgressChange={setQuizProgress}
+                onComplete={handleQuizComplete}
+                onWordLearned={setProgress}
+                repeatSignal={repeatSignal}
+              />
+            )}
+          </div>
+        )}
+
+        {screen === 'celebration' && (() => {
+          const playable = modules.filter((m) => !m.comingSoon && m.dataUrl);
+          const currentIdx = playable.findIndex((m) => m.id === activeModule?.id);
+          const nextMod = currentIdx >= 0 && currentIdx + 1 < playable.length ? playable[currentIdx + 1] : null;
+          return (
+            <CelebrationScreen
+              starsEarned={starsEarned}
+              childName={profile?.name || 'Teman'}
+              moduleTitle={activeModule?.title || 'Hewan Lucu'}
+              hasNextModule={Boolean(nextMod)}
+              onNextModule={() => nextMod && handleSelectModule(nextMod)}
+              onReplay={handleReplay}
+              onChooseModule={handleGoHome}
+            />
+          );
+        })()}
+      </main>
+
+      <ParentReportModal
+        isOpen={parentOpen}
+        onClose={() => setParentOpen(false)}
+        progress={progress}
+        profile={profile}
+        onEditProfile={() => setShowProfileSetup(true)}
+        onResetProgress={() => setProgress(resetProgress())}
+      />
+
+      {showProfileSetup && (
+        <ProfileSetupModal
+          initialProfile={profile}
+          onSave={(saved) => {
+            setProfile(saved);
+            setShowProfileSetup(false);
+            setSelectedCategory(null);
+            speak(`Halo ${saved.name}! Ayo belajar bersama!`, {
+              lang: 'id-ID',
+              rate: 0.95,
+              pitch: 1.22,
+            });
+            if (screen === 'start') setScreen('home');
+          }}
+        />
+      )}
+    </div>
+  );
+}

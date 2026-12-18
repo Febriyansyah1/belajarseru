@@ -1,0 +1,56 @@
+{
+  "id": "letters-q-z",
+  "title": "Huruf Q–Z",
+  "titleEn": "Letters Q-Z",
+  "introId": "Ayo belajar huruf q–z dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "q",
+      "en": "Q",
+      "idWord": "Huruf Q",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇶</text></svg>"
+    },
+    {
+      "id": "r",
+      "en": "R",
+      "idWord": "Huruf R",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇷</text></svg>"
+    },
+    {
+      "id": "s",
+      "en": "S",
+      "idWord": "Huruf S",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇸</text></svg>"
+    },
+    {
+      "id": "t",
+      "en": "T",
+      "idWord": "Huruf T",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇹</text></svg>"
+    },
+    {
+      "id": "u",
+      "en": "U",
+      "idWord": "Huruf U",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇺</text></svg>"
+    },
+    {
+      "id": "v",
+      "en": "V",
+      "idWord": "Huruf V",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇻</text></svg>"
+    },
+    {
+      "id": "w",
+      "en": "W",
+      "idWord": "Huruf W",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇼</text></svg>"
+    },
+    {
+      "id": "z",
+      "en": "Z",
+      "idWord": "Huruf Z",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇿</text></svg>"
+    }
+  ]
+}

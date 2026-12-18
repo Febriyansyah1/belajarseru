@@ -1,0 +1,56 @@
+{
+  "id": "l2b-trees",
+  "title": "Pohon & Daun",
+  "titleEn": "Trees",
+  "introId": "Ayo belajar pohon & daun dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "tree",
+      "en": "Tree",
+      "idWord": "Pohon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌳</text></svg>"
+    },
+    {
+      "id": "pine",
+      "en": "Pine",
+      "idWord": "Pinus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌲</text></svg>"
+    },
+    {
+      "id": "palm",
+      "en": "Palm",
+      "idWord": "Palem",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌴</text></svg>"
+    },
+    {
+      "id": "leaf",
+      "en": "Leaf",
+      "idWord": "Daun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍃</text></svg>"
+    },
+    {
+      "id": "root",
+      "en": "Root",
+      "idWord": "Akar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌱</text></svg>"
+    },
+    {
+      "id": "bark",
+      "en": "Bark",
+      "idWord": "Kulit Kayu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪵</text></svg>"
+    },
+    {
+      "id": "twig",
+      "en": "Twig",
+      "idWord": "Ranting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌿</text></svg>"
+    },
+    {
+      "id": "seed",
+      "en": "Seed",
+      "idWord": "Biji",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌰</text></svg>"
+    }
+  ]
+}

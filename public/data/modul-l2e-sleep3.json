@@ -1,0 +1,56 @@
+{
+  "id": "l2e-sleep3",
+  "title": "Waktu Tidur",
+  "titleEn": "Bedtime",
+  "introId": "Ayo belajar waktu tidur dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bath",
+      "en": "Bath",
+      "idWord": "Mandi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛁</text></svg>"
+    },
+    {
+      "id": "warm",
+      "en": "Warm",
+      "idWord": "Hangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧣</text></svg>"
+    },
+    {
+      "id": "milk",
+      "en": "Milk",
+      "idWord": "Susu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "read",
+      "en": "Read",
+      "idWord": "Baca",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "kiss",
+      "en": "Kiss",
+      "idWord": "Cium",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😘</text></svg>"
+    },
+    {
+      "id": "hug",
+      "en": "Hug",
+      "idWord": "Peluk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤗</text></svg>"
+    },
+    {
+      "id": "dark",
+      "en": "Dark",
+      "idWord": "Gelap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌙</text></svg>"
+    },
+    {
+      "id": "nap",
+      "en": "Sleep",
+      "idWord": "Tidur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😴</text></svg>"
+    }
+  ]
+}

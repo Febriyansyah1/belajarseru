@@ -1,0 +1,16 @@
+{
+  "id": "level2-nature",
+  "title": "Alam Sekitar",
+  "titleEn": "Nature Words",
+  "introId": "Ayo belajar kata-kata alam dalam bahasa Inggris!",
+  "items": [
+    { "id": "tree", "en": "Tree", "idWord": "Pohon", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌳</text></svg>" },
+    { "id": "leaf", "en": "Leaf", "idWord": "Daun", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍃</text></svg>" },
+    { "id": "rock", "en": "Rock", "idWord": "Batu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪨</text></svg>" },
+    { "id": "sand", "en": "Sand", "idWord": "Pasir", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏖️</text></svg>" },
+    { "id": "wave", "en": "Wave", "idWord": "Ombak", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌊</text></svg>" },
+    { "id": "fire", "en": "Fire", "idWord": "Api", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>" },
+    { "id": "wind", "en": "Wind", "idWord": "Angin", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💨</text></svg>" },
+    { "id": "rain", "en": "Rain", "idWord": "Hujan", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌧️</text></svg>" }
+  ]
+}

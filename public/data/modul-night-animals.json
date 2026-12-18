@@ -1,0 +1,56 @@
+{
+  "id": "night-animals",
+  "title": "Hewan Malam",
+  "titleEn": "Night Animals",
+  "introId": "Ayo belajar hewan malam dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "owl",
+      "en": "Owl",
+      "idWord": "Burung Hantu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦉</text></svg>"
+    },
+    {
+      "id": "bat",
+      "en": "Bat",
+      "idWord": "Kelelawar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦇</text></svg>"
+    },
+    {
+      "id": "raccoon",
+      "en": "Raccoon",
+      "idWord": "Rakun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦝</text></svg>"
+    },
+    {
+      "id": "fox",
+      "en": "Fox",
+      "idWord": "Rubah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦊</text></svg>"
+    },
+    {
+      "id": "wolf",
+      "en": "Wolf",
+      "idWord": "Serigala",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐺</text></svg>"
+    },
+    {
+      "id": "firefly",
+      "en": "Firefly",
+      "idWord": "Kunang-kunang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    },
+    {
+      "id": "moon",
+      "en": "Moon",
+      "idWord": "Bulan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌙</text></svg>"
+    },
+    {
+      "id": "star",
+      "en": "Star",
+      "idWord": "Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭐</text></svg>"
+    }
+  ]
+}

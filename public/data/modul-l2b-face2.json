@@ -1,0 +1,56 @@
+{
+  "id": "l2b-face2",
+  "title": "Wajah",
+  "titleEn": "Face",
+  "introId": "Ayo belajar wajah dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "eye",
+      "en": "Eye",
+      "idWord": "Mata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👁️</text></svg>"
+    },
+    {
+      "id": "ear",
+      "en": "Ear",
+      "idWord": "Telinga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👂</text></svg>"
+    },
+    {
+      "id": "nose",
+      "en": "Nose",
+      "idWord": "Hidung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👃</text></svg>"
+    },
+    {
+      "id": "chin",
+      "en": "Chin",
+      "idWord": "Dagu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧒</text></svg>"
+    },
+    {
+      "id": "lip",
+      "en": "Lip",
+      "idWord": "Bibir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👄</text></svg>"
+    },
+    {
+      "id": "hair",
+      "en": "Hair",
+      "idWord": "Rambut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💇</text></svg>"
+    },
+    {
+      "id": "brow",
+      "en": "Brow",
+      "idWord": "Alis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤨</text></svg>"
+    },
+    {
+      "id": "wink",
+      "en": "Wink",
+      "idWord": "Kedip",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😉</text></svg>"
+    }
+  ]
+}

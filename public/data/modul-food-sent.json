@@ -1,0 +1,72 @@
+{
+  "id": "food-sent",
+  "title": "Makanan Favorit",
+  "titleEn": "Favorite Food",
+  "introId": "Ayo belajar kalimat dasar tentang makanan favorit!",
+  "items": [
+    {
+      "id": "apple",
+      "en": "Red apple",
+      "idWord": "Apel merah",
+      "sentence": "I like red apples",
+      "sentenceId": "Apel merah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍎</text></svg>"
+    },
+    {
+      "id": "milk",
+      "en": "Fresh milk",
+      "idWord": "Susu segar",
+      "sentence": "I drink fresh milk",
+      "sentenceId": "Susu segar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "bread",
+      "en": "Sweet bread",
+      "idWord": "Roti manis",
+      "sentence": "She eats sweet bread",
+      "sentenceId": "Roti manis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍞</text></svg>"
+    },
+    {
+      "id": "rice",
+      "en": "Warm rice",
+      "idWord": "Nasi hangat",
+      "sentence": "We eat warm rice",
+      "sentenceId": "Nasi hangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍚</text></svg>"
+    },
+    {
+      "id": "egg",
+      "en": "Boiled egg",
+      "idWord": "Telur rebus",
+      "sentence": "I eat an egg",
+      "sentenceId": "Telur rebus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥚</text></svg>"
+    },
+    {
+      "id": "water",
+      "en": "Clean water",
+      "idWord": "Air bersih",
+      "sentence": "Drink water every day",
+      "sentenceId": "Air bersih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    },
+    {
+      "id": "cake",
+      "en": "Tasty cake",
+      "idWord": "Kue enak",
+      "sentence": "The cake is sweet",
+      "sentenceId": "Kue enak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍰</text></svg>"
+    },
+    {
+      "id": "soup",
+      "en": "Hot soup",
+      "idWord": "Sup panas",
+      "sentence": "This soup is warm",
+      "sentenceId": "Sup panas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍲</text></svg>"
+    }
+  ]
+}

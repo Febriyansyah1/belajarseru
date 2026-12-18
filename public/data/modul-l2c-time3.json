@@ -1,0 +1,56 @@
+{
+  "id": "l2c-time3",
+  "title": "Waktu 3",
+  "titleEn": "Time 3",
+  "introId": "Ayo belajar waktu 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "day",
+      "en": "Day",
+      "idWord": "Hari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "week",
+      "en": "Week",
+      "idWord": "Minggu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📅</text></svg>"
+    },
+    {
+      "id": "year",
+      "en": "Year",
+      "idWord": "Tahun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎆</text></svg>"
+    },
+    {
+      "id": "date",
+      "en": "Date",
+      "idWord": "Tanggal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗓️</text></svg>"
+    },
+    {
+      "id": "past",
+      "en": "Past",
+      "idWord": "Lalu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏪</text></svg>"
+    },
+    {
+      "id": "now",
+      "en": "Now",
+      "idWord": "Kini",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏱️</text></svg>"
+    },
+    {
+      "id": "soon",
+      "en": "Soon",
+      "idWord": "Segera",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏩</text></svg>"
+    },
+    {
+      "id": "late",
+      "en": "Late",
+      "idWord": "Telat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌙</text></svg>"
+    }
+  ]
+}

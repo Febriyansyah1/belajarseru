@@ -1,0 +1,56 @@
+{
+  "id": "colors-nature",
+  "title": "Warna Alam",
+  "titleEn": "Nature Colors",
+  "introId": "Ayo belajar warna alam dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "red",
+      "en": "Red Rose",
+      "idWord": "Mawar Merah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌹</text></svg>"
+    },
+    {
+      "id": "yellow",
+      "en": "Yellow Sun",
+      "idWord": "Matahari Kuning",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "blue",
+      "en": "Blue Sky",
+      "idWord": "Langit Biru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌊</text></svg>"
+    },
+    {
+      "id": "green",
+      "en": "Green Leaf",
+      "idWord": "Daun Hijau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍃</text></svg>"
+    },
+    {
+      "id": "orange",
+      "en": "Orange",
+      "idWord": "Jeruk Oranye",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍊</text></svg>"
+    },
+    {
+      "id": "purple",
+      "en": "Purple Grape",
+      "idWord": "Anggur Ungu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍇</text></svg>"
+    },
+    {
+      "id": "white",
+      "en": "White Cloud",
+      "idWord": "Awan Putih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☁️</text></svg>"
+    },
+    {
+      "id": "rainbow",
+      "en": "Rainbow",
+      "idWord": "Pelangi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌈</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2e-dairy",
+  "title": "Produk Susu",
+  "titleEn": "Dairy",
+  "introId": "Ayo belajar produk susu dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "milk",
+      "en": "Milk",
+      "idWord": "Susu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "cheese",
+      "en": "Cheese",
+      "idWord": "Keju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧀</text></svg>"
+    },
+    {
+      "id": "butter",
+      "en": "Butter",
+      "idWord": "Mentega",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧈</text></svg>"
+    },
+    {
+      "id": "cream",
+      "en": "Cream",
+      "idWord": "Krim",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍨</text></svg>"
+    },
+    {
+      "id": "curd",
+      "en": "Yogurt",
+      "idWord": "Yogurt",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥣</text></svg>"
+    },
+    {
+      "id": "cone",
+      "en": "Cone",
+      "idWord": "Es Krim",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍦</text></svg>"
+    },
+    {
+      "id": "cake",
+      "en": "Cheesecake",
+      "idWord": "Kue Keju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍰</text></svg>"
+    },
+    {
+      "id": "cup",
+      "en": "Cup",
+      "idWord": "Gelas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    }
+  ]
+}

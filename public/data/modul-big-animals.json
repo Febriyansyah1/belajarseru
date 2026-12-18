@@ -1,0 +1,56 @@
+{
+  "id": "big-animals",
+  "title": "Hewan Besar",
+  "titleEn": "Big Animals",
+  "introId": "Ayo belajar hewan besar dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "elephant",
+      "en": "Elephant",
+      "idWord": "Gajah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐘</text></svg>"
+    },
+    {
+      "id": "whale",
+      "en": "Whale",
+      "idWord": "Paus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐳</text></svg>"
+    },
+    {
+      "id": "giraffe",
+      "en": "Giraffe",
+      "idWord": "Jerapah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦒</text></svg>"
+    },
+    {
+      "id": "hippo",
+      "en": "Hippo",
+      "idWord": "Kuda Nil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦛</text></svg>"
+    },
+    {
+      "id": "rhino",
+      "en": "Rhino",
+      "idWord": "Badak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦏</text></svg>"
+    },
+    {
+      "id": "bear",
+      "en": "Bear",
+      "idWord": "Beruang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐻</text></svg>"
+    },
+    {
+      "id": "lion",
+      "en": "Lion",
+      "idWord": "Singa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦁</text></svg>"
+    },
+    {
+      "id": "gorilla",
+      "en": "Gorilla",
+      "idWord": "Gorila",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦍</text></svg>"
+    }
+  ]
+}

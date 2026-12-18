@@ -1,0 +1,56 @@
+{
+  "id": "hot-cold",
+  "title": "Panas & Dingin",
+  "titleEn": "Hot & Cold",
+  "introId": "Ayo belajar panas & dingin dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "hot-sun",
+      "en": "Hot",
+      "idWord": "Panas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "cold-ice",
+      "en": "Cold",
+      "idWord": "Dingin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "fire",
+      "en": "Fire",
+      "idWord": "Api",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>"
+    },
+    {
+      "id": "snow",
+      "en": "Snow",
+      "idWord": "Salju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❄️</text></svg>"
+    },
+    {
+      "id": "soup",
+      "en": "Warm Soup",
+      "idWord": "Sup Hangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍲</text></svg>"
+    },
+    {
+      "id": "ice-cream",
+      "en": "Ice Cream",
+      "idWord": "Es Krim",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍦</text></svg>"
+    },
+    {
+      "id": "sweat",
+      "en": "Sweat",
+      "idWord": "Keringat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥵</text></svg>"
+    },
+    {
+      "id": "shiver",
+      "en": "Freezing",
+      "idWord": "Kedinginan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥶</text></svg>"
+    }
+  ]
+}

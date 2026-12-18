@@ -1,0 +1,56 @@
+{
+  "id": "l2e-read7",
+  "title": "Hobi Baca",
+  "titleEn": "Reading",
+  "introId": "Ayo belajar hobi baca dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "read",
+      "en": "Read",
+      "idWord": "Baca",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "book",
+      "en": "Book",
+      "idWord": "Buku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📚</text></svg>"
+    },
+    {
+      "id": "page",
+      "en": "Page",
+      "idWord": "Halaman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📄</text></svg>"
+    },
+    {
+      "id": "word",
+      "en": "Word",
+      "idWord": "Kata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔤</text></svg>"
+    },
+    {
+      "id": "line",
+      "en": "Line",
+      "idWord": "Baris",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📝</text></svg>"
+    },
+    {
+      "id": "poem",
+      "en": "Poem",
+      "idWord": "Puisi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📜</text></svg>"
+    },
+    {
+      "id": "tale",
+      "en": "Tale",
+      "idWord": "Dongeng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧚</text></svg>"
+    },
+    {
+      "id": "quiz",
+      "en": "Quiz",
+      "idWord": "Kuis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❓</text></svg>"
+    }
+  ]
+}

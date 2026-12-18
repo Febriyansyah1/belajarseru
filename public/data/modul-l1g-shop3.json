@@ -1,0 +1,56 @@
+{
+  "id": "l1g-shop3",
+  "title": "Belanja 3",
+  "titleEn": "Shopping 3",
+  "introId": "Ayo belajar belanja 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "cart",
+      "en": "Cart",
+      "idWord": "Keranjang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛒</text></svg>"
+    },
+    {
+      "id": "bag",
+      "en": "Bag",
+      "idWord": "Tas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛍️</text></svg>"
+    },
+    {
+      "id": "buy",
+      "en": "Buy",
+      "idWord": "Beli",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💵</text></svg>"
+    },
+    {
+      "id": "sell",
+      "en": "Sell",
+      "idWord": "Jual",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏷️</text></svg>"
+    },
+    {
+      "id": "pay",
+      "en": "Pay",
+      "idWord": "Bayar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💳</text></svg>"
+    },
+    {
+      "id": "coin",
+      "en": "Coin",
+      "idWord": "Koin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪙</text></svg>"
+    },
+    {
+      "id": "cash",
+      "en": "Cash",
+      "idWord": "Uang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💵</text></svg>"
+    },
+    {
+      "id": "bill",
+      "en": "Bill",
+      "idWord": "Nota",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧾</text></svg>"
+    }
+  ]
+}

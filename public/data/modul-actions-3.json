@@ -1,0 +1,56 @@
+{
+  "id": "actions-3",
+  "title": "Aktivitas Belajar",
+  "titleEn": "Study Actions",
+  "introId": "Ayo belajar aktivitas belajar dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "read",
+      "en": "Read",
+      "idWord": "Membaca",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "write",
+      "en": "Write",
+      "idWord": "Menulis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✍️</text></svg>"
+    },
+    {
+      "id": "draw",
+      "en": "Draw",
+      "idWord": "Menggambar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎨</text></svg>"
+    },
+    {
+      "id": "listen",
+      "en": "Listen",
+      "idWord": "Mendengar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👂</text></svg>"
+    },
+    {
+      "id": "look",
+      "en": "Look",
+      "idWord": "Melihat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👀</text></svg>"
+    },
+    {
+      "id": "think",
+      "en": "Think",
+      "idWord": "Berpikir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤔</text></svg>"
+    },
+    {
+      "id": "speak",
+      "en": "Speak",
+      "idWord": "Berbicara",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗣️</text></svg>"
+    },
+    {
+      "id": "learn",
+      "en": "Learn",
+      "idWord": "Belajar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎓</text></svg>"
+    }
+  ]
+}

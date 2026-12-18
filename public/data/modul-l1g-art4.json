@@ -1,0 +1,56 @@
+{
+  "id": "l1g-art4",
+  "title": "Seni 4",
+  "titleEn": "Arts 4",
+  "introId": "Ayo belajar seni 4 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "draw",
+      "en": "Draw",
+      "idWord": "Gambar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✏️</text></svg>"
+    },
+    {
+      "id": "paint",
+      "en": "Paint",
+      "idWord": "Lukis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎨</text></svg>"
+    },
+    {
+      "id": "cut",
+      "en": "Cut",
+      "idWord": "Potong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✂️</text></svg>"
+    },
+    {
+      "id": "fold",
+      "en": "Fold",
+      "idWord": "Lipat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📄</text></svg>"
+    },
+    {
+      "id": "knit",
+      "en": "Knit",
+      "idWord": "Rajut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧶</text></svg>"
+    },
+    {
+      "id": "clay",
+      "en": "Clay",
+      "idWord": "Lempung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏺</text></svg>"
+    },
+    {
+      "id": "bead",
+      "en": "Bead",
+      "idWord": "Manik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📿</text></svg>"
+    },
+    {
+      "id": "tint",
+      "en": "Tint",
+      "idWord": "Warna",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖍️</text></svg>"
+    }
+  ]
+}

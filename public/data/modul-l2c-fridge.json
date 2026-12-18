@@ -1,0 +1,56 @@
+{
+  "id": "l2c-fridge",
+  "title": "Isi Kulkas",
+  "titleEn": "In Fridge",
+  "introId": "Ayo belajar isi kulkas dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "milk",
+      "en": "Milk",
+      "idWord": "Susu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "egg",
+      "en": "Egg",
+      "idWord": "Telur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥚</text></svg>"
+    },
+    {
+      "id": "cheese",
+      "en": "Cheese",
+      "idWord": "Keju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧀</text></svg>"
+    },
+    {
+      "id": "butter",
+      "en": "Butter",
+      "idWord": "Mentega",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧈</text></svg>"
+    },
+    {
+      "id": "apple",
+      "en": "Apple",
+      "idWord": "Apel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍎</text></svg>"
+    },
+    {
+      "id": "grape",
+      "en": "Grape",
+      "idWord": "Anggur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍇</text></svg>"
+    },
+    {
+      "id": "juice",
+      "en": "Juice",
+      "idWord": "Jus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧃</text></svg>"
+    },
+    {
+      "id": "ice",
+      "en": "Ice",
+      "idWord": "Es",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    }
+  ]
+}

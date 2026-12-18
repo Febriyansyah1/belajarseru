@@ -1,0 +1,56 @@
+{
+  "id": "toy-box",
+  "title": "Kotak Mainan",
+  "titleEn": "Toy Box",
+  "introId": "Ayo belajar kotak mainan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "teddy",
+      "en": "Teddy",
+      "idWord": "Boneka",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧸</text></svg>"
+    },
+    {
+      "id": "blocks",
+      "en": "Blocks",
+      "idWord": "Balok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧱</text></svg>"
+    },
+    {
+      "id": "robot",
+      "en": "Robot",
+      "idWord": "Robot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤖</text></svg>"
+    },
+    {
+      "id": "train",
+      "en": "Toy Train",
+      "idWord": "Kereta Mainan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚂</text></svg>"
+    },
+    {
+      "id": "car",
+      "en": "Toy Car",
+      "idWord": "Mobil Mainan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚗</text></svg>"
+    },
+    {
+      "id": "yo-yo",
+      "en": "Yo-Yo",
+      "idWord": "Yoyo",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪀</text></svg>"
+    },
+    {
+      "id": "kite",
+      "en": "Kite",
+      "idWord": "Layangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪁</text></svg>"
+    },
+    {
+      "id": "puzzle",
+      "en": "Puzzle",
+      "idWord": "Puzzle",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧩</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "magic-words",
+  "title": "Kata Ajaib",
+  "titleEn": "Magic Words",
+  "introId": "Ayo belajar kata-kata sopan dan ajaib dalam bahasa Inggris!",
+  "items": [
+    { "id": "please", "en": "Please", "idWord": "Tolong", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫶</text></svg>" },
+    { "id": "thank-you", "en": "Thank You", "idWord": "Terima Kasih", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙏</text></svg>" },
+    { "id": "sorry", "en": "Sorry", "idWord": "Maaf", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥺</text></svg>" },
+    { "id": "hello", "en": "Hello", "idWord": "Halo", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👋</text></svg>" },
+    { "id": "bye", "en": "Bye", "idWord": "Dadah", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙋</text></svg>" },
+    { "id": "yes", "en": "Yes", "idWord": "Ya", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👍</text></svg>" },
+    { "id": "no", "en": "No", "idWord": "Tidak", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙅</text></svg>" },
+    { "id": "love", "en": "Love", "idWord": "Sayang", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❤️</text></svg>" }
+  ]
+}

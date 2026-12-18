@@ -1,0 +1,56 @@
+{
+  "id": "electronics",
+  "title": "Benda Elektronik",
+  "titleEn": "Electronics",
+  "introId": "Ayo belajar benda elektronik dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "phone",
+      "en": "Phone",
+      "idWord": "HP",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📱</text></svg>"
+    },
+    {
+      "id": "laptop",
+      "en": "Laptop",
+      "idWord": "Laptop",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💻</text></svg>"
+    },
+    {
+      "id": "tv",
+      "en": "TV",
+      "idWord": "Televisi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📺</text></svg>"
+    },
+    {
+      "id": "camera",
+      "en": "Camera",
+      "idWord": "Kamera",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📷</text></svg>"
+    },
+    {
+      "id": "clock",
+      "en": "Clock",
+      "idWord": "Jam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏰</text></svg>"
+    },
+    {
+      "id": "lamp",
+      "en": "Lamp",
+      "idWord": "Lampu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💡</text></svg>"
+    },
+    {
+      "id": "battery",
+      "en": "Battery",
+      "idWord": "Baterai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔋</text></svg>"
+    },
+    {
+      "id": "speaker",
+      "en": "Speaker",
+      "idWord": "Speaker",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔊</text></svg>"
+    }
+  ]
+}

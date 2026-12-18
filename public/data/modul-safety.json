@@ -1,0 +1,56 @@
+{
+  "id": "safety",
+  "title": "Keselamatan",
+  "titleEn": "Safety",
+  "introId": "Ayo belajar keselamatan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "stop",
+      "en": "Stop",
+      "idWord": "Berhenti",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛑</text></svg>"
+    },
+    {
+      "id": "go",
+      "en": "Go",
+      "idWord": "Jalan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟢</text></svg>"
+    },
+    {
+      "id": "wait",
+      "en": "Wait",
+      "idWord": "Tunggu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟡</text></svg>"
+    },
+    {
+      "id": "helmet",
+      "en": "Helmet",
+      "idWord": "Helm",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪖</text></svg>"
+    },
+    {
+      "id": "seatbelt",
+      "en": "Seatbelt",
+      "idWord": "Sabuk Pengaman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚗</text></svg>"
+    },
+    {
+      "id": "crosswalk",
+      "en": "Crosswalk",
+      "idWord": "Zebra Cross",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚸</text></svg>"
+    },
+    {
+      "id": "warning",
+      "en": "Careful",
+      "idWord": "Hati-hati",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚠️</text></svg>"
+    },
+    {
+      "id": "safe",
+      "en": "Safe",
+      "idWord": "Aman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛡️</text></svg>"
+    }
+  ]
+}

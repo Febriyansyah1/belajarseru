@@ -1,0 +1,56 @@
+{
+  "id": "l2c-knight",
+  "title": "Ksatria",
+  "titleEn": "Knights",
+  "introId": "Ayo belajar ksatria dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "fort",
+      "en": "Fort",
+      "idWord": "Benteng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏰</text></svg>"
+    },
+    {
+      "id": "flag",
+      "en": "Flag",
+      "idWord": "Bendera",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚩</text></svg>"
+    },
+    {
+      "id": "shield",
+      "en": "Shield",
+      "idWord": "Perisai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛡️</text></svg>"
+    },
+    {
+      "id": "helm",
+      "en": "Helm",
+      "idWord": "Helm",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪖</text></svg>"
+    },
+    {
+      "id": "horse",
+      "en": "Horse",
+      "idWord": "Kuda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐴</text></svg>"
+    },
+    {
+      "id": "cape",
+      "en": "Cape",
+      "idWord": "Jubah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦸</text></svg>"
+    },
+    {
+      "id": "horn",
+      "en": "Horn",
+      "idWord": "Terompet",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📯</text></svg>"
+    },
+    {
+      "id": "brave",
+      "en": "Brave",
+      "idWord": "Berani",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦁</text></svg>"
+    }
+  ]
+}

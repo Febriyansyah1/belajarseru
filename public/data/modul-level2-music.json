@@ -1,0 +1,16 @@
+{
+  "id": "level2-music",
+  "title": "Musik & Nada",
+  "titleEn": "Music Words",
+  "introId": "Ayo belajar kata-kata musik dalam bahasa Inggris!",
+  "items": [
+    { "id": "drum", "en": "Drum", "idWord": "Drum", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥁</text></svg>" },
+    { "id": "bell", "en": "Bell", "idWord": "Lonceng", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔔</text></svg>" },
+    { "id": "piano", "en": "Piano", "idWord": "Piano", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎹</text></svg>" },
+    { "id": "guitar", "en": "Guitar", "idWord": "Gitar", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎸</text></svg>" },
+    { "id": "flute", "en": "Flute", "idWord": "Seruling", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪈</text></svg>" },
+    { "id": "horn", "en": "Horn", "idWord": "Terompet", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎺</text></svg>" },
+    { "id": "song", "en": "Song", "idWord": "Lagu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎤</text></svg>" },
+    { "id": "note", "en": "Note", "idWord": "Nada", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎵</text></svg>" }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "bedtime-sky",
+  "title": "Malam Hari",
+  "titleEn": "Night Sky",
+  "introId": "Ayo belajar malam hari dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "moon",
+      "en": "Moon",
+      "idWord": "Bulan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌙</text></svg>"
+    },
+    {
+      "id": "full-moon",
+      "en": "Full Moon",
+      "idWord": "Bulan Purnama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌕</text></svg>"
+    },
+    {
+      "id": "star",
+      "en": "Star",
+      "idWord": "Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭐</text></svg>"
+    },
+    {
+      "id": "shooting-star",
+      "en": "Shooting Star",
+      "idWord": "Bintang Jatuh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌠</text></svg>"
+    },
+    {
+      "id": "night",
+      "en": "Night",
+      "idWord": "Malam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌃</text></svg>"
+    },
+    {
+      "id": "owl",
+      "en": "Owl",
+      "idWord": "Burung Hantu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦉</text></svg>"
+    },
+    {
+      "id": "bat",
+      "en": "Bat",
+      "idWord": "Kelelawar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦇</text></svg>"
+    },
+    {
+      "id": "tent",
+      "en": "Camping",
+      "idWord": "Kemah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛺</text></svg>"
+    }
+  ]
+}

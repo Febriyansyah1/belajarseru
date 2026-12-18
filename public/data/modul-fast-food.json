@@ -1,0 +1,56 @@
+{
+  "id": "fast-food",
+  "title": "Makanan Cepat Saji",
+  "titleEn": "Fast Food",
+  "introId": "Ayo belajar makanan cepat saji dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "burger",
+      "en": "Burger",
+      "idWord": "Burger",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍔</text></svg>"
+    },
+    {
+      "id": "fries",
+      "en": "Fries",
+      "idWord": "Kentang Goreng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍟</text></svg>"
+    },
+    {
+      "id": "pizza",
+      "en": "Pizza",
+      "idWord": "Pizza",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍕</text></svg>"
+    },
+    {
+      "id": "hotdog",
+      "en": "Hotdog",
+      "idWord": "Hotdog",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌭</text></svg>"
+    },
+    {
+      "id": "taco",
+      "en": "Taco",
+      "idWord": "Taco",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌮</text></svg>"
+    },
+    {
+      "id": "burrito",
+      "en": "Burrito",
+      "idWord": "Burrito",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌯</text></svg>"
+    },
+    {
+      "id": "soda",
+      "en": "Drink",
+      "idWord": "Minuman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥤</text></svg>"
+    },
+    {
+      "id": "ketchup",
+      "en": "Sauce",
+      "idWord": "Saus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍅</text></svg>"
+    }
+  ]
+}

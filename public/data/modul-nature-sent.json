@@ -1,0 +1,72 @@
+{
+  "id": "nature-sent",
+  "title": "Alam Sekitar",
+  "titleEn": "Nature",
+  "introId": "Ayo belajar kalimat dasar tentang alam sekitar!",
+  "items": [
+    {
+      "id": "sun",
+      "en": "Bright sun",
+      "idWord": "Matahari cerah",
+      "sentence": "The sun is bright",
+      "sentenceId": "Matahari cerah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "sky",
+      "en": "Blue sky",
+      "idWord": "Langit biru",
+      "sentence": "Look at the sky",
+      "sentenceId": "Langit biru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌌</text></svg>"
+    },
+    {
+      "id": "tree",
+      "en": "Tall tree",
+      "idWord": "Pohon tinggi",
+      "sentence": "That tree is tall",
+      "sentenceId": "Pohon tinggi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌳</text></svg>"
+    },
+    {
+      "id": "flower",
+      "en": "Pretty flower",
+      "idWord": "Bunga cantik",
+      "sentence": "The flower is pretty",
+      "sentenceId": "Bunga cantik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌸</text></svg>"
+    },
+    {
+      "id": "rain",
+      "en": "Rain falls",
+      "idWord": "Hujan turun",
+      "sentence": "It is raining today",
+      "sentenceId": "Hujan turun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌧️</text></svg>"
+    },
+    {
+      "id": "wind",
+      "en": "Cool wind",
+      "idWord": "Angin sejuk",
+      "sentence": "The wind is cool",
+      "sentenceId": "Angin sejuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💨</text></svg>"
+    },
+    {
+      "id": "moon",
+      "en": "Night moon",
+      "idWord": "Bulan malam",
+      "sentence": "The moon is round",
+      "sentenceId": "Bulan malam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌙</text></svg>"
+    },
+    {
+      "id": "star",
+      "en": "Shining star",
+      "idWord": "Bintang bersinar",
+      "sentence": "Stars shine at night",
+      "sentenceId": "Bintang bersinar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭐</text></svg>"
+    }
+  ]
+}

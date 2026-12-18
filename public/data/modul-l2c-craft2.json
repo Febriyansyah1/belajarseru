@@ -1,0 +1,56 @@
+{
+  "id": "l2c-craft2",
+  "title": "Kerajinan 2",
+  "titleEn": "Craft 2",
+  "introId": "Ayo belajar kerajinan 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "yarn",
+      "en": "Yarn",
+      "idWord": "Benang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧶</text></svg>"
+    },
+    {
+      "id": "knot",
+      "en": "Knot",
+      "idWord": "Simpul",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪢</text></svg>"
+    },
+    {
+      "id": "bead",
+      "en": "Bead",
+      "idWord": "Manik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📿</text></svg>"
+    },
+    {
+      "id": "glue",
+      "en": "Glue",
+      "idWord": "Lem",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧴</text></svg>"
+    },
+    {
+      "id": "fold",
+      "en": "Fold",
+      "idWord": "Lipat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📄</text></svg>"
+    },
+    {
+      "id": "trim",
+      "en": "Trim",
+      "idWord": "Rapikan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✂️</text></svg>"
+    },
+    {
+      "id": "tape",
+      "en": "Tape",
+      "idWord": "Selotip",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩹</text></svg>"
+    },
+    {
+      "id": "star",
+      "en": "Star",
+      "idWord": "Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭐</text></svg>"
+    }
+  ]
+}

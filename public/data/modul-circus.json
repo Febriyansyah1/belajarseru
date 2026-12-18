@@ -1,0 +1,56 @@
+{
+  "id": "circus",
+  "title": "Sirkus Ceria",
+  "titleEn": "Circus",
+  "introId": "Ayo menonton sirkus ceria dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "circus",
+      "en": "Circus",
+      "idWord": "Sirkus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎪</text></svg>"
+    },
+    {
+      "id": "clown",
+      "en": "Clown",
+      "idWord": "Badut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤡</text></svg>"
+    },
+    {
+      "id": "magic",
+      "en": "Magic",
+      "idWord": "Sulap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪄</text></svg>"
+    },
+    {
+      "id": "juggler",
+      "en": "Juggling",
+      "idWord": "Akrobat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤹</text></svg>"
+    },
+    {
+      "id": "ticket",
+      "en": "Ticket",
+      "idWord": "Tiket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎫</text></svg>"
+    },
+    {
+      "id": "popcorn",
+      "en": "Popcorn",
+      "idWord": "Popcorn",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍿</text></svg>"
+    },
+    {
+      "id": "balloon",
+      "en": "Balloon",
+      "idWord": "Balon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎈</text></svg>"
+    },
+    {
+      "id": "drum",
+      "en": "Drum",
+      "idWord": "Drum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥁</text></svg>"
+    }
+  ]
+}

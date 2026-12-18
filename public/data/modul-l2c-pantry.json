@@ -1,0 +1,56 @@
+{
+  "id": "l2c-pantry",
+  "title": "Dapur Kering",
+  "titleEn": "Pantry",
+  "introId": "Ayo belajar dapur kering dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "rice",
+      "en": "Rice",
+      "idWord": "Beras",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌾</text></svg>"
+    },
+    {
+      "id": "flour",
+      "en": "Flour",
+      "idWord": "Tepung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍞</text></svg>"
+    },
+    {
+      "id": "salt",
+      "en": "Salt",
+      "idWord": "Garam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧂</text></svg>"
+    },
+    {
+      "id": "honey",
+      "en": "Honey",
+      "idWord": "Madu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍯</text></svg>"
+    },
+    {
+      "id": "jam",
+      "en": "Jam",
+      "idWord": "Selai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍓</text></svg>"
+    },
+    {
+      "id": "oil",
+      "en": "Oil",
+      "idWord": "Minyak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫒</text></svg>"
+    },
+    {
+      "id": "tea",
+      "en": "Tea",
+      "idWord": "Teh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍵</text></svg>"
+    },
+    {
+      "id": "jar",
+      "en": "Jar",
+      "idWord": "Toples",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫙</text></svg>"
+    }
+  ]
+}

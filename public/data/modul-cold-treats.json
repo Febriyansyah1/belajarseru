@@ -1,0 +1,56 @@
+{
+  "id": "cold-treats",
+  "title": "Es & Dingin",
+  "titleEn": "Cold Treats",
+  "introId": "Ayo belajar es & dingin dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "ice-cream",
+      "en": "Ice Cream",
+      "idWord": "Es Krim",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍦</text></svg>"
+    },
+    {
+      "id": "shaved-ice",
+      "en": "Shaved Ice",
+      "idWord": "Es Serut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍧</text></svg>"
+    },
+    {
+      "id": "sundae",
+      "en": "Sundae",
+      "idWord": "Es Mangkuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍨</text></svg>"
+    },
+    {
+      "id": "ice",
+      "en": "Ice Cube",
+      "idWord": "Es Batu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "milkshake",
+      "en": "Milkshake",
+      "idWord": "Susu Kocok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥤</text></svg>"
+    },
+    {
+      "id": "juice",
+      "en": "Juice",
+      "idWord": "Jus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧃</text></svg>"
+    },
+    {
+      "id": "snow",
+      "en": "Snow",
+      "idWord": "Salju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❄️</text></svg>"
+    },
+    {
+      "id": "snowman",
+      "en": "Snowman",
+      "idWord": "Manusia Salju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛄</text></svg>"
+    }
+  ]
+}

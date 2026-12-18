@@ -1,0 +1,56 @@
+{
+  "id": "l2e-asia",
+  "title": "Hewan Asia",
+  "titleEn": "Asian Animals",
+  "introId": "Ayo belajar hewan asia dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "panda",
+      "en": "Panda",
+      "idWord": "Panda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐼</text></svg>"
+    },
+    {
+      "id": "tiger",
+      "en": "Tiger",
+      "idWord": "Harimau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐯</text></svg>"
+    },
+    {
+      "id": "cobra",
+      "en": "Cobra",
+      "idWord": "Kobra",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐍</text></svg>"
+    },
+    {
+      "id": "crane",
+      "en": "Crane",
+      "idWord": "Bangau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦢</text></svg>"
+    },
+    {
+      "id": "yak",
+      "en": "Yak",
+      "idWord": "Yak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐂</text></svg>"
+    },
+    {
+      "id": "peacock",
+      "en": "Peacock",
+      "idWord": "Merak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦚</text></svg>"
+    },
+    {
+      "id": "monkey",
+      "en": "Monkey",
+      "idWord": "Monyet",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐒</text></svg>"
+    },
+    {
+      "id": "koi",
+      "en": "Koi",
+      "idWord": "Ikan Koi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐠</text></svg>"
+    }
+  ]
+}

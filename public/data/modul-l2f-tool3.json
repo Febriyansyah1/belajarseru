@@ -1,0 +1,56 @@
+{
+  "id": "l2f-tool3",
+  "title": "Perkakas",
+  "titleEn": "Tools 3",
+  "introId": "Ayo belajar perkakas dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "fix",
+      "en": "Fix",
+      "idWord": "Perbaiki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔧</text></svg>"
+    },
+    {
+      "id": "nail",
+      "en": "Nail",
+      "idWord": "Paku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔩</text></svg>"
+    },
+    {
+      "id": "saw",
+      "en": "Saw",
+      "idWord": "Gergaji",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪚</text></svg>"
+    },
+    {
+      "id": "iron",
+      "en": "Iron",
+      "idWord": "Besi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧲</text></svg>"
+    },
+    {
+      "id": "rope",
+      "en": "Rope",
+      "idWord": "Tali",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪢</text></svg>"
+    },
+    {
+      "id": "box",
+      "en": "Box",
+      "idWord": "Kotak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📦</text></svg>"
+    },
+    {
+      "id": "can",
+      "en": "Can",
+      "idWord": "Kaleng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥫</text></svg>"
+    },
+    {
+      "id": "key",
+      "en": "Key",
+      "idWord": "Kunci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔑</text></svg>"
+    }
+  ]
+}

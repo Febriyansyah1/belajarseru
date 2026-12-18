@@ -1,0 +1,56 @@
+{
+  "id": "l2-seasons",
+  "title": "Empat Musim",
+  "titleEn": "Seasons",
+  "introId": "Ayo belajar empat musim dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "spring",
+      "en": "Spring",
+      "idWord": "Semi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌸</text></svg>"
+    },
+    {
+      "id": "summer",
+      "en": "Summer",
+      "idWord": "Panas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "autumn",
+      "en": "Autumn",
+      "idWord": "Gugur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍂</text></svg>"
+    },
+    {
+      "id": "winter",
+      "en": "Winter",
+      "idWord": "Dingin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❄️</text></svg>"
+    },
+    {
+      "id": "warm",
+      "en": "Warm",
+      "idWord": "Hangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>"
+    },
+    {
+      "id": "cool",
+      "en": "Cool",
+      "idWord": "Sejuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍃</text></svg>"
+    },
+    {
+      "id": "windy",
+      "en": "Windy",
+      "idWord": "Berangin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💨</text></svg>"
+    },
+    {
+      "id": "rainy",
+      "en": "Rainy",
+      "idWord": "Hujan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌧️</text></svg>"
+    }
+  ]
+}

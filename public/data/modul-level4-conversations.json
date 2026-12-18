@@ -1,0 +1,16 @@
+{
+  "id": "level4-conversations",
+  "title": "Percakapan Harian",
+  "titleEn": "Daily Conversations",
+  "introId": "Ayo berlatih percakapan bahasa Inggris sehari-hari!",
+  "items": [
+    { "id": "how-are-you", "en": "How are you?", "reply": "I am fine, thank you!", "idWord": "Apa kabar? — Saya baik, terima kasih!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👋</text></svg>" },
+    { "id": "whats-name", "en": "What is your name?", "reply": "My name is Zoya.", "idWord": "Siapa namamu? — Nama saya Zoya.", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪪</text></svg>" },
+    { "id": "nice-meet", "en": "Nice to meet you!", "reply": "Nice to meet you too!", "idWord": "Senang bertemu denganmu! — Senang bertemu denganmu juga!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤝</text></svg>" },
+    { "id": "how-old", "en": "How old are you?", "reply": "I am nine years old.", "idWord": "Berapa umurmu? — Umur saya sembilan tahun.", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎂</text></svg>" },
+    { "id": "excuse-me", "en": "Excuse me, may I pass?", "reply": "Yes, please go ahead.", "idWord": "Permisi, boleh saya lewat? — Ya, silakan.", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙋</text></svg>" },
+    { "id": "see-tomorrow", "en": "See you tomorrow!", "reply": "See you! Have a nice day!", "idWord": "Sampai jumpa besok! — Sampai jumpa!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌅</text></svg>" },
+    { "id": "help-me", "en": "Can you help me?", "reply": "Of course, I can help!", "idWord": "Bisakah kamu membantuku? — Tentu saja!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫶</text></svg>" },
+    { "id": "thank-very-much", "en": "Thank you very much!", "reply": "You are very welcome!", "idWord": "Terima kasih banyak! — Sama-sama!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙏</text></svg>" }
+  ]
+}

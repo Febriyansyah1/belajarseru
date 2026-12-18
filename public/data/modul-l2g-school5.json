@@ -1,0 +1,56 @@
+{
+  "id": "l2g-school5",
+  "title": "Kelas 5",
+  "titleEn": "School 5",
+  "introId": "Ayo belajar kelas 5 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bag",
+      "en": "Bag",
+      "idWord": "Tas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎒</text></svg>"
+    },
+    {
+      "id": "book",
+      "en": "Book",
+      "idWord": "Buku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "page",
+      "en": "Page",
+      "idWord": "Halaman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📄</text></svg>"
+    },
+    {
+      "id": "pen",
+      "en": "Pen",
+      "idWord": "Pulpen",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖊️</text></svg>"
+    },
+    {
+      "id": "ink",
+      "en": "Ink",
+      "idWord": "Tinta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖋️</text></svg>"
+    },
+    {
+      "id": "ruler",
+      "en": "Ruler",
+      "idWord": "Penggaris",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📏</text></svg>"
+    },
+    {
+      "id": "glue",
+      "en": "Glue",
+      "idWord": "Lem",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧴</text></svg>"
+    },
+    {
+      "id": "tape",
+      "en": "Tape",
+      "idWord": "Selotip",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩹</text></svg>"
+    }
+  ]
+}

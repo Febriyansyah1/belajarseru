@@ -1,0 +1,56 @@
+{
+  "id": "australia",
+  "title": "Hewan Australia",
+  "titleEn": "Aussie Animals",
+  "introId": "Ayo belajar hewan australia dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "koala",
+      "en": "Koala",
+      "idWord": "Koala",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐨</text></svg>"
+    },
+    {
+      "id": "kangaroo",
+      "en": "Kangaroo",
+      "idWord": "Kanguru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦘</text></svg>"
+    },
+    {
+      "id": "crocodile",
+      "en": "Crocodile",
+      "idWord": "Buaya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐊</text></svg>"
+    },
+    {
+      "id": "shark",
+      "en": "Shark",
+      "idWord": "Hiu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦈</text></svg>"
+    },
+    {
+      "id": "coral",
+      "en": "Coral",
+      "idWord": "Karang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪸</text></svg>"
+    },
+    {
+      "id": "sun",
+      "en": "Sun",
+      "idWord": "Matahari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "beach",
+      "en": "Beach",
+      "idWord": "Pantai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏖️</text></svg>"
+    },
+    {
+      "id": "boomerang",
+      "en": "Boomerang",
+      "idWord": "Bumerang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪃</text></svg>"
+    }
+  ]
+}

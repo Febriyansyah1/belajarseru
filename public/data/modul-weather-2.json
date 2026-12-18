@@ -1,0 +1,56 @@
+{
+  "id": "weather-2",
+  "title": "Langit & Cuaca",
+  "titleEn": "Sky & Weather",
+  "introId": "Ayo belajar langit & cuaca dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "sun",
+      "en": "Sunny",
+      "idWord": "Cerah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "partly",
+      "en": "Partly Cloudy",
+      "idWord": "Berawan Sebagian",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛅</text></svg>"
+    },
+    {
+      "id": "rain",
+      "en": "Rain",
+      "idWord": "Hujan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌧️</text></svg>"
+    },
+    {
+      "id": "storm",
+      "en": "Storm",
+      "idWord": "Badai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛈️</text></svg>"
+    },
+    {
+      "id": "lightning",
+      "en": "Lightning",
+      "idWord": "Kilat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚡</text></svg>"
+    },
+    {
+      "id": "tornado",
+      "en": "Tornado",
+      "idWord": "Angin Puyuh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌪️</text></svg>"
+    },
+    {
+      "id": "rainbow",
+      "en": "Rainbow",
+      "idWord": "Pelangi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌈</text></svg>"
+    },
+    {
+      "id": "umbrella",
+      "en": "Umbrella",
+      "idWord": "Payung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☂️</text></svg>"
+    }
+  ]
+}

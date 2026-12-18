@@ -1,0 +1,56 @@
+{
+  "id": "l2e-fruit4",
+  "title": "Buah Tropis 2",
+  "titleEn": "Tropical",
+  "introId": "Ayo belajar buah tropis 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "mango",
+      "en": "Mango",
+      "idWord": "Mangga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥭</text></svg>"
+    },
+    {
+      "id": "guava",
+      "en": "Guava",
+      "idWord": "Jambu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍐</text></svg>"
+    },
+    {
+      "id": "papaya",
+      "en": "Papaya",
+      "idWord": "Pepaya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥭</text></svg>"
+    },
+    {
+      "id": "melon",
+      "en": "Melon",
+      "idWord": "Melon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍈</text></svg>"
+    },
+    {
+      "id": "lychee",
+      "en": "Lychee",
+      "idWord": "Leci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍒</text></svg>"
+    },
+    {
+      "id": "fig",
+      "en": "Fig",
+      "idWord": "Tin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟣</text></svg>"
+    },
+    {
+      "id": "date",
+      "en": "Date",
+      "idWord": "Kurma",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟤</text></svg>"
+    },
+    {
+      "id": "coco",
+      "en": "Coconut",
+      "idWord": "Kelapa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥥</text></svg>"
+    }
+  ]
+}

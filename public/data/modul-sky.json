@@ -1,0 +1,56 @@
+{
+  "id": "sky",
+  "title": "Langit & Luar Angkasa",
+  "titleEn": "Sky & Space",
+  "introId": "Ayo melihat langit dan luar angkasa dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "sun",
+      "en": "Sun",
+      "idWord": "Matahari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "moon",
+      "en": "Moon",
+      "idWord": "Bulan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌙</text></svg>"
+    },
+    {
+      "id": "star",
+      "en": "Star",
+      "idWord": "Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭐</text></svg>"
+    },
+    {
+      "id": "cloud",
+      "en": "Cloud",
+      "idWord": "Awan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☁️</text></svg>"
+    },
+    {
+      "id": "rainbow",
+      "en": "Rainbow",
+      "idWord": "Pelangi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌈</text></svg>"
+    },
+    {
+      "id": "rocket",
+      "en": "Rocket",
+      "idWord": "Roket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚀</text></svg>"
+    },
+    {
+      "id": "earth",
+      "en": "Earth",
+      "idWord": "Bumi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌍</text></svg>"
+    },
+    {
+      "id": "planet",
+      "en": "Planet",
+      "idWord": "Planet",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪐</text></svg>"
+    }
+  ]
+}

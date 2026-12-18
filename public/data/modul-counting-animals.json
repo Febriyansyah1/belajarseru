@@ -1,0 +1,56 @@
+{
+  "id": "counting-animals",
+  "title": "Hitung Hewan",
+  "titleEn": "Count Animals",
+  "introId": "Ayo belajar hitung hewan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "one-cat",
+      "en": "One Cat",
+      "idWord": "Satu Kucing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐱</text></svg>"
+    },
+    {
+      "id": "two-dogs",
+      "en": "Two Dogs",
+      "idWord": "Dua Anjing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐶</text></svg>"
+    },
+    {
+      "id": "three-birds",
+      "en": "Three Birds",
+      "idWord": "Tiga Burung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐦</text></svg>"
+    },
+    {
+      "id": "four-fish",
+      "en": "Four Fish",
+      "idWord": "Empat Ikan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐟</text></svg>"
+    },
+    {
+      "id": "five-ducks",
+      "en": "Five Ducks",
+      "idWord": "Lima Bebek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦆</text></svg>"
+    },
+    {
+      "id": "six-frogs",
+      "en": "Six Frogs",
+      "idWord": "Enam Katak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐸</text></svg>"
+    },
+    {
+      "id": "seven-bees",
+      "en": "Seven Bees",
+      "idWord": "Tujuh Lebah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐝</text></svg>"
+    },
+    {
+      "id": "eight-stars",
+      "en": "Eight Stars",
+      "idWord": "Delapan Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭐</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2d-future",
+  "title": "Masa Depan",
+  "titleEn": "Future",
+  "introId": "Ayo belajar masa depan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "grow",
+      "en": "Grow",
+      "idWord": "Tumbuh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌱</text></svg>"
+    },
+    {
+      "id": "wish",
+      "en": "Wish",
+      "idWord": "Harapan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌠</text></svg>"
+    },
+    {
+      "id": "hope",
+      "en": "Hope",
+      "idWord": "Harap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    },
+    {
+      "id": "aim",
+      "en": "Aim",
+      "idWord": "Cita-cita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎯</text></svg>"
+    },
+    {
+      "id": "rise",
+      "en": "Rise",
+      "idWord": "Bangkit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "soar",
+      "en": "Soar",
+      "idWord": "Terbang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦅</text></svg>"
+    },
+    {
+      "id": "star",
+      "en": "Star",
+      "idWord": "Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌟</text></svg>"
+    },
+    {
+      "id": "win",
+      "en": "Win",
+      "idWord": "Berhasil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏆</text></svg>"
+    }
+  ]
+}

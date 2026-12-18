@@ -1,0 +1,56 @@
+{
+  "id": "l2d-cafe",
+  "title": "Kedai Minum",
+  "titleEn": "Cafe",
+  "introId": "Ayo belajar kedai minum dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "cup",
+      "en": "Cup",
+      "idWord": "Cangkir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>"
+    },
+    {
+      "id": "mug",
+      "en": "Mug",
+      "idWord": "Mug",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "tea",
+      "en": "Tea",
+      "idWord": "Teh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍵</text></svg>"
+    },
+    {
+      "id": "ice",
+      "en": "Ice",
+      "idWord": "Es",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "cake",
+      "en": "Cake",
+      "idWord": "Kue",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍰</text></svg>"
+    },
+    {
+      "id": "bun",
+      "en": "Bun",
+      "idWord": "Roti",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥐</text></svg>"
+    },
+    {
+      "id": "seat",
+      "en": "Seat",
+      "idWord": "Kursi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪑</text></svg>"
+    },
+    {
+      "id": "bill",
+      "en": "Bill",
+      "idWord": "Nota",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧾</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2d-rest",
+  "title": "Santai",
+  "titleEn": "Relaxing",
+  "introId": "Ayo belajar santai dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "rest",
+      "en": "Rest",
+      "idWord": "Istirahat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😌</text></svg>"
+    },
+    {
+      "id": "nap",
+      "en": "Nap",
+      "idWord": "Tidur Siang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😴</text></svg>"
+    },
+    {
+      "id": "yawn",
+      "en": "Yawn",
+      "idWord": "Menguap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥱</text></svg>"
+    },
+    {
+      "id": "sit",
+      "en": "Sit",
+      "idWord": "Duduk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪑</text></svg>"
+    },
+    {
+      "id": "sofa",
+      "en": "Sofa",
+      "idWord": "Sofa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛋️</text></svg>"
+    },
+    {
+      "id": "tea",
+      "en": "Tea",
+      "idWord": "Teh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍵</text></svg>"
+    },
+    {
+      "id": "read",
+      "en": "Read",
+      "idWord": "Baca",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "calm",
+      "en": "Calm",
+      "idWord": "Tenang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌿</text></svg>"
+    }
+  ]
+}

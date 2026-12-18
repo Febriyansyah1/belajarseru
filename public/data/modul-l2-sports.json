@@ -1,0 +1,56 @@
+{
+  "id": "l2-sports",
+  "title": "Olahraga",
+  "titleEn": "Sports",
+  "introId": "Ayo belajar olahraga dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "kick",
+      "en": "Kick",
+      "idWord": "Tendang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚽</text></svg>"
+    },
+    {
+      "id": "throw",
+      "en": "Throw",
+      "idWord": "Lempar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏀</text></svg>"
+    },
+    {
+      "id": "catch",
+      "en": "Catch",
+      "idWord": "Tangkap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚾</text></svg>"
+    },
+    {
+      "id": "swim",
+      "en": "Swim",
+      "idWord": "Renang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏊</text></svg>"
+    },
+    {
+      "id": "ride",
+      "en": "Ride",
+      "idWord": "Naik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚲</text></svg>"
+    },
+    {
+      "id": "climb",
+      "en": "Climb",
+      "idWord": "Panjat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧗</text></svg>"
+    },
+    {
+      "id": "win",
+      "en": "Win",
+      "idWord": "Menang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏆</text></svg>"
+    },
+    {
+      "id": "play",
+      "en": "Play",
+      "idWord": "Main",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧸</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2b-pronouns",
+  "title": "Kata Ganti",
+  "titleEn": "Pronouns",
+  "introId": "Ayo belajar kata ganti dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "you",
+      "en": "You",
+      "idWord": "Kamu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👉</text></svg>"
+    },
+    {
+      "id": "me",
+      "en": "Me",
+      "idWord": "Saya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙋</text></svg>"
+    },
+    {
+      "id": "we",
+      "en": "We",
+      "idWord": "Kita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫂</text></svg>"
+    },
+    {
+      "id": "they",
+      "en": "They",
+      "idWord": "Mereka",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👥</text></svg>"
+    },
+    {
+      "id": "he",
+      "en": "He",
+      "idWord": "Dia (Lk)",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👦</text></svg>"
+    },
+    {
+      "id": "she",
+      "en": "She",
+      "idWord": "Dia (Pr)",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👧</text></svg>"
+    },
+    {
+      "id": "it",
+      "en": "It",
+      "idWord": "Itu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📦</text></svg>"
+    },
+    {
+      "id": "all",
+      "en": "All",
+      "idWord": "Semua",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌍</text></svg>"
+    }
+  ]
+}

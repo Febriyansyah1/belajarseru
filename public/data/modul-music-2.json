@@ -1,0 +1,56 @@
+{
+  "id": "music-2",
+  "title": "Lagu Anak",
+  "titleEn": "Kids Music",
+  "introId": "Ayo belajar lagu anak dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "sing",
+      "en": "Sing",
+      "idWord": "Menyanyi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎤</text></svg>"
+    },
+    {
+      "id": "music",
+      "en": "Music",
+      "idWord": "Musik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎵</text></svg>"
+    },
+    {
+      "id": "notes",
+      "en": "Notes",
+      "idWord": "Nada",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎶</text></svg>"
+    },
+    {
+      "id": "drum",
+      "en": "Drum",
+      "idWord": "Drum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥁</text></svg>"
+    },
+    {
+      "id": "piano",
+      "en": "Piano",
+      "idWord": "Piano",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎹</text></svg>"
+    },
+    {
+      "id": "guitar",
+      "en": "Guitar",
+      "idWord": "Gitar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎸</text></svg>"
+    },
+    {
+      "id": "bell",
+      "en": "Bell",
+      "idWord": "Lonceng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔔</text></svg>"
+    },
+    {
+      "id": "dance",
+      "en": "Dance",
+      "idWord": "Menari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💃</text></svg>"
+    }
+  ]
+}

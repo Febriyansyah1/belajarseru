@@ -1,0 +1,72 @@
+{
+  "id": "library-sent",
+  "title": "Di Perpustakaan",
+  "titleEn": "In Library",
+  "introId": "Ayo belajar kalimat dasar tentang di perpustakaan!",
+  "items": [
+    {
+      "id": "one",
+      "en": "Look",
+      "idWord": "Lihat",
+      "sentence": "Look at the sky",
+      "sentenceId": "Lihat ke arah langit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👀</text></svg>"
+    },
+    {
+      "id": "two",
+      "en": "Read",
+      "idWord": "Baca",
+      "sentence": "I read a book",
+      "sentenceId": "Saya membaca sebuah buku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "three",
+      "en": "Play",
+      "idWord": "Main",
+      "sentence": "We play together now",
+      "sentenceId": "Kita bermain bersama sekarang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧸</text></svg>"
+    },
+    {
+      "id": "four",
+      "en": "Good",
+      "idWord": "Bagus",
+      "sentence": "You did good job",
+      "sentenceId": "Kamu melakukan tugas dengan bagus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👍</text></svg>"
+    },
+    {
+      "id": "five",
+      "en": "Happy",
+      "idWord": "Senang",
+      "sentence": "I am very happy",
+      "sentenceId": "Saya sangat senang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😄</text></svg>"
+    },
+    {
+      "id": "six",
+      "en": "Help",
+      "idWord": "Bantu",
+      "sentence": "I can help you",
+      "sentenceId": "Saya bisa membantumu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤝</text></svg>"
+    },
+    {
+      "id": "seven",
+      "en": "Love",
+      "idWord": "Sayang",
+      "sentence": "I love my family",
+      "sentenceId": "Saya sayang keluarga saya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❤️</text></svg>"
+    },
+    {
+      "id": "eight",
+      "en": "Learn",
+      "idWord": "Belajar",
+      "sentence": "Let us learn English",
+      "sentenceId": "Ayo kita belajar bahasa Inggris",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎓</text></svg>"
+    }
+  ]
+}

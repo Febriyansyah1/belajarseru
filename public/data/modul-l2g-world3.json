@@ -1,0 +1,56 @@
+{
+  "id": "l2g-world3",
+  "title": "Dunia 3",
+  "titleEn": "World 3",
+  "introId": "Ayo belajar dunia 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "earth",
+      "en": "Earth",
+      "idWord": "Bumi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌍</text></svg>"
+    },
+    {
+      "id": "land",
+      "en": "Land",
+      "idWord": "Daratan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏞️</text></svg>"
+    },
+    {
+      "id": "east",
+      "en": "East",
+      "idWord": "Timur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌅</text></svg>"
+    },
+    {
+      "id": "west",
+      "en": "West",
+      "idWord": "Barat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌇</text></svg>"
+    },
+    {
+      "id": "north",
+      "en": "North",
+      "idWord": "Utara",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⬆️</text></svg>"
+    },
+    {
+      "id": "south",
+      "en": "South",
+      "idWord": "Selatan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⬇️</text></svg>"
+    },
+    {
+      "id": "life",
+      "en": "Life",
+      "idWord": "Kehidupan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌱</text></svg>"
+    },
+    {
+      "id": "peace",
+      "en": "Peace",
+      "idWord": "Damai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🕊️</text></svg>"
+    }
+  ]
+}

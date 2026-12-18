@@ -1,0 +1,56 @@
+{
+  "id": "bed-2",
+  "title": "Benda Kamar Tidur 2",
+  "titleEn": "Bedroom 2",
+  "introId": "Ayo belajar benda kamar tidur 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bed",
+      "en": "Bed",
+      "idWord": "Kasur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛏️</text></svg>"
+    },
+    {
+      "id": "teddy",
+      "en": "Teddy",
+      "idWord": "Boneka",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧸</text></svg>"
+    },
+    {
+      "id": "lamp",
+      "en": "Night Lamp",
+      "idWord": "Lampu Tidur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💡</text></svg>"
+    },
+    {
+      "id": "alarm",
+      "en": "Alarm",
+      "idWord": "Jam Weker",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏰</text></svg>"
+    },
+    {
+      "id": "book",
+      "en": "Story Book",
+      "idWord": "Buku Cerita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "moon",
+      "en": "Moon",
+      "idWord": "Bulan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌙</text></svg>"
+    },
+    {
+      "id": "star",
+      "en": "Star",
+      "idWord": "Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭐</text></svg>"
+    },
+    {
+      "id": "sleep",
+      "en": "Sleep",
+      "idWord": "Tidur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😴</text></svg>"
+    }
+  ]
+}

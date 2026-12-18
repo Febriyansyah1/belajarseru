@@ -1,0 +1,56 @@
+{
+  "id": "morning-routine",
+  "title": "Rutinitas Pagi",
+  "titleEn": "Morning Routine",
+  "introId": "Ayo belajar rutinitas pagi dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "wake-up",
+      "en": "Wake Up",
+      "idWord": "Bangun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "stretch",
+      "en": "Stretch",
+      "idWord": "Peregangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙆</text></svg>"
+    },
+    {
+      "id": "wash-face",
+      "en": "Wash Face",
+      "idWord": "Cuci Muka",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💦</text></svg>"
+    },
+    {
+      "id": "brush-teeth",
+      "en": "Brush Teeth",
+      "idWord": "Sikat Gigi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪥</text></svg>"
+    },
+    {
+      "id": "comb-hair",
+      "en": "Comb Hair",
+      "idWord": "Sisir Rambut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪮</text></svg>"
+    },
+    {
+      "id": "get-dressed",
+      "en": "Get Dressed",
+      "idWord": "Pakai Baju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👕</text></svg>"
+    },
+    {
+      "id": "breakfast",
+      "en": "Breakfast",
+      "idWord": "Sarapan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥞</text></svg>"
+    },
+    {
+      "id": "school",
+      "en": "Go to School",
+      "idWord": "Sekolah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎒</text></svg>"
+    }
+  ]
+}

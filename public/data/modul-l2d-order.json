@@ -1,0 +1,56 @@
+{
+  "id": "l2d-order",
+  "title": "Urutan",
+  "titleEn": "Order",
+  "introId": "Ayo belajar urutan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "one",
+      "en": "First",
+      "idWord": "Pertama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥇</text></svg>"
+    },
+    {
+      "id": "two",
+      "en": "Second",
+      "idWord": "Kedua",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥈</text></svg>"
+    },
+    {
+      "id": "next",
+      "en": "Next",
+      "idWord": "Berikut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏩</text></svg>"
+    },
+    {
+      "id": "last",
+      "en": "Last",
+      "idWord": "Terakhir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏁</text></svg>"
+    },
+    {
+      "id": "top",
+      "en": "Top",
+      "idWord": "Paling Atas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⬆️</text></svg>"
+    },
+    {
+      "id": "end",
+      "en": "End",
+      "idWord": "Akhir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔚</text></svg>"
+    },
+    {
+      "id": "line",
+      "en": "Line",
+      "idWord": "Baris",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📏</text></svg>"
+    },
+    {
+      "id": "turn",
+      "en": "Turn",
+      "idWord": "Giliran",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔄</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2e-feel3",
+  "title": "Ekspresi 3",
+  "titleEn": "Feelings 3",
+  "introId": "Ayo belajar ekspresi 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "joy",
+      "en": "Joy",
+      "idWord": "Gembira",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥳</text></svg>"
+    },
+    {
+      "id": "fun",
+      "en": "Fun",
+      "idWord": "Seru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎉</text></svg>"
+    },
+    {
+      "id": "love",
+      "en": "Love",
+      "idWord": "Cinta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❤️</text></svg>"
+    },
+    {
+      "id": "hope",
+      "en": "Hope",
+      "idWord": "Harap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    },
+    {
+      "id": "awe",
+      "en": "Wow",
+      "idWord": "Kagum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤩</text></svg>"
+    },
+    {
+      "id": "shy",
+      "en": "Shy",
+      "idWord": "Malu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😊</text></svg>"
+    },
+    {
+      "id": "sad",
+      "en": "Sad",
+      "idWord": "Sedih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😢</text></svg>"
+    },
+    {
+      "id": "mad",
+      "en": "Mad",
+      "idWord": "Kesal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😠</text></svg>"
+    }
+  ]
+}

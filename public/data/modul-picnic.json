@@ -1,0 +1,56 @@
+{
+  "id": "picnic",
+  "title": "Piknik Keluarga",
+  "titleEn": "Picnic",
+  "introId": "Ayo belajar piknik keluarga dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "basket",
+      "en": "Basket",
+      "idWord": "Keranjang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧺</text></svg>"
+    },
+    {
+      "id": "sandwich",
+      "en": "Sandwich",
+      "idWord": "Roti Lapis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥪</text></svg>"
+    },
+    {
+      "id": "apple",
+      "en": "Apple",
+      "idWord": "Apel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍎</text></svg>"
+    },
+    {
+      "id": "watermelon",
+      "en": "Watermelon",
+      "idWord": "Semangka",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍉</text></svg>"
+    },
+    {
+      "id": "juice",
+      "en": "Juice",
+      "idWord": "Jus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧃</text></svg>"
+    },
+    {
+      "id": "blanket",
+      "en": "Mat",
+      "idWord": "Tikar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟩</text></svg>"
+    },
+    {
+      "id": "park",
+      "en": "Park",
+      "idWord": "Taman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌳</text></svg>"
+    },
+    {
+      "id": "sun",
+      "en": "Sunny",
+      "idWord": "Cerah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2f-fire",
+  "title": "Api & Panas",
+  "titleEn": "Heat",
+  "introId": "Ayo belajar api & panas dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "fire",
+      "en": "Fire",
+      "idWord": "Api",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>"
+    },
+    {
+      "id": "heat",
+      "en": "Heat",
+      "idWord": "Panas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥵</text></svg>"
+    },
+    {
+      "id": "warm",
+      "en": "Warm",
+      "idWord": "Hangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>"
+    },
+    {
+      "id": "burn",
+      "en": "Burn",
+      "idWord": "Bakar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>"
+    },
+    {
+      "id": "ash",
+      "en": "Ash",
+      "idWord": "Abu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌫️</text></svg>"
+    },
+    {
+      "id": "lava",
+      "en": "Lava",
+      "idWord": "Lava",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌋</text></svg>"
+    },
+    {
+      "id": "sun",
+      "en": "Sun",
+      "idWord": "Matahari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "lamp",
+      "en": "Lamp",
+      "idWord": "Lampu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💡</text></svg>"
+    }
+  ]
+}

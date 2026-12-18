@@ -1,0 +1,56 @@
+{
+  "id": "baby-animals",
+  "title": "Bayi Hewan",
+  "titleEn": "Baby Animals",
+  "introId": "Ayo belajar bayi hewan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "chick",
+      "en": "Chick",
+      "idWord": "Anak Ayam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐣</text></svg>"
+    },
+    {
+      "id": "puppy",
+      "en": "Puppy",
+      "idWord": "Anak Anjing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐶</text></svg>"
+    },
+    {
+      "id": "kitten",
+      "en": "Kitten",
+      "idWord": "Anak Kucing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐱</text></svg>"
+    },
+    {
+      "id": "duckling",
+      "en": "Duckling",
+      "idWord": "Anak Bebek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐤</text></svg>"
+    },
+    {
+      "id": "calf",
+      "en": "Calf",
+      "idWord": "Anak Sapi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐮</text></svg>"
+    },
+    {
+      "id": "lamb",
+      "en": "Lamb",
+      "idWord": "Anak Domba",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐑</text></svg>"
+    },
+    {
+      "id": "foal",
+      "en": "Foal",
+      "idWord": "Anak Kuda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐴</text></svg>"
+    },
+    {
+      "id": "cub",
+      "en": "Cub",
+      "idWord": "Anak Beruang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐻</text></svg>"
+    }
+  ]
+}

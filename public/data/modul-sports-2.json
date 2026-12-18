@@ -1,0 +1,56 @@
+{
+  "id": "sports-2",
+  "title": "Bola & Permainan",
+  "titleEn": "Balls & Games",
+  "introId": "Ayo belajar bola & permainan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "soccer",
+      "en": "Soccer",
+      "idWord": "Sepak Bola",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚽</text></svg>"
+    },
+    {
+      "id": "basketball",
+      "en": "Basketball",
+      "idWord": "Basket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏀</text></svg>"
+    },
+    {
+      "id": "baseball",
+      "en": "Baseball",
+      "idWord": "Bisbol",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚾</text></svg>"
+    },
+    {
+      "id": "tennis",
+      "en": "Tennis",
+      "idWord": "Tenis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎾</text></svg>"
+    },
+    {
+      "id": "volleyball",
+      "en": "Volleyball",
+      "idWord": "Voli",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏐</text></svg>"
+    },
+    {
+      "id": "bowling",
+      "en": "Bowling",
+      "idWord": "Boling",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎳</text></svg>"
+    },
+    {
+      "id": "trophy",
+      "en": "Trophy",
+      "idWord": "Piala",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏆</text></svg>"
+    },
+    {
+      "id": "medal",
+      "en": "Medal",
+      "idWord": "Medali",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥇</text></svg>"
+    }
+  ]
+}

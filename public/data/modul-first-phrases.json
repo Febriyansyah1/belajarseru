@@ -1,0 +1,56 @@
+{
+  "id": "first-phrases",
+  "title": "Ungkapan Pertama",
+  "titleEn": "First Phrases",
+  "introId": "Ayo belajar ungkapan pertama dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "i-love-you",
+      "en": "I Love You",
+      "idWord": "Aku Sayang Kamu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❤️</text></svg>"
+    },
+    {
+      "id": "good-morning",
+      "en": "Good Morning",
+      "idWord": "Selamat Pagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌅</text></svg>"
+    },
+    {
+      "id": "good-night",
+      "en": "Good Night",
+      "idWord": "Selamat Malam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌙</text></svg>"
+    },
+    {
+      "id": "thank-you",
+      "en": "Thank You",
+      "idWord": "Terima Kasih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙏</text></svg>"
+    },
+    {
+      "id": "excuse-me",
+      "en": "Excuse Me",
+      "idWord": "Permisi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙋</text></svg>"
+    },
+    {
+      "id": "see-you",
+      "en": "See You",
+      "idWord": "Sampai Jumpa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👋</text></svg>"
+    },
+    {
+      "id": "well-done",
+      "en": "Well Done",
+      "idWord": "Bagus Sekali",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌟</text></svg>"
+    },
+    {
+      "id": "lets-play",
+      "en": "Lets Play",
+      "idWord": "Ayo Bermain",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧸</text></svg>"
+    }
+  ]
+}

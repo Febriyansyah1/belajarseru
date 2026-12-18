@@ -1,0 +1,56 @@
+{
+  "id": "l2-drinks",
+  "title": "Minuman",
+  "titleEn": "Drinks",
+  "introId": "Ayo belajar minuman dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "water",
+      "en": "Water",
+      "idWord": "Air",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    },
+    {
+      "id": "milk",
+      "en": "Milk",
+      "idWord": "Susu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "juice",
+      "en": "Juice",
+      "idWord": "Jus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧃</text></svg>"
+    },
+    {
+      "id": "tea",
+      "en": "Tea",
+      "idWord": "Teh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍵</text></svg>"
+    },
+    {
+      "id": "cocoa",
+      "en": "Cocoa",
+      "idWord": "Cokelat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>"
+    },
+    {
+      "id": "ice",
+      "en": "Ice",
+      "idWord": "Es",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "cup",
+      "en": "Cup",
+      "idWord": "Cangkir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥤</text></svg>"
+    },
+    {
+      "id": "straw",
+      "en": "Straw",
+      "idWord": "Sedotan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧋</text></svg>"
+    }
+  ]
+}

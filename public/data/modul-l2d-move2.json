@@ -1,0 +1,56 @@
+{
+  "id": "l2d-move2",
+  "title": "Gerak Cepat",
+  "titleEn": "Fast Moves",
+  "introId": "Ayo belajar gerak cepat dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "dash",
+      "en": "Dash",
+      "idWord": "Lari Cepat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💨</text></svg>"
+    },
+    {
+      "id": "zoom",
+      "en": "Zoom",
+      "idWord": "Meluncur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚀</text></svg>"
+    },
+    {
+      "id": "leap",
+      "en": "Leap",
+      "idWord": "Lompat Jauh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤸</text></svg>"
+    },
+    {
+      "id": "spin",
+      "en": "Spin",
+      "idWord": "Berputar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💫</text></svg>"
+    },
+    {
+      "id": "flip",
+      "en": "Flip",
+      "idWord": "Jungkir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤸</text></svg>"
+    },
+    {
+      "id": "rush",
+      "en": "Rush",
+      "idWord": "Cepat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏃</text></svg>"
+    },
+    {
+      "id": "fast",
+      "en": "Fast",
+      "idWord": "Cepat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐇</text></svg>"
+    },
+    {
+      "id": "go",
+      "en": "Go",
+      "idWord": "Maju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟢</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2b-act1",
+  "title": "Aksi 1",
+  "titleEn": "Actions 1",
+  "introId": "Ayo belajar aksi 1 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "run",
+      "en": "Run",
+      "idWord": "Lari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏃</text></svg>"
+    },
+    {
+      "id": "jog",
+      "en": "Jog",
+      "idWord": "Lari Pelan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏃</text></svg>"
+    },
+    {
+      "id": "hop",
+      "en": "Hop",
+      "idWord": "Loncat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐇</text></svg>"
+    },
+    {
+      "id": "skip",
+      "en": "Skip",
+      "idWord": "Lompat Tali",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤸</text></svg>"
+    },
+    {
+      "id": "spin",
+      "en": "Spin",
+      "idWord": "Putar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💫</text></svg>"
+    },
+    {
+      "id": "bend",
+      "en": "Bend",
+      "idWord": "Bungkuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙇</text></svg>"
+    },
+    {
+      "id": "turn",
+      "en": "Turn",
+      "idWord": "Belok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>↪️</text></svg>"
+    },
+    {
+      "id": "move",
+      "en": "Move",
+      "idWord": "Gerak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💃</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "home",
+  "title": "Benda di Rumah",
+  "titleEn": "Home Items",
+  "introId": "Ayo kenali benda-benda di dalam rumah dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bed",
+      "en": "Bed",
+      "idWord": "Tempat Tidur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛏️</text></svg>"
+    },
+    {
+      "id": "chair",
+      "en": "Chair",
+      "idWord": "Kursi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪑</text></svg>"
+    },
+    {
+      "id": "door",
+      "en": "Door",
+      "idWord": "Pintu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚪</text></svg>"
+    },
+    {
+      "id": "window",
+      "en": "Window",
+      "idWord": "Jendela",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪟</text></svg>"
+    },
+    {
+      "id": "lamp",
+      "en": "Lamp",
+      "idWord": "Lampu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💡</text></svg>"
+    },
+    {
+      "id": "clock",
+      "en": "Clock",
+      "idWord": "Jam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏰</text></svg>"
+    },
+    {
+      "id": "sofa",
+      "en": "Sofa",
+      "idWord": "Sofa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛋️</text></svg>"
+    },
+    {
+      "id": "key",
+      "en": "Key",
+      "idWord": "Kunci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔑</text></svg>"
+    }
+  ]
+}

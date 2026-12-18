@@ -1,0 +1,56 @@
+{
+  "id": "music-3",
+  "title": "Musik & Nada",
+  "titleEn": "Music 3",
+  "introId": "Ayo belajar musik & nada dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "piano",
+      "en": "Piano",
+      "idWord": "Piano",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎹</text></svg>"
+    },
+    {
+      "id": "guitar",
+      "en": "Guitar",
+      "idWord": "Gitar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎸</text></svg>"
+    },
+    {
+      "id": "drum",
+      "en": "Drum",
+      "idWord": "Drum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥁</text></svg>"
+    },
+    {
+      "id": "trumpet",
+      "en": "Trumpet",
+      "idWord": "Terompet",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎺</text></svg>"
+    },
+    {
+      "id": "violin",
+      "en": "Violin",
+      "idWord": "Biola",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎻</text></svg>"
+    },
+    {
+      "id": "sax",
+      "en": "Saxophone",
+      "idWord": "Saksofon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎷</text></svg>"
+    },
+    {
+      "id": "mic",
+      "en": "Microphone",
+      "idWord": "Mikrofon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎤</text></svg>"
+    },
+    {
+      "id": "note",
+      "en": "Note",
+      "idWord": "Nada",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎵</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "sea-creatures-3",
+  "title": "Makhluk Laut 3",
+  "titleEn": "Sea Creatures 3",
+  "introId": "Ayo belajar makhluk laut 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "crab",
+      "en": "Crab",
+      "idWord": "Kepiting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦀</text></svg>"
+    },
+    {
+      "id": "lobster",
+      "en": "Lobster",
+      "idWord": "Lobster",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦞</text></svg>"
+    },
+    {
+      "id": "shrimp",
+      "en": "Shrimp",
+      "idWord": "Udang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦐</text></svg>"
+    },
+    {
+      "id": "squid",
+      "en": "Squid",
+      "idWord": "Cumi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦑</text></svg>"
+    },
+    {
+      "id": "octopus",
+      "en": "Octopus",
+      "idWord": "Gurita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐙</text></svg>"
+    },
+    {
+      "id": "jellyfish",
+      "en": "Jellyfish",
+      "idWord": "Ubur-ubur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪼</text></svg>"
+    },
+    {
+      "id": "coral",
+      "en": "Coral",
+      "idWord": "Karang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪸</text></svg>"
+    },
+    {
+      "id": "shell",
+      "en": "Shell",
+      "idWord": "Kerang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐚</text></svg>"
+    }
+  ]
+}

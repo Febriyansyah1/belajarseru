@@ -1,0 +1,16 @@
+{
+  "id": "drinks",
+  "title": "Minuman Segar",
+  "titleEn": "Drinks",
+  "introId": "Ayo kenali nama-nama minuman dalam bahasa Inggris!",
+  "items": [
+    { "id": "water", "en": "Water", "idWord": "Air Putih", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>" },
+    { "id": "milk", "en": "Milk", "idWord": "Susu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>" },
+    { "id": "juice", "en": "Juice", "idWord": "Jus", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧃</text></svg>" },
+    { "id": "tea", "en": "Tea", "idWord": "Teh", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍵</text></svg>" },
+    { "id": "coconut", "en": "Coconut", "idWord": "Air Kelapa", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥥</text></svg>" },
+    { "id": "honey", "en": "Honey", "idWord": "Madu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍯</text></svg>" },
+    { "id": "soup", "en": "Soup", "idWord": "Sup", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍲</text></svg>" },
+    { "id": "ice", "en": "Ice", "idWord": "Es", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>" }
+  ]
+}

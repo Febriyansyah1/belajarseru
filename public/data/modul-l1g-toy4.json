@@ -1,0 +1,56 @@
+{
+  "id": "l1g-toy4",
+  "title": "Mainan 4",
+  "titleEn": "Toys 4",
+  "introId": "Ayo belajar mainan 4 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "teddy",
+      "en": "Teddy",
+      "idWord": "Boneka",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧸</text></svg>"
+    },
+    {
+      "id": "doll",
+      "en": "Doll",
+      "idWord": "Boneka",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪆</text></svg>"
+    },
+    {
+      "id": "ball",
+      "en": "Ball",
+      "idWord": "Bola",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚽</text></svg>"
+    },
+    {
+      "id": "kite",
+      "en": "Kite",
+      "idWord": "Layangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪁</text></svg>"
+    },
+    {
+      "id": "yoyo",
+      "en": "YoYo",
+      "idWord": "Yoyo",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪀</text></svg>"
+    },
+    {
+      "id": "dice",
+      "en": "Dice",
+      "idWord": "Dadu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎲</text></svg>"
+    },
+    {
+      "id": "card",
+      "en": "Card",
+      "idWord": "Kartu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🃏</text></svg>"
+    },
+    {
+      "id": "lego",
+      "en": "Block",
+      "idWord": "Balok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧱</text></svg>"
+    }
+  ]
+}

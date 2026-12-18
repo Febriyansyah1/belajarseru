@@ -1,0 +1,72 @@
+{
+  "id": "animals-sent",
+  "title": "Hewan Lucu",
+  "titleEn": "Cute Animals",
+  "introId": "Ayo belajar kalimat dasar tentang hewan lucu!",
+  "items": [
+    {
+      "id": "cat",
+      "en": "Little cat",
+      "idWord": "Kucing kecil",
+      "sentence": "The cat is sleeping",
+      "sentenceId": "Kucing kecil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐱</text></svg>"
+    },
+    {
+      "id": "dog",
+      "en": "Good dog",
+      "idWord": "Anjing baik",
+      "sentence": "The dog runs fast",
+      "sentenceId": "Anjing baik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐶</text></svg>"
+    },
+    {
+      "id": "bird",
+      "en": "Flying bird",
+      "idWord": "Burung terbang",
+      "sentence": "A bird can fly",
+      "sentenceId": "Burung terbang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐦</text></svg>"
+    },
+    {
+      "id": "fish",
+      "en": "Swimming fish",
+      "idWord": "Ikan berenang",
+      "sentence": "Fish swim in water",
+      "sentenceId": "Ikan berenang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐟</text></svg>"
+    },
+    {
+      "id": "cow",
+      "en": "Big cow",
+      "idWord": "Sapi besar",
+      "sentence": "The cow eats grass",
+      "sentenceId": "Sapi besar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐮</text></svg>"
+    },
+    {
+      "id": "duck",
+      "en": "Yellow duck",
+      "idWord": "Bebek kuning",
+      "sentence": "The duck can swim",
+      "sentenceId": "Bebek kuning",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦆</text></svg>"
+    },
+    {
+      "id": "lion",
+      "en": "Strong lion",
+      "idWord": "Singa kuat",
+      "sentence": "The lion is strong",
+      "sentenceId": "Singa kuat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦁</text></svg>"
+    },
+    {
+      "id": "rabbit",
+      "en": "Fast rabbit",
+      "idWord": "Kelinci cepat",
+      "sentence": "Rabbits like to hop",
+      "sentenceId": "Kelinci cepat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐰</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "letters-i-p",
+  "title": "Huruf I–P",
+  "titleEn": "Letters I-P",
+  "introId": "Ayo belajar huruf i–p dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "i",
+      "en": "I",
+      "idWord": "Huruf I",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>ℹ️</text></svg>"
+    },
+    {
+      "id": "j",
+      "en": "J",
+      "idWord": "Huruf J",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇯</text></svg>"
+    },
+    {
+      "id": "k",
+      "en": "K",
+      "idWord": "Huruf K",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇰</text></svg>"
+    },
+    {
+      "id": "l",
+      "en": "L",
+      "idWord": "Huruf L",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇱</text></svg>"
+    },
+    {
+      "id": "m",
+      "en": "M",
+      "idWord": "Huruf M",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇲</text></svg>"
+    },
+    {
+      "id": "n",
+      "en": "N",
+      "idWord": "Huruf N",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🇳</text></svg>"
+    },
+    {
+      "id": "o",
+      "en": "O",
+      "idWord": "Huruf O",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭕</text></svg>"
+    },
+    {
+      "id": "p",
+      "en": "P",
+      "idWord": "Huruf P",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🅿️</text></svg>"
+    }
+  ]
+}

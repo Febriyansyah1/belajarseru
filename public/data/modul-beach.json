@@ -1,0 +1,56 @@
+{
+  "id": "beach",
+  "title": "Pantai & Ombak",
+  "titleEn": "Beach",
+  "introId": "Ayo bermain ke pantai dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "beach",
+      "en": "Beach",
+      "idWord": "Pantai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏖️</text></svg>"
+    },
+    {
+      "id": "shell",
+      "en": "Shell",
+      "idWord": "Kerang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐚</text></svg>"
+    },
+    {
+      "id": "wave",
+      "en": "Wave",
+      "idWord": "Ombak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌊</text></svg>"
+    },
+    {
+      "id": "palm",
+      "en": "Palm Tree",
+      "idWord": "Pohon Kelapa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌴</text></svg>"
+    },
+    {
+      "id": "crab",
+      "en": "Crab",
+      "idWord": "Kepiting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦀</text></svg>"
+    },
+    {
+      "id": "sun",
+      "en": "Sun",
+      "idWord": "Matahari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "island",
+      "en": "Island",
+      "idWord": "Pulau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏝️</text></svg>"
+    },
+    {
+      "id": "bucket",
+      "en": "Sand Bucket",
+      "idWord": "Ember Pasir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪣</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "more-colors",
+  "title": "Warna Lanjutan",
+  "titleEn": "More Colors",
+  "introId": "Ayo belajar warna-warna lainnya dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "black",
+      "en": "Black",
+      "idWord": "Hitam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚫</text></svg>"
+    },
+    {
+      "id": "white",
+      "en": "White",
+      "idWord": "Putih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚪</text></svg>"
+    },
+    {
+      "id": "gold",
+      "en": "Gold",
+      "idWord": "Emas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟡</text></svg>"
+    },
+    {
+      "id": "silver",
+      "en": "Silver",
+      "idWord": "Perak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪙</text></svg>"
+    },
+    {
+      "id": "red",
+      "en": "Crimson",
+      "idWord": "Merah Tua",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔴</text></svg>"
+    },
+    {
+      "id": "blue",
+      "en": "Navy",
+      "idWord": "Biru Tua",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔵</text></svg>"
+    },
+    {
+      "id": "green",
+      "en": "Lime",
+      "idWord": "Hijau Muda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟢</text></svg>"
+    },
+    {
+      "id": "purple",
+      "en": "Violet",
+      "idWord": "Ungu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟣</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l1g-sport5",
+  "title": "Olahraga 5",
+  "titleEn": "Sports 5",
+  "introId": "Ayo belajar olahraga 5 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "swim",
+      "en": "Swim",
+      "idWord": "Renang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏊</text></svg>"
+    },
+    {
+      "id": "dive",
+      "en": "Dive",
+      "idWord": "Selam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤿</text></svg>"
+    },
+    {
+      "id": "surf",
+      "en": "Surf",
+      "idWord": "Selancar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏄</text></svg>"
+    },
+    {
+      "id": "sail",
+      "en": "Sail",
+      "idWord": "Berlayar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛵</text></svg>"
+    },
+    {
+      "id": "ride",
+      "en": "Ride",
+      "idWord": "Naik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚲</text></svg>"
+    },
+    {
+      "id": "ski",
+      "en": "Ski",
+      "idWord": "Ski",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎿</text></svg>"
+    },
+    {
+      "id": "golf",
+      "en": "Golf",
+      "idWord": "Golf",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛳</text></svg>"
+    },
+    {
+      "id": "yoga",
+      "en": "Yoga",
+      "idWord": "Yoga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧘</text></svg>"
+    }
+  ]
+}

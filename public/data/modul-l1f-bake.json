@@ -1,0 +1,56 @@
+{
+  "id": "l1f-bake",
+  "title": "Membuat Kue",
+  "titleEn": "Baking",
+  "introId": "Ayo belajar membuat kue dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "mix",
+      "en": "Mix",
+      "idWord": "Aduk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥣</text></svg>"
+    },
+    {
+      "id": "bake",
+      "en": "Bake",
+      "idWord": "Panggang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍞</text></svg>"
+    },
+    {
+      "id": "boil",
+      "en": "Boil",
+      "idWord": "Rebus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍲</text></svg>"
+    },
+    {
+      "id": "heat",
+      "en": "Heat",
+      "idWord": "Panaskan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>"
+    },
+    {
+      "id": "stir",
+      "en": "Stir",
+      "idWord": "Aduk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥄</text></svg>"
+    },
+    {
+      "id": "peel",
+      "en": "Peel",
+      "idWord": "Kupas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍌</text></svg>"
+    },
+    {
+      "id": "chop",
+      "en": "Chop",
+      "idWord": "Potong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔪</text></svg>"
+    },
+    {
+      "id": "chef",
+      "en": "Chef",
+      "idWord": "Koki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🍳</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "camping",
+  "title": "Berkemah",
+  "titleEn": "Camping",
+  "introId": "Ayo berkemah seru dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "tent",
+      "en": "Tent",
+      "idWord": "Tenda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛺</text></svg>"
+    },
+    {
+      "id": "campfire",
+      "en": "Campfire",
+      "idWord": "Api Unggun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>"
+    },
+    {
+      "id": "flashlight",
+      "en": "Flashlight",
+      "idWord": "Senter",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔦</text></svg>"
+    },
+    {
+      "id": "compass",
+      "en": "Compass",
+      "idWord": "Kompas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧭</text></svg>"
+    },
+    {
+      "id": "map",
+      "en": "Map",
+      "idWord": "Peta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗺️</text></svg>"
+    },
+    {
+      "id": "backpack",
+      "en": "Backpack",
+      "idWord": "Ransel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎒</text></svg>"
+    },
+    {
+      "id": "mountain",
+      "en": "Mountain",
+      "idWord": "Gunung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛰️</text></svg>"
+    },
+    {
+      "id": "pine",
+      "en": "Pine Tree",
+      "idWord": "Pohon Pinus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌲</text></svg>"
+    }
+  ]
+}

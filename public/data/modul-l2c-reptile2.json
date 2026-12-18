@@ -1,0 +1,56 @@
+{
+  "id": "l2c-reptile2",
+  "title": "Hewan Melata",
+  "titleEn": "Reptiles 2",
+  "introId": "Ayo belajar hewan melata dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "frog",
+      "en": "Frog",
+      "idWord": "Katak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐸</text></svg>"
+    },
+    {
+      "id": "toad",
+      "en": "Toad",
+      "idWord": "Kodok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐸</text></svg>"
+    },
+    {
+      "id": "newt",
+      "en": "Newt",
+      "idWord": "Salamander",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦎</text></svg>"
+    },
+    {
+      "id": "snake",
+      "en": "Snake",
+      "idWord": "Ular",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐍</text></svg>"
+    },
+    {
+      "id": "croc",
+      "en": "Croc",
+      "idWord": "Buaya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐊</text></svg>"
+    },
+    {
+      "id": "turtle",
+      "en": "Turtle",
+      "idWord": "Penyu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐢</text></svg>"
+    },
+    {
+      "id": "shell",
+      "en": "Shell",
+      "idWord": "Cangkang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐚</text></svg>"
+    },
+    {
+      "id": "pond",
+      "en": "Pond",
+      "idWord": "Kolam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    }
+  ]
+}

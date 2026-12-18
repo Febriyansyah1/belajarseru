@@ -1,0 +1,56 @@
+{
+  "id": "l2b-city2",
+  "title": "Kota 2",
+  "titleEn": "City 2",
+  "introId": "Ayo belajar kota 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "road",
+      "en": "Road",
+      "idWord": "Jalan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛣️</text></svg>"
+    },
+    {
+      "id": "lane",
+      "en": "Lane",
+      "idWord": "Jalur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛤️</text></svg>"
+    },
+    {
+      "id": "gate",
+      "en": "Gate",
+      "idWord": "Gerbang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛩️</text></svg>"
+    },
+    {
+      "id": "hall",
+      "en": "Hall",
+      "idWord": "Aula",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏛️</text></svg>"
+    },
+    {
+      "id": "mall",
+      "en": "Mall",
+      "idWord": "Mal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏬</text></svg>"
+    },
+    {
+      "id": "mart",
+      "en": "Mart",
+      "idWord": "Toko",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏪</text></svg>"
+    },
+    {
+      "id": "port",
+      "en": "Port",
+      "idWord": "Pelabuhan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚓</text></svg>"
+    },
+    {
+      "id": "yard",
+      "en": "Yard",
+      "idWord": "Halaman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏡</text></svg>"
+    }
+  ]
+}

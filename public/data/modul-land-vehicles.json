@@ -1,0 +1,56 @@
+{
+  "id": "land-vehicles",
+  "title": "Kendaraan Darat",
+  "titleEn": "Land Vehicles",
+  "introId": "Ayo kenali kendaraan di darat dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "taxi",
+      "en": "Taxi",
+      "idWord": "Taksi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚕</text></svg>"
+    },
+    {
+      "id": "police-car",
+      "en": "Police Car",
+      "idWord": "Mobil Polisi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚓</text></svg>"
+    },
+    {
+      "id": "fire-truck",
+      "en": "Fire Truck",
+      "idWord": "Pemadam Kebakaran",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚒</text></svg>"
+    },
+    {
+      "id": "ambulance",
+      "en": "Ambulance",
+      "idWord": "Ambulans",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚑</text></svg>"
+    },
+    {
+      "id": "tractor",
+      "en": "Tractor",
+      "idWord": "Traktor",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚜</text></svg>"
+    },
+    {
+      "id": "scooter",
+      "en": "Scooter",
+      "idWord": "Skuter",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛵</text></svg>"
+    },
+    {
+      "id": "van",
+      "en": "Van",
+      "idWord": "Mobil Van",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚐</text></svg>"
+    },
+    {
+      "id": "tram",
+      "en": "Tram",
+      "idWord": "Trem",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚊</text></svg>"
+    }
+  ]
+}

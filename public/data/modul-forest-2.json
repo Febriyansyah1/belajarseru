@@ -1,0 +1,56 @@
+{
+  "id": "forest-2",
+  "title": "Hutan Hijau",
+  "titleEn": "Green Forest",
+  "introId": "Ayo belajar hutan hijau dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "pine",
+      "en": "Pine",
+      "idWord": "Pinus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌲</text></svg>"
+    },
+    {
+      "id": "oak",
+      "en": "Oak",
+      "idWord": "Ek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌳</text></svg>"
+    },
+    {
+      "id": "mushroom",
+      "en": "Mushroom",
+      "idWord": "Jamur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍄</text></svg>"
+    },
+    {
+      "id": "log",
+      "en": "Log",
+      "idWord": "Kayu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪵</text></svg>"
+    },
+    {
+      "id": "fern",
+      "en": "Fern",
+      "idWord": "Pakis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌿</text></svg>"
+    },
+    {
+      "id": "moss",
+      "en": "Moss",
+      "idWord": "Lumut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍀</text></svg>"
+    },
+    {
+      "id": "stream",
+      "en": "Stream",
+      "idWord": "Sungai Kecil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌊</text></svg>"
+    },
+    {
+      "id": "bird",
+      "en": "Bird",
+      "idWord": "Burung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐦</text></svg>"
+    }
+  ]
+}

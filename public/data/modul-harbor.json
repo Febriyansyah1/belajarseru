@@ -1,0 +1,56 @@
+{
+  "id": "harbor",
+  "title": "Pelabuhan",
+  "titleEn": "Harbor",
+  "introId": "Ayo belajar pelabuhan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "ship",
+      "en": "Ship",
+      "idWord": "Kapal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚢</text></svg>"
+    },
+    {
+      "id": "boat",
+      "en": "Boat",
+      "idWord": "Perahu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛵</text></svg>"
+    },
+    {
+      "id": "anchor",
+      "en": "Anchor",
+      "idWord": "Jangkar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚓</text></svg>"
+    },
+    {
+      "id": "sea",
+      "en": "Sea",
+      "idWord": "Laut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌊</text></svg>"
+    },
+    {
+      "id": "lighthouse",
+      "en": "Lighthouse",
+      "idWord": "Mercusuar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗼</text></svg>"
+    },
+    {
+      "id": "seagull",
+      "en": "Bird",
+      "idWord": "Burung Laut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🕊️</text></svg>"
+    },
+    {
+      "id": "fish",
+      "en": "Fish",
+      "idWord": "Ikan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐟</text></svg>"
+    },
+    {
+      "id": "crab",
+      "en": "Crab",
+      "idWord": "Kepiting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦀</text></svg>"
+    }
+  ]
+}

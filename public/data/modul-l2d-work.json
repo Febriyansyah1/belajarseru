@@ -1,0 +1,56 @@
+{
+  "id": "l2d-work",
+  "title": "Bekerja Sama",
+  "titleEn": "Teamwork",
+  "introId": "Ayo belajar bekerja sama dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "team",
+      "en": "Team",
+      "idWord": "Tim",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👥</text></svg>"
+    },
+    {
+      "id": "join",
+      "en": "Join",
+      "idWord": "Gabung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫂</text></svg>"
+    },
+    {
+      "id": "lead",
+      "en": "Lead",
+      "idWord": "Pimpin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚩</text></svg>"
+    },
+    {
+      "id": "work",
+      "en": "Work",
+      "idWord": "Kerja",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛠️</text></svg>"
+    },
+    {
+      "id": "goal",
+      "en": "Goal",
+      "idWord": "Tujuan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎯</text></svg>"
+    },
+    {
+      "id": "race",
+      "en": "Race",
+      "idWord": "Lomba",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏁</text></svg>"
+    },
+    {
+      "id": "win",
+      "en": "Win",
+      "idWord": "Menang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏆</text></svg>"
+    },
+    {
+      "id": "clap",
+      "en": "Clap",
+      "idWord": "Tepuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👏</text></svg>"
+    }
+  ]
+}

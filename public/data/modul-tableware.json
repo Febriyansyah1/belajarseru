@@ -1,0 +1,16 @@
+{
+  "id": "tableware",
+  "title": "Alat Makan",
+  "titleEn": "Tableware",
+  "introId": "Ayo kenali alat makan kita dalam bahasa Inggris!",
+  "items": [
+    { "id": "spoon", "en": "Spoon", "idWord": "Sendok", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥄</text></svg>" },
+    { "id": "fork", "en": "Fork", "idWord": "Garpu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍴</text></svg>" },
+    { "id": "plate", "en": "Plate", "idWord": "Piring", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍽️</text></svg>" },
+    { "id": "cup", "en": "Cup", "idWord": "Cangkir", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>" },
+    { "id": "bowl", "en": "Bowl", "idWord": "Mangkuk", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥣</text></svg>" },
+    { "id": "glass", "en": "Glass", "idWord": "Gelas", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>" },
+    { "id": "bottle", "en": "Bottle", "idWord": "Botol", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍼</text></svg>" },
+    { "id": "straw", "en": "Straw", "idWord": "Sedotan", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥤</text></svg>" }
+  ]
+}

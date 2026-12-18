@@ -1,0 +1,56 @@
+{
+  "id": "l2c-verb4",
+  "title": "Kata Kerja 4",
+  "titleEn": "Verbs 4",
+  "introId": "Ayo belajar kata kerja 4 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "leap",
+      "en": "Leap",
+      "idWord": "Lompat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤸</text></svg>"
+    },
+    {
+      "id": "dive",
+      "en": "Dive",
+      "idWord": "Selam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤿</text></svg>"
+    },
+    {
+      "id": "surf",
+      "en": "Surf",
+      "idWord": "Selancar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏄</text></svg>"
+    },
+    {
+      "id": "sail",
+      "en": "Sail",
+      "idWord": "Berlayar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛵</text></svg>"
+    },
+    {
+      "id": "row",
+      "en": "Row",
+      "idWord": "Dayung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛶</text></svg>"
+    },
+    {
+      "id": "fly",
+      "en": "Fly",
+      "idWord": "Terbang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✈️</text></svg>"
+    },
+    {
+      "id": "land",
+      "en": "Land",
+      "idWord": "Mendarat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛬</text></svg>"
+    },
+    {
+      "id": "soar",
+      "en": "Soar",
+      "idWord": "Melambung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦅</text></svg>"
+    }
+  ]
+}

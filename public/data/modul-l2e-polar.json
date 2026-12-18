@@ -1,0 +1,56 @@
+{
+  "id": "l2e-polar",
+  "title": "Hewan Kutub 2",
+  "titleEn": "Polar 2",
+  "introId": "Ayo belajar hewan kutub 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "seal",
+      "en": "Seal",
+      "idWord": "Anjing Laut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦭</text></svg>"
+    },
+    {
+      "id": "walrus",
+      "en": "Walrus",
+      "idWord": "Walrus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦭</text></svg>"
+    },
+    {
+      "id": "orca",
+      "en": "Orca",
+      "idWord": "Paus Orca",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐳</text></svg>"
+    },
+    {
+      "id": "puffin",
+      "en": "Puffin",
+      "idWord": "Puffin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐧</text></svg>"
+    },
+    {
+      "id": "fox",
+      "en": "Fox",
+      "idWord": "Rubah Salju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦊</text></svg>"
+    },
+    {
+      "id": "hare",
+      "en": "Hare",
+      "idWord": "Kelinci Salju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐇</text></svg>"
+    },
+    {
+      "id": "owl",
+      "en": "Owl",
+      "idWord": "Burung Hantu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦉</text></svg>"
+    },
+    {
+      "id": "ice",
+      "en": "Ice",
+      "idWord": "Es",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    }
+  ]
+}

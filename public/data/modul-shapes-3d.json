@@ -1,0 +1,56 @@
+{
+  "id": "shapes-3d",
+  "title": "Bentuk & Benda",
+  "titleEn": "Shapes & Objects",
+  "introId": "Ayo belajar bentuk & benda dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "ball",
+      "en": "Sphere",
+      "idWord": "Bola",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚽</text></svg>"
+    },
+    {
+      "id": "box",
+      "en": "Cube",
+      "idWord": "Kubus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "cone",
+      "en": "Cone",
+      "idWord": "Kerucut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍦</text></svg>"
+    },
+    {
+      "id": "ring",
+      "en": "Ring",
+      "idWord": "Cincin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💍</text></svg>"
+    },
+    {
+      "id": "star",
+      "en": "Star",
+      "idWord": "Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭐</text></svg>"
+    },
+    {
+      "id": "heart",
+      "en": "Heart",
+      "idWord": "Hati",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❤️</text></svg>"
+    },
+    {
+      "id": "diamond",
+      "en": "Diamond",
+      "idWord": "Berlian",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💎</text></svg>"
+    },
+    {
+      "id": "moon",
+      "en": "Crescent",
+      "idWord": "Sabit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌙</text></svg>"
+    }
+  ]
+}

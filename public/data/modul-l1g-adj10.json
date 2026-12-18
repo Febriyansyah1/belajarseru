@@ -1,0 +1,56 @@
+{
+  "id": "l1g-adj10",
+  "title": "Sifat 10",
+  "titleEn": "Adjectives 10",
+  "introId": "Ayo belajar sifat 10 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "hot",
+      "en": "Hot",
+      "idWord": "Panas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>"
+    },
+    {
+      "id": "warm",
+      "en": "Warm",
+      "idWord": "Hangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>"
+    },
+    {
+      "id": "cool",
+      "en": "Cool",
+      "idWord": "Sejuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍃</text></svg>"
+    },
+    {
+      "id": "cold",
+      "en": "Cold",
+      "idWord": "Dingin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "wet",
+      "en": "Wet",
+      "idWord": "Basah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    },
+    {
+      "id": "dry",
+      "en": "Dry",
+      "idWord": "Kering",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "soft",
+      "en": "Soft",
+      "idWord": "Lembut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧸</text></svg>"
+    },
+    {
+      "id": "hard",
+      "en": "Hard",
+      "idWord": "Keras",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪨</text></svg>"
+    }
+  ]
+}

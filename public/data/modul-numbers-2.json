@@ -1,0 +1,56 @@
+{
+  "id": "numbers-2",
+  "title": "Angka Dasar 2",
+  "titleEn": "Numbers 2",
+  "introId": "Ayo belajar angka dasar 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "one",
+      "en": "One",
+      "idWord": "Satu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>1️⃣</text></svg>"
+    },
+    {
+      "id": "two",
+      "en": "Two",
+      "idWord": "Dua",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>2️⃣</text></svg>"
+    },
+    {
+      "id": "three",
+      "en": "Three",
+      "idWord": "Tiga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>3️⃣</text></svg>"
+    },
+    {
+      "id": "four",
+      "en": "Four",
+      "idWord": "Empat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>4️⃣</text></svg>"
+    },
+    {
+      "id": "five",
+      "en": "Five",
+      "idWord": "Lima",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>5️⃣</text></svg>"
+    },
+    {
+      "id": "six",
+      "en": "Six",
+      "idWord": "Enam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>6️⃣</text></svg>"
+    },
+    {
+      "id": "seven",
+      "en": "Seven",
+      "idWord": "Tujuh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>7️⃣</text></svg>"
+    },
+    {
+      "id": "eight",
+      "en": "Eight",
+      "idWord": "Delapan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>8️⃣</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l1f-meal2",
+  "title": "Makan Siang 2",
+  "titleEn": "Lunch 2",
+  "introId": "Ayo belajar makan siang 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "rice",
+      "en": "Rice",
+      "idWord": "Nasi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍚</text></svg>"
+    },
+    {
+      "id": "soup",
+      "en": "Soup",
+      "idWord": "Sup",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍲</text></svg>"
+    },
+    {
+      "id": "meat",
+      "en": "Meat",
+      "idWord": "Daging",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍖</text></svg>"
+    },
+    {
+      "id": "fish",
+      "en": "Fish",
+      "idWord": "Ikan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐟</text></svg>"
+    },
+    {
+      "id": "egg",
+      "en": "Egg",
+      "idWord": "Telur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥚</text></svg>"
+    },
+    {
+      "id": "tofu",
+      "en": "Tofu",
+      "idWord": "Tahu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "meal",
+      "en": "Meal",
+      "idWord": "Makanan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍱</text></svg>"
+    },
+    {
+      "id": "dish",
+      "en": "Dish",
+      "idWord": "Hidangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍽️</text></svg>"
+    }
+  ]
+}

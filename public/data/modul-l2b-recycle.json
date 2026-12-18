@@ -1,0 +1,56 @@
+{
+  "id": "l2b-recycle",
+  "title": "Ramah Alam",
+  "titleEn": "Eco",
+  "introId": "Ayo belajar ramah alam dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bin",
+      "en": "Bin",
+      "idWord": "Tempat Sampah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗑️</text></svg>"
+    },
+    {
+      "id": "can",
+      "en": "Can",
+      "idWord": "Kaleng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥫</text></svg>"
+    },
+    {
+      "id": "box",
+      "en": "Box",
+      "idWord": "Kardus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📦</text></svg>"
+    },
+    {
+      "id": "jar",
+      "en": "Jar",
+      "idWord": "Kaca",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫙</text></svg>"
+    },
+    {
+      "id": "bag",
+      "en": "Bag",
+      "idWord": "Tas Kain",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛍️</text></svg>"
+    },
+    {
+      "id": "leaf",
+      "en": "Leaf",
+      "idWord": "Daun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍃</text></svg>"
+    },
+    {
+      "id": "save",
+      "en": "Save",
+      "idWord": "Hemat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    },
+    {
+      "id": "care",
+      "en": "Care",
+      "idWord": "Peduli",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❤️</text></svg>"
+    }
+  ]
+}

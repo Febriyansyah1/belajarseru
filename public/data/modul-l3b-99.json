@@ -1,0 +1,72 @@
+{
+  "id": "l3b-99",
+  "title": "Kata Tanya: Di mana",
+  "titleEn": "Where is it?",
+  "introId": "Ayo belajar kalimat dasar tentang kata tanya: di mana!",
+  "items": [
+    {
+      "id": "s1",
+      "en": "Wake up",
+      "idWord": "Bangun",
+      "sentence": "I wake up early",
+      "sentenceId": "Saya bangun pagi-pagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "s2",
+      "en": "Breakfast",
+      "idWord": "Sarapan",
+      "sentence": "We eat healthy breakfast",
+      "sentenceId": "Kita makan sarapan sehat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥞</text></svg>"
+    },
+    {
+      "id": "s3",
+      "en": "School",
+      "idWord": "Sekolah",
+      "sentence": "I walk to school",
+      "sentenceId": "Saya berjalan ke sekolah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏫</text></svg>"
+    },
+    {
+      "id": "s4",
+      "en": "Read",
+      "idWord": "Baca",
+      "sentence": "She reads a story",
+      "sentenceId": "Dia membaca sebuah cerita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "s5",
+      "en": "Write",
+      "idWord": "Tulis",
+      "sentence": "He writes his name",
+      "sentenceId": "Dia menulis namanya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✍️</text></svg>"
+    },
+    {
+      "id": "s6",
+      "en": "Play",
+      "idWord": "Main",
+      "sentence": "They play football outside",
+      "sentenceId": "Mereka bermain bola di luar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚽</text></svg>"
+    },
+    {
+      "id": "s7",
+      "en": "Help",
+      "idWord": "Bantu",
+      "sentence": "I help my mother",
+      "sentenceId": "Saya membantu ibu saya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤝</text></svg>"
+    },
+    {
+      "id": "s8",
+      "en": "Sleep",
+      "idWord": "Tidur",
+      "sentence": "We sleep at night",
+      "sentenceId": "Kita tidur di malam hari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😴</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "savory-food",
+  "title": "Makanan Gurih",
+  "titleEn": "Savory Food",
+  "introId": "Ayo belajar nama makanan gurih dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "pizza",
+      "en": "Pizza",
+      "idWord": "Pizza",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍕</text></svg>"
+    },
+    {
+      "id": "burger",
+      "en": "Burger",
+      "idWord": "Burger",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍔</text></svg>"
+    },
+    {
+      "id": "fries",
+      "en": "Fries",
+      "idWord": "Kentang Goreng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍟</text></svg>"
+    },
+    {
+      "id": "sandwich",
+      "en": "Sandwich",
+      "idWord": "Roti Lapis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥪</text></svg>"
+    },
+    {
+      "id": "pasta",
+      "en": "Pasta",
+      "idWord": "Pasta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍝</text></svg>"
+    },
+    {
+      "id": "taco",
+      "en": "Taco",
+      "idWord": "Taco",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌮</text></svg>"
+    },
+    {
+      "id": "sushi",
+      "en": "Sushi",
+      "idWord": "Sushi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍣</text></svg>"
+    },
+    {
+      "id": "noodle",
+      "en": "Noodle",
+      "idWord": "Mi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍜</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2d-read1",
+  "title": "Kata 3 Huruf 1",
+  "titleEn": "3-Letter 1",
+  "introId": "Ayo belajar kata 3 huruf 1 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "cat",
+      "en": "Cat",
+      "idWord": "Kucing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐱</text></svg>"
+    },
+    {
+      "id": "dog",
+      "en": "Dog",
+      "idWord": "Anjing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐶</text></svg>"
+    },
+    {
+      "id": "pig",
+      "en": "Pig",
+      "idWord": "Babi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐷</text></svg>"
+    },
+    {
+      "id": "cow",
+      "en": "Cow",
+      "idWord": "Sapi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐮</text></svg>"
+    },
+    {
+      "id": "hen",
+      "en": "Hen",
+      "idWord": "Ayam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐔</text></svg>"
+    },
+    {
+      "id": "bee",
+      "en": "Bee",
+      "idWord": "Lebah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐝</text></svg>"
+    },
+    {
+      "id": "ant",
+      "en": "Ant",
+      "idWord": "Semut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐜</text></svg>"
+    },
+    {
+      "id": "owl",
+      "en": "Owl",
+      "idWord": "Burung Hantu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦉</text></svg>"
+    }
+  ]
+}

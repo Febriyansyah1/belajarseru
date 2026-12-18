@@ -1,0 +1,56 @@
+{
+  "id": "l2g-jobs4",
+  "title": "Profesi 4",
+  "titleEn": "Jobs 4",
+  "introId": "Ayo belajar profesi 4 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "doctor",
+      "en": "Doctor",
+      "idWord": "Dokter",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍⚕️</text></svg>"
+    },
+    {
+      "id": "nurse",
+      "en": "Nurse",
+      "idWord": "Perawat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩺</text></svg>"
+    },
+    {
+      "id": "vet",
+      "en": "Vet",
+      "idWord": "Dokter Hewan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐾</text></svg>"
+    },
+    {
+      "id": "chef",
+      "en": "Chef",
+      "idWord": "Koki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🍳</text></svg>"
+    },
+    {
+      "id": "cook",
+      "en": "Cook",
+      "idWord": "Juru Masak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍳</text></svg>"
+    },
+    {
+      "id": "baker",
+      "en": "Baker",
+      "idWord": "Pembuat Roti",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥐</text></svg>"
+    },
+    {
+      "id": "pilot",
+      "en": "Pilot",
+      "idWord": "Pilot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍✈️</text></svg>"
+    },
+    {
+      "id": "farmer",
+      "en": "Farmer",
+      "idWord": "Petani",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🌾</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "play-sent",
+  "title": "Waktu Bermain",
+  "titleEn": "Playtime",
+  "introId": "Ayo belajar kalimat dasar tentang waktu bermain!",
+  "items": [
+    {
+      "id": "ball",
+      "en": "Kick ball",
+      "idWord": "Tendang bola",
+      "sentence": "I kick the ball",
+      "sentenceId": "Tendang bola",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚽</text></svg>"
+    },
+    {
+      "id": "run",
+      "en": "Run fast",
+      "idWord": "Lari cepat",
+      "sentence": "We run very fast",
+      "sentenceId": "Lari cepat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏃</text></svg>"
+    },
+    {
+      "id": "jump",
+      "en": "Jump high",
+      "idWord": "Lompat tinggi",
+      "sentence": "Can you jump high",
+      "sentenceId": "Lompat tinggi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤸</text></svg>"
+    },
+    {
+      "id": "kite",
+      "en": "Fly kite",
+      "idWord": "Main layangan",
+      "sentence": "I fly a kite",
+      "sentenceId": "Main layangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪁</text></svg>"
+    },
+    {
+      "id": "bike",
+      "en": "Ride bike",
+      "idWord": "Naik sepeda",
+      "sentence": "I ride my bike",
+      "sentenceId": "Naik sepeda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚲</text></svg>"
+    },
+    {
+      "id": "swim",
+      "en": "Swim well",
+      "idWord": "Berenang",
+      "sentence": "He swims very well",
+      "sentenceId": "Berenang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏊</text></svg>"
+    },
+    {
+      "id": "draw",
+      "en": "Draw picture",
+      "idWord": "Gambar",
+      "sentence": "I draw a cat",
+      "sentenceId": "Gambar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎨</text></svg>"
+    },
+    {
+      "id": "sing",
+      "en": "Sing song",
+      "idWord": "Nyanyi lagu",
+      "sentence": "Let us sing together",
+      "sentenceId": "Nyanyi lagu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎤</text></svg>"
+    }
+  ]
+}

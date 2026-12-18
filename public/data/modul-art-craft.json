@@ -1,0 +1,56 @@
+{
+  "id": "art-craft",
+  "title": "Seni & Kerajinan",
+  "titleEn": "Art & Craft",
+  "introId": "Ayo belajar seni & kerajinan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "paint",
+      "en": "Paint",
+      "idWord": "Cat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎨</text></svg>"
+    },
+    {
+      "id": "brush",
+      "en": "Brush",
+      "idWord": "Kuas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖌️</text></svg>"
+    },
+    {
+      "id": "crayon",
+      "en": "Crayon",
+      "idWord": "Krayon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖍️</text></svg>"
+    },
+    {
+      "id": "pencil",
+      "en": "Pencil",
+      "idWord": "Pensil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✏️</text></svg>"
+    },
+    {
+      "id": "scissors",
+      "en": "Scissors",
+      "idWord": "Gunting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✂️</text></svg>"
+    },
+    {
+      "id": "paper",
+      "en": "Paper",
+      "idWord": "Kertas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📄</text></svg>"
+    },
+    {
+      "id": "glue",
+      "en": "Glue",
+      "idWord": "Lem",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧴</text></svg>"
+    },
+    {
+      "id": "ribbon",
+      "en": "Ribbon",
+      "idWord": "Pita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎀</text></svg>"
+    }
+  ]
+}

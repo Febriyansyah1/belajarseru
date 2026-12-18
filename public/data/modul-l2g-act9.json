@@ -1,0 +1,56 @@
+{
+  "id": "l2g-act9",
+  "title": "Aksi 9",
+  "titleEn": "Actions 9",
+  "introId": "Ayo belajar aksi 9 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "run",
+      "en": "Run",
+      "idWord": "Lari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏃</text></svg>"
+    },
+    {
+      "id": "jog",
+      "en": "Jog",
+      "idWord": "Lari Pelan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏃</text></svg>"
+    },
+    {
+      "id": "walk",
+      "en": "Walk",
+      "idWord": "Jalan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚶</text></svg>"
+    },
+    {
+      "id": "jump",
+      "en": "Jump",
+      "idWord": "Lompat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤸</text></svg>"
+    },
+    {
+      "id": "hop",
+      "en": "Hop",
+      "idWord": "Loncat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐇</text></svg>"
+    },
+    {
+      "id": "skip",
+      "en": "Skip",
+      "idWord": "Lompat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤸</text></svg>"
+    },
+    {
+      "id": "leap",
+      "en": "Leap",
+      "idWord": "Melompat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤸</text></svg>"
+    },
+    {
+      "id": "dash",
+      "en": "Dash",
+      "idWord": "Melesat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💨</text></svg>"
+    }
+  ]
+}

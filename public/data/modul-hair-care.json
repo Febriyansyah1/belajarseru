@@ -1,0 +1,56 @@
+{
+  "id": "hair-care",
+  "title": "Rambut Rapi",
+  "titleEn": "Hair Care",
+  "introId": "Ayo belajar rambut rapi dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "hair",
+      "en": "Hair",
+      "idWord": "Rambut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💇</text></svg>"
+    },
+    {
+      "id": "comb",
+      "en": "Comb",
+      "idWord": "Sisir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪮</text></svg>"
+    },
+    {
+      "id": "bow",
+      "en": "Ribbon",
+      "idWord": "Pita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎀</text></svg>"
+    },
+    {
+      "id": "crown",
+      "en": "Crown",
+      "idWord": "Mahkota",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👑</text></svg>"
+    },
+    {
+      "id": "hat",
+      "en": "Hat",
+      "idWord": "Topi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👒</text></svg>"
+    },
+    {
+      "id": "shampoo",
+      "en": "Shampoo",
+      "idWord": "Sampo",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧴</text></svg>"
+    },
+    {
+      "id": "mirror",
+      "en": "Mirror",
+      "idWord": "Cermin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪞</text></svg>"
+    },
+    {
+      "id": "scissors",
+      "en": "Trim",
+      "idWord": "Potong Rambut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✂️</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2-garden",
+  "title": "Taman Bunga",
+  "titleEn": "Garden",
+  "introId": "Ayo belajar taman bunga dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "rose",
+      "en": "Rose",
+      "idWord": "Mawar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌹</text></svg>"
+    },
+    {
+      "id": "tulip",
+      "en": "Tulip",
+      "idWord": "Tulip",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌷</text></svg>"
+    },
+    {
+      "id": "bee",
+      "en": "Bee",
+      "idWord": "Lebah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐝</text></svg>"
+    },
+    {
+      "id": "ant",
+      "en": "Ant",
+      "idWord": "Semut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐜</text></svg>"
+    },
+    {
+      "id": "worm",
+      "en": "Worm",
+      "idWord": "Cacing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪱</text></svg>"
+    },
+    {
+      "id": "grass",
+      "en": "Grass",
+      "idWord": "Rumput",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌱</text></svg>"
+    },
+    {
+      "id": "seed",
+      "en": "Seed",
+      "idWord": "Bibit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌰</text></svg>"
+    },
+    {
+      "id": "pot",
+      "en": "Pot",
+      "idWord": "Pot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪴</text></svg>"
+    }
+  ]
+}

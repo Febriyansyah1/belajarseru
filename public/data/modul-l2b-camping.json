@@ -1,0 +1,56 @@
+{
+  "id": "l2b-camping",
+  "title": "Kemah",
+  "titleEn": "Camping",
+  "introId": "Ayo belajar kemah dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "tent",
+      "en": "Tent",
+      "idWord": "Tenda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛺</text></svg>"
+    },
+    {
+      "id": "fire",
+      "en": "Fire",
+      "idWord": "Api",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>"
+    },
+    {
+      "id": "map",
+      "en": "Map",
+      "idWord": "Peta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗺️</text></svg>"
+    },
+    {
+      "id": "lamp",
+      "en": "Lamp",
+      "idWord": "Lampu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔦</text></svg>"
+    },
+    {
+      "id": "bag",
+      "en": "Bag",
+      "idWord": "Tas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎒</text></svg>"
+    },
+    {
+      "id": "rope",
+      "en": "Rope",
+      "idWord": "Tali",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪢</text></svg>"
+    },
+    {
+      "id": "hat",
+      "en": "Hat",
+      "idWord": "Topi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👒</text></svg>"
+    },
+    {
+      "id": "boot",
+      "en": "Boot",
+      "idWord": "Sepatu Bot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥾</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "library",
+  "title": "Perpustakaan",
+  "titleEn": "Library",
+  "introId": "Ayo belajar perpustakaan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "books",
+      "en": "Books",
+      "idWord": "Buku-buku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📚</text></svg>"
+    },
+    {
+      "id": "book",
+      "en": "Book",
+      "idWord": "Buku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "read",
+      "en": "Read",
+      "idWord": "Membaca",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👀</text></svg>"
+    },
+    {
+      "id": "quiet",
+      "en": "Quiet",
+      "idWord": "Tenang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤫</text></svg>"
+    },
+    {
+      "id": "chair",
+      "en": "Chair",
+      "idWord": "Kursi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪑</text></svg>"
+    },
+    {
+      "id": "lamp",
+      "en": "Lamp",
+      "idWord": "Lampu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💡</text></svg>"
+    },
+    {
+      "id": "glasses",
+      "en": "Glasses",
+      "idWord": "Kacamata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👓</text></svg>"
+    },
+    {
+      "id": "bookmark",
+      "en": "Bookmark",
+      "idWord": "Pembatas Buku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔖</text></svg>"
+    }
+  ]
+}

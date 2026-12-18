@@ -1,0 +1,64 @@
+{
+  "id": "animals",
+  "title": "Hewan Lucu",
+  "titleEn": "Animals",
+  "introId": "Saat ini kita belajar bahasa Inggris tentang hewan!",
+  "items": [
+    {
+      "id": "cat",
+      "en": "Cat",
+      "idWord": "Kucing",
+      "image": "/assets/images/cat.svg",
+      "emoji": "🐱"
+    },
+    {
+      "id": "dog",
+      "en": "Dog",
+      "idWord": "Anjing",
+      "image": "/assets/images/dog.svg",
+      "emoji": "🐶"
+    },
+    {
+      "id": "bird",
+      "en": "Bird",
+      "idWord": "Burung",
+      "image": "/assets/images/bird.svg",
+      "emoji": "🐦"
+    },
+    {
+      "id": "fish",
+      "en": "Fish",
+      "idWord": "Ikan",
+      "image": "/assets/images/fish.svg",
+      "emoji": "🐟"
+    },
+    {
+      "id": "rabbit",
+      "en": "Rabbit",
+      "idWord": "Kelinci",
+      "image": "/assets/images/rabbit.svg",
+      "emoji": "🐰"
+    },
+    {
+      "id": "duck",
+      "en": "Duck",
+      "idWord": "Bebek",
+      "image": "/assets/images/duck.svg",
+      "emoji": "🦆"
+    },
+    {
+      "id": "cow",
+      "en": "Cow",
+      "idWord": "Sapi",
+      "image": "/assets/images/cow.svg",
+      "emoji": "🐮"
+    },
+    {
+      "id": "lion",
+      "en": "Lion",
+      "idWord": "Singa",
+      "image": "/assets/images/lion.svg",
+      "emoji": "🦁"
+    }
+  ]
+}

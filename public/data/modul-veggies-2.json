@@ -1,0 +1,56 @@
+{
+  "id": "veggies-2",
+  "title": "Sayur Segar",
+  "titleEn": "Fresh Veggies",
+  "introId": "Ayo belajar sayur segar dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "lettuce",
+      "en": "Lettuce",
+      "idWord": "Selada",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥬</text></svg>"
+    },
+    {
+      "id": "bell-pepper",
+      "en": "Pepper",
+      "idWord": "Paprika",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫑</text></svg>"
+    },
+    {
+      "id": "eggplant",
+      "en": "Eggplant",
+      "idWord": "Terong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍆</text></svg>"
+    },
+    {
+      "id": "garlic",
+      "en": "Garlic",
+      "idWord": "Bawang Putih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧄</text></svg>"
+    },
+    {
+      "id": "onion",
+      "en": "Onion",
+      "idWord": "Bawang Merah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧅</text></svg>"
+    },
+    {
+      "id": "sweet-potato",
+      "en": "Sweet Potato",
+      "idWord": "Ubi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍠</text></svg>"
+    },
+    {
+      "id": "avocado",
+      "en": "Avocado",
+      "idWord": "Alpukat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥑</text></svg>"
+    },
+    {
+      "id": "olive",
+      "en": "Olive",
+      "idWord": "Zaitun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫒</text></svg>"
+    }
+  ]
+}

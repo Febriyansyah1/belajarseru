@@ -1,0 +1,56 @@
+{
+  "id": "l2e-bugs3",
+  "title": "Serangga 3",
+  "titleEn": "Bugs 3",
+  "introId": "Ayo belajar serangga 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "beetle",
+      "en": "Beetle",
+      "idWord": "Kumbang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪲</text></svg>"
+    },
+    {
+      "id": "cicada",
+      "en": "Cicada",
+      "idWord": "Tonggeret",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦗</text></svg>"
+    },
+    {
+      "id": "aphid",
+      "en": "Aphid",
+      "idWord": "Kutu Daun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐛</text></svg>"
+    },
+    {
+      "id": "moth",
+      "en": "Moth",
+      "idWord": "Ngengat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦋</text></svg>"
+    },
+    {
+      "id": "wasp",
+      "en": "Wasp",
+      "idWord": "Tawon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐝</text></svg>"
+    },
+    {
+      "id": "flea",
+      "en": "Flea",
+      "idWord": "Kutu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐜</text></svg>"
+    },
+    {
+      "id": "gnat",
+      "en": "Gnat",
+      "idWord": "Agas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪰</text></svg>"
+    },
+    {
+      "id": "hive",
+      "en": "Hive",
+      "idWord": "Sarang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍯</text></svg>"
+    }
+  ]
+}

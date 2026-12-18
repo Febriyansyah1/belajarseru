@@ -1,0 +1,72 @@
+{
+  "id": "intro",
+  "title": "Perkenalan",
+  "titleEn": "Introduction",
+  "introId": "Ayo belajar kalimat dasar tentang perkenalan!",
+  "items": [
+    {
+      "id": "name",
+      "en": "My name",
+      "idWord": "Nama saya",
+      "sentence": "My name is Budi",
+      "sentenceId": "Nama saya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪪</text></svg>"
+    },
+    {
+      "id": "age",
+      "en": "Years old",
+      "idWord": "Umur saya",
+      "sentence": "I am seven years",
+      "sentenceId": "Umur saya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎂</text></svg>"
+    },
+    {
+      "id": "live",
+      "en": "I live",
+      "idWord": "Saya tinggal",
+      "sentence": "I live in Jakarta",
+      "sentenceId": "Saya tinggal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏠</text></svg>"
+    },
+    {
+      "id": "from",
+      "en": "I am from",
+      "idWord": "Saya berasal",
+      "sentence": "I am from Indonesia",
+      "sentenceId": "Saya berasal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌍</text></svg>"
+    },
+    {
+      "id": "nice",
+      "en": "Nice to meet",
+      "idWord": "Senang bertemu",
+      "sentence": "Nice to meet you",
+      "sentenceId": "Senang bertemu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤝</text></svg>"
+    },
+    {
+      "id": "friend",
+      "en": "My friend",
+      "idWord": "Teman saya",
+      "sentence": "You are my friend",
+      "sentenceId": "Teman saya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫂</text></svg>"
+    },
+    {
+      "id": "grade",
+      "en": "First grade",
+      "idWord": "Kelas satu",
+      "sentence": "I am grade one",
+      "sentenceId": "Kelas satu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏫</text></svg>"
+    },
+    {
+      "id": "hello",
+      "en": "Hello all",
+      "idWord": "Halo semua",
+      "sentence": "Hello my dear friends",
+      "sentenceId": "Halo semua",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👋</text></svg>"
+    }
+  ]
+}

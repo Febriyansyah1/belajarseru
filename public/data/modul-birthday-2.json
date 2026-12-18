@@ -1,0 +1,56 @@
+{
+  "id": "birthday-2",
+  "title": "Kue & Lilin",
+  "titleEn": "Birthday Fun",
+  "introId": "Ayo belajar kue & lilin dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "cake",
+      "en": "Birthday Cake",
+      "idWord": "Kue Ulang Tahun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎂</text></svg>"
+    },
+    {
+      "id": "cupcake",
+      "en": "Cupcake",
+      "idWord": "Kue Mangkuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧁</text></svg>"
+    },
+    {
+      "id": "candle",
+      "en": "Candle",
+      "idWord": "Lilin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🕯️</text></svg>"
+    },
+    {
+      "id": "balloon",
+      "en": "Balloon",
+      "idWord": "Balon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎈</text></svg>"
+    },
+    {
+      "id": "gift",
+      "en": "Present",
+      "idWord": "Hadiah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎁</text></svg>"
+    },
+    {
+      "id": "party-hat",
+      "en": "Party Hat",
+      "idWord": "Topi Pesta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥳</text></svg>"
+    },
+    {
+      "id": "confetti",
+      "en": "Confetti",
+      "idWord": "Konfeti",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎊</text></svg>"
+    },
+    {
+      "id": "camera",
+      "en": "Photo",
+      "idWord": "Foto",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📸</text></svg>"
+    }
+  ]
+}

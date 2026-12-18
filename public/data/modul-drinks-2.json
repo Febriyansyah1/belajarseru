@@ -1,0 +1,56 @@
+{
+  "id": "drinks-2",
+  "title": "Minuman Hangat",
+  "titleEn": "Warm Drinks",
+  "introId": "Ayo belajar minuman hangat dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "milk",
+      "en": "Warm Milk",
+      "idWord": "Susu Hangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "cocoa",
+      "en": "Cocoa",
+      "idWord": "Cokelat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>"
+    },
+    {
+      "id": "tea",
+      "en": "Tea",
+      "idWord": "Teh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍵</text></svg>"
+    },
+    {
+      "id": "soup",
+      "en": "Soup",
+      "idWord": "Sup Hangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍲</text></svg>"
+    },
+    {
+      "id": "honey",
+      "en": "Honey Tea",
+      "idWord": "Teh Madu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍯</text></svg>"
+    },
+    {
+      "id": "cup",
+      "en": "Mug",
+      "idWord": "Cangkir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>"
+    },
+    {
+      "id": "kettle",
+      "en": "Kettle",
+      "idWord": "Teko",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫖</text></svg>"
+    },
+    {
+      "id": "spoon",
+      "en": "Spoon",
+      "idWord": "Sendok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥄</text></svg>"
+    }
+  ]
+}

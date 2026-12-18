@@ -1,0 +1,16 @@
+{
+  "id": "snacks",
+  "title": "Kue & Camilan",
+  "titleEn": "Snacks",
+  "introId": "Ayo kenali nama kue dan camilan dalam bahasa Inggris!",
+  "items": [
+    { "id": "cookie", "en": "Cookie", "idWord": "Biskuit", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍪</text></svg>" },
+    { "id": "cake", "en": "Cake", "idWord": "Kue", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍰</text></svg>" },
+    { "id": "ice-cream", "en": "Ice Cream", "idWord": "Es Krim", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍦</text></svg>" },
+    { "id": "donut", "en": "Donut", "idWord": "Donat", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍩</text></svg>" },
+    { "id": "popcorn", "en": "Popcorn", "idWord": "Popcorn", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍿</text></svg>" },
+    { "id": "candy", "en": "Candy", "idWord": "Permen", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍬</text></svg>" },
+    { "id": "pie", "en": "Pie", "idWord": "Pai", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥧</text></svg>" },
+    { "id": "cupcake", "en": "Cupcake", "idWord": "Kue Mangkuk", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧁</text></svg>" }
+  ]
+}

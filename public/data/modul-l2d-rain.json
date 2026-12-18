@@ -1,0 +1,56 @@
+{
+  "id": "l2d-rain",
+  "title": "Musim Hujan",
+  "titleEn": "Rainy Day",
+  "introId": "Ayo belajar musim hujan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "rain",
+      "en": "Rain",
+      "idWord": "Hujan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌧️</text></svg>"
+    },
+    {
+      "id": "drop",
+      "en": "Drop",
+      "idWord": "Tetes",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    },
+    {
+      "id": "pond",
+      "en": "Pond",
+      "idWord": "Genangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌊</text></svg>"
+    },
+    {
+      "id": "coat",
+      "en": "Coat",
+      "idWord": "Jas Hujan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧥</text></svg>"
+    },
+    {
+      "id": "boot",
+      "en": "Boot",
+      "idWord": "Sepatu Bot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥾</text></svg>"
+    },
+    {
+      "id": "cold",
+      "en": "Cold",
+      "idWord": "Dingin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥶</text></svg>"
+    },
+    {
+      "id": "soup",
+      "en": "Soup",
+      "idWord": "Sup",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍲</text></svg>"
+    },
+    {
+      "id": "home",
+      "en": "Home",
+      "idWord": "Rumah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏠</text></svg>"
+    }
+  ]
+}

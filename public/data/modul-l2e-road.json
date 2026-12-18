@@ -1,0 +1,56 @@
+{
+  "id": "l2e-road",
+  "title": "Jalan Raya",
+  "titleEn": "Traffic",
+  "introId": "Ayo belajar jalan raya dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "road",
+      "en": "Road",
+      "idWord": "Jalan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛣️</text></svg>"
+    },
+    {
+      "id": "sign",
+      "en": "Sign",
+      "idWord": "Rambu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚸</text></svg>"
+    },
+    {
+      "id": "stop",
+      "en": "Stop",
+      "idWord": "Berhenti",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛑</text></svg>"
+    },
+    {
+      "id": "go",
+      "en": "Go",
+      "idWord": "Jalan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟢</text></svg>"
+    },
+    {
+      "id": "wait",
+      "en": "Wait",
+      "idWord": "Tunggu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟡</text></svg>"
+    },
+    {
+      "id": "turn",
+      "en": "Turn",
+      "idWord": "Belok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>↪️</text></svg>"
+    },
+    {
+      "id": "walk",
+      "en": "Crosswalk",
+      "idWord": "Menyeberang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚶</text></svg>"
+    },
+    {
+      "id": "safe",
+      "en": "Safe",
+      "idWord": "Aman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛡️</text></svg>"
+    }
+  ]
+}

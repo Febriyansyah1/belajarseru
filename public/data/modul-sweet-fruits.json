@@ -1,0 +1,56 @@
+{
+  "id": "sweet-fruits",
+  "title": "Buah Manis",
+  "titleEn": "Sweet Fruits",
+  "introId": "Ayo belajar buah manis dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "grape",
+      "en": "Grape",
+      "idWord": "Anggur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍇</text></svg>"
+    },
+    {
+      "id": "melon",
+      "en": "Melon",
+      "idWord": "Melon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍈</text></svg>"
+    },
+    {
+      "id": "watermelon",
+      "en": "Watermelon",
+      "idWord": "Semangka",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍉</text></svg>"
+    },
+    {
+      "id": "orange",
+      "en": "Orange",
+      "idWord": "Jeruk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍊</text></svg>"
+    },
+    {
+      "id": "banana",
+      "en": "Banana",
+      "idWord": "Pisang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍌</text></svg>"
+    },
+    {
+      "id": "pineapple",
+      "en": "Pineapple",
+      "idWord": "Nanas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍍</text></svg>"
+    },
+    {
+      "id": "mango",
+      "en": "Mango",
+      "idWord": "Mangga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥭</text></svg>"
+    },
+    {
+      "id": "apple",
+      "en": "Apple",
+      "idWord": "Apel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍎</text></svg>"
+    }
+  ]
+}

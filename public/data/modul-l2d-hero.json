@@ -1,0 +1,56 @@
+{
+  "id": "l2d-hero",
+  "title": "Karakter Baik",
+  "titleEn": "Good Traits",
+  "introId": "Ayo belajar karakter baik dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "kind",
+      "en": "Kind",
+      "idWord": "Baik Hati",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫶</text></svg>"
+    },
+    {
+      "id": "fair",
+      "en": "Fair",
+      "idWord": "Adil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚖️</text></svg>"
+    },
+    {
+      "id": "wise",
+      "en": "Wise",
+      "idWord": "Bijak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦉</text></svg>"
+    },
+    {
+      "id": "bold",
+      "en": "Bold",
+      "idWord": "Berani",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦁</text></svg>"
+    },
+    {
+      "id": "calm",
+      "en": "Calm",
+      "idWord": "Tenang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😌</text></svg>"
+    },
+    {
+      "id": "neat",
+      "en": "Neat",
+      "idWord": "Rapi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    },
+    {
+      "id": "true",
+      "en": "True",
+      "idWord": "Jujur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✅</text></svg>"
+    },
+    {
+      "id": "hero",
+      "en": "Hero",
+      "idWord": "Pahlawan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦸</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l1g-clean2",
+  "title": "Bersih-Bersih",
+  "titleEn": "Tidy Up",
+  "introId": "Ayo belajar bersih-bersih dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "mop",
+      "en": "Mop",
+      "idWord": "Pel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧹</text></svg>"
+    },
+    {
+      "id": "broom",
+      "en": "Broom",
+      "idWord": "Sapu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧹</text></svg>"
+    },
+    {
+      "id": "bin",
+      "en": "Bin",
+      "idWord": "Tempat Sampah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗑️</text></svg>"
+    },
+    {
+      "id": "wipe",
+      "en": "Wipe",
+      "idWord": "Lap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧻</text></svg>"
+    },
+    {
+      "id": "neat",
+      "en": "Neat",
+      "idWord": "Rapi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    },
+    {
+      "id": "tidy",
+      "en": "Tidy",
+      "idWord": "Bersih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏠</text></svg>"
+    },
+    {
+      "id": "fold",
+      "en": "Fold",
+      "idWord": "Lipat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👚</text></svg>"
+    },
+    {
+      "id": "spin",
+      "en": "Spin",
+      "idWord": "Peras",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌀</text></svg>"
+    }
+  ]
+}

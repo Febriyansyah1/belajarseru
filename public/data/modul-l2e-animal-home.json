@@ -1,0 +1,56 @@
+{
+  "id": "l2e-animal-home",
+  "title": "Rumah Hewan",
+  "titleEn": "Habitats",
+  "introId": "Ayo belajar rumah hewan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "nest",
+      "en": "Nest",
+      "idWord": "Sarang Burung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪺</text></svg>"
+    },
+    {
+      "id": "hive",
+      "en": "Hive",
+      "idWord": "Sarang Lebah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍯</text></svg>"
+    },
+    {
+      "id": "web",
+      "en": "Web",
+      "idWord": "Jaring Laba",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🕸️</text></svg>"
+    },
+    {
+      "id": "den",
+      "en": "Den",
+      "idWord": "Gua Beruang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🕳️</text></svg>"
+    },
+    {
+      "id": "barn",
+      "en": "Barn",
+      "idWord": "Kandang Sapi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏚️</text></svg>"
+    },
+    {
+      "id": "coop",
+      "en": "Coop",
+      "idWord": "Kandang Ayam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐔</text></svg>"
+    },
+    {
+      "id": "pond",
+      "en": "Pond",
+      "idWord": "Kolam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    },
+    {
+      "id": "reef",
+      "en": "Reef",
+      "idWord": "Terumbu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪸</text></svg>"
+    }
+  ]
+}

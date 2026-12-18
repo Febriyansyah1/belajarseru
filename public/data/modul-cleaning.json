@@ -1,0 +1,56 @@
+{
+  "id": "cleaning",
+  "title": "Alat Kebersihan",
+  "titleEn": "Cleaning",
+  "introId": "Ayo belajar alat kebersihan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "broom",
+      "en": "Broom",
+      "idWord": "Sapu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧹</text></svg>"
+    },
+    {
+      "id": "bucket",
+      "en": "Bucket",
+      "idWord": "Ember",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪣</text></svg>"
+    },
+    {
+      "id": "soap",
+      "en": "Soap",
+      "idWord": "Sabun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧼</text></svg>"
+    },
+    {
+      "id": "sponge",
+      "en": "Sponge",
+      "idWord": "Spons",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧽</text></svg>"
+    },
+    {
+      "id": "trash",
+      "en": "Trash Bin",
+      "idWord": "Tempat Sampah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗑️</text></svg>"
+    },
+    {
+      "id": "tissue",
+      "en": "Tissue",
+      "idWord": "Tisu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧻</text></svg>"
+    },
+    {
+      "id": "water",
+      "en": "Water",
+      "idWord": "Air",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    },
+    {
+      "id": "basket",
+      "en": "Basket",
+      "idWord": "Keranjang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧺</text></svg>"
+    }
+  ]
+}

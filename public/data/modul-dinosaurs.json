@@ -1,0 +1,56 @@
+{
+  "id": "dinosaurs",
+  "title": "Dinosaurus",
+  "titleEn": "Dinosaurs",
+  "introId": "Ayo belajar dinosaurus dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "dino",
+      "en": "Dinosaur",
+      "idWord": "Dinosaurus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦕</text></svg>"
+    },
+    {
+      "id": "trex",
+      "en": "T-Rex",
+      "idWord": "T-Rex",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦖</text></svg>"
+    },
+    {
+      "id": "egg",
+      "en": "Dino Egg",
+      "idWord": "Telur Dino",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥚</text></svg>"
+    },
+    {
+      "id": "volcano",
+      "en": "Volcano",
+      "idWord": "Gunung Berapi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌋</text></svg>"
+    },
+    {
+      "id": "bone",
+      "en": "Bone",
+      "idWord": "Tulang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦴</text></svg>"
+    },
+    {
+      "id": "footprint",
+      "en": "Footprint",
+      "idWord": "Jejak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐾</text></svg>"
+    },
+    {
+      "id": "leaf",
+      "en": "Leaf",
+      "idWord": "Daun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍃</text></svg>"
+    },
+    {
+      "id": "rock",
+      "en": "Rock",
+      "idWord": "Batu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪨</text></svg>"
+    }
+  ]
+}

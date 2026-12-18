@@ -1,0 +1,56 @@
+{
+  "id": "l2d-grad",
+  "title": "Lulus Level 2",
+  "titleEn": "Level 2 Done",
+  "introId": "Ayo belajar lulus level 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "read",
+      "en": "Read",
+      "idWord": "Membaca",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "spell",
+      "en": "Spell",
+      "idWord": "Mengeja",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔤</text></svg>"
+    },
+    {
+      "id": "know",
+      "en": "Know",
+      "idWord": "Mengerti",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧠</text></svg>"
+    },
+    {
+      "id": "bold",
+      "en": "Brave",
+      "idWord": "Berani",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦁</text></svg>"
+    },
+    {
+      "id": "good",
+      "en": "Good",
+      "idWord": "Hebat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👍</text></svg>"
+    },
+    {
+      "id": "star",
+      "en": "Star",
+      "idWord": "Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭐</text></svg>"
+    },
+    {
+      "id": "gold",
+      "en": "Gold",
+      "idWord": "Juara",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥇</text></svg>"
+    },
+    {
+      "id": "yay",
+      "en": "Hooray",
+      "idWord": "Hore",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎓</text></svg>"
+    }
+  ]
+}

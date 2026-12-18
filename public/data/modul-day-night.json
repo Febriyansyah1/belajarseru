@@ -1,0 +1,56 @@
+{
+  "id": "day-night",
+  "title": "Siang & Malam",
+  "titleEn": "Day & Night",
+  "introId": "Ayo belajar siang & malam dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "morning",
+      "en": "Morning",
+      "idWord": "Pagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌅</text></svg>"
+    },
+    {
+      "id": "day",
+      "en": "Day",
+      "idWord": "Siang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "sunset",
+      "en": "Sunset",
+      "idWord": "Senja",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌇</text></svg>"
+    },
+    {
+      "id": "night",
+      "en": "Night",
+      "idWord": "Malam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌃</text></svg>"
+    },
+    {
+      "id": "sun",
+      "en": "Sun",
+      "idWord": "Matahari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "moon",
+      "en": "Moon",
+      "idWord": "Bulan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌙</text></svg>"
+    },
+    {
+      "id": "awake",
+      "en": "Awake",
+      "idWord": "Bangun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👀</text></svg>"
+    },
+    {
+      "id": "asleep",
+      "en": "Asleep",
+      "idWord": "Tidur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😴</text></svg>"
+    }
+  ]
+}

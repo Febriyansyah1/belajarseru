@@ -1,0 +1,56 @@
+{
+  "id": "kind-words",
+  "title": "Kata Baik",
+  "titleEn": "Kind Words",
+  "introId": "Ayo belajar kata-kata baik penuh kasih sayang!",
+  "items": [
+    {
+      "id": "hug",
+      "en": "Hug",
+      "idWord": "Peluk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤗</text></svg>"
+    },
+    {
+      "id": "smile",
+      "en": "Smile",
+      "idWord": "Senyum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😊</text></svg>"
+    },
+    {
+      "id": "love",
+      "en": "Love",
+      "idWord": "Sayang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❤️</text></svg>"
+    },
+    {
+      "id": "help",
+      "en": "Help",
+      "idWord": "Tolong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤝</text></svg>"
+    },
+    {
+      "id": "share",
+      "en": "Share",
+      "idWord": "Berbagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫶</text></svg>"
+    },
+    {
+      "id": "thank-you",
+      "en": "Thank You",
+      "idWord": "Terima Kasih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙏</text></svg>"
+    },
+    {
+      "id": "sorry",
+      "en": "Sorry",
+      "idWord": "Maaf",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥺</text></svg>"
+    },
+    {
+      "id": "good-job",
+      "en": "Good Job",
+      "idWord": "Hebat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👏</text></svg>"
+    }
+  ]
+}

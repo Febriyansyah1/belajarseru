@@ -1,0 +1,56 @@
+{
+  "id": "l2e-spice",
+  "title": "Bumbu Dapur",
+  "titleEn": "Spices",
+  "introId": "Ayo belajar bumbu dapur dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "salt",
+      "en": "Salt",
+      "idWord": "Garam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧂</text></svg>"
+    },
+    {
+      "id": "chili",
+      "en": "Chili",
+      "idWord": "Cabai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌶️</text></svg>"
+    },
+    {
+      "id": "herb",
+      "en": "Herb",
+      "idWord": "Daun Bumbu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌿</text></svg>"
+    },
+    {
+      "id": "mint",
+      "en": "Mint",
+      "idWord": "Daun Mint",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍃</text></svg>"
+    },
+    {
+      "id": "lime",
+      "en": "Lime",
+      "idWord": "Jeruk Nipis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍋</text></svg>"
+    },
+    {
+      "id": "garlic",
+      "en": "Garlic",
+      "idWord": "Bawang Putih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧄</text></svg>"
+    },
+    {
+      "id": "onion",
+      "en": "Onion",
+      "idWord": "Bawang Merah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧅</text></svg>"
+    },
+    {
+      "id": "oil",
+      "en": "Oil",
+      "idWord": "Minyak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫒</text></svg>"
+    }
+  ]
+}

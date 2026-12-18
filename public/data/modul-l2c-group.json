@@ -1,0 +1,56 @@
+{
+  "id": "l2c-group",
+  "title": "Kelompok",
+  "titleEn": "Groups",
+  "introId": "Ayo belajar kelompok dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "team",
+      "en": "Team",
+      "idWord": "Tim",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤝</text></svg>"
+    },
+    {
+      "id": "club",
+      "en": "Club",
+      "idWord": "Klub",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏫</text></svg>"
+    },
+    {
+      "id": "crew",
+      "en": "Crew",
+      "idWord": "Kru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👷</text></svg>"
+    },
+    {
+      "id": "band",
+      "en": "Band",
+      "idWord": "Band",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎸</text></svg>"
+    },
+    {
+      "id": "pair",
+      "en": "Pair",
+      "idWord": "Pasang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👟</text></svg>"
+    },
+    {
+      "id": "pack",
+      "en": "Pack",
+      "idWord": "Kawanan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐺</text></svg>"
+    },
+    {
+      "id": "herd",
+      "en": "Herd",
+      "idWord": "Ternak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐮</text></svg>"
+    },
+    {
+      "id": "army",
+      "en": "Group",
+      "idWord": "Kelompok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐜</text></svg>"
+    }
+  ]
+}

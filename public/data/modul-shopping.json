@@ -1,0 +1,56 @@
+{
+  "id": "shopping",
+  "title": "Belanja Seru",
+  "titleEn": "Shopping",
+  "introId": "Ayo belajar kata-kata saat berbelanja!",
+  "items": [
+    {
+      "id": "cart",
+      "en": "Cart",
+      "idWord": "Keranjang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛒</text></svg>"
+    },
+    {
+      "id": "bag",
+      "en": "Shopping Bag",
+      "idWord": "Tas Belanja",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛍️</text></svg>"
+    },
+    {
+      "id": "coin",
+      "en": "Coin",
+      "idWord": "Koin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪙</text></svg>"
+    },
+    {
+      "id": "money",
+      "en": "Money",
+      "idWord": "Uang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💵</text></svg>"
+    },
+    {
+      "id": "box",
+      "en": "Box",
+      "idWord": "Kotak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📦</text></svg>"
+    },
+    {
+      "id": "gift",
+      "en": "Gift",
+      "idWord": "Hadiah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎁</text></svg>"
+    },
+    {
+      "id": "shop",
+      "en": "Shop",
+      "idWord": "Toko",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏪</text></svg>"
+    },
+    {
+      "id": "tag",
+      "en": "Price Tag",
+      "idWord": "Label Harga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏷️</text></svg>"
+    }
+  ]
+}

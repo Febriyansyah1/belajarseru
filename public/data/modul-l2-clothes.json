@@ -1,0 +1,56 @@
+{
+  "id": "l2-clothes",
+  "title": "Pakaian",
+  "titleEn": "Clothes",
+  "introId": "Ayo belajar pakaian dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "shirt",
+      "en": "Shirt",
+      "idWord": "Baju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👕</text></svg>"
+    },
+    {
+      "id": "pants",
+      "en": "Pants",
+      "idWord": "Celana",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👖</text></svg>"
+    },
+    {
+      "id": "dress",
+      "en": "Dress",
+      "idWord": "Gaun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👗</text></svg>"
+    },
+    {
+      "id": "skirt",
+      "en": "Skirt",
+      "idWord": "Rok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👗</text></svg>"
+    },
+    {
+      "id": "socks",
+      "en": "Socks",
+      "idWord": "Kaos Kaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧦</text></svg>"
+    },
+    {
+      "id": "shoes",
+      "en": "Shoes",
+      "idWord": "Sepatu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👟</text></svg>"
+    },
+    {
+      "id": "belt",
+      "en": "Belt",
+      "idWord": "Ikat Pinggang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>➰</text></svg>"
+    },
+    {
+      "id": "cap",
+      "en": "Cap",
+      "idWord": "Topi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧢</text></svg>"
+    }
+  ]
+}

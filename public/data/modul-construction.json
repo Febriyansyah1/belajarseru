@@ -1,0 +1,56 @@
+{
+  "id": "construction",
+  "title": "Alat Bangunan",
+  "titleEn": "Building",
+  "introId": "Ayo belajar alat bangunan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "crane",
+      "en": "Crane",
+      "idWord": "Derek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏗️</text></svg>"
+    },
+    {
+      "id": "brick",
+      "en": "Brick",
+      "idWord": "Batu Bata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧱</text></svg>"
+    },
+    {
+      "id": "hammer",
+      "en": "Hammer",
+      "idWord": "Palu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔨</text></svg>"
+    },
+    {
+      "id": "wrench",
+      "en": "Wrench",
+      "idWord": "Kunci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔧</text></svg>"
+    },
+    {
+      "id": "saw",
+      "en": "Saw",
+      "idWord": "Gergaji",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪚</text></svg>"
+    },
+    {
+      "id": "helmet",
+      "en": "Hard Hat",
+      "idWord": "Helm Proyek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪖</text></svg>"
+    },
+    {
+      "id": "truck",
+      "en": "Dump Truck",
+      "idWord": "Truk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚚</text></svg>"
+    },
+    {
+      "id": "house",
+      "en": "House",
+      "idWord": "Rumah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏠</text></svg>"
+    }
+  ]
+}

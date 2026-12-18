@@ -1,0 +1,72 @@
+{
+  "id": "home-sent",
+  "title": "Di Rumah",
+  "titleEn": "At Home",
+  "introId": "Ayo belajar kalimat dasar tentang di rumah!",
+  "items": [
+    {
+      "id": "sofa",
+      "en": "Soft sofa",
+      "idWord": "Sofa empuk",
+      "sentence": "Sit on the sofa",
+      "sentenceId": "Sofa empuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛋️</text></svg>"
+    },
+    {
+      "id": "bed",
+      "en": "My bed",
+      "idWord": "Kasur saya",
+      "sentence": "I sleep on bed",
+      "sentenceId": "Kasur saya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛏️</text></svg>"
+    },
+    {
+      "id": "lamp",
+      "en": "Bright lamp",
+      "idWord": "Lampu terang",
+      "sentence": "Turn on the lamp",
+      "sentenceId": "Lampu terang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💡</text></svg>"
+    },
+    {
+      "id": "door",
+      "en": "Open door",
+      "idWord": "Buka pintu",
+      "sentence": "Please open the door",
+      "sentenceId": "Buka pintu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚪</text></svg>"
+    },
+    {
+      "id": "window",
+      "en": "Clean window",
+      "idWord": "Jendela bersih",
+      "sentence": "Look out the window",
+      "sentenceId": "Jendela bersih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪟</text></svg>"
+    },
+    {
+      "id": "clock",
+      "en": "Wall clock",
+      "idWord": "Jam dinding",
+      "sentence": "Look at the clock",
+      "sentenceId": "Jam dinding",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏰</text></svg>"
+    },
+    {
+      "id": "table",
+      "en": "Wood table",
+      "idWord": "Meja kayu",
+      "sentence": "Put it on table",
+      "sentenceId": "Meja kayu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪑</text></svg>"
+    },
+    {
+      "id": "clean",
+      "en": "Clean room",
+      "idWord": "Bersihkan kamar",
+      "sentence": "Keep your room clean",
+      "sentenceId": "Bersihkan kamar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧹</text></svg>"
+    }
+  ]
+}

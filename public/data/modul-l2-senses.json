@@ -1,0 +1,56 @@
+{
+  "id": "l2-senses",
+  "title": "Panca Indera",
+  "titleEn": "Five Senses",
+  "introId": "Ayo belajar panca indera dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "look",
+      "en": "Look",
+      "idWord": "Lihat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👀</text></svg>"
+    },
+    {
+      "id": "hear",
+      "en": "Hear",
+      "idWord": "Dengar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👂</text></svg>"
+    },
+    {
+      "id": "smell",
+      "en": "Smell",
+      "idWord": "Cium",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👃</text></svg>"
+    },
+    {
+      "id": "taste",
+      "en": "Taste",
+      "idWord": "Rasa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👅</text></svg>"
+    },
+    {
+      "id": "touch",
+      "en": "Touch",
+      "idWord": "Sentuh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✋</text></svg>"
+    },
+    {
+      "id": "sing",
+      "en": "Sing",
+      "idWord": "Nyanyi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎤</text></svg>"
+    },
+    {
+      "id": "talk",
+      "en": "Talk",
+      "idWord": "Bicara",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗣️</text></svg>"
+    },
+    {
+      "id": "read",
+      "en": "Read",
+      "idWord": "Baca",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    }
+  ]
+}

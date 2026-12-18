@@ -1,0 +1,56 @@
+{
+  "id": "home-appliances",
+  "title": "Alat Rumah",
+  "titleEn": "Appliances",
+  "introId": "Ayo belajar alat rumah dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "tv",
+      "en": "TV",
+      "idWord": "TV",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📺</text></svg>"
+    },
+    {
+      "id": "fridge",
+      "en": "Fridge",
+      "idWord": "Kulkas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "washer",
+      "en": "Washer",
+      "idWord": "Mesin Cuci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫧</text></svg>"
+    },
+    {
+      "id": "vacuum",
+      "en": "Vacuum",
+      "idWord": "Penyedot Debu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧹</text></svg>"
+    },
+    {
+      "id": "fan",
+      "en": "Fan",
+      "idWord": "Kipas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💨</text></svg>"
+    },
+    {
+      "id": "clock",
+      "en": "Clock",
+      "idWord": "Jam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏰</text></svg>"
+    },
+    {
+      "id": "phone",
+      "en": "Phone",
+      "idWord": "Telepon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☎️</text></svg>"
+    },
+    {
+      "id": "iron",
+      "en": "Iron",
+      "idWord": "Setrika",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👕</text></svg>"
+    }
+  ]
+}

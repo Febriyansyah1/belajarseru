@@ -1,0 +1,56 @@
+{
+  "id": "l2b-fruits3",
+  "title": "Buah Segar",
+  "titleEn": "Fruits 3",
+  "introId": "Ayo belajar buah segar dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "kiwi",
+      "en": "Kiwi",
+      "idWord": "Kiwi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥝</text></svg>"
+    },
+    {
+      "id": "lime",
+      "en": "Lime",
+      "idWord": "Jeruk Nipis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍋</text></svg>"
+    },
+    {
+      "id": "fig",
+      "en": "Fig",
+      "idWord": "Tin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟣</text></svg>"
+    },
+    {
+      "id": "date",
+      "en": "Date",
+      "idWord": "Kurma",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟤</text></svg>"
+    },
+    {
+      "id": "pear",
+      "en": "Pear",
+      "idWord": "Pir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍐</text></svg>"
+    },
+    {
+      "id": "plum",
+      "en": "Plum",
+      "idWord": "Plum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟣</text></svg>"
+    },
+    {
+      "id": "nut",
+      "en": "Nut",
+      "idWord": "Kacang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥜</text></svg>"
+    },
+    {
+      "id": "corn",
+      "en": "Corn",
+      "idWord": "Jagung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌽</text></svg>"
+    }
+  ]
+}

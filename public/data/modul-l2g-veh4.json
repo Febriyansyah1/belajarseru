@@ -1,0 +1,56 @@
+{
+  "id": "l2g-veh4",
+  "title": "Kendaraan 4",
+  "titleEn": "Vehicles 4",
+  "introId": "Ayo belajar kendaraan 4 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "train",
+      "en": "Train",
+      "idWord": "Kereta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚆</text></svg>"
+    },
+    {
+      "id": "tram",
+      "en": "Tram",
+      "idWord": "Trem",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚊</text></svg>"
+    },
+    {
+      "id": "rail",
+      "en": "Rail",
+      "idWord": "Rel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛤️</text></svg>"
+    },
+    {
+      "id": "plane",
+      "en": "Plane",
+      "idWord": "Pesawat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✈️</text></svg>"
+    },
+    {
+      "id": "jet",
+      "en": "Jet",
+      "idWord": "Jet",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛩️</text></svg>"
+    },
+    {
+      "id": "heli",
+      "en": "Heli",
+      "idWord": "Helikopter",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚁</text></svg>"
+    },
+    {
+      "id": "ship",
+      "en": "Ship",
+      "idWord": "Kapal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚢</text></svg>"
+    },
+    {
+      "id": "boat",
+      "en": "Boat",
+      "idWord": "Perahu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛵</text></svg>"
+    }
+  ]
+}

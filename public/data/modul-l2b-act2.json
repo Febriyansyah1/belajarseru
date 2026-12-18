@@ -1,0 +1,56 @@
+{
+  "id": "l2b-act2",
+  "title": "Aksi 2",
+  "titleEn": "Actions 2",
+  "introId": "Ayo belajar aksi 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "give",
+      "en": "Give",
+      "idWord": "Beri",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎁</text></svg>"
+    },
+    {
+      "id": "take",
+      "en": "Take",
+      "idWord": "Ambil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤲</text></svg>"
+    },
+    {
+      "id": "find",
+      "en": "Find",
+      "idWord": "Cari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔍</text></svg>"
+    },
+    {
+      "id": "hide",
+      "en": "Hide",
+      "idWord": "Sembunyi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙈</text></svg>"
+    },
+    {
+      "id": "seek",
+      "en": "Seek",
+      "idWord": "Temukan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👀</text></svg>"
+    },
+    {
+      "id": "show",
+      "en": "Show",
+      "idWord": "Tunjuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👉</text></svg>"
+    },
+    {
+      "id": "make",
+      "en": "Make",
+      "idWord": "Buat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛠️</text></svg>"
+    },
+    {
+      "id": "save",
+      "en": "Save",
+      "idWord": "Simpan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💾</text></svg>"
+    }
+  ]
+}

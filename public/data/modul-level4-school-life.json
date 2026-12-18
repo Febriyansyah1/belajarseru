@@ -1,0 +1,16 @@
+{
+  "id": "level4-school-life",
+  "title": "Di Sekolah",
+  "titleEn": "At School",
+  "introId": "Ayo belajar percakapan yang sering dipakai di sekolah!",
+  "items": [
+    { "id": "open-book", "en": "Please open your book.", "reply": "Okay, I am ready!", "idWord": "Silakan buka bukumu. — Baik, saya siap!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>" },
+    { "id": "raise-hand", "en": "May I ask a question?", "reply": "Yes, raise your hand!", "idWord": "Boleh saya bertanya? — Ya, angkat tanganmu!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✋</text></svg>" },
+    { "id": "listen-carefully", "en": "Are you listening?", "reply": "Yes, I am listening carefully.", "idWord": "Apakah kamu mendengarkan? — Ya, saya mendengarkan.", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👂</text></svg>" },
+    { "id": "borrow-pen", "en": "May I borrow your pen?", "reply": "Here you go, take it!", "idWord": "Boleh pinjam pulpenmu? — Ini, silakan!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖊️</text></svg>" },
+    { "id": "homework", "en": "Did you do your homework?", "reply": "Yes, I finished it!", "idWord": "Sudah mengerjakan PR? — Ya, sudah selesai!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📝</text></svg>" },
+    { "id": "break-time", "en": "Is it break time now?", "reply": "Yes, let us go outside!", "idWord": "Sudah waktu istirahat? — Ya, ayo keluar!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏰</text></svg>" },
+    { "id": "bathroom", "en": "May I go to the restroom?", "reply": "Sure, come back soon.", "idWord": "Boleh saya ke toilet? — Tentu, segera kembali ya.", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚻</text></svg>" },
+    { "id": "good-job", "en": "You did a great job!", "reply": "Thank you, Teacher!", "idWord": "Kerja bagus sekali! — Terima kasih, Guru!", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌟</text></svg>" }
+  ]
+}

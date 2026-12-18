@@ -1,0 +1,56 @@
+{
+  "id": "time-2",
+  "title": "Waktu & Jam",
+  "titleEn": "Time 2",
+  "introId": "Ayo belajar waktu & jam dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "morning",
+      "en": "Morning",
+      "idWord": "Pagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌅</text></svg>"
+    },
+    {
+      "id": "noon",
+      "en": "Noon",
+      "idWord": "Siang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "evening",
+      "en": "Evening",
+      "idWord": "Sore",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌇</text></svg>"
+    },
+    {
+      "id": "night",
+      "en": "Night",
+      "idWord": "Malam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌃</text></svg>"
+    },
+    {
+      "id": "clock",
+      "en": "Clock",
+      "idWord": "Jam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏰</text></svg>"
+    },
+    {
+      "id": "watch",
+      "en": "Watch",
+      "idWord": "Jam Tangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⌚</text></svg>"
+    },
+    {
+      "id": "calendar",
+      "en": "Calendar",
+      "idWord": "Kalender",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📅</text></svg>"
+    },
+    {
+      "id": "birthday",
+      "en": "Birthday",
+      "idWord": "Ulang Tahun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎂</text></svg>"
+    }
+  ]
+}

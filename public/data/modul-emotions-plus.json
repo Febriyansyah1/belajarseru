@@ -1,0 +1,56 @@
+{
+  "id": "emotions-plus",
+  "title": "Ekspresi Wajah",
+  "titleEn": "Expressions",
+  "introId": "Ayo belajar ekspresi wajah dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "happy",
+      "en": "Happy",
+      "idWord": "Senang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😄</text></svg>"
+    },
+    {
+      "id": "laugh",
+      "en": "Laugh",
+      "idWord": "Tertawa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😂</text></svg>"
+    },
+    {
+      "id": "wink",
+      "en": "Wink",
+      "idWord": "Kedip",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😉</text></svg>"
+    },
+    {
+      "id": "silly",
+      "en": "Silly",
+      "idWord": "Lucu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😜</text></svg>"
+    },
+    {
+      "id": "shy",
+      "en": "Shy",
+      "idWord": "Malu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😊</text></svg>"
+    },
+    {
+      "id": "proud",
+      "en": "Proud",
+      "idWord": "Bangga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😎</text></svg>"
+    },
+    {
+      "id": "sleepy",
+      "en": "Sleepy",
+      "idWord": "Ngantuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😪</text></svg>"
+    },
+    {
+      "id": "surprised",
+      "en": "Surprised",
+      "idWord": "Kaget",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😮</text></svg>"
+    }
+  ]
+}

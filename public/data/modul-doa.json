@@ -1,0 +1,88 @@
+{
+  "id": "doa-harian",
+  "title": "Doa Sehari-hari",
+  "titleEn": "Doa Anak Muslim",
+  "introId": "Ayo belajar doa sehari-hari untuk anak sholeh dan sholehah!",
+  "items": [
+    {
+      "id": "doa-makan",
+      "en": "Before Eating",
+      "idWord": "Doa Sebelum Makan",
+      "arabic": "اَللّٰهُمَّ بَارِكْ لَنَا فِيْمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ",
+      "latin": "Allahumma baarik lanaa fiimaa rozaqtanaa wa qinaa 'adzaaban-naar",
+      "meaning": "Ya Allah, berkahilah kami dalam rezeki yang telah Engkau berikan kepada kami dan peliharalah kami dari siksa api neraka.",
+      "audioUrl": "/assets/audio/doa-makan.mp3",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍽️</text></svg>"
+    },
+    {
+      "id": "doa-tidur",
+      "en": "Before Sleep",
+      "idWord": "Doa Sebelum Tidur",
+      "arabic": "بِسْمِكَ اللّٰهُمَّ اَحْيَا وَبِاسْمِكَ اَمُوْتُ",
+      "latin": "Bismika Allahumma ahyaa wa bismika amuut",
+      "meaning": "Dengan nama-Mu ya Allah aku hidup, dan dengan nama-Mu aku mati.",
+      "audioUrl": "/assets/audio/doa-tidur.mp3",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛌</text></svg>"
+    },
+    {
+      "id": "doa-bangun",
+      "en": "Wake Up",
+      "idWord": "Doa Bangun Tidur",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ اَحْيَانَا بَعْدَ مَا اَمَاتَنَا وَاِلَيْهِ النُّشُوْرُ",
+      "latin": "Alhamdulillahil-ladzii ahyaanaa ba'da maa amaatanaa wa ilaihin-nusyuur",
+      "meaning": "Segala puji bagi Allah yang telah menghidupkan kami kembali setelah mematikan kami, dan kepada-Nya kami akan dibangkitkan.",
+      "audioUrl": "/assets/audio/doa-bangun.mp3",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "doa-belajar",
+      "en": "Before Study",
+      "idWord": "Doa Sebelum Belajar",
+      "arabic": "رَبِّ زِدْنِيْ عِلْمًا وَارْزُقْنِيْ فَهْمًا",
+      "latin": "Rabbi zidnii 'ilmaa warzuqnii fahmaa",
+      "meaning": "Ya Allah, tambahkanlah aku ilmu dan berilah aku karunia untuk dapat memahaminya.",
+      "audioUrl": "/assets/audio/doa-belajar.mp3",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📚</text></svg>"
+    },
+    {
+      "id": "doa-ortu",
+      "en": "For Parents",
+      "idWord": "Doa Kedua Orang Tua",
+      "arabic": "رَبِّ اغْفِرْ لِيْ وَلِوَالِدَيَّ وَارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا",
+      "latin": "Rabbighfir lii wa liwaalidayya warhamhumaa kamaa rabbayaanii shaghiiraa",
+      "meaning": "Ya Allah, ampunilah dosaku dan dosa kedua orang tuaku, dan sayangilah mereka sebagaimana mereka menyayangiku di waktu kecil.",
+      "audioUrl": "/assets/audio/doa-ortu.mp3",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤲</text></svg>"
+    },
+    {
+      "id": "doa-keluar",
+      "en": "Leaving Home",
+      "idWord": "Doa Keluar Rumah",
+      "arabic": "بِسْمِ اللّٰهِ تَوَكَّلْتُ عَلَى اللّٰهِ لَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ",
+      "latin": "Bismillahi tawakkaltu 'alallahi laa haula wa laa quwwata illaa billaah",
+      "meaning": "Dengan nama Allah, aku bertawakal kepada Allah, tiada daya dan kekuatan melainkan dengan pertolongan Allah.",
+      "audioUrl": "/assets/audio/doa-keluar.mp3",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏡</text></svg>"
+    },
+    {
+      "id": "doa-kendaraan",
+      "en": "Traveling",
+      "idWord": "Doa Naik Kendaraan",
+      "arabic": "سُبْحَانَ الَّذِيْ سَخَّرَ لَنَا هٰذَا وَمَا كُنَّا لَهُ مُقْرِنِيْنَ",
+      "latin": "Subhaanal-ladzii sakhkhoro lanaa haadzaa wa maa kunnaa lahuu muqriniin",
+      "meaning": "Maha Suci Allah yang telah menundukkan kendaraan ini bagi kami, padahal sebelumnya kami tidak mampu menguasainya.",
+      "audioUrl": "/assets/audio/doa-kendaraan.mp3",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚗</text></svg>"
+    },
+    {
+      "id": "doa-cermin",
+      "en": "Looking Mirror",
+      "idWord": "Doa Bercermin",
+      "arabic": "اَللّٰهُمَّ كَمَا حَسَّنْتَ خَلْقِيْ فَحَسِّنْ خُلُقِيْ",
+      "latin": "Allahumma kamaa hassanta khalqii fahassin khuluqii",
+      "meaning": "Ya Allah, sebagaimana Engkau telah memperindah rupaku, maka perindahlah akhlakku.",
+      "audioUrl": "/assets/audio/doa-cermin.mp3",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪞</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2g-num4",
+  "title": "Angka 4",
+  "titleEn": "Numbers 4",
+  "introId": "Ayo belajar angka 4 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "zero",
+      "en": "Zero",
+      "idWord": "Nol",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>0️⃣</text></svg>"
+    },
+    {
+      "id": "one",
+      "en": "One",
+      "idWord": "Satu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>1️⃣</text></svg>"
+    },
+    {
+      "id": "two",
+      "en": "Two",
+      "idWord": "Dua",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>2️⃣</text></svg>"
+    },
+    {
+      "id": "four",
+      "en": "Four",
+      "idWord": "Empat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>4️⃣</text></svg>"
+    },
+    {
+      "id": "five",
+      "en": "Five",
+      "idWord": "Lima",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>5️⃣</text></svg>"
+    },
+    {
+      "id": "nine",
+      "en": "Nine",
+      "idWord": "Sembilan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>9️⃣</text></svg>"
+    },
+    {
+      "id": "ten",
+      "en": "Ten",
+      "idWord": "Sepuluh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔟</text></svg>"
+    },
+    {
+      "id": "plus",
+      "en": "Plus",
+      "idWord": "Tambah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>➕</text></svg>"
+    }
+  ]
+}

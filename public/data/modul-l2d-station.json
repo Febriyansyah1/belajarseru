@@ -1,0 +1,56 @@
+{
+  "id": "l2d-station",
+  "title": "Terminal",
+  "titleEn": "Terminal",
+  "introId": "Ayo belajar terminal dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bus",
+      "en": "Bus",
+      "idWord": "Bus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚌</text></svg>"
+    },
+    {
+      "id": "van",
+      "en": "Van",
+      "idWord": "Angkot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚐</text></svg>"
+    },
+    {
+      "id": "cab",
+      "en": "Cab",
+      "idWord": "Taksi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚕</text></svg>"
+    },
+    {
+      "id": "stop",
+      "en": "Stop",
+      "idWord": "Halte",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚏</text></svg>"
+    },
+    {
+      "id": "seat",
+      "en": "Seat",
+      "idWord": "Kursi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💺</text></svg>"
+    },
+    {
+      "id": "pass",
+      "en": "Pass",
+      "idWord": "Tiket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎫</text></svg>"
+    },
+    {
+      "id": "wait",
+      "en": "Wait",
+      "idWord": "Tunggu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏳</text></svg>"
+    },
+    {
+      "id": "ride",
+      "en": "Ride",
+      "idWord": "Naik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛣️</text></svg>"
+    }
+  ]
+}

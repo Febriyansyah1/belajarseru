@@ -1,0 +1,56 @@
+{
+  "id": "nature-places",
+  "title": "Tempat Alam",
+  "titleEn": "Nature Places",
+  "introId": "Ayo belajar tempat alam dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "mountain",
+      "en": "Mountain",
+      "idWord": "Gunung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛰️</text></svg>"
+    },
+    {
+      "id": "beach",
+      "en": "Beach",
+      "idWord": "Pantai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏖️</text></svg>"
+    },
+    {
+      "id": "forest",
+      "en": "Forest",
+      "idWord": "Hutan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌲</text></svg>"
+    },
+    {
+      "id": "island",
+      "en": "Island",
+      "idWord": "Pulau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏝️</text></svg>"
+    },
+    {
+      "id": "desert",
+      "en": "Desert",
+      "idWord": "Gurun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏜️</text></svg>"
+    },
+    {
+      "id": "river",
+      "en": "River",
+      "idWord": "Sungai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏞️</text></svg>"
+    },
+    {
+      "id": "volcano",
+      "en": "Volcano",
+      "idWord": "Gunung Api",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌋</text></svg>"
+    },
+    {
+      "id": "waterfall",
+      "en": "Waterfall",
+      "idWord": "Air Terjun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌊</text></svg>"
+    }
+  ]
+}

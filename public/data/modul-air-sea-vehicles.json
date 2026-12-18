@@ -1,0 +1,56 @@
+{
+  "id": "air-sea-vehicles",
+  "title": "Udara & Laut",
+  "titleEn": "Air & Sea",
+  "introId": "Ayo kenali kendaraan di udara dan laut!",
+  "items": [
+    {
+      "id": "helicopter",
+      "en": "Helicopter",
+      "idWord": "Helikopter",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚁</text></svg>"
+    },
+    {
+      "id": "airplane",
+      "en": "Airplane",
+      "idWord": "Pesawat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✈️</text></svg>"
+    },
+    {
+      "id": "rocket",
+      "en": "Rocket",
+      "idWord": "Roket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚀</text></svg>"
+    },
+    {
+      "id": "sailboat",
+      "en": "Sailboat",
+      "idWord": "Kapal Layar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛵</text></svg>"
+    },
+    {
+      "id": "ship",
+      "en": "Ship",
+      "idWord": "Kapal Besar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚢</text></svg>"
+    },
+    {
+      "id": "speedboat",
+      "en": "Speedboat",
+      "idWord": "Perahu Cepat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚤</text></svg>"
+    },
+    {
+      "id": "canoe",
+      "en": "Canoe",
+      "idWord": "Kano",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛶</text></svg>"
+    },
+    {
+      "id": "parachute",
+      "en": "Parachute",
+      "idWord": "Parasut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪂</text></svg>"
+    }
+  ]
+}

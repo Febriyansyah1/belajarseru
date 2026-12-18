@@ -1,0 +1,56 @@
+{
+  "id": "l2-space",
+  "title": "Luar Angkasa",
+  "titleEn": "Space",
+  "introId": "Ayo belajar luar angkasa dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "rocket",
+      "en": "Rocket",
+      "idWord": "Roket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚀</text></svg>"
+    },
+    {
+      "id": "earth",
+      "en": "Earth",
+      "idWord": "Bumi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌍</text></svg>"
+    },
+    {
+      "id": "mars",
+      "en": "Mars",
+      "idWord": "Mars",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔴</text></svg>"
+    },
+    {
+      "id": "moon",
+      "en": "Moon",
+      "idWord": "Bulan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌕</text></svg>"
+    },
+    {
+      "id": "star",
+      "en": "Star",
+      "idWord": "Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⭐</text></svg>"
+    },
+    {
+      "id": "comet",
+      "en": "Comet",
+      "idWord": "Komet",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☄️</text></svg>"
+    },
+    {
+      "id": "ufo",
+      "en": "UFO",
+      "idWord": "UFO",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛸</text></svg>"
+    },
+    {
+      "id": "suit",
+      "en": "Suit",
+      "idWord": "Baju Astronot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🚀</text></svg>"
+    }
+  ]
+}

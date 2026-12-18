@@ -1,0 +1,56 @@
+{
+  "id": "l1g-body4",
+  "title": "Tubuh 4",
+  "titleEn": "Body 4",
+  "introId": "Ayo belajar tubuh 4 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "head",
+      "en": "Head",
+      "idWord": "Kepala",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧒</text></svg>"
+    },
+    {
+      "id": "neck",
+      "en": "Neck",
+      "idWord": "Leher",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦒</text></svg>"
+    },
+    {
+      "id": "arm",
+      "en": "Arm",
+      "idWord": "Lengan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💪</text></svg>"
+    },
+    {
+      "id": "hand",
+      "en": "Hand",
+      "idWord": "Tangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✋</text></svg>"
+    },
+    {
+      "id": "leg",
+      "en": "Leg",
+      "idWord": "Kaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦵</text></svg>"
+    },
+    {
+      "id": "foot",
+      "en": "Foot",
+      "idWord": "Telapak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦶</text></svg>"
+    },
+    {
+      "id": "knee",
+      "en": "Knee",
+      "idWord": "Lutut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦵</text></svg>"
+    },
+    {
+      "id": "back",
+      "en": "Back",
+      "idWord": "Punggung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧍</text></svg>"
+    }
+  ]
+}

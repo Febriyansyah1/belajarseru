@@ -1,0 +1,56 @@
+{
+  "id": "jobs-2",
+  "title": "Profesi 2",
+  "titleEn": "Jobs 2",
+  "introId": "Ayo belajar profesi 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "doctor",
+      "en": "Doctor",
+      "idWord": "Dokter",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍⚕️</text></svg>"
+    },
+    {
+      "id": "teacher",
+      "en": "Teacher",
+      "idWord": "Guru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🏫</text></svg>"
+    },
+    {
+      "id": "police",
+      "en": "Police",
+      "idWord": "Polisi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👮</text></svg>"
+    },
+    {
+      "id": "firefighter",
+      "en": "Firefighter",
+      "idWord": "Pemadam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🚒</text></svg>"
+    },
+    {
+      "id": "chef",
+      "en": "Chef",
+      "idWord": "Koki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🍳</text></svg>"
+    },
+    {
+      "id": "farmer",
+      "en": "Farmer",
+      "idWord": "Petani",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🌾</text></svg>"
+    },
+    {
+      "id": "pilot",
+      "en": "Pilot",
+      "idWord": "Pilot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍✈️</text></svg>"
+    },
+    {
+      "id": "artist",
+      "en": "Artist",
+      "idWord": "Pelukis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🎨</text></svg>"
+    }
+  ]
+}

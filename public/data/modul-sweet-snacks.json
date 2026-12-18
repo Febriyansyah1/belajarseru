@@ -1,0 +1,56 @@
+{
+  "id": "sweet-snacks",
+  "title": "Camilan Manis",
+  "titleEn": "Sweet Snacks",
+  "introId": "Ayo belajar camilan manis dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "donut",
+      "en": "Donut",
+      "idWord": "Donat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍩</text></svg>"
+    },
+    {
+      "id": "cookie",
+      "en": "Cookie",
+      "idWord": "Biskuit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍪</text></svg>"
+    },
+    {
+      "id": "cupcake",
+      "en": "Cupcake",
+      "idWord": "Kue Mangkuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧁</text></svg>"
+    },
+    {
+      "id": "pie",
+      "en": "Pie",
+      "idWord": "Pai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥧</text></svg>"
+    },
+    {
+      "id": "chocolate",
+      "en": "Chocolate",
+      "idWord": "Cokelat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍫</text></svg>"
+    },
+    {
+      "id": "candy",
+      "en": "Candy",
+      "idWord": "Permen",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍬</text></svg>"
+    },
+    {
+      "id": "lollipop",
+      "en": "Lollipop",
+      "idWord": "Lolipop",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍭</text></svg>"
+    },
+    {
+      "id": "pudding",
+      "en": "Pudding",
+      "idWord": "Puding",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍮</text></svg>"
+    }
+  ]
+}

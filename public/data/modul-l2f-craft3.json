@@ -1,0 +1,56 @@
+{
+  "id": "l2f-craft3",
+  "title": "Kreatif",
+  "titleEn": "Crafts 3",
+  "introId": "Ayo belajar kreatif dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "cut",
+      "en": "Cut",
+      "idWord": "Potong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✂️</text></svg>"
+    },
+    {
+      "id": "fold",
+      "en": "Fold",
+      "idWord": "Lipat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📄</text></svg>"
+    },
+    {
+      "id": "knit",
+      "en": "Knit",
+      "idWord": "Rajut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧶</text></svg>"
+    },
+    {
+      "id": "yarn",
+      "en": "Yarn",
+      "idWord": "Benang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧶</text></svg>"
+    },
+    {
+      "id": "knot",
+      "en": "Knot",
+      "idWord": "Simpul",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪢</text></svg>"
+    },
+    {
+      "id": "bead",
+      "en": "Bead",
+      "idWord": "Manik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📿</text></svg>"
+    },
+    {
+      "id": "clay",
+      "en": "Clay",
+      "idWord": "Lempung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏺</text></svg>"
+    },
+    {
+      "id": "trim",
+      "en": "Trim",
+      "idWord": "Rapikan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✂️</text></svg>"
+    }
+  ]
+}

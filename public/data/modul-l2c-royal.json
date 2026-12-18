@@ -1,0 +1,56 @@
+{
+  "id": "l2c-royal",
+  "title": "Kerajaan",
+  "titleEn": "Royal",
+  "introId": "Ayo belajar kerajaan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "king",
+      "en": "King",
+      "idWord": "Raja",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤴</text></svg>"
+    },
+    {
+      "id": "queen",
+      "en": "Queen",
+      "idWord": "Ratu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👸</text></svg>"
+    },
+    {
+      "id": "crown",
+      "en": "Crown",
+      "idWord": "Mahkota",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👑</text></svg>"
+    },
+    {
+      "id": "gold",
+      "en": "Gold",
+      "idWord": "Emas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪙</text></svg>"
+    },
+    {
+      "id": "ruby",
+      "en": "Ruby",
+      "idWord": "Rubi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>♦️</text></svg>"
+    },
+    {
+      "id": "hall",
+      "en": "Hall",
+      "idWord": "Istana",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏰</text></svg>"
+    },
+    {
+      "id": "flag",
+      "en": "Flag",
+      "idWord": "Bendera",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚩</text></svg>"
+    },
+    {
+      "id": "horn",
+      "en": "Horn",
+      "idWord": "Terompet",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎺</text></svg>"
+    }
+  ]
+}

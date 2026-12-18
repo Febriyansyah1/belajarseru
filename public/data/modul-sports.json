@@ -1,0 +1,56 @@
+{
+  "id": "sports",
+  "title": "Olahraga Dasar",
+  "titleEn": "Sports",
+  "introId": "Ayo belajar gerakan olahraga dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "run",
+      "en": "Run",
+      "idWord": "Lari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏃</text></svg>"
+    },
+    {
+      "id": "swim",
+      "en": "Swim",
+      "idWord": "Berenang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏊</text></svg>"
+    },
+    {
+      "id": "jump",
+      "en": "Jump",
+      "idWord": "Lompat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤸</text></svg>"
+    },
+    {
+      "id": "walk",
+      "en": "Walk",
+      "idWord": "Jalan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚶</text></svg>"
+    },
+    {
+      "id": "dance",
+      "en": "Dance",
+      "idWord": "Menari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💃</text></svg>"
+    },
+    {
+      "id": "soccer",
+      "en": "Soccer",
+      "idWord": "Sepak Bola",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚽</text></svg>"
+    },
+    {
+      "id": "basketball",
+      "en": "Basketball",
+      "idWord": "Basket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏀</text></svg>"
+    },
+    {
+      "id": "bike",
+      "en": "Cycling",
+      "idWord": "Bersepeda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚴</text></svg>"
+    }
+  ]
+}

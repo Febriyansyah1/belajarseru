@@ -1,0 +1,16 @@
+{
+  "id": "level5-storytelling",
+  "title": "Cerita & Waktu",
+  "titleEn": "Time & Stories",
+  "introId": "Ayo belajar kata keterangan waktu dalam bahasa Inggris!",
+  "items": [
+    { "id": "yesterday", "en": "Yesterday", "idWord": "Kemarin", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏪</text></svg>" },
+    { "id": "today", "en": "Today", "idWord": "Hari Ini", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📅</text></svg>" },
+    { "id": "tomorrow", "en": "Tomorrow", "idWord": "Besok", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏩</text></svg>" },
+    { "id": "every-morning", "en": "Every morning", "idWord": "Setiap pagi", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌅</text></svg>" },
+    { "id": "last-week", "en": "Last week", "idWord": "Minggu lalu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗓️</text></svg>" },
+    { "id": "next-month", "en": "Next month", "idWord": "Bulan depan", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📆</text></svg>" },
+    { "id": "usually", "en": "Usually", "idWord": "Biasanya", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔁</text></svg>" },
+    { "id": "always", "en": "Always", "idWord": "Selalu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>♾️</text></svg>" }
+  ]
+}

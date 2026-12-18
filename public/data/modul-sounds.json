@@ -1,0 +1,16 @@
+{
+  "id": "sounds",
+  "title": "Suara Hewan",
+  "titleEn": "Animal Sounds",
+  "introId": "Ayo dengarkan dan tirukan suara hewan dalam bahasa Inggris!",
+  "items": [
+    { "id": "meow", "en": "Meow", "idWord": "Suara Kucing", "audioUrl": "/assets/audio/meow.ogg", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐱</text></svg>" },
+    { "id": "woof", "en": "Woof", "idWord": "Suara Anjing", "audioUrl": "/assets/audio/woof.ogg", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐶</text></svg>" },
+    { "id": "moo", "en": "Moo", "idWord": "Suara Sapi", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐮</text></svg>" },
+    { "id": "quack", "en": "Quack", "idWord": "Suara Bebek", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦆</text></svg>" },
+    { "id": "roar", "en": "Roar", "idWord": "Suara Singa", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦁</text></svg>" },
+    { "id": "tweet", "en": "Tweet", "idWord": "Suara Burung", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐦</text></svg>" },
+    { "id": "baa", "en": "Baa", "idWord": "Suara Domba", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐑</text></svg>" },
+    { "id": "ribbit", "en": "Ribbit", "idWord": "Suara Katak", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐸</text></svg>" }
+  ]
+}

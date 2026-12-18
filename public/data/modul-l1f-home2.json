@@ -1,0 +1,56 @@
+{
+  "id": "l1f-home2",
+  "title": "Bagian Rumah",
+  "titleEn": "Home Parts",
+  "introId": "Ayo belajar bagian rumah dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "door",
+      "en": "Door",
+      "idWord": "Pintu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚪</text></svg>"
+    },
+    {
+      "id": "wall",
+      "en": "Wall",
+      "idWord": "Dinding",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧱</text></svg>"
+    },
+    {
+      "id": "gate",
+      "en": "Gate",
+      "idWord": "Gerbang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛩️</text></svg>"
+    },
+    {
+      "id": "yard",
+      "en": "Yard",
+      "idWord": "Halaman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏡</text></svg>"
+    },
+    {
+      "id": "hall",
+      "en": "Hall",
+      "idWord": "Aula",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏛️</text></svg>"
+    },
+    {
+      "id": "room",
+      "en": "Room",
+      "idWord": "Kamar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛏️</text></svg>"
+    },
+    {
+      "id": "arch",
+      "en": "Arch",
+      "idWord": "Gerbang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌈</text></svg>"
+    },
+    {
+      "id": "lock",
+      "en": "Lock",
+      "idWord": "Gembok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔒</text></svg>"
+    }
+  ]
+}

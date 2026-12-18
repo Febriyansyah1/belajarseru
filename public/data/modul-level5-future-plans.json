@@ -1,0 +1,16 @@
+{
+  "id": "level5-future-plans",
+  "title": "Cita-Cita & Rencana",
+  "titleEn": "Future Plans",
+  "introId": "Ayo belajar mengungkapkan cita-cita dan semangat dalam bahasa Inggris!",
+  "items": [
+    { "id": "want-to-be", "en": "I want to be", "idWord": "Saya ingin menjadi", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚀</text></svg>" },
+    { "id": "my-dream", "en": "My dream is", "idWord": "Mimpiku adalah", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💭</text></svg>" },
+    { "id": "lets-study", "en": "Let us study", "idWord": "Ayo kita belajar", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📚</text></svg>" },
+    { "id": "like-reading", "en": "I like reading", "idWord": "Saya suka membaca", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>" },
+    { "id": "we-can", "en": "We can do it", "idWord": "Kita pasti bisa", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💪</text></svg>" },
+    { "id": "never-give-up", "en": "Never give up", "idWord": "Jangan menyerah", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>" },
+    { "id": "believe", "en": "Believe in yourself", "idWord": "Percaya pada dirimu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>" },
+    { "id": "keep-learning", "en": "Keep learning", "idWord": "Teruslah belajar", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎓</text></svg>" }
+  ]
+}

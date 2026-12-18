@@ -1,0 +1,56 @@
+{
+  "id": "lunch-box",
+  "title": "Bekal Sekolah",
+  "titleEn": "Lunch Box",
+  "introId": "Ayo belajar bekal sekolah dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bento",
+      "en": "Lunch Box",
+      "idWord": "Kotak Bekal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍱</text></svg>"
+    },
+    {
+      "id": "sandwich",
+      "en": "Sandwich",
+      "idWord": "Roti Lapis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥪</text></svg>"
+    },
+    {
+      "id": "apple",
+      "en": "Apple",
+      "idWord": "Apel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍎</text></svg>"
+    },
+    {
+      "id": "banana",
+      "en": "Banana",
+      "idWord": "Pisang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍌</text></svg>"
+    },
+    {
+      "id": "juice",
+      "en": "Juice Box",
+      "idWord": "Kotak Jus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧃</text></svg>"
+    },
+    {
+      "id": "water",
+      "en": "Water Bottle",
+      "idWord": "Botol Air",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    },
+    {
+      "id": "napkin",
+      "en": "Napkin",
+      "idWord": "Serbet",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧻</text></svg>"
+    },
+    {
+      "id": "fork",
+      "en": "Fork",
+      "idWord": "Garpu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍴</text></svg>"
+    }
+  ]
+}

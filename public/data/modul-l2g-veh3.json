@@ -1,0 +1,56 @@
+{
+  "id": "l2g-veh3",
+  "title": "Kendaraan 3",
+  "titleEn": "Vehicles 3",
+  "introId": "Ayo belajar kendaraan 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "car",
+      "en": "Car",
+      "idWord": "Mobil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚗</text></svg>"
+    },
+    {
+      "id": "taxi",
+      "en": "Taxi",
+      "idWord": "Taksi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚕</text></svg>"
+    },
+    {
+      "id": "cab",
+      "en": "Cab",
+      "idWord": "Taksi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚕</text></svg>"
+    },
+    {
+      "id": "bus",
+      "en": "Bus",
+      "idWord": "Bus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚌</text></svg>"
+    },
+    {
+      "id": "van",
+      "en": "Van",
+      "idWord": "Van",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚐</text></svg>"
+    },
+    {
+      "id": "jeep",
+      "en": "Jeep",
+      "idWord": "Jip",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚙</text></svg>"
+    },
+    {
+      "id": "truck",
+      "en": "Truck",
+      "idWord": "Truk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚚</text></svg>"
+    },
+    {
+      "id": "moto",
+      "en": "Moto",
+      "idWord": "Motor",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏍️</text></svg>"
+    }
+  ]
+}

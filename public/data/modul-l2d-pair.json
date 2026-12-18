@@ -1,0 +1,56 @@
+{
+  "id": "l2d-pair",
+  "title": "Pasangan",
+  "titleEn": "Pairs",
+  "introId": "Ayo belajar pasangan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "shoe",
+      "en": "Shoes",
+      "idWord": "Sepatu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👟</text></svg>"
+    },
+    {
+      "id": "sock",
+      "en": "Socks",
+      "idWord": "Kaos Kaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧦</text></svg>"
+    },
+    {
+      "id": "eye",
+      "en": "Eyes",
+      "idWord": "Mata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👀</text></svg>"
+    },
+    {
+      "id": "hand",
+      "en": "Hands",
+      "idWord": "Tangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🙌</text></svg>"
+    },
+    {
+      "id": "twin",
+      "en": "Twin",
+      "idWord": "Kembar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👯</text></svg>"
+    },
+    {
+      "id": "same",
+      "en": "Same",
+      "idWord": "Sama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟰</text></svg>"
+    },
+    {
+      "id": "both",
+      "en": "Both",
+      "idWord": "Keduanya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✌️</text></svg>"
+    },
+    {
+      "id": "two",
+      "en": "Two",
+      "idWord": "Dua",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>2️⃣</text></svg>"
+    }
+  ]
+}

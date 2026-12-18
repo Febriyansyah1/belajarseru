@@ -1,0 +1,56 @@
+{
+  "id": "airport",
+  "title": "Bandara",
+  "titleEn": "Airport",
+  "introId": "Ayo belajar bandara dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "airplane",
+      "en": "Airplane",
+      "idWord": "Pesawat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✈️</text></svg>"
+    },
+    {
+      "id": "takeoff",
+      "en": "Take Off",
+      "idWord": "Lepas Landas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛫</text></svg>"
+    },
+    {
+      "id": "landing",
+      "en": "Landing",
+      "idWord": "Mendarat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛬</text></svg>"
+    },
+    {
+      "id": "pilot",
+      "en": "Pilot",
+      "idWord": "Pilot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍✈️</text></svg>"
+    },
+    {
+      "id": "luggage",
+      "en": "Bag",
+      "idWord": "Koper",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧳</text></svg>"
+    },
+    {
+      "id": "ticket",
+      "en": "Ticket",
+      "idWord": "Tiket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎫</text></svg>"
+    },
+    {
+      "id": "cloud",
+      "en": "Cloud",
+      "idWord": "Awan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☁️</text></svg>"
+    },
+    {
+      "id": "world",
+      "en": "World",
+      "idWord": "Dunia",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌍</text></svg>"
+    }
+  ]
+}

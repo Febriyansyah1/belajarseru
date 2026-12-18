@@ -1,0 +1,56 @@
+{
+  "id": "l2-bathroom",
+  "title": "Kamar Mandi",
+  "titleEn": "Bathroom",
+  "introId": "Ayo belajar kamar mandi dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bath",
+      "en": "Bath",
+      "idWord": "Bak Mandi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛁</text></svg>"
+    },
+    {
+      "id": "soap",
+      "en": "Soap",
+      "idWord": "Sabun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧼</text></svg>"
+    },
+    {
+      "id": "comb",
+      "en": "Comb",
+      "idWord": "Sisir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪮</text></svg>"
+    },
+    {
+      "id": "towel",
+      "en": "Towel",
+      "idWord": "Handuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧻</text></svg>"
+    },
+    {
+      "id": "brush",
+      "en": "Brush",
+      "idWord": "Sikat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪥</text></svg>"
+    },
+    {
+      "id": "wash",
+      "en": "Wash",
+      "idWord": "Cuci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💦</text></svg>"
+    },
+    {
+      "id": "clean",
+      "en": "Clean",
+      "idWord": "Bersih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    },
+    {
+      "id": "duck",
+      "en": "Duck",
+      "idWord": "Bebek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦆</text></svg>"
+    }
+  ]
+}

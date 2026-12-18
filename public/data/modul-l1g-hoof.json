@@ -1,0 +1,56 @@
+{
+  "id": "l1g-hoof",
+  "title": "Hewan Berkuku",
+  "titleEn": "Hoofed",
+  "introId": "Ayo belajar hewan berkuku dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "horse",
+      "en": "Horse",
+      "idWord": "Kuda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐴</text></svg>"
+    },
+    {
+      "id": "pony",
+      "en": "Pony",
+      "idWord": "Kuda Poni",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐴</text></svg>"
+    },
+    {
+      "id": "zebra",
+      "en": "Zebra",
+      "idWord": "Zebra",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦓</text></svg>"
+    },
+    {
+      "id": "deer",
+      "en": "Deer",
+      "idWord": "Rusa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦌</text></svg>"
+    },
+    {
+      "id": "elk",
+      "en": "Elk",
+      "idWord": "Rusa Besar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦌</text></svg>"
+    },
+    {
+      "id": "goat",
+      "en": "Goat",
+      "idWord": "Kambing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐐</text></svg>"
+    },
+    {
+      "id": "cow",
+      "en": "Cow",
+      "idWord": "Sapi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐮</text></svg>"
+    },
+    {
+      "id": "bull",
+      "en": "Bull",
+      "idWord": "Banteng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐂</text></svg>"
+    }
+  ]
+}

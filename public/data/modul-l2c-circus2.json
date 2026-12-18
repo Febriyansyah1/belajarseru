@@ -1,0 +1,56 @@
+{
+  "id": "l2c-circus2",
+  "title": "Sirkus 2",
+  "titleEn": "Circus 2",
+  "introId": "Ayo belajar sirkus 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "tent",
+      "en": "Tent",
+      "idWord": "Tenda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎪</text></svg>"
+    },
+    {
+      "id": "clown",
+      "en": "Clown",
+      "idWord": "Badut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤡</text></svg>"
+    },
+    {
+      "id": "lion",
+      "en": "Lion",
+      "idWord": "Singa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦁</text></svg>"
+    },
+    {
+      "id": "seal",
+      "en": "Seal",
+      "idWord": "Anjing Laut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦭</text></svg>"
+    },
+    {
+      "id": "drum",
+      "en": "Drum",
+      "idWord": "Drum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥁</text></svg>"
+    },
+    {
+      "id": "jump",
+      "en": "Jump",
+      "idWord": "Lompat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤸</text></svg>"
+    },
+    {
+      "id": "clap",
+      "en": "Clap",
+      "idWord": "Tepuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👏</text></svg>"
+    },
+    {
+      "id": "show",
+      "en": "Show",
+      "idWord": "Pertunjukan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎭</text></svg>"
+    }
+  ]
+}

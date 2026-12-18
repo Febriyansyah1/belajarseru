@@ -1,0 +1,56 @@
+{
+  "id": "sweet-treats",
+  "title": "Makanan Manis",
+  "titleEn": "Sweet Treats",
+  "introId": "Ayo kenali makanan manis dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "chocolate",
+      "en": "Chocolate",
+      "idWord": "Cokelat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍫</text></svg>"
+    },
+    {
+      "id": "lollipop",
+      "en": "Lollipop",
+      "idWord": "Lolipop",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍭</text></svg>"
+    },
+    {
+      "id": "pudding",
+      "en": "Pudding",
+      "idWord": "Puding",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍮</text></svg>"
+    },
+    {
+      "id": "croissant",
+      "en": "Croissant",
+      "idWord": "Kroisan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥐</text></svg>"
+    },
+    {
+      "id": "pretzel",
+      "en": "Pretzel",
+      "idWord": "Pretzel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥨</text></svg>"
+    },
+    {
+      "id": "bagel",
+      "en": "Bagel",
+      "idWord": "Bagel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥯</text></svg>"
+    },
+    {
+      "id": "ice-cream",
+      "en": "Sundae",
+      "idWord": "Es Krim",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍨</text></svg>"
+    },
+    {
+      "id": "honey",
+      "en": "Honey",
+      "idWord": "Madu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍯</text></svg>"
+    }
+  ]
+}

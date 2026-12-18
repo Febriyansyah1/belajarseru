@@ -1,0 +1,56 @@
+{
+  "id": "l1g-jobs5",
+  "title": "Profesi 5",
+  "titleEn": "Jobs 5",
+  "introId": "Ayo belajar profesi 5 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "artist",
+      "en": "Artist",
+      "idWord": "Pelukis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🎨</text></svg>"
+    },
+    {
+      "id": "singer",
+      "en": "Singer",
+      "idWord": "Penyanyi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎤</text></svg>"
+    },
+    {
+      "id": "host",
+      "en": "Host",
+      "idWord": "Pemandu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎤</text></svg>"
+    },
+    {
+      "id": "maid",
+      "en": "Helper",
+      "idWord": "Asisten",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧹</text></svg>"
+    },
+    {
+      "id": "boss",
+      "en": "Leader",
+      "idWord": "Pemimpin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👔</text></svg>"
+    },
+    {
+      "id": "hero",
+      "en": "Hero",
+      "idWord": "Pahlawan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦸</text></svg>"
+    },
+    {
+      "id": "king",
+      "en": "King",
+      "idWord": "Raja",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤴</text></svg>"
+    },
+    {
+      "id": "queen",
+      "en": "Queen",
+      "idWord": "Ratu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👸</text></svg>"
+    }
+  ]
+}

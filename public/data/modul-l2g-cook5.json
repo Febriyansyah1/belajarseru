@@ -1,0 +1,56 @@
+{
+  "id": "l2g-cook5",
+  "title": "Masak Yuk",
+  "titleEn": "Cook Fun",
+  "introId": "Ayo belajar masak yuk dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "mix",
+      "en": "Mix",
+      "idWord": "Aduk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥣</text></svg>"
+    },
+    {
+      "id": "boil",
+      "en": "Boil",
+      "idWord": "Rebus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍲</text></svg>"
+    },
+    {
+      "id": "bake",
+      "en": "Bake",
+      "idWord": "Panggang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍞</text></svg>"
+    },
+    {
+      "id": "fry",
+      "en": "Fry",
+      "idWord": "Goreng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍳</text></svg>"
+    },
+    {
+      "id": "chop",
+      "en": "Chop",
+      "idWord": "Potong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔪</text></svg>"
+    },
+    {
+      "id": "peel",
+      "en": "Peel",
+      "idWord": "Kupas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍌</text></svg>"
+    },
+    {
+      "id": "pour",
+      "en": "Pour",
+      "idWord": "Tuang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "taste",
+      "en": "Taste",
+      "idWord": "Cicip",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😋</text></svg>"
+    }
+  ]
+}

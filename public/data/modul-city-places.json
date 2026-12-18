@@ -1,0 +1,56 @@
+{
+  "id": "city-places",
+  "title": "Tempat di Kota",
+  "titleEn": "City Places",
+  "introId": "Ayo belajar tempat di kota dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "home",
+      "en": "Home",
+      "idWord": "Rumah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏠</text></svg>"
+    },
+    {
+      "id": "school",
+      "en": "School",
+      "idWord": "Sekolah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏫</text></svg>"
+    },
+    {
+      "id": "hospital",
+      "en": "Hospital",
+      "idWord": "Rumah Sakit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏥</text></svg>"
+    },
+    {
+      "id": "park",
+      "en": "Park",
+      "idWord": "Taman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏞️</text></svg>"
+    },
+    {
+      "id": "store",
+      "en": "Store",
+      "idWord": "Toko",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏪</text></svg>"
+    },
+    {
+      "id": "bank",
+      "en": "Bank",
+      "idWord": "Bank",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏦</text></svg>"
+    },
+    {
+      "id": "post",
+      "en": "Post Office",
+      "idWord": "Kantor Pos",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏤</text></svg>"
+    },
+    {
+      "id": "hotel",
+      "en": "Hotel",
+      "idWord": "Hotel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏨</text></svg>"
+    }
+  ]
+}

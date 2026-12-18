@@ -1,0 +1,56 @@
+{
+  "id": "stationery",
+  "title": "Alat Tulis",
+  "titleEn": "Stationery",
+  "introId": "Ayo kenali alat tulis di meja belajar!",
+  "items": [
+    {
+      "id": "pen",
+      "en": "Pen",
+      "idWord": "Pulpen",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖊️</text></svg>"
+    },
+    {
+      "id": "marker",
+      "en": "Marker",
+      "idWord": "Spidol",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖍️</text></svg>"
+    },
+    {
+      "id": "paperclip",
+      "en": "Paperclip",
+      "idWord": "Klip Kertas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📎</text></svg>"
+    },
+    {
+      "id": "envelope",
+      "en": "Envelope",
+      "idWord": "Amplop",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✉️</text></svg>"
+    },
+    {
+      "id": "notebook",
+      "en": "Notebook",
+      "idWord": "Buku Catatan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📒</text></svg>"
+    },
+    {
+      "id": "scissors",
+      "en": "Scissors",
+      "idWord": "Gunting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✂️</text></svg>"
+    },
+    {
+      "id": "ruler",
+      "en": "Ruler",
+      "idWord": "Penggaris",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📏</text></svg>"
+    },
+    {
+      "id": "pin",
+      "en": "Pushpin",
+      "idWord": "Paku Payung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📌</text></svg>"
+    }
+  ]
+}

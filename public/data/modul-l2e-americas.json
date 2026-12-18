@@ -1,0 +1,56 @@
+{
+  "id": "l2e-americas",
+  "title": "Hewan Amerika",
+  "titleEn": "Americas",
+  "introId": "Ayo belajar hewan amerika dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bison",
+      "en": "Bison",
+      "idWord": "Bison",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦬</text></svg>"
+    },
+    {
+      "id": "llama",
+      "en": "Llama",
+      "idWord": "Llama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦙</text></svg>"
+    },
+    {
+      "id": "eagle",
+      "en": "Eagle",
+      "idWord": "Elang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦅</text></svg>"
+    },
+    {
+      "id": "puma",
+      "en": "Puma",
+      "idWord": "Puma",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐆</text></svg>"
+    },
+    {
+      "id": "sloth",
+      "en": "Sloth",
+      "idWord": "Kungkang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦥</text></svg>"
+    },
+    {
+      "id": "skunk",
+      "en": "Skunk",
+      "idWord": "Sigung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦨</text></svg>"
+    },
+    {
+      "id": "beaver",
+      "en": "Beaver",
+      "idWord": "Berang-berang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦫</text></svg>"
+    },
+    {
+      "id": "macaw",
+      "en": "Macaw",
+      "idWord": "Makaw",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦜</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2b-pos",
+  "title": "Posisi",
+  "titleEn": "Positions",
+  "introId": "Ayo belajar posisi dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "on",
+      "en": "On",
+      "idWord": "Di Atas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⬆️</text></svg>"
+    },
+    {
+      "id": "in",
+      "en": "In",
+      "idWord": "Di Dalam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📥</text></svg>"
+    },
+    {
+      "id": "by",
+      "en": "By",
+      "idWord": "Di Samping",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>➡️</text></svg>"
+    },
+    {
+      "id": "to",
+      "en": "To",
+      "idWord": "Ke",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎯</text></svg>"
+    },
+    {
+      "id": "from",
+      "en": "From",
+      "idWord": "Dari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📤</text></svg>"
+    },
+    {
+      "id": "with",
+      "en": "With",
+      "idWord": "Dengan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤝</text></svg>"
+    },
+    {
+      "id": "over",
+      "en": "Over",
+      "idWord": "Melewati",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌉</text></svg>"
+    },
+    {
+      "id": "back",
+      "en": "Back",
+      "idWord": "Kembali",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔙</text></svg>"
+    }
+  ]
+}

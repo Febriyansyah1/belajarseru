@@ -1,0 +1,56 @@
+{
+  "id": "l2f-travel",
+  "title": "Bepergian",
+  "titleEn": "Travel",
+  "introId": "Ayo belajar bepergian dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "trip",
+      "en": "Trip",
+      "idWord": "Wisata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧳</text></svg>"
+    },
+    {
+      "id": "tour",
+      "en": "Tour",
+      "idWord": "Tur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗺️</text></svg>"
+    },
+    {
+      "id": "pack",
+      "en": "Pack",
+      "idWord": "Kemas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎒</text></svg>"
+    },
+    {
+      "id": "pass",
+      "en": "Ticket",
+      "idWord": "Tiket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎫</text></svg>"
+    },
+    {
+      "id": "seat",
+      "en": "Seat",
+      "idWord": "Kursi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💺</text></svg>"
+    },
+    {
+      "id": "exit",
+      "en": "Exit",
+      "idWord": "Keluar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚪</text></svg>"
+    },
+    {
+      "id": "stay",
+      "en": "Stay",
+      "idWord": "Menginap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏨</text></svg>"
+    },
+    {
+      "id": "port",
+      "en": "Port",
+      "idWord": "Pelabuhan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚓</text></svg>"
+    }
+  ]
+}

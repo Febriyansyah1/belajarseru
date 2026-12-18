@@ -1,0 +1,56 @@
+{
+  "id": "clothes-3",
+  "title": "Pakaian Anak",
+  "titleEn": "Kids Clothes",
+  "introId": "Ayo belajar pakaian anak dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "tshirt",
+      "en": "T-Shirt",
+      "idWord": "Kaus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👕</text></svg>"
+    },
+    {
+      "id": "shirt",
+      "en": "Shirt",
+      "idWord": "Kemeja",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👔</text></svg>"
+    },
+    {
+      "id": "pants",
+      "en": "Pants",
+      "idWord": "Celana",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👖</text></svg>"
+    },
+    {
+      "id": "shorts",
+      "en": "Shorts",
+      "idWord": "Celana Pendek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩳</text></svg>"
+    },
+    {
+      "id": "dress",
+      "en": "Dress",
+      "idWord": "Gaun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👗</text></svg>"
+    },
+    {
+      "id": "coat",
+      "en": "Coat",
+      "idWord": "Jaket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧥</text></svg>"
+    },
+    {
+      "id": "socks",
+      "en": "Socks",
+      "idWord": "Kaos Kaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧦</text></svg>"
+    },
+    {
+      "id": "shoes",
+      "en": "Shoes",
+      "idWord": "Sepatu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👟</text></svg>"
+    }
+  ]
+}

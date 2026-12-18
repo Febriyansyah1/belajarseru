@@ -1,0 +1,16 @@
+{
+  "id": "bathroom",
+  "title": "Kamar Mandi",
+  "titleEn": "Bathroom",
+  "introId": "Ayo belajar benda di kamar mandi dalam bahasa Inggris!",
+  "items": [
+    { "id": "soap", "en": "Soap", "idWord": "Sabun", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧼</text></svg>" },
+    { "id": "toothbrush", "en": "Toothbrush", "idWord": "Sikat Gigi", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪥</text></svg>" },
+    { "id": "bath", "en": "Bath", "idWord": "Bak Mandi", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛁</text></svg>" },
+    { "id": "sponge", "en": "Sponge", "idWord": "Spons", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧽</text></svg>" },
+    { "id": "mirror", "en": "Mirror", "idWord": "Cermin", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪞</text></svg>" },
+    { "id": "bubbles", "en": "Bubbles", "idWord": "Gelembung", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫧</text></svg>" },
+    { "id": "shower", "en": "Shower", "idWord": "Pancuran", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚿</text></svg>" },
+    { "id": "toilet", "en": "Toilet", "idWord": "Toilet", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚽</text></svg>" }
+  ]
+}

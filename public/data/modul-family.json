@@ -1,0 +1,56 @@
+{
+  "id": "family",
+  "title": "Keluarga",
+  "titleEn": "Family",
+  "introId": "Ayo sebutkan anggota keluarga dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "mom",
+      "en": "Mom",
+      "idWord": "Ibu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩</text></svg>"
+    },
+    {
+      "id": "dad",
+      "en": "Dad",
+      "idWord": "Ayah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👨</text></svg>"
+    },
+    {
+      "id": "baby",
+      "en": "Baby",
+      "idWord": "Bayi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👶</text></svg>"
+    },
+    {
+      "id": "brother",
+      "en": "Brother",
+      "idWord": "Kakak Laki-laki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👦</text></svg>"
+    },
+    {
+      "id": "sister",
+      "en": "Sister",
+      "idWord": "Kakak Perempuan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👧</text></svg>"
+    },
+    {
+      "id": "grandma",
+      "en": "Grandma",
+      "idWord": "Nenek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👵</text></svg>"
+    },
+    {
+      "id": "grandpa",
+      "en": "Grandpa",
+      "idWord": "Kakek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👴</text></svg>"
+    },
+    {
+      "id": "family",
+      "en": "Family",
+      "idWord": "Keluarga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👨‍👩‍👧‍👦</text></svg>"
+    }
+  ]
+}

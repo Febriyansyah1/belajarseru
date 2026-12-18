@@ -1,0 +1,56 @@
+{
+  "id": "l2g-gem2",
+  "title": "Aksesoris 3",
+  "titleEn": "Gems 2",
+  "introId": "Ayo belajar aksesoris 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "ring",
+      "en": "Ring",
+      "idWord": "Cincin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💍</text></svg>"
+    },
+    {
+      "id": "gem",
+      "en": "Gem",
+      "idWord": "Permata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💎</text></svg>"
+    },
+    {
+      "id": "gold",
+      "en": "Gold",
+      "idWord": "Emas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪙</text></svg>"
+    },
+    {
+      "id": "ruby",
+      "en": "Ruby",
+      "idWord": "Rubi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>♦️</text></svg>"
+    },
+    {
+      "id": "jade",
+      "en": "Jade",
+      "idWord": "Giok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟢</text></svg>"
+    },
+    {
+      "id": "bow",
+      "en": "Bow",
+      "idWord": "Pita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎀</text></svg>"
+    },
+    {
+      "id": "pin",
+      "en": "Pin",
+      "idWord": "Pin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📌</text></svg>"
+    },
+    {
+      "id": "crown",
+      "en": "Crown",
+      "idWord": "Mahkota",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👑</text></svg>"
+    }
+  ]
+}

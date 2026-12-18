@@ -1,0 +1,56 @@
+{
+  "id": "l2f-table2",
+  "title": "Etika Makan",
+  "titleEn": "Dining 2",
+  "introId": "Ayo belajar etika makan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "sit",
+      "en": "Sit",
+      "idWord": "Duduk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪑</text></svg>"
+    },
+    {
+      "id": "wash",
+      "en": "Wash",
+      "idWord": "Cuci Tangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧼</text></svg>"
+    },
+    {
+      "id": "wipe",
+      "en": "Wipe",
+      "idWord": "Lap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧻</text></svg>"
+    },
+    {
+      "id": "bite",
+      "en": "Bite",
+      "idWord": "Gigit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍎</text></svg>"
+    },
+    {
+      "id": "chew",
+      "en": "Chew",
+      "idWord": "Kunyah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😋</text></svg>"
+    },
+    {
+      "id": "pour",
+      "en": "Pour",
+      "idWord": "Tuang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "pass",
+      "en": "Pass",
+      "idWord": "Berikan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤝</text></svg>"
+    },
+    {
+      "id": "neat",
+      "en": "Neat",
+      "idWord": "Rapi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2-numbers1",
+  "title": "Angka 11–18",
+  "titleEn": "Numbers 11-18",
+  "introId": "Ayo belajar angka 11–18 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "eleven",
+      "en": "Eleven",
+      "idWord": "Sebelas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>1️⃣</text></svg>"
+    },
+    {
+      "id": "twelve",
+      "en": "Twelve",
+      "idWord": "Dua Belas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>2️⃣</text></svg>"
+    },
+    {
+      "id": "thirteen",
+      "en": "Thirteen",
+      "idWord": "Tiga Belas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>3️⃣</text></svg>"
+    },
+    {
+      "id": "fourteen",
+      "en": "Fourteen",
+      "idWord": "Empat Belas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>4️⃣</text></svg>"
+    },
+    {
+      "id": "fifteen",
+      "en": "Fifteen",
+      "idWord": "Lima Belas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>5️⃣</text></svg>"
+    },
+    {
+      "id": "sixteen",
+      "en": "Sixteen",
+      "idWord": "Enam Belas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>6️⃣</text></svg>"
+    },
+    {
+      "id": "seventeen",
+      "en": "Seventeen",
+      "idWord": "Tujuh Belas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>7️⃣</text></svg>"
+    },
+    {
+      "id": "eighteen",
+      "en": "Eighteen",
+      "idWord": "Delapan Belas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>8️⃣</text></svg>"
+    }
+  ]
+}

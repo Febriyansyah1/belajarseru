@@ -1,0 +1,56 @@
+{
+  "id": "l2-zoo",
+  "title": "Kebun Binatang",
+  "titleEn": "Zoo",
+  "introId": "Ayo belajar kebun binatang dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "lion",
+      "en": "Lion",
+      "idWord": "Singa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦁</text></svg>"
+    },
+    {
+      "id": "tiger",
+      "en": "Tiger",
+      "idWord": "Harimau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐯</text></svg>"
+    },
+    {
+      "id": "zebra",
+      "en": "Zebra",
+      "idWord": "Zebra",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦓</text></svg>"
+    },
+    {
+      "id": "panda",
+      "en": "Panda",
+      "idWord": "Panda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐼</text></svg>"
+    },
+    {
+      "id": "koala",
+      "en": "Koala",
+      "idWord": "Koala",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐨</text></svg>"
+    },
+    {
+      "id": "hippo",
+      "en": "Hippo",
+      "idWord": "Kuda Nil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦛</text></svg>"
+    },
+    {
+      "id": "rhino",
+      "en": "Rhino",
+      "idWord": "Badak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦏</text></svg>"
+    },
+    {
+      "id": "camel",
+      "en": "Camel",
+      "idWord": "Unta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐪</text></svg>"
+    }
+  ]
+}

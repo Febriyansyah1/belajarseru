@@ -1,0 +1,56 @@
+{
+  "id": "hijaiyah",
+  "title": "Huruf Hijaiyah",
+  "titleEn": "Mengaji Dasar",
+  "introId": "Ayo belajar mengenal huruf Hijaiyah bersama-sama!",
+  "items": [
+    {
+      "id": "alif",
+      "en": "Alif",
+      "idWord": "Alif",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%23059669'>ا</text></svg>"
+    },
+    {
+      "id": "ba",
+      "en": "Ba",
+      "idWord": "Ba",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%230284c7'>ب</text></svg>"
+    },
+    {
+      "id": "ta",
+      "en": "Ta",
+      "idWord": "Ta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%23d97706'>ت</text></svg>"
+    },
+    {
+      "id": "tsa",
+      "en": "Tsa",
+      "idWord": "Tsa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%23db2777'>ث</text></svg>"
+    },
+    {
+      "id": "jim",
+      "en": "Jim",
+      "idWord": "Jim",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%237c3aed'>ج</text></svg>"
+    },
+    {
+      "id": "ha",
+      "en": "Ha",
+      "idWord": "Ha",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%230d9488'>ح</text></svg>"
+    },
+    {
+      "id": "kho",
+      "en": "Kho",
+      "idWord": "Kho",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%23ea580c'>خ</text></svg>"
+    },
+    {
+      "id": "dal",
+      "en": "Dal",
+      "idWord": "Dal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%232563eb'>د</text></svg>"
+    }
+  ]
+}

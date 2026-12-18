@@ -1,0 +1,56 @@
+{
+  "id": "l2c-magnet",
+  "title": "Sains Dasar",
+  "titleEn": "Science",
+  "introId": "Ayo belajar sains dasar dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "magnet",
+      "en": "Magnet",
+      "idWord": "Magnet",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧲</text></svg>"
+    },
+    {
+      "id": "iron",
+      "en": "Iron",
+      "idWord": "Besi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔩</text></svg>"
+    },
+    {
+      "id": "pull",
+      "en": "Pull",
+      "idWord": "Tarik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧲</text></svg>"
+    },
+    {
+      "id": "push",
+      "en": "Push",
+      "idWord": "Tolak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👐</text></svg>"
+    },
+    {
+      "id": "heat",
+      "en": "Heat",
+      "idWord": "Panas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>"
+    },
+    {
+      "id": "cold",
+      "en": "Cold",
+      "idWord": "Dingin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧊</text></svg>"
+    },
+    {
+      "id": "melt",
+      "en": "Melt",
+      "idWord": "Mencair",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    },
+    {
+      "id": "grow",
+      "en": "Grow",
+      "idWord": "Tumbuh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌱</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "spices-flavors",
+  "title": "Rasa Makanan",
+  "titleEn": "Flavors",
+  "introId": "Ayo belajar rasa makanan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "sweet",
+      "en": "Sweet",
+      "idWord": "Manis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍬</text></svg>"
+    },
+    {
+      "id": "sour",
+      "en": "Sour",
+      "idWord": "Asam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍋</text></svg>"
+    },
+    {
+      "id": "salty",
+      "en": "Salty",
+      "idWord": "Asin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧂</text></svg>"
+    },
+    {
+      "id": "spicy",
+      "en": "Spicy",
+      "idWord": "Pedas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌶️</text></svg>"
+    },
+    {
+      "id": "bitter",
+      "en": "Bitter",
+      "idWord": "Pahit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>"
+    },
+    {
+      "id": "fresh",
+      "en": "Fresh",
+      "idWord": "Segar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍉</text></svg>"
+    },
+    {
+      "id": "yummy",
+      "en": "Yummy",
+      "idWord": "Enak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😋</text></svg>"
+    },
+    {
+      "id": "cold",
+      "en": "Cold",
+      "idWord": "Dingin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍦</text></svg>"
+    }
+  ]
+}

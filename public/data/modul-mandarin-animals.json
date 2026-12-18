@@ -1,0 +1,17 @@
+{
+  "id": "mandarin-animals",
+  "title": "Hewan Mandarin",
+  "titleEn": "动物 • Dòngwù",
+  "lang": "zh-CN",
+  "introId": "Ayo kenali nama-nama hewan dalam bahasa Mandarin!",
+  "items": [
+    { "id": "mao", "en": "猫 Māo", "idWord": "Kucing", "image": "/assets/images/cat.svg" },
+    { "id": "gou", "en": "狗 Gǒu", "idWord": "Anjing", "image": "/assets/images/dog.svg" },
+    { "id": "niao", "en": "鸟 Niǎo", "idWord": "Burung", "image": "/assets/images/bird.svg" },
+    { "id": "yu", "en": "鱼 Yú", "idWord": "Ikan", "image": "/assets/images/fish.svg" },
+    { "id": "tu", "en": "兔 Tù", "idWord": "Kelinci", "image": "/assets/images/rabbit.svg" },
+    { "id": "ya", "en": "鸭 Yā", "idWord": "Bebek", "image": "/assets/images/duck.svg" },
+    { "id": "niu", "en": "牛 Niú", "idWord": "Sapi", "image": "/assets/images/cow.svg" },
+    { "id": "shi", "en": "狮 Shī", "idWord": "Singa", "image": "/assets/images/lion.svg" }
+  ]
+}

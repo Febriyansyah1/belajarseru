@@ -1,0 +1,56 @@
+{
+  "id": "l2d-island",
+  "title": "Pulau Indah",
+  "titleEn": "Island",
+  "introId": "Ayo belajar pulau indah dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "isle",
+      "en": "Island",
+      "idWord": "Pulau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏝️</text></svg>"
+    },
+    {
+      "id": "palm",
+      "en": "Palm",
+      "idWord": "Kelapa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌴</text></svg>"
+    },
+    {
+      "id": "nut",
+      "en": "Coconut",
+      "idWord": "Buah Kelapa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥥</text></svg>"
+    },
+    {
+      "id": "crab",
+      "en": "Crab",
+      "idWord": "Kepiting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦀</text></svg>"
+    },
+    {
+      "id": "shell",
+      "en": "Shell",
+      "idWord": "Kerang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐚</text></svg>"
+    },
+    {
+      "id": "sand",
+      "en": "Sand",
+      "idWord": "Pasir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏖️</text></svg>"
+    },
+    {
+      "id": "ship",
+      "en": "Ship",
+      "idWord": "Kapal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚢</text></svg>"
+    },
+    {
+      "id": "reef",
+      "en": "Reef",
+      "idWord": "Karang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪸</text></svg>"
+    }
+  ]
+}

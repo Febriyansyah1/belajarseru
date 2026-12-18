@@ -1,0 +1,56 @@
+{
+  "id": "feelings",
+  "title": "Perasaan & Ekspresi",
+  "titleEn": "Feelings",
+  "introId": "Ayo belajar mengungkapkan perasaan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "happy",
+      "en": "Happy",
+      "idWord": "Senang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😄</text></svg>"
+    },
+    {
+      "id": "sad",
+      "en": "Sad",
+      "idWord": "Sedih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😢</text></svg>"
+    },
+    {
+      "id": "angry",
+      "en": "Angry",
+      "idWord": "Marah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😠</text></svg>"
+    },
+    {
+      "id": "sleepy",
+      "en": "Sleepy",
+      "idWord": "Mengantuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😪</text></svg>"
+    },
+    {
+      "id": "surprised",
+      "en": "Surprised",
+      "idWord": "Terkejut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😮</text></svg>"
+    },
+    {
+      "id": "scared",
+      "en": "Scared",
+      "idWord": "Takut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😨</text></svg>"
+    },
+    {
+      "id": "excited",
+      "en": "Excited",
+      "idWord": "Semangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤩</text></svg>"
+    },
+    {
+      "id": "love",
+      "en": "Love",
+      "idWord": "Sayang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😍</text></svg>"
+    }
+  ]
+}

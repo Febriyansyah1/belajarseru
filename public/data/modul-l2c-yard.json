@@ -1,0 +1,56 @@
+{
+  "id": "l2c-yard",
+  "title": "Halaman Rumah",
+  "titleEn": "Backyard",
+  "introId": "Ayo belajar halaman rumah dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "gate",
+      "en": "Gate",
+      "idWord": "Gerbang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛩️</text></svg>"
+    },
+    {
+      "id": "lawn",
+      "en": "Lawn",
+      "idWord": "Rumput",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌱</text></svg>"
+    },
+    {
+      "id": "hose",
+      "en": "Hose",
+      "idWord": "Selang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚿</text></svg>"
+    },
+    {
+      "id": "pot",
+      "en": "Pot",
+      "idWord": "Pot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪴</text></svg>"
+    },
+    {
+      "id": "rose",
+      "en": "Rose",
+      "idWord": "Mawar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌹</text></svg>"
+    },
+    {
+      "id": "bird",
+      "en": "Bird",
+      "idWord": "Burung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐦</text></svg>"
+    },
+    {
+      "id": "dog",
+      "en": "Dog",
+      "idWord": "Anjing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐶</text></svg>"
+    },
+    {
+      "id": "bike",
+      "en": "Bike",
+      "idWord": "Sepeda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚲</text></svg>"
+    }
+  ]
+}

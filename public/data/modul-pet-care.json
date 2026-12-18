@@ -1,0 +1,56 @@
+{
+  "id": "pet-care",
+  "title": "Hewan Peliharaan",
+  "titleEn": "Pets",
+  "introId": "Ayo belajar hewan peliharaan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "cat",
+      "en": "Cat",
+      "idWord": "Kucing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐱</text></svg>"
+    },
+    {
+      "id": "dog",
+      "en": "Dog",
+      "idWord": "Anjing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐶</text></svg>"
+    },
+    {
+      "id": "hamster",
+      "en": "Hamster",
+      "idWord": "Hamster",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐹</text></svg>"
+    },
+    {
+      "id": "rabbit",
+      "en": "Rabbit",
+      "idWord": "Kelinci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐰</text></svg>"
+    },
+    {
+      "id": "goldfish",
+      "en": "Goldfish",
+      "idWord": "Ikan Mas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐠</text></svg>"
+    },
+    {
+      "id": "turtle",
+      "en": "Turtle",
+      "idWord": "Kura-kura",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐢</text></svg>"
+    },
+    {
+      "id": "parrot",
+      "en": "Parrot",
+      "idWord": "Burung Beo",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦜</text></svg>"
+    },
+    {
+      "id": "paw",
+      "en": "Paw",
+      "idWord": "Jejak Kaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐾</text></svg>"
+    }
+  ]
+}

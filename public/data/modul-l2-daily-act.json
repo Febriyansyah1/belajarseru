@@ -1,0 +1,56 @@
+{
+  "id": "l2-daily-act",
+  "title": "Kegiatan Harian",
+  "titleEn": "Daily Acts",
+  "introId": "Ayo belajar kegiatan harian dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "eat",
+      "en": "Eat",
+      "idWord": "Makan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍽️</text></svg>"
+    },
+    {
+      "id": "drink",
+      "en": "Drink",
+      "idWord": "Minum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥤</text></svg>"
+    },
+    {
+      "id": "sleep",
+      "en": "Sleep",
+      "idWord": "Tidur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😴</text></svg>"
+    },
+    {
+      "id": "wake",
+      "en": "Wake",
+      "idWord": "Bangun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "wash",
+      "en": "Wash",
+      "idWord": "Cuci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧼</text></svg>"
+    },
+    {
+      "id": "cook",
+      "en": "Cook",
+      "idWord": "Masak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍳</text></svg>"
+    },
+    {
+      "id": "study",
+      "en": "Study",
+      "idWord": "Belajar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📚</text></svg>"
+    },
+    {
+      "id": "help",
+      "en": "Help",
+      "idWord": "Bantu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤝</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l1f-taste",
+  "title": "Rasa",
+  "titleEn": "Tastes",
+  "introId": "Ayo belajar rasa dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "sour",
+      "en": "Sour",
+      "idWord": "Asam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍋</text></svg>"
+    },
+    {
+      "id": "salt",
+      "en": "Salty",
+      "idWord": "Asin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧂</text></svg>"
+    },
+    {
+      "id": "hot",
+      "en": "Spicy",
+      "idWord": "Pedas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌶️</text></svg>"
+    },
+    {
+      "id": "rich",
+      "en": "Rich",
+      "idWord": "Gurih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧀</text></svg>"
+    },
+    {
+      "id": "pure",
+      "en": "Fresh",
+      "idWord": "Segar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍉</text></svg>"
+    },
+    {
+      "id": "raw",
+      "en": "Raw",
+      "idWord": "Mentah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥕</text></svg>"
+    },
+    {
+      "id": "good",
+      "en": "Yummy",
+      "idWord": "Enak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😋</text></svg>"
+    },
+    {
+      "id": "full",
+      "en": "Full",
+      "idWord": "Kenyang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😊</text></svg>"
+    }
+  ]
+}

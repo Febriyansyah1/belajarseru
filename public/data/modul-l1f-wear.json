@@ -1,0 +1,56 @@
+{
+  "id": "l1f-wear",
+  "title": "Pakaian 3",
+  "titleEn": "Wear",
+  "introId": "Ayo belajar pakaian 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "coat",
+      "en": "Coat",
+      "idWord": "Mantel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧥</text></svg>"
+    },
+    {
+      "id": "vest",
+      "en": "Vest",
+      "idWord": "Rompi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦺</text></svg>"
+    },
+    {
+      "id": "tie",
+      "en": "Tie",
+      "idWord": "Dasi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👔</text></svg>"
+    },
+    {
+      "id": "belt",
+      "en": "Belt",
+      "idWord": "Sabuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>➰</text></svg>"
+    },
+    {
+      "id": "cap",
+      "en": "Cap",
+      "idWord": "Topi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧢</text></svg>"
+    },
+    {
+      "id": "hat",
+      "en": "Hat",
+      "idWord": "Topi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👒</text></svg>"
+    },
+    {
+      "id": "sock",
+      "en": "Sock",
+      "idWord": "Kaos Kaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧦</text></svg>"
+    },
+    {
+      "id": "shoe",
+      "en": "Shoe",
+      "idWord": "Sepatu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👟</text></svg>"
+    }
+  ]
+}

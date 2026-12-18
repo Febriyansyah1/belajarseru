@@ -1,0 +1,56 @@
+{
+  "id": "l2d-clinic",
+  "title": "Klinik",
+  "titleEn": "Clinic",
+  "introId": "Ayo belajar klinik dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "pill",
+      "en": "Pill",
+      "idWord": "Pil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💊</text></svg>"
+    },
+    {
+      "id": "care",
+      "en": "Care",
+      "idWord": "Rawat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩹</text></svg>"
+    },
+    {
+      "id": "rest",
+      "en": "Rest",
+      "idWord": "Istirahat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛌</text></svg>"
+    },
+    {
+      "id": "mask",
+      "en": "Mask",
+      "idWord": "Masker",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😷</text></svg>"
+    },
+    {
+      "id": "wash",
+      "en": "Wash",
+      "idWord": "Cuci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧼</text></svg>"
+    },
+    {
+      "id": "soap",
+      "en": "Soap",
+      "idWord": "Sabun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧼</text></svg>"
+    },
+    {
+      "id": "heal",
+      "en": "Heal",
+      "idWord": "Sembuh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❤️</text></svg>"
+    },
+    {
+      "id": "well",
+      "en": "Well",
+      "idWord": "Sehat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💪</text></svg>"
+    }
+  ]
+}

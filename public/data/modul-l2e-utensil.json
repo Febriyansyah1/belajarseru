@@ -1,0 +1,56 @@
+{
+  "id": "l2e-utensil",
+  "title": "Alat Dapur 3",
+  "titleEn": "Utensils",
+  "introId": "Ayo belajar alat dapur 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "fork",
+      "en": "Fork",
+      "idWord": "Garpu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍴</text></svg>"
+    },
+    {
+      "id": "spoon",
+      "en": "Spoon",
+      "idWord": "Sendok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥄</text></svg>"
+    },
+    {
+      "id": "knife",
+      "en": "Knife",
+      "idWord": "Pisau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔪</text></svg>"
+    },
+    {
+      "id": "ladle",
+      "en": "Ladle",
+      "idWord": "Centong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥣</text></svg>"
+    },
+    {
+      "id": "whisk",
+      "en": "Whisk",
+      "idWord": "Pengocok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥢</text></svg>"
+    },
+    {
+      "id": "tray",
+      "en": "Tray",
+      "idWord": "Nampan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍽️</text></svg>"
+    },
+    {
+      "id": "lid",
+      "en": "Lid",
+      "idWord": "Tutup",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍲</text></svg>"
+    },
+    {
+      "id": "pot",
+      "en": "Pot",
+      "idWord": "Panci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍲</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mandarin-numbers",
+  "title": "Angka Mandarin",
+  "titleEn": "数字 • Shùzì",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar berhitung 1 sampai 8 dalam bahasa Mandarin!",
+  "items": [
+    { "id": "yi", "en": "一 Yī", "idWord": "Satu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='84' font-weight='bold' fill='%23ef4444'>一</text></svg>" },
+    { "id": "er", "en": "二 Èr", "idWord": "Dua", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='84' font-weight='bold' fill='%233b82f6'>二</text></svg>" },
+    { "id": "san", "en": "三 Sān", "idWord": "Tiga", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='84' font-weight='bold' fill='%2322c55e'>三</text></svg>" },
+    { "id": "si", "en": "四 Sì", "idWord": "Empat", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='84' font-weight='bold' fill='%23f97316'>四</text></svg>" },
+    { "id": "wu", "en": "五 Wǔ", "idWord": "Lima", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='84' font-weight='bold' fill='%23a855f7'>五</text></svg>" },
+    { "id": "liu", "en": "六 Liù", "idWord": "Enam", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='84' font-weight='bold' fill='%23ec4899'>六</text></svg>" },
+    { "id": "qi", "en": "七 Qī", "idWord": "Tujuh", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='84' font-weight='bold' fill='%230d9488'>七</text></svg>" },
+    { "id": "ba", "en": "八 Bā", "idWord": "Delapan", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='84' font-weight='bold' fill='%23eab308'>八</text></svg>" }
+  ]
+}

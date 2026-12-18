@@ -1,0 +1,56 @@
+{
+  "id": "baby-items",
+  "title": "Perlengkapan Bayi",
+  "titleEn": "Baby Items",
+  "introId": "Ayo belajar perlengkapan bayi dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bottle",
+      "en": "Bottle",
+      "idWord": "Botol Susu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍼</text></svg>"
+    },
+    {
+      "id": "pacifier",
+      "en": "Pacifier",
+      "idWord": "Empeng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👶</text></svg>"
+    },
+    {
+      "id": "rattle",
+      "en": "Rattle",
+      "idWord": "Mainan Kericik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪅</text></svg>"
+    },
+    {
+      "id": "stroller",
+      "en": "Stroller",
+      "idWord": "Kereta Bayi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛒</text></svg>"
+    },
+    {
+      "id": "diaper",
+      "en": "Diaper",
+      "idWord": "Popok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧷</text></svg>"
+    },
+    {
+      "id": "bib",
+      "en": "Bib",
+      "idWord": "Celemek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👕</text></svg>"
+    },
+    {
+      "id": "crib",
+      "en": "Crib",
+      "idWord": "Boks Bayi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛏️</text></svg>"
+    },
+    {
+      "id": "blanket",
+      "en": "Blanket",
+      "idWord": "Selimut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧣</text></svg>"
+    }
+  ]
+}

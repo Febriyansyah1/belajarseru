@@ -1,0 +1,56 @@
+{
+  "id": "fire-station",
+  "title": "Pemadam Kebakaran",
+  "titleEn": "Fire Station",
+  "introId": "Ayo belajar pemadam kebakaran dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "fire-truck",
+      "en": "Fire Truck",
+      "idWord": "Truk Pemadam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚒</text></svg>"
+    },
+    {
+      "id": "firefighter",
+      "en": "Firefighter",
+      "idWord": "Pemadam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🚒</text></svg>"
+    },
+    {
+      "id": "fire",
+      "en": "Fire",
+      "idWord": "Api",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>"
+    },
+    {
+      "id": "water",
+      "en": "Water",
+      "idWord": "Air",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    },
+    {
+      "id": "hose",
+      "en": "Hose",
+      "idWord": "Selang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚿</text></svg>"
+    },
+    {
+      "id": "ladder",
+      "en": "Ladder",
+      "idWord": "Tangga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪜</text></svg>"
+    },
+    {
+      "id": "bell",
+      "en": "Alarm",
+      "idWord": "Alarm",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚨</text></svg>"
+    },
+    {
+      "id": "helmet",
+      "en": "Helmet",
+      "idWord": "Helm",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪖</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "school-sent",
+  "title": "Di Sekolah",
+  "titleEn": "At School",
+  "introId": "Ayo belajar kalimat dasar tentang di sekolah!",
+  "items": [
+    {
+      "id": "read",
+      "en": "Read book",
+      "idWord": "Baca buku",
+      "sentence": "I read a book",
+      "sentenceId": "Baca buku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "write",
+      "en": "Write name",
+      "idWord": "Tulis nama",
+      "sentence": "I write my name",
+      "sentenceId": "Tulis nama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✍️</text></svg>"
+    },
+    {
+      "id": "teacher",
+      "en": "My teacher",
+      "idWord": "Guru saya",
+      "sentence": "My teacher is nice",
+      "sentenceId": "Guru saya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍🏫</text></svg>"
+    },
+    {
+      "id": "desk",
+      "en": "Clean desk",
+      "idWord": "Meja bersih",
+      "sentence": "Keep your desk clean",
+      "sentenceId": "Meja bersih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪑</text></svg>"
+    },
+    {
+      "id": "bag",
+      "en": "School bag",
+      "idWord": "Tas sekolah",
+      "sentence": "My bag is blue",
+      "sentenceId": "Tas sekolah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎒</text></svg>"
+    },
+    {
+      "id": "pencil",
+      "en": "Sharp pencil",
+      "idWord": "Pensil tajam",
+      "sentence": "I use a pencil",
+      "sentenceId": "Pensil tajam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✏️</text></svg>"
+    },
+    {
+      "id": "study",
+      "en": "Study hard",
+      "idWord": "Belajar giat",
+      "sentence": "Let us study together",
+      "sentenceId": "Belajar giat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📚</text></svg>"
+    },
+    {
+      "id": "bell",
+      "en": "School bell",
+      "idWord": "Bel sekolah",
+      "sentence": "The bell is ringing",
+      "sentenceId": "Bel sekolah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔔</text></svg>"
+    }
+  ]
+}

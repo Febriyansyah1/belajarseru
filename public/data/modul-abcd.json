@@ -1,0 +1,56 @@
+{
+  "id": "abcd",
+  "title": "Huruf ABCD",
+  "titleEn": "Alphabet A-H",
+  "introId": "Ayo belajar mengenal huruf A, B, C, D sampai H!",
+  "items": [
+    {
+      "id": "letter-a",
+      "en": "A",
+      "idWord": "Huruf A",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%23ef4444'>A</text></svg>"
+    },
+    {
+      "id": "letter-b",
+      "en": "B",
+      "idWord": "Huruf B",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%233b82f6'>B</text></svg>"
+    },
+    {
+      "id": "letter-c",
+      "en": "C",
+      "idWord": "Huruf C",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%2322c55e'>C</text></svg>"
+    },
+    {
+      "id": "letter-d",
+      "en": "D",
+      "idWord": "Huruf D",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%23f97316'>D</text></svg>"
+    },
+    {
+      "id": "letter-e",
+      "en": "E",
+      "idWord": "Huruf E",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%23a855f7'>E</text></svg>"
+    },
+    {
+      "id": "letter-f",
+      "en": "F",
+      "idWord": "Huruf F",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%23ec4899'>F</text></svg>"
+    },
+    {
+      "id": "letter-g",
+      "en": "G",
+      "idWord": "Huruf G",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%230d9488'>G</text></svg>"
+    },
+    {
+      "id": "letter-h",
+      "en": "H",
+      "idWord": "Huruf H",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='88' font-weight='bold' fill='%23eab308'>H</text></svg>"
+    }
+  ]
+}

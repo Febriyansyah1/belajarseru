@@ -1,0 +1,64 @@
+{
+  "id": "l4-s65",
+  "title": "Obrolan Berani",
+  "titleEn": "Talk: Berani",
+  "introId": "Ayo berlatih percakapan tentang obrolan berani!",
+  "items": [
+    {
+      "id": "d1",
+      "en": "How was your day?",
+      "reply": "It was great, thank you!",
+      "idWord": "Bagaimana harimu? — Sangat menyenangkan, terima kasih!",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😄</text></svg>"
+    },
+    {
+      "id": "d2",
+      "en": "What are you doing?",
+      "reply": "I am reading a book.",
+      "idWord": "Apa yang sedang kamu lakukan? — Saya sedang membaca buku.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📖</text></svg>"
+    },
+    {
+      "id": "d3",
+      "en": "Where are you going?",
+      "reply": "I am going to the park.",
+      "idWord": "Mau pergi ke mana? — Saya mau pergi ke taman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏞️</text></svg>"
+    },
+    {
+      "id": "d4",
+      "en": "Do you like it?",
+      "reply": "Yes, I really love it!",
+      "idWord": "Apakah kamu menyukainya? — Ya, saya sangat suka!",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❤️</text></svg>"
+    },
+    {
+      "id": "d5",
+      "en": "Can we play together?",
+      "reply": "Sure, let us play now!",
+      "idWord": "Bisakah kita bermain bersama? — Tentu, ayo main sekarang!",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎮</text></svg>"
+    },
+    {
+      "id": "d6",
+      "en": "What time is it?",
+      "reply": "It is four o clock.",
+      "idWord": "Jam berapa sekarang? — Sekarang jam empat.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏰</text></svg>"
+    },
+    {
+      "id": "d7",
+      "en": "Are you hungry?",
+      "reply": "Yes, let us eat lunch.",
+      "idWord": "Apakah kamu lapar? — Ya, ayo makan siang.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍽️</text></svg>"
+    },
+    {
+      "id": "d8",
+      "en": "See you later!",
+      "reply": "See you soon, bye!",
+      "idWord": "Sampai jumpa nanti! — Sampai jumpa, dadah!",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👋</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "farm-crops",
+  "title": "Hasil Kebun",
+  "titleEn": "Farm Crops",
+  "introId": "Ayo belajar hasil kebun dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "wheat",
+      "en": "Wheat",
+      "idWord": "Gandum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌾</text></svg>"
+    },
+    {
+      "id": "corn",
+      "en": "Corn",
+      "idWord": "Jagung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌽</text></svg>"
+    },
+    {
+      "id": "carrot",
+      "en": "Carrot",
+      "idWord": "Wortel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥕</text></svg>"
+    },
+    {
+      "id": "potato",
+      "en": "Potato",
+      "idWord": "Kentang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥔</text></svg>"
+    },
+    {
+      "id": "tomato",
+      "en": "Tomato",
+      "idWord": "Tomat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍅</text></svg>"
+    },
+    {
+      "id": "pumpkin",
+      "en": "Pumpkin",
+      "idWord": "Labu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎃</text></svg>"
+    },
+    {
+      "id": "apple",
+      "en": "Apple",
+      "idWord": "Apel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍎</text></svg>"
+    },
+    {
+      "id": "tractor",
+      "en": "Tractor",
+      "idWord": "Traktor",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚜</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2g-adj11",
+  "title": "Sifat 11",
+  "titleEn": "Adjectives 11",
+  "introId": "Ayo belajar sifat 11 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "new",
+      "en": "New",
+      "idWord": "Baru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    },
+    {
+      "id": "old",
+      "en": "Old",
+      "idWord": "Lama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🕰️</text></svg>"
+    },
+    {
+      "id": "fast",
+      "en": "Fast",
+      "idWord": "Cepat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐇</text></svg>"
+    },
+    {
+      "id": "slow",
+      "en": "Slow",
+      "idWord": "Lambat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐢</text></svg>"
+    },
+    {
+      "id": "loud",
+      "en": "Loud",
+      "idWord": "Keras",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📢</text></svg>"
+    },
+    {
+      "id": "full",
+      "en": "Full",
+      "idWord": "Penuh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "half",
+      "en": "Half",
+      "idWord": "Setengah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌗</text></svg>"
+    },
+    {
+      "id": "pure",
+      "en": "Pure",
+      "idWord": "Murni",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    }
+  ]
+}

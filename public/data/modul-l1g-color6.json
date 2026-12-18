@@ -1,0 +1,56 @@
+{
+  "id": "l1g-color6",
+  "title": "Warna 6",
+  "titleEn": "Colors 6",
+  "introId": "Ayo belajar warna 6 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "red",
+      "en": "Red",
+      "idWord": "Merah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔴</text></svg>"
+    },
+    {
+      "id": "blue",
+      "en": "Blue",
+      "idWord": "Biru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔵</text></svg>"
+    },
+    {
+      "id": "pink",
+      "en": "Pink",
+      "idWord": "Merah Muda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩷</text></svg>"
+    },
+    {
+      "id": "teal",
+      "en": "Teal",
+      "idWord": "Toska",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩵</text></svg>"
+    },
+    {
+      "id": "lime",
+      "en": "Lime",
+      "idWord": "Hijau Muda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟢</text></svg>"
+    },
+    {
+      "id": "gold",
+      "en": "Gold",
+      "idWord": "Emas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟡</text></svg>"
+    },
+    {
+      "id": "gray",
+      "en": "Gray",
+      "idWord": "Abu-abu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩶</text></svg>"
+    },
+    {
+      "id": "navy",
+      "en": "Navy",
+      "idWord": "Biru Tua",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔵</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "feelings-2",
+  "title": "Perasaan Anak",
+  "titleEn": "Kids Feelings",
+  "introId": "Ayo belajar perasaan anak dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "love",
+      "en": "Loved",
+      "idWord": "Disayang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥰</text></svg>"
+    },
+    {
+      "id": "happy",
+      "en": "Happy",
+      "idWord": "Senang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😄</text></svg>"
+    },
+    {
+      "id": "excited",
+      "en": "Excited",
+      "idWord": "Bersemangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤩</text></svg>"
+    },
+    {
+      "id": "calm",
+      "en": "Calm",
+      "idWord": "Tenang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😌</text></svg>"
+    },
+    {
+      "id": "tired",
+      "en": "Tired",
+      "idWord": "Lelah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😫</text></svg>"
+    },
+    {
+      "id": "hungry",
+      "en": "Hungry",
+      "idWord": "Lapar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😋</text></svg>"
+    },
+    {
+      "id": "thirsty",
+      "en": "Thirsty",
+      "idWord": "Haus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥤</text></svg>"
+    },
+    {
+      "id": "sleepy",
+      "en": "Sleepy",
+      "idWord": "Mengantuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😴</text></svg>"
+    }
+  ]
+}

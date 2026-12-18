@@ -1,0 +1,56 @@
+{
+  "id": "l2c-energy",
+  "title": "Energi",
+  "titleEn": "Energy",
+  "introId": "Ayo belajar energi dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "sun",
+      "en": "Solar",
+      "idWord": "Matahari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "wind",
+      "en": "Wind",
+      "idWord": "Angin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💨</text></svg>"
+    },
+    {
+      "id": "bolt",
+      "en": "Bolt",
+      "idWord": "Listrik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚡</text></svg>"
+    },
+    {
+      "id": "fuel",
+      "en": "Fuel",
+      "idWord": "Bahan Bakar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛽</text></svg>"
+    },
+    {
+      "id": "cell",
+      "en": "Battery",
+      "idWord": "Baterai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔋</text></svg>"
+    },
+    {
+      "id": "plug",
+      "en": "Plug",
+      "idWord": "Colokan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔌</text></svg>"
+    },
+    {
+      "id": "heat",
+      "en": "Heat",
+      "idWord": "Panas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>"
+    },
+    {
+      "id": "move",
+      "en": "Move",
+      "idWord": "Gerak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏃</text></svg>"
+    }
+  ]
+}

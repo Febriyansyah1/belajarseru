@@ -1,0 +1,56 @@
+{
+  "id": "vehicles-2",
+  "title": "Transportasi Umum",
+  "titleEn": "Public Transport",
+  "introId": "Ayo belajar transportasi umum dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bus",
+      "en": "Bus",
+      "idWord": "Bus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚌</text></svg>"
+    },
+    {
+      "id": "train",
+      "en": "Train",
+      "idWord": "Kereta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚆</text></svg>"
+    },
+    {
+      "id": "subway",
+      "en": "Subway",
+      "idWord": "Kereta Bawah Tanah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚇</text></svg>"
+    },
+    {
+      "id": "tram",
+      "en": "Tram",
+      "idWord": "Trem",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚊</text></svg>"
+    },
+    {
+      "id": "taxi",
+      "en": "Taxi",
+      "idWord": "Taksi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚕</text></svg>"
+    },
+    {
+      "id": "ferry",
+      "en": "Ferry",
+      "idWord": "Kapal Feri",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛴️</text></svg>"
+    },
+    {
+      "id": "airplane",
+      "en": "Airplane",
+      "idWord": "Pesawat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✈️</text></svg>"
+    },
+    {
+      "id": "ticket",
+      "en": "Ticket",
+      "idWord": "Tiket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎫</text></svg>"
+    }
+  ]
+}

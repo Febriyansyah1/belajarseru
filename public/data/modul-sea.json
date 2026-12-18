@@ -1,0 +1,56 @@
+{
+  "id": "sea",
+  "title": "Hewan Laut",
+  "titleEn": "Sea Animals",
+  "introId": "Ayo kenali hewan-hewan lucu di dalam laut!",
+  "items": [
+    {
+      "id": "whale",
+      "en": "Whale",
+      "idWord": "Paus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐳</text></svg>"
+    },
+    {
+      "id": "dolphin",
+      "en": "Dolphin",
+      "idWord": "Lumba-lumba",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐬</text></svg>"
+    },
+    {
+      "id": "octopus",
+      "en": "Octopus",
+      "idWord": "Gurita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐙</text></svg>"
+    },
+    {
+      "id": "crab",
+      "en": "Crab",
+      "idWord": "Kepiting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦀</text></svg>"
+    },
+    {
+      "id": "shark",
+      "en": "Shark",
+      "idWord": "Hiu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦈</text></svg>"
+    },
+    {
+      "id": "turtle",
+      "en": "Turtle",
+      "idWord": "Kura-kura",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐢</text></svg>"
+    },
+    {
+      "id": "shrimp",
+      "en": "Shrimp",
+      "idWord": "Udang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦐</text></svg>"
+    },
+    {
+      "id": "jellyfish",
+      "en": "Jellyfish",
+      "idWord": "Ubur-ubur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪼</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l1g-cats",
+  "title": "Kucing Besar",
+  "titleEn": "Big Cats",
+  "introId": "Ayo belajar kucing besar dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "lion",
+      "en": "Lion",
+      "idWord": "Singa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦁</text></svg>"
+    },
+    {
+      "id": "tiger",
+      "en": "Tiger",
+      "idWord": "Harimau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐯</text></svg>"
+    },
+    {
+      "id": "puma",
+      "en": "Puma",
+      "idWord": "Puma",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐆</text></svg>"
+    },
+    {
+      "id": "lynx",
+      "en": "Lynx",
+      "idWord": "Lynx",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐱</text></svg>"
+    },
+    {
+      "id": "cat",
+      "en": "Cat",
+      "idWord": "Kucing",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐱</text></svg>"
+    },
+    {
+      "id": "claw",
+      "en": "Claw",
+      "idWord": "Cakar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐾</text></svg>"
+    },
+    {
+      "id": "roar",
+      "en": "Roar",
+      "idWord": "Auman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔊</text></svg>"
+    },
+    {
+      "id": "tail",
+      "en": "Tail",
+      "idWord": "Ekor",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐆</text></svg>"
+    }
+  ]
+}

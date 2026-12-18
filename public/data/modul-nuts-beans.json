@@ -1,0 +1,56 @@
+{
+  "id": "nuts-beans",
+  "title": "Kacang & Biji",
+  "titleEn": "Nuts & Beans",
+  "introId": "Ayo belajar kacang & biji dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "peanut",
+      "en": "Peanut",
+      "idWord": "Kacang Tanah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥜</text></svg>"
+    },
+    {
+      "id": "chestnut",
+      "en": "Chestnut",
+      "idWord": "Kacang Kastanye",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌰</text></svg>"
+    },
+    {
+      "id": "corn",
+      "en": "Corn",
+      "idWord": "Jagung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌽</text></svg>"
+    },
+    {
+      "id": "peas",
+      "en": "Peas",
+      "idWord": "Kacang Polong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫛</text></svg>"
+    },
+    {
+      "id": "beans",
+      "en": "Beans",
+      "idWord": "Kacang Merah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫘</text></svg>"
+    },
+    {
+      "id": "rice",
+      "en": "Rice",
+      "idWord": "Beras",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌾</text></svg>"
+    },
+    {
+      "id": "sunflower",
+      "en": "Seed",
+      "idWord": "Biji Bunga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌻</text></svg>"
+    },
+    {
+      "id": "bread",
+      "en": "Grain",
+      "idWord": "Gandum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍞</text></svg>"
+    }
+  ]
+}

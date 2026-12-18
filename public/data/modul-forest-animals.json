@@ -1,0 +1,56 @@
+{
+  "id": "forest-animals",
+  "title": "Hewan Hutan",
+  "titleEn": "Forest Animals",
+  "introId": "Ayo kenali hewan-hewan di hutan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "fox",
+      "en": "Fox",
+      "idWord": "Rubah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦊</text></svg>"
+    },
+    {
+      "id": "deer",
+      "en": "Deer",
+      "idWord": "Rusa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦌</text></svg>"
+    },
+    {
+      "id": "owl",
+      "en": "Owl",
+      "idWord": "Burung Hantu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦉</text></svg>"
+    },
+    {
+      "id": "squirrel",
+      "en": "Squirrel",
+      "idWord": "Tupai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐿️</text></svg>"
+    },
+    {
+      "id": "wolf",
+      "en": "Wolf",
+      "idWord": "Serigala",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐺</text></svg>"
+    },
+    {
+      "id": "hedgehog",
+      "en": "Hedgehog",
+      "idWord": "Landak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦔</text></svg>"
+    },
+    {
+      "id": "raccoon",
+      "en": "Raccoon",
+      "idWord": "Rakun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦝</text></svg>"
+    },
+    {
+      "id": "badger",
+      "en": "Badger",
+      "idWord": "Luwak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦡</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2b-dino",
+  "title": "Dinosaurus",
+  "titleEn": "Dinosaurs",
+  "introId": "Ayo belajar dinosaurus dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "dino",
+      "en": "Dino",
+      "idWord": "Dino",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦕</text></svg>"
+    },
+    {
+      "id": "trex",
+      "en": "TRex",
+      "idWord": "T-Rex",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦖</text></svg>"
+    },
+    {
+      "id": "egg",
+      "en": "Egg",
+      "idWord": "Telur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥚</text></svg>"
+    },
+    {
+      "id": "bone",
+      "en": "Bone",
+      "idWord": "Tulang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦴</text></svg>"
+    },
+    {
+      "id": "tail",
+      "en": "Tail",
+      "idWord": "Ekor",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦎</text></svg>"
+    },
+    {
+      "id": "claw",
+      "en": "Claw",
+      "idWord": "Cakar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐾</text></svg>"
+    },
+    {
+      "id": "roar",
+      "en": "Roar",
+      "idWord": "Auman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔊</text></svg>"
+    },
+    {
+      "id": "lava",
+      "en": "Lava",
+      "idWord": "Lava",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌋</text></svg>"
+    }
+  ]
+}

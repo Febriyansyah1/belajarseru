@@ -1,0 +1,16 @@
+{
+  "id": "flowers",
+  "title": "Bunga Cantik",
+  "titleEn": "Flowers",
+  "introId": "Ayo kenali bunga dan tanaman cantik dalam bahasa Inggris!",
+  "items": [
+    { "id": "rose", "en": "Rose", "idWord": "Mawar", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌹</text></svg>" },
+    { "id": "sunflower", "en": "Sunflower", "idWord": "Bunga Matahari", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌻</text></svg>" },
+    { "id": "tulip", "en": "Tulip", "idWord": "Tulip", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌷</text></svg>" },
+    { "id": "lotus", "en": "Lotus", "idWord": "Teratai", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪷</text></svg>" },
+    { "id": "cactus", "en": "Cactus", "idWord": "Kaktus", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌵</text></svg>" },
+    { "id": "clover", "en": "Clover", "idWord": "Semanggi", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍀</text></svg>" },
+    { "id": "hibiscus", "en": "Hibiscus", "idWord": "Kembang Sepatu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌺</text></svg>" },
+    { "id": "blossom", "en": "Blossom", "idWord": "Bunga Mekar", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌼</text></svg>" }
+  ]
+}

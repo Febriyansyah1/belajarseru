@@ -1,0 +1,56 @@
+{
+  "id": "l2e-veg3",
+  "title": "Sayur Hijau",
+  "titleEn": "Greens",
+  "introId": "Ayo belajar sayur hijau dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "kale",
+      "en": "Kale",
+      "idWord": "Kale",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥬</text></svg>"
+    },
+    {
+      "id": "pea",
+      "en": "Pea",
+      "idWord": "Polong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫛</text></svg>"
+    },
+    {
+      "id": "okra",
+      "en": "Okra",
+      "idWord": "Okra",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥒</text></svg>"
+    },
+    {
+      "id": "leek",
+      "en": "Leek",
+      "idWord": "Daun Bawang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧅</text></svg>"
+    },
+    {
+      "id": "corn",
+      "en": "Corn",
+      "idWord": "Jagung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌽</text></svg>"
+    },
+    {
+      "id": "yam",
+      "en": "Yam",
+      "idWord": "Ubi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍠</text></svg>"
+    },
+    {
+      "id": "beet",
+      "en": "Beet",
+      "idWord": "Bit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🟣</text></svg>"
+    },
+    {
+      "id": "herb",
+      "en": "Herb",
+      "idWord": "Sayur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌿</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2b-holiday",
+  "title": "Liburan",
+  "titleEn": "Holiday",
+  "introId": "Ayo belajar liburan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "trip",
+      "en": "Trip",
+      "idWord": "Wisata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧳</text></svg>"
+    },
+    {
+      "id": "tour",
+      "en": "Tour",
+      "idWord": "Tur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗺️</text></svg>"
+    },
+    {
+      "id": "camp",
+      "en": "Camp",
+      "idWord": "Kemah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛺</text></svg>"
+    },
+    {
+      "id": "swim",
+      "en": "Swim",
+      "idWord": "Renang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏊</text></svg>"
+    },
+    {
+      "id": "hike",
+      "en": "Hike",
+      "idWord": "Mendaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥾</text></svg>"
+    },
+    {
+      "id": "pack",
+      "en": "Pack",
+      "idWord": "Kemas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎒</text></svg>"
+    },
+    {
+      "id": "stay",
+      "en": "Stay",
+      "idWord": "Menginap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏨</text></svg>"
+    },
+    {
+      "id": "rest",
+      "en": "Rest",
+      "idWord": "Santai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌴</text></svg>"
+    }
+  ]
+}

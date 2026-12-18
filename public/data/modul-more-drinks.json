@@ -1,0 +1,56 @@
+{
+  "id": "more-drinks",
+  "title": "Minuman & Jus",
+  "titleEn": "Juices & Drinks",
+  "introId": "Ayo kenali aneka minuman segar dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "lemonade",
+      "en": "Lemonade",
+      "idWord": "Limun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍋</text></svg>"
+    },
+    {
+      "id": "milkshake",
+      "en": "Milkshake",
+      "idWord": "Susu Kocok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥤</text></svg>"
+    },
+    {
+      "id": "cocoa",
+      "en": "Hot Cocoa",
+      "idWord": "Cokelat Panas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>"
+    },
+    {
+      "id": "tea",
+      "en": "Green Tea",
+      "idWord": "Teh Hijau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍵</text></svg>"
+    },
+    {
+      "id": "bubble-tea",
+      "en": "Boba Tea",
+      "idWord": "Teh Boba",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧋</text></svg>"
+    },
+    {
+      "id": "juice",
+      "en": "Fruit Juice",
+      "idWord": "Jus Buah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧃</text></svg>"
+    },
+    {
+      "id": "milk",
+      "en": "Fresh Milk",
+      "idWord": "Susu Segar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "water",
+      "en": "Mineral Water",
+      "idWord": "Air Mineral",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💧</text></svg>"
+    }
+  ]
+}

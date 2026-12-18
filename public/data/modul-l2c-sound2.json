@@ -1,0 +1,56 @@
+{
+  "id": "l2c-sound2",
+  "title": "Bunyi & Suara",
+  "titleEn": "Sound 2",
+  "introId": "Ayo belajar bunyi & suara dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "loud",
+      "en": "Loud",
+      "idWord": "Keras",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📢</text></svg>"
+    },
+    {
+      "id": "soft",
+      "en": "Soft",
+      "idWord": "Pelan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤫</text></svg>"
+    },
+    {
+      "id": "bell",
+      "en": "Bell",
+      "idWord": "Bel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔔</text></svg>"
+    },
+    {
+      "id": "horn",
+      "en": "Horn",
+      "idWord": "Klakson",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📯</text></svg>"
+    },
+    {
+      "id": "buzz",
+      "en": "Buzz",
+      "idWord": "Dengung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐝</text></svg>"
+    },
+    {
+      "id": "clap",
+      "en": "Clap",
+      "idWord": "Tepuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👏</text></svg>"
+    },
+    {
+      "id": "bang",
+      "en": "Bang",
+      "idWord": "Dentum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💥</text></svg>"
+    },
+    {
+      "id": "hum",
+      "en": "Hum",
+      "idWord": "Senandung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎵</text></svg>"
+    }
+  ]
+}

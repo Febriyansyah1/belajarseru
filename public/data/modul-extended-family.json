@@ -1,0 +1,56 @@
+{
+  "id": "extended-family",
+  "title": "Keluarga Besar",
+  "titleEn": "Extended Family",
+  "introId": "Ayo kenali anggota keluarga besar dan teman!",
+  "items": [
+    {
+      "id": "uncle",
+      "en": "Uncle",
+      "idWord": "Paman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👨</text></svg>"
+    },
+    {
+      "id": "aunt",
+      "en": "Aunt",
+      "idWord": "Bibi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩</text></svg>"
+    },
+    {
+      "id": "cousin",
+      "en": "Cousin",
+      "idWord": "Sepupu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧒</text></svg>"
+    },
+    {
+      "id": "friend",
+      "en": "Friend",
+      "idWord": "Teman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫂</text></svg>"
+    },
+    {
+      "id": "grandpa",
+      "en": "Grandpa",
+      "idWord": "Kakek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👴</text></svg>"
+    },
+    {
+      "id": "grandma",
+      "en": "Grandma",
+      "idWord": "Nenek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👵</text></svg>"
+    },
+    {
+      "id": "baby",
+      "en": "Baby",
+      "idWord": "Bayi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👶</text></svg>"
+    },
+    {
+      "id": "family",
+      "en": "Family",
+      "idWord": "Keluarga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👨‍👩‍👧‍👦</text></svg>"
+    }
+  ]
+}

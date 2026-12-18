@@ -1,0 +1,56 @@
+{
+  "id": "home-helpers",
+  "title": "Benda Berguna",
+  "titleEn": "Useful Things",
+  "introId": "Ayo belajar benda berguna dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "key",
+      "en": "Key",
+      "idWord": "Kunci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔑</text></svg>"
+    },
+    {
+      "id": "lock",
+      "en": "Lock",
+      "idWord": "Gembok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔒</text></svg>"
+    },
+    {
+      "id": "umbrella",
+      "en": "Umbrella",
+      "idWord": "Payung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☂️</text></svg>"
+    },
+    {
+      "id": "flashlight",
+      "en": "Flashlight",
+      "idWord": "Senter",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔦</text></svg>"
+    },
+    {
+      "id": "clock",
+      "en": "Clock",
+      "idWord": "Jam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⏰</text></svg>"
+    },
+    {
+      "id": "bell",
+      "en": "Bell",
+      "idWord": "Bel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔔</text></svg>"
+    },
+    {
+      "id": "mirror",
+      "en": "Mirror",
+      "idWord": "Cermin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪞</text></svg>"
+    },
+    {
+      "id": "glasses",
+      "en": "Glasses",
+      "idWord": "Kacamata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👓</text></svg>"
+    }
+  ]
+}

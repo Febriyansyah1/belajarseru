@@ -1,0 +1,56 @@
+{
+  "id": "l2f-bath3",
+  "title": "Kebersihan 2",
+  "titleEn": "Hygiene",
+  "introId": "Ayo belajar kebersihan 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "soap",
+      "en": "Soap",
+      "idWord": "Sabun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧼</text></svg>"
+    },
+    {
+      "id": "bath",
+      "en": "Bath",
+      "idWord": "Mandi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🛁</text></svg>"
+    },
+    {
+      "id": "foam",
+      "en": "Foam",
+      "idWord": "Busa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫧</text></svg>"
+    },
+    {
+      "id": "comb",
+      "en": "Comb",
+      "idWord": "Sisir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪮</text></svg>"
+    },
+    {
+      "id": "mop",
+      "en": "Mop",
+      "idWord": "Pel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧹</text></svg>"
+    },
+    {
+      "id": "dry",
+      "en": "Dry",
+      "idWord": "Kering",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "tidy",
+      "en": "Tidy",
+      "idWord": "Rapi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    },
+    {
+      "id": "sink",
+      "en": "Sink",
+      "idWord": "Wastafel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚰</text></svg>"
+    }
+  ]
+}

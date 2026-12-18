@@ -1,0 +1,56 @@
+{
+  "id": "l1g-places3",
+  "title": "Tempat 3",
+  "titleEn": "Places 3",
+  "introId": "Ayo belajar tempat 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "school",
+      "en": "School",
+      "idWord": "Sekolah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏫</text></svg>"
+    },
+    {
+      "id": "cafe",
+      "en": "Cafe",
+      "idWord": "Kafe",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☕</text></svg>"
+    },
+    {
+      "id": "hotel",
+      "en": "Hotel",
+      "idWord": "Hotel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏨</text></svg>"
+    },
+    {
+      "id": "port",
+      "en": "Port",
+      "idWord": "Pelabuhan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚓</text></svg>"
+    },
+    {
+      "id": "pier",
+      "en": "Pier",
+      "idWord": "Dermaga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪵</text></svg>"
+    },
+    {
+      "id": "farm",
+      "en": "Farm",
+      "idWord": "Kebun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚜</text></svg>"
+    },
+    {
+      "id": "zoo",
+      "en": "Zoo",
+      "idWord": "Kebun Binatang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦁</text></svg>"
+    },
+    {
+      "id": "camp",
+      "en": "Camp",
+      "idWord": "Kemah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⛺</text></svg>"
+    }
+  ]
+}

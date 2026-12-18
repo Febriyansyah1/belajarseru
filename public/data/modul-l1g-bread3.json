@@ -1,0 +1,56 @@
+{
+  "id": "l1g-bread3",
+  "title": "Roti 3",
+  "titleEn": "Bakery 3",
+  "introId": "Ayo belajar roti 3 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "bread",
+      "en": "Bread",
+      "idWord": "Roti",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍞</text></svg>"
+    },
+    {
+      "id": "loaf",
+      "en": "Loaf",
+      "idWord": "Roti Tawar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍞</text></svg>"
+    },
+    {
+      "id": "roll",
+      "en": "Roll",
+      "idWord": "Roti Gulung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥐</text></svg>"
+    },
+    {
+      "id": "bun",
+      "en": "Bun",
+      "idWord": "Roti Bulat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍔</text></svg>"
+    },
+    {
+      "id": "bagel",
+      "en": "Bagel",
+      "idWord": "Bagel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥯</text></svg>"
+    },
+    {
+      "id": "tart",
+      "en": "Tart",
+      "idWord": "Tart",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥧</text></svg>"
+    },
+    {
+      "id": "pie",
+      "en": "Pie",
+      "idWord": "Pai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥧</text></svg>"
+    },
+    {
+      "id": "cake",
+      "en": "Cake",
+      "idWord": "Kue",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍰</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2c-dir2",
+  "title": "Arah 2",
+  "titleEn": "Directions 2",
+  "introId": "Ayo belajar arah 2 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "north",
+      "en": "North",
+      "idWord": "Utara",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⬆️</text></svg>"
+    },
+    {
+      "id": "south",
+      "en": "South",
+      "idWord": "Selatan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⬇️</text></svg>"
+    },
+    {
+      "id": "east",
+      "en": "East",
+      "idWord": "Timur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>➡️</text></svg>"
+    },
+    {
+      "id": "west",
+      "en": "West",
+      "idWord": "Barat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⬅️</text></svg>"
+    },
+    {
+      "id": "near",
+      "en": "Near",
+      "idWord": "Dekat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📍</text></svg>"
+    },
+    {
+      "id": "far",
+      "en": "Far",
+      "idWord": "Jauh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔭</text></svg>"
+    },
+    {
+      "id": "here",
+      "en": "Here",
+      "idWord": "Sini",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👇</text></svg>"
+    },
+    {
+      "id": "away",
+      "en": "Away",
+      "idWord": "Jauh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚀</text></svg>"
+    }
+  ]
+}

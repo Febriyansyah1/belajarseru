@@ -1,0 +1,56 @@
+{
+  "id": "winter-clothes",
+  "title": "Baju Hangat",
+  "titleEn": "Winter Clothes",
+  "introId": "Ayo kenali pakaian musim dingin dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "coat",
+      "en": "Coat",
+      "idWord": "Mantel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧥</text></svg>"
+    },
+    {
+      "id": "scarf",
+      "en": "Scarf",
+      "idWord": "Syal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧣</text></svg>"
+    },
+    {
+      "id": "gloves",
+      "en": "Gloves",
+      "idWord": "Sarung Tangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧤</text></svg>"
+    },
+    {
+      "id": "boots",
+      "en": "Boots",
+      "idWord": "Sepatu Bot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥾</text></svg>"
+    },
+    {
+      "id": "socks",
+      "en": "Socks",
+      "idWord": "Kaos Kaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧦</text></svg>"
+    },
+    {
+      "id": "beanie",
+      "en": "Beanie",
+      "idWord": "Kupluk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧶</text></svg>"
+    },
+    {
+      "id": "umbrella",
+      "en": "Umbrella",
+      "idWord": "Payung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☂️</text></svg>"
+    },
+    {
+      "id": "snowflake",
+      "en": "Snow",
+      "idWord": "Salju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❄️</text></svg>"
+    }
+  ]
+}

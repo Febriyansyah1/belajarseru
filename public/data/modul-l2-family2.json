@@ -1,0 +1,56 @@
+{
+  "id": "l2-family2",
+  "title": "Keluarga",
+  "titleEn": "Family",
+  "introId": "Ayo belajar keluarga dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "mom",
+      "en": "Mom",
+      "idWord": "Ibu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩</text></svg>"
+    },
+    {
+      "id": "dad",
+      "en": "Dad",
+      "idWord": "Ayah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👨</text></svg>"
+    },
+    {
+      "id": "baby",
+      "en": "Baby",
+      "idWord": "Bayi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👶</text></svg>"
+    },
+    {
+      "id": "son",
+      "en": "Son",
+      "idWord": "Anak Laki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👦</text></svg>"
+    },
+    {
+      "id": "girl",
+      "en": "Girl",
+      "idWord": "Anak Perempuan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👧</text></svg>"
+    },
+    {
+      "id": "aunt",
+      "en": "Aunt",
+      "idWord": "Bibi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩</text></svg>"
+    },
+    {
+      "id": "uncle",
+      "en": "Uncle",
+      "idWord": "Paman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👨</text></svg>"
+    },
+    {
+      "id": "home",
+      "en": "Home",
+      "idWord": "Rumah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏠</text></svg>"
+    }
+  ]
+}

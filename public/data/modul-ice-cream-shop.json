@@ -1,0 +1,56 @@
+{
+  "id": "ice-cream-shop",
+  "title": "Kedai Es Krim",
+  "titleEn": "Ice Cream",
+  "introId": "Ayo belajar kedai es krim dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "cone",
+      "en": "Cone",
+      "idWord": "Es Krim Cone",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍦</text></svg>"
+    },
+    {
+      "id": "sundae",
+      "en": "Sundae",
+      "idWord": "Es Krim Mangkuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍨</text></svg>"
+    },
+    {
+      "id": "popsicle",
+      "en": "Popsicle",
+      "idWord": "Es Lilin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍧</text></svg>"
+    },
+    {
+      "id": "strawberry",
+      "en": "Strawberry",
+      "idWord": "Stroberi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍓</text></svg>"
+    },
+    {
+      "id": "chocolate",
+      "en": "Chocolate",
+      "idWord": "Cokelat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍫</text></svg>"
+    },
+    {
+      "id": "cherry",
+      "en": "Cherry",
+      "idWord": "Ceri",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🍒</text></svg>"
+    },
+    {
+      "id": "sprinkles",
+      "en": "Sprinkles",
+      "idWord": "Taburan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    },
+    {
+      "id": "spoon",
+      "en": "Spoon",
+      "idWord": "Sendok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥄</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l1f-adj7",
+  "title": "Sifat 7",
+  "titleEn": "Qualities 7",
+  "introId": "Ayo belajar sifat 7 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "high",
+      "en": "High",
+      "idWord": "Tinggi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏔️</text></svg>"
+    },
+    {
+      "id": "low",
+      "en": "Low",
+      "idWord": "Rendah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🕳️</text></svg>"
+    },
+    {
+      "id": "deep",
+      "en": "Deep",
+      "idWord": "Dalam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌊</text></svg>"
+    },
+    {
+      "id": "wide",
+      "en": "Wide",
+      "idWord": "Lebar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>↔️</text></svg>"
+    },
+    {
+      "id": "thin",
+      "en": "Thin",
+      "idWord": "Tipis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📄</text></svg>"
+    },
+    {
+      "id": "long",
+      "en": "Long",
+      "idWord": "Panjang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚆</text></svg>"
+    },
+    {
+      "id": "tall",
+      "en": "Tall",
+      "idWord": "Tinggi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦒</text></svg>"
+    },
+    {
+      "id": "tiny",
+      "en": "Tiny",
+      "idWord": "Mungil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐜</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2c-measure",
+  "title": "Ukuran",
+  "titleEn": "Measure",
+  "introId": "Ayo belajar ukuran dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "tall",
+      "en": "Tall",
+      "idWord": "Tinggi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦒</text></svg>"
+    },
+    {
+      "id": "short",
+      "en": "Short",
+      "idWord": "Pendek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐭</text></svg>"
+    },
+    {
+      "id": "wide",
+      "en": "Wide",
+      "idWord": "Lebar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>↔️</text></svg>"
+    },
+    {
+      "id": "long",
+      "en": "Long",
+      "idWord": "Panjang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚆</text></svg>"
+    },
+    {
+      "id": "big",
+      "en": "Big",
+      "idWord": "Besar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐘</text></svg>"
+    },
+    {
+      "id": "tiny",
+      "en": "Tiny",
+      "idWord": "Mungil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐜</text></svg>"
+    },
+    {
+      "id": "full",
+      "en": "Full",
+      "idWord": "Penuh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥛</text></svg>"
+    },
+    {
+      "id": "half",
+      "en": "Half",
+      "idWord": "Setengah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌗</text></svg>"
+    }
+  ]
+}

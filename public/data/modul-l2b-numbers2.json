@@ -1,0 +1,56 @@
+{
+  "id": "l2b-numbers2",
+  "title": "Angka 19–20",
+  "titleEn": "Numbers 19-20",
+  "introId": "Ayo belajar angka 19–20 dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "zero",
+      "en": "Zero",
+      "idWord": "Nol",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>0️⃣</text></svg>"
+    },
+    {
+      "id": "ten",
+      "en": "Ten",
+      "idWord": "Sepuluh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔟</text></svg>"
+    },
+    {
+      "id": "pair",
+      "en": "Pair",
+      "idWord": "Sepasang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👟</text></svg>"
+    },
+    {
+      "id": "half",
+      "en": "Half",
+      "idWord": "Setengah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌗</text></svg>"
+    },
+    {
+      "id": "more",
+      "en": "More",
+      "idWord": "Lebih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>➕</text></svg>"
+    },
+    {
+      "id": "less",
+      "en": "Less",
+      "idWord": "Kurang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>➖</text></svg>"
+    },
+    {
+      "id": "many",
+      "en": "Many",
+      "idWord": "Banyak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌟</text></svg>"
+    },
+    {
+      "id": "few",
+      "en": "Few",
+      "idWord": "Sedikit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "l2-magic",
+  "title": "Dongeng",
+  "titleEn": "Fairytale",
+  "introId": "Ayo belajar dongeng dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "king",
+      "en": "King",
+      "idWord": "Raja",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤴</text></svg>"
+    },
+    {
+      "id": "queen",
+      "en": "Queen",
+      "idWord": "Ratu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👸</text></svg>"
+    },
+    {
+      "id": "prince",
+      "en": "Prince",
+      "idWord": "Pangeran",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👑</text></svg>"
+    },
+    {
+      "id": "castle",
+      "en": "Castle",
+      "idWord": "Kastil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏰</text></svg>"
+    },
+    {
+      "id": "fairy",
+      "en": "Fairy",
+      "idWord": "Peri",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧚</text></svg>"
+    },
+    {
+      "id": "dragon",
+      "en": "Dragon",
+      "idWord": "Naga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐉</text></svg>"
+    },
+    {
+      "id": "wand",
+      "en": "Wand",
+      "idWord": "Tongkat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪄</text></svg>"
+    },
+    {
+      "id": "gem",
+      "en": "Gem",
+      "idWord": "Permata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💎</text></svg>"
+    }
+  ]
+}

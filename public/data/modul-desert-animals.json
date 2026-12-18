@@ -1,0 +1,56 @@
+{
+  "id": "desert-animals",
+  "title": "Hewan Gurun",
+  "titleEn": "Desert Animals",
+  "introId": "Ayo belajar hewan gurun dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "camel",
+      "en": "Camel",
+      "idWord": "Unta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐪</text></svg>"
+    },
+    {
+      "id": "scorpion",
+      "en": "Scorpion",
+      "idWord": "Kalajengking",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦂</text></svg>"
+    },
+    {
+      "id": "lizard",
+      "en": "Lizard",
+      "idWord": "Kadal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦎</text></svg>"
+    },
+    {
+      "id": "snake",
+      "en": "Snake",
+      "idWord": "Ular",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🐍</text></svg>"
+    },
+    {
+      "id": "cactus",
+      "en": "Cactus",
+      "idWord": "Kaktus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🌵</text></svg>"
+    },
+    {
+      "id": "sun",
+      "en": "Sun",
+      "idWord": "Matahari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>☀️</text></svg>"
+    },
+    {
+      "id": "sand",
+      "en": "Sand",
+      "idWord": "Pasir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏜️</text></svg>"
+    },
+    {
+      "id": "eagle",
+      "en": "Eagle",
+      "idWord": "Elang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦅</text></svg>"
+    }
+  ]
+}

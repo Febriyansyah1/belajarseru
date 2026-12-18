@@ -1,0 +1,56 @@
+{
+  "id": "toys",
+  "title": "Mainan Seru",
+  "titleEn": "Toys",
+  "introId": "Ayo sebutkan nama mainan favoritmu dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "ball",
+      "en": "Ball",
+      "idWord": "Bola",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>⚽</text></svg>"
+    },
+    {
+      "id": "teddy",
+      "en": "Teddy Bear",
+      "idWord": "Boneka Beruang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧸</text></svg>"
+    },
+    {
+      "id": "kite",
+      "en": "Kite",
+      "idWord": "Layangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪁</text></svg>"
+    },
+    {
+      "id": "puzzle",
+      "en": "Puzzle",
+      "idWord": "Puzzle",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧩</text></svg>"
+    },
+    {
+      "id": "robot",
+      "en": "Robot",
+      "idWord": "Robot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤖</text></svg>"
+    },
+    {
+      "id": "drum",
+      "en": "Drum",
+      "idWord": "Drum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🥁</text></svg>"
+    },
+    {
+      "id": "balloon",
+      "en": "Balloon",
+      "idWord": "Balon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎈</text></svg>"
+    },
+    {
+      "id": "gift",
+      "en": "Gift",
+      "idWord": "Kado",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎁</text></svg>"
+    }
+  ]
+}

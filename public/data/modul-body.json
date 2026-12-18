@@ -1,0 +1,56 @@
+{
+  "id": "body",
+  "title": "Anggota Tubuh",
+  "titleEn": "Body Parts",
+  "introId": "Ayo kenali anggota tubuh kita dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "eye",
+      "en": "Eye",
+      "idWord": "Mata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👁️</text></svg>"
+    },
+    {
+      "id": "nose",
+      "en": "Nose",
+      "idWord": "Hidung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👃</text></svg>"
+    },
+    {
+      "id": "mouth",
+      "en": "Mouth",
+      "idWord": "Mulut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👄</text></svg>"
+    },
+    {
+      "id": "ear",
+      "en": "Ear",
+      "idWord": "Telinga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👂</text></svg>"
+    },
+    {
+      "id": "hand",
+      "en": "Hand",
+      "idWord": "Tangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✋</text></svg>"
+    },
+    {
+      "id": "foot",
+      "en": "Foot",
+      "idWord": "Kaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦶</text></svg>"
+    },
+    {
+      "id": "head",
+      "en": "Head",
+      "idWord": "Kepala",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🧒</text></svg>"
+    },
+    {
+      "id": "tooth",
+      "en": "Tooth",
+      "idWord": "Gigi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦷</text></svg>"
+    }
+  ]
+}

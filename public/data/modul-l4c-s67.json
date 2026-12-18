@@ -1,0 +1,64 @@
+{
+  "id": "l4c-s67",
+  "title": "Dialog Petir",
+  "titleEn": "Talk: Petir",
+  "introId": "Ayo berlatih percakapan tentang petir!",
+  "items": [
+    {
+      "id": "d1",
+      "en": "What do you think?",
+      "reply": "I think it is awesome!",
+      "idWord": "Menurutmu bagaimana? — Menurutku itu keren!",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🤔</text></svg>"
+    },
+    {
+      "id": "d2",
+      "en": "May I join you?",
+      "reply": "Yes, please join us!",
+      "idWord": "Bolehkah aku ikut? — Ya, silakan bergabung!",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🫂</text></svg>"
+    },
+    {
+      "id": "d3",
+      "en": "How do we go there?",
+      "reply": "We can go by bus.",
+      "idWord": "Bagaimana kita ke sana? — Kita bisa naik bus.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚌</text></svg>"
+    },
+    {
+      "id": "d4",
+      "en": "Who is your favorite?",
+      "reply": "I like the brave hero.",
+      "idWord": "Siapa favoritmu? — Aku suka pahlawan pemberani.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦸</text></svg>"
+    },
+    {
+      "id": "d5",
+      "en": "When will we start?",
+      "reply": "We will start at nine.",
+      "idWord": "Kapan kita mulai? — Kita mulai jam sembilan.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🕘</text></svg>"
+    },
+    {
+      "id": "d6",
+      "en": "Why are you smiling?",
+      "reply": "Because today is fun!",
+      "idWord": "Kenapa kamu tersenyum? — Karena hari ini seru!",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😄</text></svg>"
+    },
+    {
+      "id": "d7",
+      "en": "Could you repeat that?",
+      "reply": "Sure, listen carefully!",
+      "idWord": "Bisa ulangi lagi? — Tentu, dengarkan baik-baik!",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👂</text></svg>"
+    },
+    {
+      "id": "d8",
+      "en": "Have a great weekend!",
+      "reply": "Thank you, you too!",
+      "idWord": "Selamat berakhir pekan! — Terima kasih, kamu juga!",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎉</text></svg>"
+    }
+  ]
+}

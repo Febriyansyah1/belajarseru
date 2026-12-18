@@ -1,0 +1,56 @@
+{
+  "id": "health",
+  "title": "Kesehatan",
+  "titleEn": "Health",
+  "introId": "Ayo belajar menjaga kesehatan dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "doctor",
+      "en": "Doctor",
+      "idWord": "Dokter",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👩‍⚕️</text></svg>"
+    },
+    {
+      "id": "stethoscope",
+      "en": "Stethoscope",
+      "idWord": "Stetoskop",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩺</text></svg>"
+    },
+    {
+      "id": "bandage",
+      "en": "Bandage",
+      "idWord": "Plester",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🩹</text></svg>"
+    },
+    {
+      "id": "medicine",
+      "en": "Medicine",
+      "idWord": "Obat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>💊</text></svg>"
+    },
+    {
+      "id": "heart",
+      "en": "Heart",
+      "idWord": "Jantung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>❤️</text></svg>"
+    },
+    {
+      "id": "hospital",
+      "en": "Hospital",
+      "idWord": "Rumah Sakit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏥</text></svg>"
+    },
+    {
+      "id": "ambulance",
+      "en": "Ambulance",
+      "idWord": "Ambulans",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🚑</text></svg>"
+    },
+    {
+      "id": "sleep",
+      "en": "Rest",
+      "idWord": "Istirahat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>😴</text></svg>"
+    }
+  ]
+}

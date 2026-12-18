@@ -1,0 +1,56 @@
+{
+  "id": "museum",
+  "title": "Museum",
+  "titleEn": "Museum",
+  "introId": "Ayo belajar museum dalam bahasa Inggris!",
+  "items": [
+    {
+      "id": "museum",
+      "en": "Museum",
+      "idWord": "Museum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🏛️</text></svg>"
+    },
+    {
+      "id": "dino",
+      "en": "Dinosaur",
+      "idWord": "Dinosaurus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🦖</text></svg>"
+    },
+    {
+      "id": "art",
+      "en": "Painting",
+      "idWord": "Lukisan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🖼️</text></svg>"
+    },
+    {
+      "id": "statue",
+      "en": "Statue",
+      "idWord": "Patung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🗿</text></svg>"
+    },
+    {
+      "id": "crown",
+      "en": "Crown",
+      "idWord": "Mahkota",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>👑</text></svg>"
+    },
+    {
+      "id": "coin",
+      "en": "Old Coin",
+      "idWord": "Koin Kuno",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🪙</text></svg>"
+    },
+    {
+      "id": "camera",
+      "en": "Photo",
+      "idWord": "Foto",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>📷</text></svg>"
+    },
+    {
+      "id": "ticket",
+      "en": "Ticket",
+      "idWord": "Tiket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎫</text></svg>"
+    }
+  ]
+}
