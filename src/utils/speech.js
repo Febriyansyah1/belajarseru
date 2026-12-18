@@ -35,8 +35,16 @@ export function subscribeSpeechMeta(cb) {
   return () => metaListeners.delete(cb);
 }
 
+let currentAudio = null;
+const AUDIO_CDN_BASE = 'https://cdn.jsdelivr.net/gh/Febriyansyah1/belajarseru-audio@main';
+
 export function stopSpeech() {
   speechToken += 1;
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio.currentTime = 0;
+    currentAudio = null;
+  }
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
     window.speechSynthesis.cancel();
   }
@@ -77,14 +85,63 @@ function pickVoice(lang) {
   );
 }
 
-export function speak(text, { lang = 'id-ID', rate = 0.95, pitch = 1.22, volume = 1.0 } = {}) {
+async function getAudioUrl(lang, text) {
+  if (typeof crypto === 'undefined' || !crypto.subtle) return null;
+  const langPrefix = lang.toLowerCase().split(/[-_]/)[0];
+  const key = `${langPrefix}|${text.trim()}`;
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key));
+  const hex = Array.from(new Uint8Array(buf))
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('')
+    .slice(0, 16);
+  return `${AUDIO_CDN_BASE}/${langPrefix}/${hex}.mp3`;
+}
+
+function playCdnAudio(url, text, token, volume) {
   return new Promise((resolve) => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
+    const audio = new Audio(url);
+    audio.volume = volume;
+    currentAudio = audio;
+
+    audio.onplay = () => {
+      if (token === speechToken) notify(true, text);
+    };
+    audio.onended = () => {
+      if (currentAudio === audio) currentAudio = null;
+      if (token === speechToken) notify(false, '');
+      resolve(true);
+    };
+    audio.onerror = () => {
+      if (currentAudio === audio) currentAudio = null;
+      resolve(false);
+    };
+
+    audio.play().catch(() => {
+      if (currentAudio === audio) currentAudio = null;
+      resolve(false);
+    });
+  });
+}
+
+export async function speak(text, { lang = 'id-ID', rate = 0.95, pitch = 1.22, volume = 1.0 } = {}) {
+  const token = speechToken;
+
+  try {
+    const cdnUrl = await getAudioUrl(lang, text);
+    if (cdnUrl && token === speechToken) {
+      const played = await playCdnAudio(cdnUrl, text, token, volume);
+      if (played || token !== speechToken) return;
+    }
+  } catch {
+    // Fallback to browser speechSynthesis
+  }
+
+  return new Promise((resolve) => {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window) || token !== speechToken) {
       resolve();
       return;
     }
 
-    const token = speechToken;
     const utter = new SpeechSynthesisUtterance(text);
     utter.lang = lang;
     utter.rate = rate;
