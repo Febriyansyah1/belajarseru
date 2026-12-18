@@ -43,6 +43,40 @@ export function stopSpeech() {
   notify(false);
 }
 
+let cachedVoices = [];
+
+function loadVoices() {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return [];
+  const voices = window.speechSynthesis.getVoices();
+  if (voices.length > 0) cachedVoices = voices;
+  return cachedVoices;
+}
+
+if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+  loadVoices();
+  if ('onvoiceschanged' in window.speechSynthesis) {
+    window.speechSynthesis.onvoiceschanged = loadVoices;
+  }
+}
+
+function pickVoice(lang) {
+  const voices = loadVoices();
+  if (!voices.length) return null;
+
+  const normalizedLang = lang.toLowerCase().replace('_', '-');
+  const langPrefix = normalizedLang.split('-')[0];
+
+  const exactMatches = voices.filter((v) => v.lang.toLowerCase().replace('_', '-') === normalizedLang);
+  const prefixMatches = voices.filter((v) => v.lang.toLowerCase().startsWith(langPrefix));
+  const pool = exactMatches.length > 0 ? exactMatches : prefixMatches;
+  if (!pool.length) return null;
+
+  return (
+    pool.find((v) => /google|natural|female|girl|siti|damayanti|zira|samantha|ting-ting|tingting|xiaoxiao|yunxi/i.test(v.name)) ||
+    pool[0]
+  );
+}
+
 export function speak(text, { lang = 'id-ID', rate = 0.95, pitch = 1.22, volume = 1.0 } = {}) {
   return new Promise((resolve) => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
@@ -57,12 +91,7 @@ export function speak(text, { lang = 'id-ID', rate = 0.95, pitch = 1.22, volume 
     utter.pitch = pitch;
     utter.volume = volume;
 
-    const voices = window.speechSynthesis.getVoices();
-    const langPrefix = lang.toLowerCase().slice(0, 2);
-    const langVoices = voices.filter((v) => v.lang.toLowerCase().startsWith(langPrefix));
-    const preferred =
-      langVoices.find((v) => /female|girl|natural|google|siti|damayanti|zira|samantha/i.test(v.name)) ||
-      langVoices[0];
+    const preferred = pickVoice(lang);
     if (preferred) utter.voice = preferred;
 
     utter.onstart = () => {

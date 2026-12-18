@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+:root {
+  color-scheme: light only;
+}
+
 @layer base {
   body {
     font-family: 'Fredoka', 'Nunito', ui-rounded, system-ui, sans-serif;
