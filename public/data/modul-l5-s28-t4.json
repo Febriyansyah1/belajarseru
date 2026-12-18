@@ -1,0 +1,53 @@
+{
+  "id": "l5-s28-t4",
+  "title": "Menghormati Perbedaan",
+  "titleEn": "Respecting Differences",
+  "introId": "Ayo baca dan pahami cerita tentang Menghormati Perbedaan!",
+  "items": [
+    {
+      "id": "l5-s28-t4-1",
+      "en": "Respecting Differences",
+      "idWord": "Menghormati Perbedaan",
+      "sentence": "Friends from different backgrounds teach us new perspectives.",
+      "sentenceId": "Teman dari latar belakang berbeda mengajari kita sudut pandang baru.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8D</text></svg>"
+    },
+    {
+      "id": "l5-s28-t4-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore respecting differences together.",
+      "sentenceId": "Pertama, kita menjelajahi menghormati perbedaan bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%96%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s28-t4-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s28-t4-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Friends from different backgrounds ___ us new perspectives.",
+      "answer": "teach",
+      "options": [
+        "teach",
+        "teaches",
+        "taught",
+        "teaching"
+      ],
+      "tip": "💡 Subjek jamak \"Friends\" memakai \"teach\"."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "l5-s23-t1",
+  "title": "Puncak Gunung",
+  "titleEn": "Mountain Peak",
+  "introId": "Ayo baca dan pahami cerita tentang Puncak Gunung!",
+  "items": [
+    {
+      "id": "l5-s23-t1-1",
+      "en": "Mountain Peak",
+      "idWord": "Puncak Gunung",
+      "sentence": "Cool clouds often wrap around the high mountain peak.",
+      "sentenceId": "Awan sejuk sering menyelimuti puncak gunung yang tinggi.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%94%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s23-t1-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore mountain peak together.",
+      "sentenceId": "Pertama, kita menjelajahi puncak gunung bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9B%B0%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s23-t1-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s23-t1-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Cool clouds often ___ around the high mountain peak.",
+      "answer": "wrap",
+      "options": [
+        "wrap",
+        "wraps",
+        "wrapped",
+        "wrapping"
+      ],
+      "tip": "💡 Subjek jamak \"Cool clouds\" memakai \"wrap\"."
+    }
+  ]
+}

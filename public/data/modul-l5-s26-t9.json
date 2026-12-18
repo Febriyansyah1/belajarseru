@@ -1,0 +1,53 @@
+{
+  "id": "l5-s26-t9",
+  "title": "Kotak P3K",
+  "titleEn": "First Aid Kit",
+  "introId": "Ayo baca dan pahami cerita tentang Kotak P3K!",
+  "items": [
+    {
+      "id": "l5-s26-t9-1",
+      "en": "First Aid Kit",
+      "idWord": "Kotak P3K",
+      "sentence": "Every hiking group carries a compact first aid kit.",
+      "sentenceId": "Setiap kelompok pendaki membawa kotak P3K yang ringkas.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%B0</text></svg>"
+    },
+    {
+      "id": "l5-s26-t9-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore first aid kit together.",
+      "sentenceId": "Pertama, kita menjelajahi kotak p3k bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%95%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s26-t9-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s26-t9-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Every hiking group ___ a compact first aid kit.",
+      "answer": "carries",
+      "options": [
+        "carry",
+        "carries",
+        "carried",
+        "carrying"
+      ],
+      "tip": "💡 Subjek tunggal \"Every hiking group\" memakai \"carries\"."
+    }
+  ]
+}

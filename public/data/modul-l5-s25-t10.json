@@ -1,0 +1,53 @@
+{
+  "id": "l5-s25-t10",
+  "title": "Layang-Layang Hias",
+  "titleEn": "Decorated Kite",
+  "introId": "Ayo baca dan pahami cerita tentang Layang-Layang Hias!",
+  "items": [
+    {
+      "id": "l5-s25-t10-1",
+      "en": "Decorated Kite",
+      "idWord": "Layang-Layang Hias",
+      "sentence": "Bright kites danced high in the breezy afternoon sky.",
+      "sentenceId": "Layang-layang cerah menari tinggi di langit sore yang berangin.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AA%81</text></svg>"
+    },
+    {
+      "id": "l5-s25-t10-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore decorated kite together.",
+      "sentenceId": "Pertama, kita menjelajahi layang-layang hias bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%AD</text></svg>"
+    },
+    {
+      "id": "l5-s25-t10-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s25-t10-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Bright kites ___ high in the breezy afternoon sky.",
+      "answer": "danced",
+      "options": [
+        "dance",
+        "danced",
+        "dancing",
+        "dances"
+      ],
+      "tip": "💡 Gunakan \"danced\" untuk kejadian yang sudah berlalu."
+    }
+  ]
+}

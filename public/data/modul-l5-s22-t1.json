@@ -1,0 +1,53 @@
+{
+  "id": "l5-s22-t1",
+  "title": "Alat Musik Angklung",
+  "titleEn": "Bamboo Angklung",
+  "introId": "Ayo baca dan pahami cerita tentang Alat Musik Angklung!",
+  "items": [
+    {
+      "id": "l5-s22-t1-1",
+      "en": "Bamboo Angklung",
+      "idWord": "Alat Musik Angklung",
+      "sentence": "Players shake bamboo angklung together to create harmony.",
+      "sentenceId": "Pemain menggoyangkan angklung bambu bersama untuk menciptakan harmoni.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%8B</text></svg>"
+    },
+    {
+      "id": "l5-s22-t1-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore bamboo angklung together.",
+      "sentenceId": "Pertama, kita menjelajahi alat musik angklung bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%B5</text></svg>"
+    },
+    {
+      "id": "l5-s22-t1-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s22-t1-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Players ___ bamboo angklung together to create harmony.",
+      "answer": "shake",
+      "options": [
+        "shake",
+        "shakes",
+        "shook",
+        "shaking"
+      ],
+      "tip": "💡 Subjek jamak \"Players\" memakai \"shake\"."
+    }
+  ]
+}

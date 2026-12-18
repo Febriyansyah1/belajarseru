@@ -1,0 +1,53 @@
+{
+  "id": "l5-s27-t3",
+  "title": "Judul Menarik",
+  "titleEn": "Catchy Headline",
+  "introId": "Ayo baca dan pahami cerita tentang Judul Menarik!",
+  "items": [
+    {
+      "id": "l5-s27-t3-1",
+      "en": "Catchy Headline",
+      "idWord": "Judul Menarik",
+      "sentence": "A clear headline summarizes the main idea of a story.",
+      "sentenceId": "Judul yang jelas merangkum ide utama sebuah berita.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%8D%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s27-t3-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore catchy headline together.",
+      "sentenceId": "Pertama, kita menjelajahi judul menarik bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%B0</text></svg>"
+    },
+    {
+      "id": "l5-s27-t3-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s27-t3-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "A clear headline ___ the main idea of a story.",
+      "answer": "summarizes",
+      "options": [
+        "summarize",
+        "summarizes",
+        "summarized",
+        "summarizing"
+      ],
+      "tip": "💡 Subjek tunggal \"A clear headline\" memakai \"summarizes\"."
+    }
+  ]
+}

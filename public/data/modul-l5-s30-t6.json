@@ -1,0 +1,53 @@
+{
+  "id": "l5-s30-t6",
+  "title": "Celengan Botol",
+  "titleEn": "Bottle Piggy Bank",
+  "introId": "Ayo baca dan pahami cerita tentang Celengan Botol!",
+  "items": [
+    {
+      "id": "l5-s30-t6-1",
+      "en": "Bottle Piggy Bank",
+      "idWord": "Celengan Botol",
+      "sentence": "Turn an empty plastic bottle into a cute coin bank.",
+      "sentenceId": "Ubah botol plastik kosong menjadi celengan koin yang lucu.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%BE</text></svg>"
+    },
+    {
+      "id": "l5-s30-t6-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore bottle piggy bank together.",
+      "sentenceId": "Pertama, kita menjelajahi celengan botol bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%B6</text></svg>"
+    },
+    {
+      "id": "l5-s30-t6-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s30-t6-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "___ an empty plastic bottle into a cute coin bank.",
+      "answer": "Turn",
+      "options": [
+        "Turn",
+        "Turns",
+        "Turned",
+        "Turning"
+      ],
+      "tip": "💡 Kalimat instruksi diawali kata kerja dasar (\"Turn\")."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "l5-s22-t5",
+  "title": "Irama & Tempo",
+  "titleEn": "Rhythm & Tempo",
+  "introId": "Ayo baca dan pahami cerita tentang Irama & Tempo!",
+  "items": [
+    {
+      "id": "l5-s22-t5-1",
+      "en": "Rhythm & Tempo",
+      "idWord": "Irama & Tempo",
+      "sentence": "A steady beat helps musicians stay in time together.",
+      "sentenceId": "Ketukan yang stabil membantu musisi tetap kompak bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%B1%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s22-t5-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore rhythm & tempo together.",
+      "sentenceId": "Pertama, kita menjelajahi irama & tempo bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%B5</text></svg>"
+    },
+    {
+      "id": "l5-s22-t5-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s22-t5-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "A steady beat ___ musicians stay in time together.",
+      "answer": "helps",
+      "options": [
+        "help",
+        "helps",
+        "helped",
+        "helping"
+      ],
+      "tip": "💡 Subjek tunggal \"A steady beat\" memakai \"helps\"."
+    }
+  ]
+}

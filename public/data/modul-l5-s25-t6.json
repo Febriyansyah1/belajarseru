@@ -1,0 +1,53 @@
+{
+  "id": "l5-s25-t6",
+  "title": "Upacara Panen",
+  "titleEn": "Harvest Festival",
+  "introId": "Ayo baca dan pahami cerita tentang Upacara Panen!",
+  "items": [
+    {
+      "id": "l5-s25-t6-1",
+      "en": "Harvest Festival",
+      "idWord": "Upacara Panen",
+      "sentence": "Villagers gathered to give thanks for a rich rice harvest.",
+      "sentenceId": "Penduduk desa berkumpul untuk bersyukur atas panen padi yang melimpah.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%BE</text></svg>"
+    },
+    {
+      "id": "l5-s25-t6-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore harvest festival together.",
+      "sentenceId": "Pertama, kita menjelajahi upacara panen bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%AD</text></svg>"
+    },
+    {
+      "id": "l5-s25-t6-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s25-t6-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Villagers ___ to give thanks for a rich rice harvest.",
+      "answer": "gathered",
+      "options": [
+        "gather",
+        "gathered",
+        "gathering",
+        "gathers"
+      ],
+      "tip": "💡 Gunakan \"gathered\" untuk perayaan yang sudah lewat."
+    }
+  ]
+}

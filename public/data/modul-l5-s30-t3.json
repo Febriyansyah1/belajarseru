@@ -1,0 +1,53 @@
+{
+  "id": "l5-s30-t3",
+  "title": "Kartu Ucapan",
+  "titleEn": "Greeting Card",
+  "introId": "Ayo baca dan pahami cerita tentang Kartu Ucapan!",
+  "items": [
+    {
+      "id": "l5-s30-t3-1",
+      "en": "Greeting Card",
+      "idWord": "Kartu Ucapan",
+      "sentence": "Handmade cards show extra care for someone special.",
+      "sentenceId": "Kartu buatan tangan menunjukkan perhatian lebih untuk orang spesial.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%8C</text></svg>"
+    },
+    {
+      "id": "l5-s30-t3-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore greeting card together.",
+      "sentenceId": "Pertama, kita menjelajahi kartu ucapan bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%B6</text></svg>"
+    },
+    {
+      "id": "l5-s30-t3-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s30-t3-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Handmade cards ___ extra care for someone special.",
+      "answer": "show",
+      "options": [
+        "show",
+        "shows",
+        "showed",
+        "showing"
+      ],
+      "tip": "💡 Subjek jamak \"Handmade cards\" memakai \"show\"."
+    }
+  ]
+}

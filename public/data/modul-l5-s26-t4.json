@@ -1,0 +1,53 @@
+{
+  "id": "l5-s26-t4",
+  "title": "Api Unggun Aman",
+  "titleEn": "Safe Campfire",
+  "introId": "Ayo baca dan pahami cerita tentang Api Unggun Aman!",
+  "items": [
+    {
+      "id": "l5-s26-t4-1",
+      "en": "Safe Campfire",
+      "idWord": "Api Unggun Aman",
+      "sentence": "Always pour water on ashes before leaving a campsite.",
+      "sentenceId": "Selalu siramkan air pada abu sebelum meninggalkan perkemahan.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%A5</text></svg>"
+    },
+    {
+      "id": "l5-s26-t4-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore safe campfire together.",
+      "sentenceId": "Pertama, kita menjelajahi api unggun aman bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%95%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s26-t4-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s26-t4-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Always ___ water on ashes before leaving a campsite.",
+      "answer": "pour",
+      "options": [
+        "pour",
+        "pours",
+        "poured",
+        "pouring"
+      ],
+      "tip": "💡 Setelah \"Always\" pada kalimat perintah, gunakan \"pour\"."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "l5-s30-t5",
+  "title": "Cat Air",
+  "titleEn": "Watercolor Art",
+  "introId": "Ayo baca dan pahami cerita tentang Cat Air!",
+  "items": [
+    {
+      "id": "l5-s30-t5-1",
+      "en": "Watercolor Art",
+      "idWord": "Cat Air",
+      "sentence": "Add a little water to blend soft pastel colors smoothly.",
+      "sentenceId": "Tambahkan sedikit air untuk membaurkan warna pastel lembut dengan mulus.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%A8</text></svg>"
+    },
+    {
+      "id": "l5-s30-t5-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore watercolor art together.",
+      "sentenceId": "Pertama, kita menjelajahi cat air bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%B6</text></svg>"
+    },
+    {
+      "id": "l5-s30-t5-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s30-t5-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "___ a little water to blend soft pastel colors smoothly.",
+      "answer": "Add",
+      "options": [
+        "Add",
+        "Adds",
+        "Added",
+        "Adding"
+      ],
+      "tip": "💡 Kalimat instruksi diawali kata kerja dasar (\"Add\")."
+    }
+  ]
+}

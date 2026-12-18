@@ -1,0 +1,53 @@
+{
+  "id": "l5-s22-t11",
+  "title": "Menghargai Musik",
+  "titleEn": "Music Appreciation",
+  "introId": "Ayo baca dan pahami cerita tentang Menghargai Musik!",
+  "items": [
+    {
+      "id": "l5-s22-t11-1",
+      "en": "Music Appreciation",
+      "idWord": "Menghargai Musik",
+      "sentence": "Listening to calm music helps us relax after studying.",
+      "sentenceId": "Mendengarkan musik tenang membantu kita rileks setelah belajar.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%B6</text></svg>"
+    },
+    {
+      "id": "l5-s22-t11-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore music appreciation together.",
+      "sentenceId": "Pertama, kita menjelajahi menghargai musik bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%B5</text></svg>"
+    },
+    {
+      "id": "l5-s22-t11-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s22-t11-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Listening to calm music ___ us relax after studying.",
+      "answer": "helps",
+      "options": [
+        "help",
+        "helps",
+        "helped",
+        "helping"
+      ],
+      "tip": "💡 Frasa tunggal \"Listening to calm music\" memakai \"helps\"."
+    }
+  ]
+}

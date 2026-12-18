@@ -1,0 +1,53 @@
+{
+  "id": "l5-s28-t3",
+  "title": "Hak & Kewajiban",
+  "titleEn": "Rights & Duties",
+  "introId": "Ayo baca dan pahami cerita tentang Hak & Kewajiban!",
+  "items": [
+    {
+      "id": "l5-s28-t3-1",
+      "en": "Rights & Duties",
+      "idWord": "Hak & Kewajiban",
+      "sentence": "Every student has the right to learn in peace.",
+      "sentenceId": "Setiap siswa berhak belajar dengan tenang.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%96%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s28-t3-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore rights & duties together.",
+      "sentenceId": "Pertama, kita menjelajahi hak & kewajiban bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%96%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s28-t3-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s28-t3-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Every student ___ the right to learn in peace.",
+      "answer": "has",
+      "options": [
+        "have",
+        "has",
+        "had",
+        "having"
+      ],
+      "tip": "💡 Subjek tunggal \"Every student\" memakai \"has\"."
+    }
+  ]
+}

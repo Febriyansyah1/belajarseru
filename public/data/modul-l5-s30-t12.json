@@ -1,0 +1,53 @@
+{
+  "id": "l5-s30-t12",
+  "title": "Bangga Berkarya",
+  "titleEn": "Proud Creator",
+  "introId": "Ayo baca dan pahami cerita tentang Bangga Berkarya!",
+  "items": [
+    {
+      "id": "l5-s30-t12-1",
+      "en": "Proud Creator",
+      "idWord": "Bangga Berkarya",
+      "sentence": "Making something with your own hands feels truly wonderful.",
+      "sentenceId": "Membuat sesuatu dengan tanganmu sendiri terasa sungguh luar biasa.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s30-t12-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore proud creator together.",
+      "sentenceId": "Pertama, kita menjelajahi bangga berkarya bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%B6</text></svg>"
+    },
+    {
+      "id": "l5-s30-t12-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s30-t12-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Making something with your own hands ___ truly wonderful.",
+      "answer": "feels",
+      "options": [
+        "feel",
+        "feels",
+        "felt",
+        "feeling"
+      ],
+      "tip": "💡 Frasa tunggal \"Making something...\" memakai \"feels\"."
+    }
+  ]
+}

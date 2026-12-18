@@ -1,0 +1,53 @@
+{
+  "id": "l5-s31-t7",
+  "title": "Menang & Kalah",
+  "titleEn": "Winning & Losing",
+  "introId": "Ayo baca dan pahami cerita tentang Menang & Kalah!",
+  "items": [
+    {
+      "id": "l5-s31-t7-1",
+      "en": "Winning & Losing",
+      "idWord": "Menang & Kalah",
+      "sentence": "Congratulate the winner and learn from every experience.",
+      "sentenceId": "Ucapkan selamat kepada pemenang dan belajarlah dari setiap pengalaman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    },
+    {
+      "id": "l5-s31-t7-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore winning & losing together.",
+      "sentenceId": "Pertama, kita menjelajahi menang & kalah bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%86</text></svg>"
+    },
+    {
+      "id": "l5-s31-t7-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s31-t7-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "___ the winner and learn from every experience.",
+      "answer": "Congratulate",
+      "options": [
+        "Congratulate",
+        "Congratulates",
+        "Congratulated",
+        "Congratulating"
+      ],
+      "tip": "💡 Kalimat ajakan diawali kata kerja dasar (\"Congratulate\")."
+    }
+  ]
+}

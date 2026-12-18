@@ -1,0 +1,53 @@
+{
+  "id": "l5-s28-t1",
+  "title": "Aturan Bersama",
+  "titleEn": "Shared Rules",
+  "introId": "Ayo baca dan pahami cerita tentang Aturan Bersama!",
+  "items": [
+    {
+      "id": "l5-s28-t1-1",
+      "en": "Shared Rules",
+      "idWord": "Aturan Bersama",
+      "sentence": "Fair rules keep everyone safe in the classroom.",
+      "sentenceId": "Aturan yang adil menjaga semua orang aman di ruang kelas.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%9C</text></svg>"
+    },
+    {
+      "id": "l5-s28-t1-2",
+      "en": "First",
+      "idWord": "Pertama",
+      "sentence": "First, we explore shared rules together.",
+      "sentenceId": "Pertama, kita menjelajahi aturan bersama bersama.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%96%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "l5-s28-t1-3",
+      "en": "Next",
+      "idWord": "Berikutnya",
+      "sentence": "Next, we practice new English sentences with confidence.",
+      "sentenceId": "Berikutnya, kita berlatih kalimat bahasa Inggris baru dengan percaya diri.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "l5-s28-t1-4",
+      "en": "Finally",
+      "idWord": "Akhirnya",
+      "sentence": "Finally, we can share this story clearly with our friends.",
+      "sentenceId": "Akhirnya, kita bisa membagikan kisah ini dengan jelas kepada teman-teman.",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    }
+  ],
+  "grammar": [
+    {
+      "prompt": "Fair rules ___ everyone safe in the classroom.",
+      "answer": "keep",
+      "options": [
+        "keep",
+        "keeps",
+        "kept",
+        "keeping"
+      ],
+      "tip": "💡 Subjek jamak \"Fair rules\" memakai \"keep\"."
+    }
+  ]
+}
