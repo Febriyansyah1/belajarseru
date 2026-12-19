@@ -35,7 +35,7 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
     return (
       <div className="w-full max-w-2xl mx-auto">
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-          {COLORING_LEVELS.map((lvl) => (
+          {COLORING_LEVELS.map((lvl, idx) => (
             <button
               key={lvl.id}
               type="button"
@@ -44,7 +44,8 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
                 setSelectedLevelId(lvl.id);
                 setSelectedTemplateIdx(null);
               }}
-              className={`rounded-3xl border-4 border-b-8 ${lvl.color} p-5 text-center shadow-md hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer flex flex-col items-center gap-2`}
+              style={{ animationDelay: `${(idx % 4) * 0.35}s` }}
+              className={`rounded-3xl border-4 border-b-8 ${lvl.color} p-5 text-center shadow-md animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer flex flex-col items-center gap-2`}
             >
               <span className="text-4xl">{lvl.icon}</span>
               <h3 className="text-xl font-bold text-slate-800">{lvl.title}</h3>

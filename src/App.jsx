@@ -385,6 +385,13 @@ export default function App() {
             icon: '🎮',
             count: modules.filter((m) => m.category === 'english' && !m.comingSoon).length,
           });
+          categoriesMap.set('coding', {
+            id: 'coding',
+            title: 'Coding Anak',
+            icon: '💻',
+            comingSoon: true,
+            count: 0,
+          });
           const categories = Array.from(categoriesMap.values());
           const categoryModules = modules.filter((m) => m.category === selectedCategory);
 
@@ -426,25 +433,26 @@ export default function App() {
                 </div>
               ) : !selectedCategory ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {categories.map((cat) => {
-                    const isMathSoon = cat.id === 'math';
+                  {categories.map((cat, idx) => {
+                    const isComingSoon = cat.id === 'math' || Boolean(cat.comingSoon);
                     return (
                       <button
                         key={cat.id}
                         type="button"
-                        disabled={isMathSoon}
+                        disabled={isComingSoon}
                         onClick={() => {
-                          if (isMathSoon) return;
+                          if (isComingSoon) return;
                           playPop();
                           setSelectedCategory(cat.id);
                         }}
+                        style={!isComingSoon ? { animationDelay: `${(idx % 4) * 0.35}s` } : undefined}
                         className={`relative rounded-3xl border-4 border-b-8 bg-white/95 p-5 text-left shadow-md transition-all flex items-center gap-4 ${
-                          isMathSoon
+                          isComingSoon
                             ? 'border-slate-300 opacity-70 cursor-not-allowed'
                             : 'border-sky-400 animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 cursor-pointer'
                         }`}
                       >
-                        {isMathSoon && (
+                        {isComingSoon && (
                           <span className="absolute top-3 right-3 bg-slate-200 text-slate-600 text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-slate-300">
                             Segera Hadir
                           </span>
@@ -470,7 +478,7 @@ export default function App() {
                         <div>
                           <h3 className="text-xl font-bold text-slate-800">{cat.title}</h3>
                           <p className="text-xs font-bold text-sky-600 mt-0.5">
-                            {isMathSoon
+                            {isComingSoon
                               ? 'Segera Hadir'
                               : `${cat.count} Tema • ${(cat.count * 8).toLocaleString('id-ID')}+ Kosakata`}
                           </p>

@@ -216,7 +216,7 @@ export default function EnglishMemoryArcade({ modules = [], childName = 'Teman',
     return (
       <div className="w-full max-w-2xl mx-auto">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {GAMES.map((g) => (
+          {GAMES.map((g, idx) => (
             <button
               key={g.id}
               type="button"
@@ -225,7 +225,8 @@ export default function EnglishMemoryArcade({ modules = [], childName = 'Teman',
                 setSelectedGame(g.id);
                 setRound(1);
               }}
-              className={`rounded-3xl border-4 border-b-8 ${g.color} p-5 text-left shadow-md hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all flex items-center gap-4 cursor-pointer`}
+              style={{ animationDelay: `${(idx % 4) * 0.35}s` }}
+              className={`rounded-3xl border-4 border-b-8 ${g.color} p-5 text-left shadow-md animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all flex items-center gap-4 cursor-pointer`}
             >
               <div className="w-14 h-14 rounded-2xl bg-white border-2 border-white flex items-center justify-center text-3xl shadow-xs shrink-0">
                 {g.icon}

@@ -182,7 +182,7 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
           ✏️ Pilih Kategori Jiplak!
         </p>
         <div className="grid grid-cols-2 gap-4">
-          {TRACE_CATEGORIES.map((c) => (
+          {TRACE_CATEGORIES.map((c, idx) => (
             <button
               key={c.id}
               type="button"
@@ -191,7 +191,8 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
                 setCatId(c.id);
                 setItemIdx(null);
               }}
-              className={`rounded-3xl border-4 border-b-8 ${c.color} p-5 text-center shadow-md hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer flex flex-col items-center gap-2`}
+              style={{ animationDelay: `${(idx % 4) * 0.35}s` }}
+              className={`rounded-3xl border-4 border-b-8 ${c.color} p-5 text-center shadow-md animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer flex flex-col items-center gap-2`}
             >
               <span className="text-4xl">{c.icon}</span>
               <h3 className="text-xl font-bold text-slate-800">{c.title}</h3>

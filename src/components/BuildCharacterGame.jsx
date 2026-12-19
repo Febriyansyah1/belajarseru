@@ -130,9 +130,10 @@ export default function BuildCharacterGame({ childName = 'Teman', onLockedClick 
                   setShowcaseMode(false);
                   speak(c.speakEn, { lang: 'en-US', rate: 0.9, pitch: 1.25 });
                 }}
+                style={{ animationDelay: `${(idx % 4) * 0.35}s` }}
                 className={`relative rounded-3xl border-4 border-b-8 ${
                   isLocked ? 'bg-slate-100 border-slate-300 opacity-80' : c.cardBg
-                } p-5 flex flex-col items-center justify-center gap-2 shadow-md hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer`}
+                } p-5 flex flex-col items-center justify-center gap-2 shadow-md animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer`}
               >
                 {isLocked && (
                   <span className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-amber-400 border-2 border-white text-amber-950 flex items-center justify-center shadow">

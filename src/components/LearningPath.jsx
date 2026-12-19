@@ -103,13 +103,14 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
                       mod.comingSoon
                         ? 'bg-slate-200 border-slate-400 opacity-70 cursor-not-allowed'
                         : isLocked
-                        ? 'bg-slate-200 border-slate-400 opacity-85 hover:scale-105 cursor-pointer'
+                        ? 'bg-slate-200 border-slate-400 opacity-85 animate-float-slow hover:scale-105 cursor-pointer'
                         : isCompleted
-                        ? 'bg-amber-300 border-amber-500 hover:scale-105 active:translate-y-1 active:border-b-4 cursor-pointer'
+                        ? 'bg-amber-300 border-amber-500 animate-float-slow hover:scale-105 active:translate-y-1 active:border-b-4 cursor-pointer'
                         : isActive
                         ? 'bg-emerald-400 border-emerald-600 ring-8 ring-emerald-200/70 animate-float-slow hover:scale-105 active:translate-y-1 active:border-b-4 cursor-pointer'
-                        : 'bg-sky-300 border-sky-500 hover:scale-105 active:translate-y-1 active:border-b-4 cursor-pointer'
+                        : 'bg-sky-300 border-sky-500 animate-float-slow hover:scale-105 active:translate-y-1 active:border-b-4 cursor-pointer'
                     }`}
+                    style={!mod.comingSoon ? { animationDelay: `${(idx % 4) * 0.35}s` } : undefined}
                   >
                     {mod.icon.startsWith('/') ? (
                       <img src={mod.icon} alt={mod.title} className="w-12 h-12 object-contain" />
@@ -191,9 +192,10 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
                         mods: chunk.mods,
                       });
                     }}
-                    className={`relative rounded-3xl border-4 border-b-8 bg-gradient-to-br ${colorClass} p-4 flex flex-col items-center justify-center gap-2 shadow-md hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer ${
+                    className={`relative rounded-3xl border-4 border-b-8 bg-gradient-to-br ${colorClass} p-4 flex flex-col items-center justify-center gap-2 shadow-md animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer ${
                       isActiveSeri ? 'ring-4 ring-amber-300' : ''
                     } ${isSeriLocked ? 'opacity-85' : ''}`}
+                    style={{ animationDelay: `${(cIdx % 4) * 0.35}s` }}
                   >
                     {isSeriLocked && (
                       <span className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-amber-400 border-2 border-white text-amber-950 flex items-center justify-center shadow">
