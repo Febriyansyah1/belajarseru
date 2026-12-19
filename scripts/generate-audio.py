@@ -43,11 +43,17 @@ def collect_texts():
         if isinstance(data.get("introId"), str) and data["introId"].strip():
             pairs.add(("id", data["introId"].strip()))
 
+        mod_lang = str(data.get("lang", "en-US")).lower()
         for item in data.get("items", []):
             if isinstance(item.get("idWord"), str) and item["idWord"].strip():
                 pairs.add(("id", item["idWord"].strip()))
             if isinstance(item.get("en"), str) and item["en"].strip():
-                pairs.add(("en", item["en"].strip()))
+                if mod_lang.startswith("zh"):
+                    pairs.add(("zh", item["en"].strip().split(" ")[0]))
+                else:
+                    pairs.add(("en", item["en"].strip()))
+            if isinstance(item.get("sentence"), str) and item["sentence"].strip():
+                pairs.add(("en", item["sentence"].strip()))
             if isinstance(item.get("zh"), str) and item["zh"].strip():
                 pairs.add(("zh", item["zh"].strip()))
             if isinstance(item.get("hanzi"), str) and item["hanzi"].strip():

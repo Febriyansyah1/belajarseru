@@ -1,5 +1,5 @@
 import React from 'react';
-import { Volume2, Maximize2, Minimize2, Star, Home, UserCheck, Music } from 'lucide-react';
+import { Volume2, Maximize2, Minimize2, Star, Home, UserCheck, Music, ArrowLeft } from 'lucide-react';
 
 export default function Header({
   stars = 0,
@@ -7,6 +7,8 @@ export default function Header({
   showProgress = false,
   showHome = false,
   onHome,
+  showBack = false,
+  onBack,
   onRepeatAudio,
   showAudioBtn = false,
   isBgmMuted = false,
@@ -18,6 +20,18 @@ export default function Header({
   return (
     <header className="w-full max-w-4xl mx-auto px-3 pt-3 pb-2 flex items-center justify-between gap-2 z-20">
       <div className="flex items-center gap-2">
+        {showBack && (
+          <button
+            type="button"
+            onClick={onBack}
+            aria-label="Kembali"
+            className="h-11 rounded-full bg-white border-4 border-rose-400 border-b-8 px-3 flex items-center justify-center gap-1 text-rose-600 font-bold text-xs sm:text-sm active:translate-y-1 active:border-b-4 transition-all shadow-sm cursor-pointer"
+          >
+            <ArrowLeft className="w-4 h-4 stroke-[3]" />
+            <span className="hidden sm:inline">Kembali</span>
+          </button>
+        )}
+
         {showHome && (
           <button
             type="button"

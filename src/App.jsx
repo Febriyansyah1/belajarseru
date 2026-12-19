@@ -163,6 +163,19 @@ export default function App() {
             stars={progress.stars}
             progressPercent={quizProgress}
             showProgress={screen === 'module' && mode === 'quiz'}
+            showBack={screen !== 'start'}
+            onBack={() => {
+              stopSpeech();
+              playPop();
+              if (screen === 'module' || screen === 'celebrate') {
+                handleGoHome();
+              } else if (screen === 'home' && selectedCategory) {
+                setSelectedCategory(null);
+                setSelectedLevel('all');
+              } else {
+                setScreen('start');
+              }
+            }}
             showHome={true}
             onHome={() => {
               if (screen === 'home' && !selectedCategory) {
@@ -431,6 +444,15 @@ export default function App() {
             {/* Mascot & Mode Toggle */}
             <div className="w-full max-w-2xl flex flex-col sm:flex-row items-center justify-between gap-3 bg-white/85 border-3 border-sky-200 rounded-3xl p-3.5 shadow-xs">
               <div className="flex items-center gap-3">
+                <button
+                  type="button"
+                  onClick={handleGoHome}
+                  aria-label="Kembali"
+                  className="rounded-full bg-rose-100 border-2 border-rose-300 px-3 py-1.5 text-xs font-bold text-rose-700 flex items-center gap-1 hover:bg-rose-200 cursor-pointer shrink-0"
+                >
+                  <ArrowLeft className="w-3.5 h-3.5" />
+                  Kembali
+                </button>
                 <Mascot isSpeaking={isSpeaking} />
                 <div>
                   <h2 className="text-xl font-bold text-slate-800 leading-tight">

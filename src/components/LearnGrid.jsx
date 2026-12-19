@@ -48,7 +48,8 @@ export default function LearnGrid({ items = [], childName = 'Teman', isPhraseMod
   };
 
   const handleTap = async (item) => {
-    if (transitioning || isSpeaking) return;
+    if (transitioning) return;
+    stopSpeech();
 
     playPop();
     setActiveItem(item.id);
@@ -151,11 +152,11 @@ export default function LearnGrid({ items = [], childName = 'Teman', isPhraseMod
               } p-4 flex flex-col items-center justify-center gap-2 shadow-md active:translate-y-1 active:border-b-4 transition-all cursor-pointer ${
                 isBouncing
                   ? 'scale-105 ring-4 ring-white'
-                  : !isTapped && !isSpeaking
+                  : !isTapped
                   ? 'animate-wiggle hover:scale-[1.03]'
                   : 'hover:scale-[1.02]'
-              } ${isSpeaking ? 'opacity-90 cursor-wait' : 'cursor-pointer'}`}
-              style={!isTapped && !isSpeaking ? { animationDelay: `${(idx % 4) * 0.25}s` } : undefined}
+              } cursor-pointer`}
+              style={!isTapped ? { animationDelay: `${(idx % 4) * 0.25}s` } : undefined}
             >
               {isTapped ? (
                 <span className="absolute top-2 right-2 w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-xs">
