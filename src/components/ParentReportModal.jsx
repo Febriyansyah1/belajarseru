@@ -101,7 +101,7 @@ export default function ParentReportModal({
 
   return (
     <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
-      <div className="w-full max-w-md bg-white rounded-3xl border-4 border-sky-400 border-b-8 p-6 shadow-2xl animate-pop-in relative">
+      <div className="w-full max-w-md bg-white rounded-3xl border-4 border-sky-400 border-b-8 p-6 shadow-2xl animate-pop-in relative max-h-[92vh] overflow-y-auto overscroll-contain">
         <button
           type="button"
           onClick={handleClose}

@@ -366,7 +366,7 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
 
   return (
     <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
-      <div className="w-full max-w-3xl bg-white rounded-3xl border-4 border-indigo-400 border-b-8 p-5 sm:p-6 shadow-2xl animate-pop-in relative max-h-[92vh] overflow-y-auto">
+      <div className="w-full max-w-3xl bg-white rounded-3xl border-4 border-indigo-400 border-b-8 p-5 sm:p-6 shadow-2xl animate-pop-in relative max-h-[92vh] overflow-y-auto overscroll-contain">
         <button
           type="button"
           onClick={onClose}

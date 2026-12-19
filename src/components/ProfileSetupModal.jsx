@@ -16,7 +16,7 @@ export default function ProfileSetupModal({ initialProfile, onSave }) {
     <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
       <form
         onSubmit={handleSubmit}
-        className="w-full max-w-md bg-white rounded-3xl border-4 border-sky-400 border-b-8 p-6 shadow-2xl animate-pop-in"
+        className="w-full max-w-md bg-white rounded-3xl border-4 border-sky-400 border-b-8 p-6 shadow-2xl animate-pop-in max-h-[92vh] overflow-y-auto overscroll-contain"
       >
         <div className="flex items-center justify-center gap-2 mb-2">
           <div className="w-12 h-12 rounded-full bg-sky-100 border-3 border-sky-300 flex items-center justify-center text-sky-600">

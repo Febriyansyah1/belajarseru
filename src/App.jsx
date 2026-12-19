@@ -199,7 +199,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen w-full bg-gradient-to-b from-sky-100 via-amber-50 to-emerald-50 relative overflow-hidden flex flex-col">
+    <div className="min-h-screen w-full bg-gradient-to-b from-sky-100 via-amber-50 to-emerald-50 relative overflow-x-hidden flex flex-col">
       {/* Decorative soft clouds & stars */}
       <svg
         className="pointer-events-none fixed top-6 left-4 w-28 h-16 text-white/70 animate-float-slow"
@@ -320,7 +320,7 @@ export default function App() {
             <button
               type="button"
               onClick={handleStartApp}
-              className="w-full sm:w-auto rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-8 px-10 py-4 text-white font-bold text-2xl flex items-center justify-center gap-3 mx-auto shadow-lg animate-bounce active:translate-y-1 active:border-b-4 hover:scale-105 transition-all cursor-pointer"
+              className="w-full sm:w-auto rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-8 px-10 py-4 text-white font-bold text-2xl flex items-center justify-center gap-3 mx-auto shadow-lg animate-bounce promo-shine active:translate-y-1 active:border-b-4 hover:scale-105 transition-all cursor-pointer"
             >
               <Play className="w-7 h-7 fill-white" />
               MULAI BELAJAR
@@ -349,7 +349,7 @@ export default function App() {
                     playPop();
                     setPromoOpen(true);
                   }}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-gradient-to-r from-amber-300 to-yellow-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:brightness-105 transition-all shadow-xs cursor-pointer animate-promo-cta"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-gradient-to-r from-amber-300 to-yellow-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:brightness-105 transition-all shadow-sm cursor-pointer animate-wiggle promo-shine"
                 >
                   🔥 Promo 1 Tahun Rp 99rb
                 </button>
