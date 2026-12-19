@@ -129,6 +129,22 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
     }
   };
 
+  const handleToggleActive = async (lic) => {
+    playPop();
+    try {
+      const res = await fetch(`/api/admin/licenses/${lic.id}`, {
+        method: 'PATCH',
+        headers,
+        body: JSON.stringify({ isActive: lic.is_active !== 1 }),
+      });
+      if (!res.ok) throw new Error('Gagal mengubah status');
+      playDing();
+      fetchData();
+    } catch (err) {
+      setError(err.message);
+    }
+  };
+
   const handleDelete = async (id) => {
     playPop();
     try {
@@ -388,6 +404,11 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
                         <span className="bg-amber-100 border border-amber-300 text-amber-900 text-xs font-mono font-bold px-2 py-0.5 rounded-lg">
                           {lic.license_key}
                         </span>
+                        {lic.is_active !== 1 && (
+                          <span className="bg-rose-100 border border-rose-300 text-rose-700 text-[11px] font-bold px-2 py-0.5 rounded-full">
+                            ⛔ Nonaktif
+                          </span>
+                        )}
                       </div>
 
                       {editingId === lic.id ? (
@@ -435,6 +456,17 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
                     </div>
 
                     <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => handleToggleActive(lic)}
+                        className={`rounded-full border px-2.5 py-1 text-xs font-bold cursor-pointer ${
+                          lic.is_active === 1
+                            ? 'bg-rose-50 border-rose-300 text-rose-700 hover:bg-rose-100'
+                            : 'bg-emerald-50 border-emerald-300 text-emerald-700 hover:bg-emerald-100'
+                        }`}
+                      >
+                        {lic.is_active === 1 ? 'Nonaktifkan' : 'Aktifkan'}
+                      </button>
                       <button
                         type="button"
                         onClick={() => {
