@@ -1,0 +1,154 @@
+import React, { useState } from 'react';
+import { X, Sparkles, CheckCircle2, ShieldCheck, Clock, ArrowLeft, Download } from 'lucide-react';
+import { playPop, playSparkle } from '../utils/sfx';
+
+export default function PromoModal({ isOpen, onClose }) {
+  const [step, setStep] = useState('offer'); // 'offer' | 'qris'
+
+  if (!isOpen) return null;
+
+  const handleClose = () => {
+    playPop();
+    setStep('offer');
+    onClose();
+  };
+
+  return (
+    <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+      <div className="w-full max-w-md bg-white rounded-3xl border-4 border-amber-400 border-b-8 p-5 sm:p-6 shadow-2xl animate-pop-in relative text-center max-h-[92vh] overflow-y-auto">
+        <button
+          type="button"
+          onClick={handleClose}
+          aria-label="Tutup promo"
+          className="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-slate-100 border-2 border-slate-300 flex items-center justify-center text-slate-600 hover:bg-slate-200 cursor-pointer"
+        >
+          <X className="w-5 h-5" />
+        </button>
+
+        {step === 'offer' ? (
+          <div>
+            <div className="inline-flex items-center gap-1.5 bg-rose-100 border-2 border-rose-300 text-rose-700 text-xs font-bold px-3.5 py-1 rounded-full mb-3 animate-pulse">
+              <Clock className="w-3.5 h-3.5" />
+              🔥 PROMO SPESIAL HARI INI • HEMAT 75%
+            </div>
+
+            <h2 className="text-2xl sm:text-3xl font-bold text-slate-800 leading-tight">
+              Buka Semua Akses Belajar <span className="text-sky-600">1 Tahun Penuh!</span>
+            </h2>
+            <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1.5">
+              Investasi terbaik untuk tumbuh kembang bahasa & logika si kecil—lebih murah dari segelas kopi!
+            </p>
+
+            {/* Price Anchor Box */}
+            <div className="my-4 bg-gradient-to-br from-amber-50 to-orange-50 border-3 border-amber-300 rounded-2xl p-4 shadow-inner">
+              <div className="text-sm font-bold text-slate-400 line-through">
+                Rp 399.000 / tahun
+              </div>
+              <div className="flex items-baseline justify-center gap-1.5 mt-0.5">
+                <span className="text-4xl sm:text-5xl font-extrabold text-emerald-600">
+                  Rp 99.000
+                </span>
+                <span className="text-xs font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">
+                  / 1 Tahun
+                </span>
+              </div>
+              <div className="text-xs font-bold text-amber-800 mt-1.5">
+                ✨ Cuma ~Rp 270 / hari • Sekali bayar, tanpa langganan bulanan!
+              </div>
+            </div>
+
+            {/* Benefits */}
+            <div className="text-left space-y-2 mb-5 bg-sky-50/70 border-2 border-sky-200 rounded-2xl p-3.5">
+              <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                <span><strong>Bahasa Inggris</strong> (1.800+ tema Level 1–5 + 8 Game Kreatif)</span>
+              </div>
+              <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                <span><strong>Bahasa Mandarin</strong> (54+ tema Level 1–5 lengkap Hanzi & audio)</span>
+              </div>
+              <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                <span><strong>Angka & Logika</strong> (Gratis semua update modul terbaru!)</span>
+              </div>
+              <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                <ShieldCheck className="w-4 h-4 text-sky-500 shrink-0 mt-0.5" />
+                <span>100% Tanpa Iklan • Aman untuk anak usia 0–12 tahun</span>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => {
+                playSparkle();
+                setStep('qris');
+              }}
+              className="w-full rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-8 py-3.5 text-white font-bold text-base sm:text-lg flex items-center justify-center gap-2 shadow-lg hover:bg-emerald-300 active:translate-y-1 active:border-b-4 transition-all cursor-pointer"
+            >
+              <Sparkles className="w-5 h-5" />
+              Ambil Promo Rp 99.000 Sekarang!
+            </button>
+
+            <button
+              type="button"
+              onClick={handleClose}
+              className="mt-3 text-xs font-bold text-slate-400 hover:text-slate-600 cursor-pointer"
+            >
+              Nanti saja, lanjut coba gratis dulu
+            </button>
+          </div>
+        ) : (
+          <div>
+            <button
+              type="button"
+              onClick={() => {
+                playPop();
+                setStep('offer');
+              }}
+              className="mb-3 inline-flex items-center gap-1 text-xs font-bold text-sky-700 bg-sky-100 border border-sky-300 rounded-full px-3 py-1 hover:bg-sky-200 cursor-pointer"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" />
+              Kembali ke Detail Promo
+            </button>
+
+            <h3 className="text-xl font-bold text-slate-800">Pembayaran QRIS appin.id</h3>
+            <div className="my-2 inline-block bg-emerald-50 border-2 border-emerald-300 rounded-2xl px-4 py-1.5">
+              <span className="text-xs font-bold text-emerald-700">Nominal Pembayaran: </span>
+              <span className="text-lg font-extrabold text-emerald-600">Rp 99.000</span>
+            </div>
+
+            {/* QRIS Image Container */}
+            <div className="w-60 mx-auto mb-3 rounded-2xl border-4 border-sky-200 bg-white p-2 shadow-md">
+              <img
+                src="/qris-appin.jpeg"
+                alt="QRIS Appin.id"
+                className="w-full h-auto rounded-xl object-contain"
+              />
+            </div>
+
+            <div className="flex flex-col gap-2.5">
+              <a
+                href="/qris-appin.jpeg"
+                download="QRIS-Appin-BelajarSeru-99000.jpeg"
+                onClick={() => playPop()}
+                className="w-full rounded-full bg-sky-400 border-4 border-sky-600 border-b-8 py-2.5 text-white font-bold text-sm inline-flex items-center justify-center gap-2 shadow-md hover:bg-sky-300 active:translate-y-1 active:border-b-4"
+              >
+                <Download className="w-4 h-4" />
+                Unduh Gambar QRIS
+              </a>
+
+              <a
+                href="https://www.instagram.com/appin.id"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full rounded-full bg-pink-500 border-4 border-pink-700 border-b-8 py-2.5 text-white font-bold text-sm inline-flex items-center justify-center gap-2 shadow-md hover:bg-pink-400 active:translate-y-1 active:border-b-4"
+              >
+                📸 Kirim Bukti Transfer ke @appin.id
+              </a>
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}

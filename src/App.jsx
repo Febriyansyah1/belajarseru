@@ -24,6 +24,14 @@ import EnglishMemoryArcade from './components/EnglishMemoryArcade';
 import CelebrationScreen from './components/CelebrationScreen';
 import ParentReportModal from './components/ParentReportModal';
 import ProfileSetupModal from './components/ProfileSetupModal';
+import PromoModal from './components/PromoModal';
+import AdminModal from './components/AdminModal';
+import {
+  verifyLicenseIfNeeded,
+  isLicenseUnlocked,
+  getAdminSession,
+  adminLogout,
+} from './utils/license';
 import { subscribeSpeaking, speak, stopSpeech } from './utils/speech';
 import { playPop, playSparkle } from './utils/sfx';
 import { startBgm, toggleBgmMute, getBgmMuted } from './utils/bgm';
@@ -52,6 +60,16 @@ export default function App() {
   const [selectedCategory, setSelectedCategory] = useState(null);
   const [selectedLevel, setSelectedLevel] = useState('all');
   const [loadingModule, setLoadingModule] = useState(false);
+  const [promoOpen, setPromoOpen] = useState(false);
+  const [adminSession, setAdminSession] = useState(() => getAdminSession());
+  const [adminOpen, setAdminOpen] = useState(false);
+  const [, setLicenseTick] = useState(0);
+
+  useEffect(() => {
+    verifyLicenseIfNeeded(false).then((res) => {
+      if (res.checked) setLicenseTick((t) => t + 1);
+    });
+  }, []);
 
   useEffect(() => {
     const unsub = subscribeSpeaking(setIsSpeaking);
@@ -120,6 +138,9 @@ export default function App() {
       const updated = recordModuleCompletion(activeModule?.id || 'animals', earned, '🌟');
       setProgress(updated);
       setScreen('celebration');
+      if (!isLicenseUnlocked() || !localStorage.getItem('belajarseru_promo_seen')) {
+        setTimeout(() => setPromoOpen(true), 1800);
+      }
     },
     [activeModule]
   );
@@ -132,9 +153,13 @@ export default function App() {
   };
 
   const handleGoHome = () => {
+    const fromPlay = screen === 'module' || screen === 'celebration';
     stopSpeech();
     playPop();
     setScreen('home');
+    if (fromPlay && (!isLicenseUnlocked() || !localStorage.getItem('belajarseru_promo_seen'))) {
+      setPromoOpen(true);
+    }
   };
 
   return (
@@ -196,6 +221,18 @@ export default function App() {
             onToggleBgm={() => setIsBgmMuted(toggleBgmMute())}
             isFullscreen={isFullscreen}
             onToggleFullscreen={toggleFullscreen}
+            onOpenAdmin={
+              adminSession
+                ? () => {
+                    playPop();
+                    setAdminOpen(true);
+                  }
+                : null
+            }
+            onOpenPromo={() => {
+              playPop();
+              setPromoOpen(true);
+            }}
             onOpenParent={() => setParentOpen(true)}
           />
           {isBgmMuted && (
@@ -258,7 +295,17 @@ export default function App() {
               </button>
             </div>
 
-            <div className="mt-3">
+            <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  playPop();
+                  setPromoOpen(true);
+                }}
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-amber-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:bg-amber-200 transition-colors shadow-xs cursor-pointer"
+              >
+                🔥 Promo 1 Tahun Rp 99rb
+              </button>
               <a
                 href="https://www.instagram.com/appin.id"
                 target="_blank"
@@ -911,6 +958,14 @@ export default function App() {
         })()}
       </main>
 
+      <PromoModal
+        isOpen={promoOpen}
+        onClose={() => {
+          localStorage.setItem('belajarseru_promo_seen', '1');
+          setPromoOpen(false);
+        }}
+      />
+
       <ParentReportModal
         isOpen={parentOpen}
         onClose={() => setParentOpen(false)}
@@ -918,6 +973,24 @@ export default function App() {
         profile={profile}
         onEditProfile={() => setShowProfileSetup(true)}
         onResetProgress={() => setProgress(resetProgress())}
+        onLicenseChange={() => setLicenseTick((t) => t + 1)}
+        onAdminLoginSuccess={(session) => {
+          setAdminSession(session);
+          setLicenseTick((t) => t + 1);
+          setAdminOpen(true);
+        }}
+      />
+
+      <AdminModal
+        isOpen={adminOpen}
+        session={adminSession}
+        onClose={() => setAdminOpen(false)}
+        onLogout={() => {
+          adminLogout();
+          setAdminSession(null);
+          setAdminOpen(false);
+          setLicenseTick((t) => t + 1);
+        }}
       />
 
       {showProfileSetup && (

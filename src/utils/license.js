@@ -1,0 +1,126 @@
+import { FREE_TRIAL_ALL_UNLOCKED } from '../config';
+
+const DEVICE_KEY = 'belajarseru_device_id';
+const LICENSE_KEY = 'belajarseru_license';
+const ADMIN_KEY = 'belajarseru_admin_session';
+const VERIFY_INTERVAL_MS = 4 * 24 * 60 * 60 * 1000; // 4 hari sekali
+
+export function getDeviceId() {
+  let id = localStorage.getItem(DEVICE_KEY);
+  if (!id) {
+    id = `dev-${Math.random().toString(36).slice(2, 10)}-${Date.now().toString(36)}`;
+    localStorage.setItem(DEVICE_KEY, id);
+  }
+  return id;
+}
+
+export function getStoredLicense() {
+  try {
+    const raw = localStorage.getItem(LICENSE_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
+export function clearStoredLicense() {
+  localStorage.removeItem(LICENSE_KEY);
+}
+
+export function isLicenseUnlocked() {
+  if (FREE_TRIAL_ALL_UNLOCKED) return true;
+  if (getAdminSession()) return true;
+  const lic = getStoredLicense();
+  if (!lic || !lic.valid) return false;
+  const today = new Date().toISOString().slice(0, 10);
+  if (lic.startDate && today < lic.startDate) return false;
+  if (lic.endDate && today > lic.endDate) return false;
+  return true;
+}
+
+export async function activateLicense(phone, licenseKey) {
+  const deviceId = getDeviceId();
+  const res = await fetch('/api/license/activate', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ phone, licenseKey, deviceId }),
+  });
+  const data = await res.json();
+  if (!res.ok || !data.valid) {
+    throw new Error(data.error || 'Gagal mengaktifkan lisensi.');
+  }
+
+  const saved = {
+    valid: true,
+    phone: data.phone,
+    licenseKey: data.licenseKey,
+    startDate: data.startDate,
+    endDate: data.endDate,
+    lastCheckedAt: Date.now(),
+  };
+  localStorage.setItem(LICENSE_KEY, JSON.stringify(saved));
+  return saved;
+}
+
+export async function verifyLicenseIfNeeded(force = false) {
+  const lic = getStoredLicense();
+  if (!lic || !lic.licenseKey) return { checked: false, valid: false };
+
+  const elapsed = Date.now() - (lic.lastCheckedAt || 0);
+  if (!force && elapsed < VERIFY_INTERVAL_MS) {
+    return { checked: false, valid: isLicenseUnlocked() };
+  }
+
+  try {
+    const res = await fetch('/api/license/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ licenseKey: lic.licenseKey, deviceId: getDeviceId() }),
+    });
+    const data = await res.json();
+    if (!data.valid) {
+      clearStoredLicense();
+      return { checked: true, valid: false, reason: data.reason };
+    }
+    const updated = {
+      ...lic,
+      valid: true,
+      startDate: data.startDate,
+      endDate: data.endDate,
+      lastCheckedAt: Date.now(),
+    };
+    localStorage.setItem(LICENSE_KEY, JSON.stringify(updated));
+    return { checked: true, valid: true };
+  } catch {
+    // Offline: keep cached validity until online
+    return { checked: false, valid: isLicenseUnlocked() };
+  }
+}
+
+export function getAdminSession() {
+  try {
+    const raw = localStorage.getItem(ADMIN_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function adminLogin(email, password) {
+  const res = await fetch('/api/admin/login', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email, password }),
+  });
+  const data = await res.json();
+  if (!res.ok || !data.ok) {
+    throw new Error(data.error || 'Login admin gagal.');
+  }
+  const session = { email: data.email, password };
+  localStorage.setItem(ADMIN_KEY, JSON.stringify(session));
+  return session;
+}
+
+export function adminLogout() {
+  localStorage.removeItem(ADMIN_KEY);
+}

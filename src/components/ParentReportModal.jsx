@@ -1,5 +1,11 @@
 import React, { useState, useMemo } from 'react';
-import { X, Star, Award, BookOpen, RotateCcw, UserCog } from 'lucide-react';
+import { X, Star, Award, BookOpen, RotateCcw, UserCog, KeyRound, ShieldCheck, RefreshCw } from 'lucide-react';
+import {
+  activateLicense,
+  verifyLicenseIfNeeded,
+  getStoredLicense,
+  adminLogin,
+} from '../utils/license';
 
 export default function ParentReportModal({
   isOpen,
@@ -8,10 +14,26 @@ export default function ParentReportModal({
   profile,
   onEditProfile,
   onResetProgress,
+  onLicenseChange,
+  onAdminLoginSuccess,
 }) {
   const [unlocked, setUnlocked] = useState(false);
   const [answer, setAnswer] = useState('');
   const [error, setError] = useState(false);
+
+  // License state
+  const [phoneInput, setPhoneInput] = useState('');
+  const [keyInput, setKeyInput] = useState('');
+  const [licMsg, setLicMsg] = useState('');
+  const [licErr, setLicErr] = useState('');
+  const [licLoading, setLicLoading] = useState(false);
+  const [storedLic, setStoredLic] = useState(() => getStoredLicense());
+
+  // Admin login state
+  const [showAdminLogin, setShowAdminLogin] = useState(false);
+  const [adminEmail, setAdminEmail] = useState('');
+  const [adminPass, setAdminPass] = useState('');
+  const [adminErr, setAdminErr] = useState('');
 
   const challenge = useMemo(() => {
     const a = 3 + Math.floor(Math.random() * 5);
@@ -35,6 +57,8 @@ export default function ParentReportModal({
     setUnlocked(false);
     setAnswer('');
     setError(false);
+    setShowAdminLogin(false);
+    setAdminErr('');
     onClose();
   };
 
@@ -145,6 +169,97 @@ export default function ParentReportModal({
               </div>
             )}
 
+            <div className="mb-5 bg-emerald-50/70 border-2 border-emerald-200 rounded-2xl p-4">
+              <div className="flex items-center justify-between gap-2 mb-2">
+                <h4 className="text-sm font-bold text-emerald-900 flex items-center gap-1.5">
+                  <KeyRound className="w-4 h-4 text-emerald-600" />
+                  Aktivasi Lisensi (1 Perangkat)
+                </h4>
+                {storedLic?.valid && (
+                  <button
+                    type="button"
+                    disabled={licLoading}
+                    onClick={async () => {
+                      setLicLoading(true);
+                      setLicMsg('');
+                      setLicErr('');
+                      const res = await verifyLicenseIfNeeded(true);
+                      setStoredLic(getStoredLicense());
+                      if (onLicenseChange) onLicenseChange();
+                      if (res.valid) {
+                        setLicMsg('✅ Lisensi masih aktif & terhubung ke perangkat ini.');
+                      } else {
+                        setLicErr('⚠️ Lisensi tidak aktif atau dipakai di perangkat lain.');
+                      }
+                      setLicLoading(false);
+                    }}
+                    className="text-[11px] font-bold bg-white border border-emerald-300 text-emerald-700 rounded-full px-2.5 py-0.5 flex items-center gap-1 hover:bg-emerald-100 cursor-pointer"
+                  >
+                    <RefreshCw className="w-3 h-3" />
+                    Cek Status
+                  </button>
+                )}
+              </div>
+
+              {storedLic?.valid ? (
+                <div className="text-xs font-semibold text-emerald-800 bg-white rounded-xl p-2.5 border border-emerald-200 mb-2">
+                  ✅ Aktif ({storedLic.phone}) • Masa berlaku: <strong>{storedLic.startDate}</strong> s/d <strong>{storedLic.endDate}</strong>
+                </div>
+              ) : (
+                <p className="text-xs text-slate-600 mb-2">
+                  Masukkan Nomor HP & License Key untuk membuka semua materi (cek berkala ke server setiap 4 hari).
+                </p>
+              )}
+
+              <form
+                onSubmit={async (e) => {
+                  e.preventDefault();
+                  setLicLoading(true);
+                  setLicMsg('');
+                  setLicErr('');
+                  try {
+                    const saved = await activateLicense(phoneInput, keyInput);
+                    setStoredLic(saved);
+                    if (onLicenseChange) onLicenseChange();
+                    setLicMsg('🎉 Lisensi berhasil diaktifkan! Semua modul terbuka.');
+                    setPhoneInput('');
+                    setKeyInput('');
+                  } catch (err) {
+                    setLicErr(err.message);
+                  } finally {
+                    setLicLoading(false);
+                  }
+                }}
+                className="grid grid-cols-1 sm:grid-cols-[1fr_1fr_auto] gap-2"
+              >
+                <input
+                  type="text"
+                  placeholder="Nomor HP"
+                  value={phoneInput}
+                  onChange={(e) => setPhoneInput(e.target.value)}
+                  required
+                  className="min-w-0 rounded-xl border-2 border-emerald-200 bg-white px-3 py-1.5 text-xs font-semibold"
+                />
+                <input
+                  type="text"
+                  placeholder="License Key (BS-XXXX-XXXX)"
+                  value={keyInput}
+                  onChange={(e) => setKeyInput(e.target.value)}
+                  required
+                  className="min-w-0 rounded-xl border-2 border-emerald-200 bg-white px-3 py-1.5 text-xs font-semibold uppercase"
+                />
+                <button
+                  type="submit"
+                  disabled={licLoading}
+                  className="rounded-xl bg-emerald-500 text-white font-bold text-xs px-4 py-1.5 hover:bg-emerald-600 cursor-pointer shrink-0"
+                >
+                  {licLoading ? 'Proses...' : 'Submit'}
+                </button>
+              </form>
+              {licMsg && <p className="text-xs font-bold text-emerald-700 mt-1.5">{licMsg}</p>}
+              {licErr && <p className="text-xs font-bold text-rose-600 mt-1.5">{licErr}</p>}
+            </div>
+
             <button
               type="button"
               onClick={onResetProgress}
@@ -154,7 +269,7 @@ export default function ParentReportModal({
               Reset Progres Belajar
             </button>
 
-            <div className="mt-4 text-center">
+            <div className="mt-4 text-center relative">
               <a
                 href="https://www.instagram.com/appin.id"
                 target="_blank"
@@ -163,7 +278,68 @@ export default function ParentReportModal({
               >
                 📸 Jika mengalami kendala, hubungi Instagram @appin.id
               </a>
+
+              {/* Invisible Admin Trigger in bottom-right corner */}
+              {!showAdminLogin && (
+                <button
+                  type="button"
+                  onClick={() => setShowAdminLogin(true)}
+                  aria-label="Pengaturan"
+                  className="absolute right-0 bottom-0 w-8 h-8 opacity-0 cursor-default"
+                />
+              )}
             </div>
+
+            {showAdminLogin && (
+              <form
+                onSubmit={async (e) => {
+                  e.preventDefault();
+                  setAdminErr('');
+                  try {
+                    const session = await adminLogin(adminEmail, adminPass);
+                    if (onAdminLoginSuccess) onAdminLoginSuccess(session);
+                    handleClose();
+                  } catch (err) {
+                    setAdminErr(err.message);
+                  }
+                }}
+                className="mt-3 bg-indigo-50 border border-indigo-200 rounded-2xl p-3 text-left space-y-2"
+              >
+                <div className="text-xs font-bold text-indigo-900">🛡️ Akses Pengelola</div>
+                <input
+                  type="email"
+                  placeholder="Email"
+                  value={adminEmail}
+                  onChange={(e) => setAdminEmail(e.target.value)}
+                  required
+                  className="w-full rounded-lg border border-indigo-200 bg-white px-2.5 py-1.5 text-xs"
+                />
+                <input
+                  type="password"
+                  placeholder="Password"
+                  value={adminPass}
+                  onChange={(e) => setAdminPass(e.target.value)}
+                  required
+                  className="w-full rounded-lg border border-indigo-200 bg-white px-2.5 py-1.5 text-xs"
+                />
+                {adminErr && <p className="text-xs font-bold text-rose-600">{adminErr}</p>}
+                <div className="flex gap-2">
+                  <button
+                    type="submit"
+                    className="rounded-lg bg-indigo-600 text-white text-xs font-bold px-3 py-1.5 cursor-pointer"
+                  >
+                    Masuk
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setShowAdminLogin(false)}
+                    className="rounded-lg bg-white border border-slate-300 text-slate-600 text-xs font-bold px-3 py-1.5 cursor-pointer"
+                  >
+                    Batal
+                  </button>
+                </div>
+              </form>
+            )}
           </div>
         )}
       </div>

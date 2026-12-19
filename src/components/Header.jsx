@@ -1,5 +1,5 @@
 import React from 'react';
-import { Volume2, Maximize2, Minimize2, Star, Home, UserCheck, Music, ArrowLeft } from 'lucide-react';
+import { Volume2, Maximize2, Minimize2, Star, Home, UserCheck, Music, ArrowLeft, Crown, Shield } from 'lucide-react';
 
 export default function Header({
   stars = 0,
@@ -9,6 +9,8 @@ export default function Header({
   onHome,
   showBack = false,
   onBack,
+  onOpenPromo,
+  onOpenAdmin,
   onRepeatAudio,
   showAudioBtn = false,
   isBgmMuted = false,
@@ -71,6 +73,30 @@ export default function Header({
             className="w-12 h-12 rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-8 flex items-center justify-center text-white active:translate-y-1 active:border-b-4 transition-all shadow-sm cursor-pointer"
           >
             <Volume2 className="w-6 h-6" />
+          </button>
+        )}
+
+        {onOpenAdmin && (
+          <button
+            type="button"
+            onClick={onOpenAdmin}
+            aria-label="Panel Admin"
+            className="h-11 rounded-full bg-indigo-500 border-4 border-indigo-700 border-b-8 px-3 flex items-center justify-center gap-1 text-white font-bold text-xs sm:text-sm active:translate-y-1 active:border-b-4 transition-all shadow-md cursor-pointer"
+          >
+            <Shield className="w-4 h-4" />
+            <span className="hidden sm:inline">Admin</span>
+          </button>
+        )}
+
+        {onOpenPromo && (
+          <button
+            type="button"
+            onClick={onOpenPromo}
+            aria-label="Langganan Promo"
+            className="h-11 rounded-full bg-gradient-to-r from-amber-300 to-rose-400 border-4 border-rose-500 border-b-8 px-3 flex items-center justify-center gap-1 text-white font-bold text-xs sm:text-sm animate-wiggle active:translate-y-1 active:border-b-4 transition-all shadow-md cursor-pointer"
+          >
+            <Crown className="w-4 h-4 fill-amber-100" />
+            <span className="hidden sm:inline">Langganan</span>
           </button>
         )}
 

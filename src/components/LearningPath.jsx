@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Check, Play, ArrowLeft } from 'lucide-react';
-import { FREE_TRIAL_ALL_UNLOCKED } from '../config';
+import { isLicenseUnlocked } from '../utils/license';
 
 const OFFSETS = [
   'translate-x-0',
@@ -63,7 +63,7 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
           {selectedSeri.mods.map((mod, idx) => {
             const isCompleted = completedModules.includes(mod.id);
             const isActive = mod.id === firstUncompletedId;
-            const isLocked = mod.isPremium && !FREE_TRIAL_ALL_UNLOCKED;
+            const isLocked = mod.isPremium && !isLicenseUnlocked();
             const isDisabled = mod.comingSoon || isLocked;
             const offsetClass = OFFSETS[idx % OFFSETS.length];
 

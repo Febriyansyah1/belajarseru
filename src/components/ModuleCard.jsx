@@ -1,9 +1,9 @@
 import React from 'react';
 import { Lock, Sparkles } from 'lucide-react';
-import { FREE_TRIAL_ALL_UNLOCKED } from '../config';
+import { isLicenseUnlocked } from '../utils/license';
 
 export default function ModuleCard({ module, onSelect }) {
-  const isLocked = module.isPremium && !FREE_TRIAL_ALL_UNLOCKED;
+  const isLocked = module.isPremium && !isLicenseUnlocked();
   const isDisabled = module.comingSoon || isLocked;
 
   return (
@@ -30,7 +30,7 @@ export default function ModuleCard({ module, onSelect }) {
           </span>
         )}
 
-        {!module.comingSoon && module.isPremium && FREE_TRIAL_ALL_UNLOCKED && (
+        {!module.comingSoon && module.isPremium && isLicenseUnlocked() && (
           <span className="bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-0.5 rounded-full border-2 border-amber-400 flex items-center gap-1">
             <Sparkles className="w-3 h-3" /> Gratis
           </span>
