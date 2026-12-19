@@ -59,6 +59,16 @@ export default function LearnGrid({ items = [], childName = 'Teman', isPhraseMod
     const nextTapped = tappedIds.includes(item.id) ? tappedIds : [...tappedIds, item.id];
     setTappedIds(nextTapped);
 
+    const nextUntapped = items.find((it) => !nextTapped.includes(it.id));
+    if (nextUntapped) {
+      setTimeout(() => {
+        document.getElementById(`learn-card-${nextUntapped.id}`)?.scrollIntoView({
+          behavior: 'smooth',
+          block: 'nearest',
+        });
+      }, 250);
+    }
+
     if (item.arabic) {
       setDoaModalItem(item);
       await playDoaAudio(item);
@@ -133,9 +143,12 @@ export default function LearnGrid({ items = [], childName = 'Teman', isPhraseMod
           return (
             <button
               key={item.id}
+              id={`learn-card-${item.id}`}
               type="button"
               onClick={() => handleTap(item)}
-              className={`relative rounded-3xl border-4 border-b-8 ${colorClass} p-4 flex flex-col items-center justify-center gap-2 shadow-md active:translate-y-1 active:border-b-4 transition-all cursor-pointer ${
+              className={`relative rounded-3xl border-4 border-b-8 ${
+                isTapped ? colorClass : 'bg-slate-200 border-slate-400'
+              } p-4 flex flex-col items-center justify-center gap-2 shadow-md active:translate-y-1 active:border-b-4 transition-all cursor-pointer ${
                 isBouncing
                   ? 'scale-105 ring-4 ring-white'
                   : !isTapped && !isSpeaking
