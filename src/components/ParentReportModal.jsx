@@ -153,6 +153,17 @@ export default function ParentReportModal({
               <RotateCcw className="w-4 h-4" />
               Reset Progres Belajar
             </button>
+
+            <div className="mt-4 text-center">
+              <a
+                href="https://www.instagram.com/appin.id"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-pink-600 bg-pink-50 border-2 border-pink-200 rounded-full px-4 py-1.5 hover:bg-pink-100 transition-colors"
+              >
+                📸 Jika mengalami kendala, hubungi Instagram @appin.id
+              </a>
+            </div>
           </div>
         )}
       </div>

@@ -257,6 +257,17 @@ export default function App() {
                 Tes Suara
               </button>
             </div>
+
+            <div className="mt-3">
+              <a
+                href="https://www.instagram.com/appin.id"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-pink-600 bg-white/85 border-2 border-pink-200 rounded-full px-4 py-1.5 hover:bg-pink-50 transition-colors shadow-xs"
+              >
+                📸 Ada kendala? Hubungi Instagram @appin.id
+              </a>
+            </div>
           </div>
         )}
 
