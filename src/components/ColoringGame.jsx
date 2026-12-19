@@ -1,9 +1,10 @@
 import React, { useState, useRef } from 'react';
 import confetti from 'canvas-confetti';
-import { RotateCcw, ArrowLeft } from 'lucide-react';
+import { RotateCcw, ArrowLeft, Lock } from 'lucide-react';
 import { playPop, playDing } from '../utils/sfx';
 import { speak, speakSequence } from '../utils/speech';
 import { COLORING_LEVELS } from '../data/coloringTemplates';
+import { isLicenseUnlocked } from '../utils/license';
 
 const PALETTE = [
   { name: 'Red', idName: 'Merah', hex: '#ef4444' },
@@ -18,12 +19,13 @@ const PALETTE = [
   { name: 'White', idName: 'Putih', hex: '#ffffff' },
 ];
 
-export default function ColoringGame({ childName = 'Teman' }) {
+export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
   const [selectedLevelId, setSelectedLevelId] = useState(null);
   const [selectedTemplateIdx, setSelectedTemplateIdx] = useState(null);
   const [selectedColor, setSelectedColor] = useState(PALETTE[0]);
   const [fills, setFills] = useState({});
   const praisedRef = useRef(false);
+  const unlocked = isLicenseUnlocked();
 
   const level = COLORING_LEVELS.find((l) => l.id === selectedLevelId);
   const template = level && selectedTemplateIdx !== null ? level.templates[selectedTemplateIdx] : null;
@@ -76,37 +78,53 @@ export default function ColoringGame({ childName = 'Teman' }) {
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-h-[420px] overflow-y-auto p-1">
-          {level.templates.map((t, idx) => (
-            <button
-              key={t.id}
-              type="button"
-              onClick={() => {
-                playPop();
-                setSelectedTemplateIdx(idx);
-                setFills({});
-                praisedRef.current = false;
-              }}
-              className="rounded-2xl border-3 border-b-6 border-pink-300 bg-white/95 p-3 text-center shadow-sm hover:scale-[1.03] active:translate-y-0.5 transition-all cursor-pointer"
-            >
-              <svg
-                viewBox="0 0 300 260"
-                className="w-24 h-20 mx-auto rounded-lg border border-slate-200 bg-slate-50"
+          {level.templates.map((t, idx) => {
+            const isLocked = !unlocked && idx >= 2;
+            return (
+              <button
+                key={t.id}
+                type="button"
+                onClick={() => {
+                  playPop();
+                  if (isLocked) {
+                    onLockedClick?.();
+                    return;
+                  }
+                  setSelectedTemplateIdx(idx);
+                  setFills({});
+                  praisedRef.current = false;
+                }}
+                className={`relative rounded-2xl border-3 border-b-6 p-3 text-center shadow-sm hover:scale-[1.03] active:translate-y-0.5 transition-all cursor-pointer ${
+                  isLocked
+                    ? 'border-slate-300 bg-slate-100/90 opacity-80'
+                    : 'border-pink-300 bg-white/95'
+                }`}
               >
-                {t.parts.map((part) => {
-                  const Tag = part.type;
-                  return (
-                    <Tag
-                      key={part.id}
-                      {...part.props}
-                      fill="#ffffff"
-                      stroke="#334155"
-                      strokeWidth="4"
-                    />
-                  );
-                })}
-              </svg>
-            </button>
-          ))}
+                {isLocked && (
+                  <span className="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-amber-400 border-2 border-white text-amber-950 flex items-center justify-center shadow z-10">
+                    <Lock className="w-3 h-3 stroke-[2.5]" />
+                  </span>
+                )}
+                <svg
+                  viewBox="0 0 300 260"
+                  className="w-24 h-20 mx-auto rounded-lg border border-slate-200 bg-slate-50"
+                >
+                  {t.parts.map((part) => {
+                    const Tag = part.type;
+                    return (
+                      <Tag
+                        key={part.id}
+                        {...part.props}
+                        fill="#ffffff"
+                        stroke="#334155"
+                        strokeWidth="4"
+                      />
+                    );
+                  })}
+                </svg>
+              </button>
+            );
+          })}
         </div>
       </div>
     );

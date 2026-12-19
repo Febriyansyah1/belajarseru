@@ -1,8 +1,9 @@
 import React, { useState, useEffect, useRef } from 'react';
 import confetti from 'canvas-confetti';
-import { Shuffle, Sparkles, ArrowLeft, Download, RotateCcw } from 'lucide-react';
+import { Shuffle, Sparkles, ArrowLeft, Download, RotateCcw, Lock } from 'lucide-react';
 import { playPop, playDing } from '../utils/sfx';
 import { speak } from '../utils/speech';
+import { isLicenseUnlocked } from '../utils/license';
 
 const CHARACTERS = [
   { id: 'monster', ear: 'horns', en: 'Monster', speakEn: 'Funny Monster!', idName: 'Monster Lucu', icon: '👾', defaultColor: '#a78bfa', cardBg: 'bg-purple-50 border-purple-400' },
@@ -80,7 +81,7 @@ const TABS = [
   { id: 'bg', label: '🏞️ Latar' },
 ];
 
-export default function BuildCharacterGame({ childName = 'Teman' }) {
+export default function BuildCharacterGame({ childName = 'Teman', onLockedClick }) {
   const [character, setCharacter] = useState(null);
   const [activeTab, setActiveTab] = useState('color');
   const [color, setColor] = useState('#60a5fa');
@@ -93,6 +94,7 @@ export default function BuildCharacterGame({ childName = 'Teman' }) {
   const [isJumping, setIsJumping] = useState(false);
   const [showcaseMode, setShowcaseMode] = useState(false);
   const svgRef = useRef(null);
+  const unlocked = isLicenseUnlocked();
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -111,24 +113,38 @@ export default function BuildCharacterGame({ childName = 'Teman' }) {
           Pilih Karaktermu!
         </h3>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-          {CHARACTERS.map((c) => (
-            <button
-              key={c.id}
-              type="button"
-              onClick={() => {
-                playPop();
-                setCharacter(c);
-                setColor(c.defaultColor);
-                setShowcaseMode(false);
-                speak(c.speakEn, { lang: 'en-US', rate: 0.9, pitch: 1.25 });
-              }}
-              className={`rounded-3xl border-4 border-b-8 ${c.cardBg} p-5 flex flex-col items-center justify-center gap-2 shadow-md hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer`}
-            >
-              <span className="text-5xl">{c.icon}</span>
-              <span className="text-lg font-bold text-slate-800">{c.en}</span>
-              <span className="text-xs font-bold text-slate-500">{c.idName}</span>
-            </button>
-          ))}
+          {CHARACTERS.map((c, idx) => {
+            const isLocked = !unlocked && idx >= 2;
+            return (
+              <button
+                key={c.id}
+                type="button"
+                onClick={() => {
+                  playPop();
+                  if (isLocked) {
+                    onLockedClick?.();
+                    return;
+                  }
+                  setCharacter(c);
+                  setColor(c.defaultColor);
+                  setShowcaseMode(false);
+                  speak(c.speakEn, { lang: 'en-US', rate: 0.9, pitch: 1.25 });
+                }}
+                className={`relative rounded-3xl border-4 border-b-8 ${
+                  isLocked ? 'bg-slate-100 border-slate-300 opacity-80' : c.cardBg
+                } p-5 flex flex-col items-center justify-center gap-2 shadow-md hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer`}
+              >
+                {isLocked && (
+                  <span className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-amber-400 border-2 border-white text-amber-950 flex items-center justify-center shadow">
+                    <Lock className="w-3.5 h-3.5 stroke-[2.5]" />
+                  </span>
+                )}
+                <span className="text-5xl">{c.icon}</span>
+                <span className="text-lg font-bold text-slate-800">{c.en}</span>
+                <span className="text-xs font-bold text-slate-500">{c.idName}</span>
+              </button>
+            );
+          })}
         </div>
       </div>
     );

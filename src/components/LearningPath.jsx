@@ -25,6 +25,7 @@ const CHUNK_SIZE = 12;
 
 export default function LearningPath({ modules = [], completedModules = [], onSelectModule, onLockedClick }) {
   const [selectedSeri, setSelectedSeri] = useState(null);
+  const unlocked = isLicenseUnlocked();
 
   // Group modules by level
   const rawLevels = Array.from(
@@ -36,8 +37,18 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
     }, new Map())
   );
 
-  // Find first uncompleted module to highlight as active
-  const firstUncompleted = modules.find((m) => !m.comingSoon && !completedModules.includes(m.id));
+  // Find first uncompleted AND unlocked module to highlight as active
+  const unlockedSet = new Set();
+  rawLevels.forEach(([, levelMods]) => {
+    levelMods.forEach((m, idx) => {
+      if (!m.comingSoon && (unlocked || idx < 2)) {
+        unlockedSet.add(m.id);
+      }
+    });
+  });
+  const firstUncompleted = modules.find(
+    (m) => !m.comingSoon && unlockedSet.has(m.id) && !completedModules.includes(m.id)
+  );
   const firstUncompletedId = firstUncompleted?.id || modules[0]?.id;
 
   // If a Seri is selected, show its 12-module winding path
@@ -61,9 +72,10 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
 
         <div className="flex flex-col items-center gap-6 py-2">
           {selectedSeri.mods.map((mod, idx) => {
+            const idxInLevel = ((selectedSeri.seriNum || 1) - 1) * CHUNK_SIZE + idx;
             const isCompleted = completedModules.includes(mod.id);
             const isActive = mod.id === firstUncompletedId;
-            const isLocked = mod.isPremium && !isLicenseUnlocked();
+            const isLocked = !mod.comingSoon && !unlocked && idxInLevel >= 2;
             const isDisabled = mod.comingSoon || isLocked;
             const offsetClass = OFFSETS[idx % OFFSETS.length];
 
@@ -161,22 +173,33 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
                 const repMod = chunk.mods[0];
                 const colorClass = CARD_COLORS[(lvlIdx + cIdx) % CARD_COLORS.length];
                 const isActiveSeri = chunk.mods.some((m) => m.id === firstUncompletedId);
+                const isSeriLocked = !unlocked && chunk.seriNum > 1;
 
                 return (
                   <button
                     key={`${levelTitle}-seri-${chunk.seriNum}`}
                     type="button"
-                    onClick={() =>
+                    onClick={() => {
+                      if (isSeriLocked) {
+                        onLockedClick?.(chunk.mods[0]);
+                        return;
+                      }
                       setSelectedSeri({
                         levelTitle,
+                        seriNum: chunk.seriNum,
                         seriLabel: `Seri ${chunk.seriNum}`,
                         mods: chunk.mods,
-                      })
-                    }
+                      });
+                    }}
                     className={`relative rounded-3xl border-4 border-b-8 bg-gradient-to-br ${colorClass} p-4 flex flex-col items-center justify-center gap-2 shadow-md hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all cursor-pointer ${
                       isActiveSeri ? 'ring-4 ring-amber-300' : ''
-                    }`}
+                    } ${isSeriLocked ? 'opacity-85' : ''}`}
                   >
+                    {isSeriLocked && (
+                      <span className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-amber-400 border-2 border-white text-amber-950 flex items-center justify-center shadow">
+                        <Lock className="w-3.5 h-3.5 stroke-[2.5]" />
+                      </span>
+                    )}
                     <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white/90 border-2 border-white flex items-center justify-center shadow-inner">
                       {repMod?.icon?.startsWith('/') ? (
                         <img

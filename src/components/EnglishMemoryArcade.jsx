@@ -1,8 +1,9 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import confetti from 'canvas-confetti';
-import { Shuffle, Sparkles, Trophy, ArrowLeft, Volume2 } from 'lucide-react';
+import { Shuffle, Sparkles, Trophy, ArrowLeft, Volume2, Lock } from 'lucide-react';
 import { playPop, playDing, playBoing } from '../utils/sfx';
 import { speak } from '../utils/speech';
+import { isLicenseUnlocked } from '../utils/license';
 import ColoringGame from './ColoringGame';
 import BuildCharacterGame from './BuildCharacterGame';
 import TraceDrawGame from './TraceDrawGame';
@@ -33,13 +34,14 @@ function shuffle(arr) {
   return copy;
 }
 
-export default function EnglishMemoryArcade({ modules = [], childName = 'Teman' }) {
+export default function EnglishMemoryArcade({ modules = [], childName = 'Teman', onLockedClick }) {
   const [selectedGame, setSelectedGame] = useState(null);
   const [tierId, setTierId] = useState('dasar');
   const [round, setRound] = useState(1);
   const [themeTitle, setThemeTitle] = useState('');
   const [items, setItems] = useState([]);
   const [loading, setLoading] = useState(false);
+  const unlocked = isLicenseUnlocked();
 
   // Memory state
   const [cards, setCards] = useState([]);
@@ -78,7 +80,9 @@ export default function EnglishMemoryArcade({ modules = [], childName = 'Teman' 
       return;
     }
 
-    const chosen = pool[Math.floor(Math.random() * pool.length)];
+    const chosen = !unlocked
+      ? pool[(round - 1) % Math.min(2, pool.length)]
+      : pool[Math.floor(Math.random() * pool.length)];
     try {
       const res = await fetch(chosen.dataUrl);
       const data = await res.json();
@@ -286,22 +290,34 @@ export default function EnglishMemoryArcade({ modules = [], childName = 'Teman' 
             type="button"
             onClick={() => {
               playPop();
+              if (!unlocked && round >= 2) {
+                onLockedClick?.();
+                return;
+              }
               setRound((r) => r + 1);
             }}
-            className="inline-flex items-center gap-1 bg-sky-100 border-2 border-sky-300 rounded-full px-3 py-1 text-xs font-bold text-sky-700 hover:bg-sky-200 cursor-pointer"
+            className={`inline-flex items-center gap-1 border-2 rounded-full px-3 py-1 text-xs font-bold cursor-pointer ${
+              !unlocked && round >= 2
+                ? 'bg-amber-100 border-amber-400 text-amber-900 hover:bg-amber-200'
+                : 'bg-sky-100 border-sky-300 text-sky-700 hover:bg-sky-200'
+            }`}
           >
-            <Shuffle className="w-3.5 h-3.5" />
+            {!unlocked && round >= 2 ? (
+              <Lock className="w-3.5 h-3.5" />
+            ) : (
+              <Shuffle className="w-3.5 h-3.5" />
+            )}
             Ganti Tema
           </button>
         </div>
       )}
 
       {selectedGame === 'coloring' ? (
-        <ColoringGame childName={childName} />
+        <ColoringGame childName={childName} onLockedClick={onLockedClick} />
       ) : selectedGame === 'character' ? (
-        <BuildCharacterGame childName={childName} />
+        <BuildCharacterGame childName={childName} onLockedClick={onLockedClick} />
       ) : selectedGame === 'trace' ? (
-        <TraceDrawGame childName={childName} />
+        <TraceDrawGame childName={childName} onLockedClick={onLockedClick} />
       ) : loading ? (
         <div className="py-12 text-sky-600 font-bold text-lg">Menyiapkan permainan...</div>
       ) : selectedGame === 'memory' ? (
@@ -413,12 +429,29 @@ export default function EnglishMemoryArcade({ modules = [], childName = 'Teman' 
             type="button"
             onClick={() => {
               playPop();
+              if (!unlocked && round >= 2) {
+                onLockedClick?.();
+                return;
+              }
               setRound((r) => r + 1);
             }}
-            className="rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-8 px-7 py-3 text-white font-bold text-base sm:text-lg inline-flex items-center gap-2 shadow-lg hover:bg-emerald-300 active:translate-y-1 active:border-b-4 cursor-pointer"
+            className={`rounded-full border-4 border-b-8 px-7 py-3 font-bold text-base sm:text-lg inline-flex items-center gap-2 shadow-lg active:translate-y-1 active:border-b-4 cursor-pointer ${
+              !unlocked && round >= 2
+                ? 'bg-amber-400 border-amber-600 text-amber-950 hover:bg-amber-300'
+                : 'bg-emerald-400 border-emerald-600 text-white hover:bg-emerald-300'
+            }`}
           >
-            <Sparkles className="w-5 h-5" />
-            Main Ronde Berikutnya!
+            {!unlocked && round >= 2 ? (
+              <>
+                <Lock className="w-5 h-5" />
+                Buka Ronde Berikutnya!
+              </>
+            ) : (
+              <>
+                <Sparkles className="w-5 h-5" />
+                Main Ronde Berikutnya!
+              </>
+            )}
           </button>
         </div>
       )}

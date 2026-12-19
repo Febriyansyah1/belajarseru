@@ -130,7 +130,25 @@ export default function App() {
     setScreen('home');
   };
 
+  const isModuleLocked = useCallback(
+    (mod) => {
+      if (!mod || mod.comingSoon) return false;
+      if (isLicenseUnlocked()) return false;
+      const sameLevelMods = modules.filter(
+        (m) => m.category === mod.category && (m.level || 'Umum') === (mod.level || 'Umum')
+      );
+      const idxInLevel = sameLevelMods.findIndex((m) => m.id === mod.id);
+      return idxInLevel >= 2;
+    },
+    [modules]
+  );
+
   const handleSelectModule = async (mod) => {
+    if (isModuleLocked(mod)) {
+      playPop();
+      setPromoOpen(true);
+      return;
+    }
     playPop();
     setLoadingModule(true);
     setActiveModule(mod);
@@ -156,7 +174,7 @@ export default function App() {
       const updated = recordModuleCompletion(activeModule?.id || 'animals', earned, '🌟');
       setProgress(updated);
       setScreen('celebration');
-      if (!isLicenseUnlocked() || !localStorage.getItem('appin_promo_seen')) {
+      if (!isLicenseUnlocked()) {
         setTimeout(() => setPromoOpen(true), 1800);
       }
     },
@@ -175,7 +193,7 @@ export default function App() {
     stopSpeech();
     playPop();
     setScreen('home');
-    if (fromPlay && (!isLicenseUnlocked() || !localStorage.getItem('appin_promo_seen'))) {
+    if (fromPlay && !isLicenseUnlocked()) {
       setPromoOpen(true);
     }
   };
@@ -247,10 +265,14 @@ export default function App() {
                   }
                 : null
             }
-            onOpenPromo={() => {
-              playPop();
-              setPromoOpen(true);
-            }}
+            onOpenPromo={
+              isLicenseUnlocked()
+                ? null
+                : () => {
+                    playPop();
+                    setPromoOpen(true);
+                  }
+            }
             onOpenParent={() => setParentOpen(true)}
           />
           {isBgmMuted && (
@@ -320,16 +342,18 @@ export default function App() {
             </div>
 
             <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
-              <button
-                type="button"
-                onClick={() => {
-                  playPop();
-                  setPromoOpen(true);
-                }}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-amber-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:bg-amber-200 transition-colors shadow-xs cursor-pointer"
-              >
-                🔥 Promo 1 Tahun Rp 99rb
-              </button>
+              {!isLicenseUnlocked() && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    playPop();
+                    setPromoOpen(true);
+                  }}
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-amber-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:bg-amber-200 transition-colors shadow-xs cursor-pointer"
+                >
+                  🔥 Promo 1 Tahun Rp 99rb
+                </button>
+              )}
               <a
                 href="https://www.instagram.com/appin.id"
                 target="_blank"
@@ -459,6 +483,10 @@ export default function App() {
                 <EnglishMemoryArcade
                   modules={modules}
                   childName={profile?.name || 'Teman'}
+                  onLockedClick={() => {
+                    playPop();
+                    setPromoOpen(true);
+                  }}
                 />
               ) : (
                 (() => {
@@ -1007,7 +1035,15 @@ export default function App() {
               childName={profile?.name || 'Teman'}
               moduleTitle={activeModule?.title || 'Hewan Lucu'}
               hasNextModule={Boolean(nextMod)}
-              onNextModule={() => nextMod && handleSelectModule(nextMod)}
+              onNextModule={() => {
+                if (!nextMod) return;
+                if (isModuleLocked(nextMod)) {
+                  playPop();
+                  setPromoOpen(true);
+                  return;
+                }
+                handleSelectModule(nextMod);
+              }}
               onReplay={handleReplay}
               onChooseModule={handleGoHome}
             />

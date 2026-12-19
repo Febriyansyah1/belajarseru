@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
 import { X, Sparkles, CheckCircle2, ShieldCheck, Clock, ArrowLeft, Download } from 'lucide-react';
 import { playPop, playSparkle } from '../utils/sfx';
+import { isLicenseUnlocked } from '../utils/license';
 
 export default function PromoModal({ isOpen, onClose }) {
   const [step, setStep] = useState('offer'); // 'offer' | 'qris'
 
-  if (!isOpen) return null;
+  if (!isOpen || isLicenseUnlocked()) return null;
 
   const handleClose = () => {
     playPop();

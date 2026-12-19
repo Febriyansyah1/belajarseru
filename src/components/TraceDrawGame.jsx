@@ -1,8 +1,9 @@
 import React, { useState, useRef, useEffect } from 'react';
 import confetti from 'canvas-confetti';
-import { RotateCcw, Sparkles, ArrowLeft, Download, ArrowRight } from 'lucide-react';
+import { RotateCcw, Sparkles, ArrowLeft, Download, ArrowRight, Lock } from 'lucide-react';
 import { playPop, playDing } from '../utils/sfx';
 import { speak, speakSequence } from '../utils/speech';
+import { isLicenseUnlocked } from '../utils/license';
 
 const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map((ch) => ({
   id: `letter-${ch}`,
@@ -140,7 +141,7 @@ function renderDashedGuide(tpl, strokeWidth = 6) {
   );
 }
 
-export default function TraceDrawGame({ childName = 'Teman' }) {
+export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
   const [catId, setCatId] = useState(null);
   const [itemIdx, setItemIdx] = useState(null);
   const [brushColor, setBrushColor] = useState(BRUSH_COLORS[0]);
@@ -148,6 +149,7 @@ export default function TraceDrawGame({ childName = 'Teman' }) {
   const [isDrawing, setIsDrawing] = useState(false);
   const [doneDraw, setDoneDraw] = useState(false);
   const canvasRef = useRef(null);
+  const unlocked = isLicenseUnlocked();
 
   const category = TRACE_CATEGORIES.find((c) => c.id === catId);
   const tpl = category && itemIdx !== null ? category.items[itemIdx] : null;
@@ -223,22 +225,38 @@ export default function TraceDrawGame({ childName = 'Teman' }) {
         </div>
 
         <div className="grid grid-cols-3 sm:grid-cols-5 gap-3 max-h-[440px] overflow-y-auto p-1">
-          {category.items.map((t, idx) => (
-            <button
-              key={t.id}
-              type="button"
-              onClick={() => {
-                playPop();
-                setItemIdx(idx);
-              }}
-              className="rounded-2xl border-3 border-b-6 border-teal-300 bg-white/95 p-2.5 text-center shadow-sm hover:scale-[1.03] active:translate-y-0.5 transition-all cursor-pointer flex flex-col items-center gap-1"
-            >
-              <svg viewBox="0 0 300 260" className="w-18 h-16 rounded-lg bg-slate-50 border border-slate-200">
-                {renderDashedGuide(t, 7)}
-              </svg>
-              <span className="text-xs font-bold text-slate-800">{t.text || t.idName}</span>
-            </button>
-          ))}
+          {category.items.map((t, idx) => {
+            const isLocked = !unlocked && idx >= 2;
+            return (
+              <button
+                key={t.id}
+                type="button"
+                onClick={() => {
+                  playPop();
+                  if (isLocked) {
+                    onLockedClick?.();
+                    return;
+                  }
+                  setItemIdx(idx);
+                }}
+                className={`relative rounded-2xl border-3 border-b-6 p-2.5 text-center shadow-sm hover:scale-[1.03] active:translate-y-0.5 transition-all cursor-pointer flex flex-col items-center gap-1 ${
+                  isLocked
+                    ? 'border-slate-300 bg-slate-100/90 opacity-80'
+                    : 'border-teal-300 bg-white/95'
+                }`}
+              >
+                {isLocked && (
+                  <span className="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-amber-400 border-2 border-white text-amber-950 flex items-center justify-center shadow z-10">
+                    <Lock className="w-3 h-3 stroke-[2.5]" />
+                  </span>
+                )}
+                <svg viewBox="0 0 300 260" className="w-18 h-16 rounded-lg bg-slate-50 border border-slate-200">
+                  {renderDashedGuide(t, 7)}
+                </svg>
+                <span className="text-xs font-bold text-slate-800">{t.text || t.idName}</span>
+              </button>
+            );
+          })}
         </div>
       </div>
     );
@@ -293,7 +311,12 @@ export default function TraceDrawGame({ childName = 'Teman' }) {
 
   const handleNext = () => {
     playPop();
-    setItemIdx((idx) => (idx + 1) % category.items.length);
+    const nextIdx = (itemIdx + 1) % category.items.length;
+    if (!unlocked && nextIdx >= 2) {
+      onLockedClick?.();
+      return;
+    }
+    setItemIdx(nextIdx);
   };
 
   const handleSaveJpg = () => {
