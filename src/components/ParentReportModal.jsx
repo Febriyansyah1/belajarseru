@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { X, Star, Award, BookOpen, RotateCcw, UserCog, KeyRound, ShieldCheck, RefreshCw } from 'lucide-react';
 import {
   activateLicense,
@@ -28,12 +28,25 @@ export default function ParentReportModal({
   const [licErr, setLicErr] = useState('');
   const [licLoading, setLicLoading] = useState(false);
   const [storedLic, setStoredLic] = useState(() => getStoredLicense());
+  const [licLockUntil, setLicLockUntil] = useState(() => Number(localStorage.getItem('appin_lic_lock_until') || 0));
 
   // Admin login state
   const [showAdminLogin, setShowAdminLogin] = useState(false);
   const [adminEmail, setAdminEmail] = useState('');
   const [adminPass, setAdminPass] = useState('');
   const [adminErr, setAdminErr] = useState('');
+  const [adminLoading, setAdminLoading] = useState(false);
+  const [adminLockUntil, setAdminLockUntil] = useState(() => Number(localStorage.getItem('appin_admin_lock_until') || 0));
+  const [nowTs, setNowTs] = useState(() => Date.now());
+
+  const licCooldownSec = Math.max(0, Math.ceil((licLockUntil - nowTs) / 1000));
+  const adminCooldownSec = Math.max(0, Math.ceil((adminLockUntil - nowTs) / 1000));
+
+  useEffect(() => {
+    if (licCooldownSec <= 0 && adminCooldownSec <= 0) return undefined;
+    const timer = setInterval(() => setNowTs(Date.now()), 1000);
+    return () => clearInterval(timer);
+  }, [licCooldownSec, adminCooldownSec]);
 
   // Learned vocabulary filter/search/pagination
   const [vocabFilter, setVocabFilter] = useState('all'); // 'all' | 'english' | 'mandarin'
@@ -305,17 +318,27 @@ export default function ParentReportModal({
               <form
                 onSubmit={async (e) => {
                   e.preventDefault();
+                  if (licCooldownSec > 0) return;
                   setLicLoading(true);
                   setLicMsg('');
                   setLicErr('');
                   try {
                     const saved = await activateLicense(phoneInput, keyInput);
+                    localStorage.removeItem('appin_lic_lock_until');
+                    setLicLockUntil(0);
                     setStoredLic(saved);
                     if (onLicenseChange) onLicenseChange();
                     setLicMsg('🎉 Lisensi berhasil diaktifkan! Semua modul terbuka.');
                     setPhoneInput('');
                     setKeyInput('');
                   } catch (err) {
+                    const waitMs =
+                      err.lockedUntil && err.lockedUntil > Date.now()
+                        ? err.lockedUntil
+                        : Date.now() + ((err.retryAfterSeconds || 6) * 1000);
+                    localStorage.setItem('appin_lic_lock_until', String(waitMs));
+                    setNowTs(Date.now());
+                    setLicLockUntil(waitMs);
                     setLicErr(err.message);
                   } finally {
                     setLicLoading(false);
@@ -328,27 +351,33 @@ export default function ParentReportModal({
                   placeholder="Nomor HP"
                   value={phoneInput}
                   onChange={(e) => setPhoneInput(e.target.value)}
+                  disabled={licCooldownSec > 0}
                   required
-                  className="min-w-0 rounded-xl border-2 border-emerald-200 bg-white px-3 py-1.5 text-xs font-semibold"
+                  className="min-w-0 rounded-xl border-2 border-emerald-200 bg-white px-3 py-1.5 text-xs font-semibold disabled:opacity-60"
                 />
                 <input
                   type="text"
                   placeholder="License Key (BS-XXXX-XXXX)"
                   value={keyInput}
                   onChange={(e) => setKeyInput(e.target.value)}
+                  disabled={licCooldownSec > 0}
                   required
-                  className="min-w-0 rounded-xl border-2 border-emerald-200 bg-white px-3 py-1.5 text-xs font-semibold uppercase"
+                  className="min-w-0 rounded-xl border-2 border-emerald-200 bg-white px-3 py-1.5 text-xs font-semibold uppercase disabled:opacity-60"
                 />
                 <button
                   type="submit"
-                  disabled={licLoading}
-                  className="rounded-xl bg-emerald-500 text-white font-bold text-xs px-4 py-1.5 hover:bg-emerald-600 cursor-pointer shrink-0"
+                  disabled={licLoading || licCooldownSec > 0}
+                  className="rounded-xl bg-emerald-500 text-white font-bold text-xs px-4 py-1.5 hover:bg-emerald-600 cursor-pointer shrink-0 disabled:bg-slate-400 disabled:cursor-not-allowed"
                 >
-                  {licLoading ? 'Proses...' : 'Submit'}
+                  {licLoading ? 'Proses...' : licCooldownSec > 0 ? `Tunggu ${licCooldownSec}d` : 'Submit'}
                 </button>
               </form>
               {licMsg && <p className="text-xs font-bold text-emerald-700 mt-1.5">{licMsg}</p>}
-              {licErr && <p className="text-xs font-bold text-rose-600 mt-1.5">{licErr}</p>}
+              {licErr && (
+                <p className="text-xs font-bold text-rose-600 mt-1.5">
+                  {licErr} {licCooldownSec > 0 ? `(${licCooldownSec}d)` : ''}
+                </p>
+              )}
             </div>
 
             <button
@@ -385,13 +414,26 @@ export default function ParentReportModal({
               <form
                 onSubmit={async (e) => {
                   e.preventDefault();
+                  if (adminCooldownSec > 0) return;
+                  setAdminLoading(true);
                   setAdminErr('');
                   try {
                     const session = await adminLogin(adminEmail, adminPass);
+                    localStorage.removeItem('appin_admin_lock_until');
+                    setAdminLockUntil(0);
                     if (onAdminLoginSuccess) onAdminLoginSuccess(session);
                     handleClose();
                   } catch (err) {
+                    const waitMs =
+                      err.lockedUntil && err.lockedUntil > Date.now()
+                        ? err.lockedUntil
+                        : Date.now() + ((err.retryAfterSeconds || 6) * 1000);
+                    localStorage.setItem('appin_admin_lock_until', String(waitMs));
+                    setNowTs(Date.now());
+                    setAdminLockUntil(waitMs);
                     setAdminErr(err.message);
+                  } finally {
+                    setAdminLoading(false);
                   }
                 }}
                 className="mt-3 bg-indigo-50 border border-indigo-200 rounded-2xl p-3 text-left space-y-2"
@@ -402,24 +444,31 @@ export default function ParentReportModal({
                   placeholder="Email"
                   value={adminEmail}
                   onChange={(e) => setAdminEmail(e.target.value)}
+                  disabled={adminCooldownSec > 0}
                   required
-                  className="w-full rounded-lg border border-indigo-200 bg-white px-2.5 py-1.5 text-xs"
+                  className="w-full rounded-lg border border-indigo-200 bg-white px-2.5 py-1.5 text-xs disabled:opacity-60"
                 />
                 <input
                   type="password"
                   placeholder="Password"
                   value={adminPass}
                   onChange={(e) => setAdminPass(e.target.value)}
+                  disabled={adminCooldownSec > 0}
                   required
-                  className="w-full rounded-lg border border-indigo-200 bg-white px-2.5 py-1.5 text-xs"
+                  className="w-full rounded-lg border border-indigo-200 bg-white px-2.5 py-1.5 text-xs disabled:opacity-60"
                 />
-                {adminErr && <p className="text-xs font-bold text-rose-600">{adminErr}</p>}
+                {adminErr && (
+                  <p className="text-xs font-bold text-rose-600">
+                    {adminErr} {adminCooldownSec > 0 ? `(${adminCooldownSec}d)` : ''}
+                  </p>
+                )}
                 <div className="flex gap-2">
                   <button
                     type="submit"
-                    className="rounded-lg bg-indigo-600 text-white text-xs font-bold px-3 py-1.5 cursor-pointer"
+                    disabled={adminLoading || adminCooldownSec > 0}
+                    className="rounded-lg bg-indigo-600 text-white text-xs font-bold px-3 py-1.5 cursor-pointer disabled:bg-slate-400 disabled:cursor-not-allowed"
                   >
-                    Masuk
+                    {adminLoading ? 'Proses...' : adminCooldownSec > 0 ? `Tunggu ${adminCooldownSec}d` : 'Masuk'}
                   </button>
                   <button
                     type="button"

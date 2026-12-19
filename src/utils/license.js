@@ -47,7 +47,10 @@ export async function activateLicense(phone, licenseKey) {
   });
   const data = await res.json();
   if (!res.ok || !data.valid) {
-    throw new Error(data.error || 'Gagal mengaktifkan lisensi.');
+    const err = new Error(data.error || 'Gagal mengaktifkan lisensi.');
+    err.retryAfterSeconds = data.retryAfterSeconds || 0;
+    err.lockedUntil = data.lockedUntil || 0;
+    throw err;
   }
 
   const saved = {
@@ -114,7 +117,10 @@ export async function adminLogin(email, password) {
   });
   const data = await res.json();
   if (!res.ok || !data.ok) {
-    throw new Error(data.error || 'Login admin gagal.');
+    const err = new Error(data.error || 'Login admin gagal.');
+    err.retryAfterSeconds = data.retryAfterSeconds || 0;
+    err.lockedUntil = data.lockedUntil || 0;
+    throw err;
   }
   const session = { email: data.email, token: data.token };
   sessionStorage.setItem(ADMIN_KEY, JSON.stringify(session));

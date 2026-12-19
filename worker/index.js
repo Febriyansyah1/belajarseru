@@ -2,11 +2,145 @@
 
 const ADMIN_EMAIL = 'ffebriyansyah1@gmail.com';
 
-function json(data, status = 200) {
+// Per-isolate fast rate-limit cache (avoids touching D1 during repeated brute-force bursts)
+const memAttempts = new Map();
+let authTableEnsured = false;
+
+function json(data, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(data), {
     status,
-    headers: { 'Content-Type': 'application/json' },
+    headers: { 'Content-Type': 'application/json', ...extraHeaders },
   });
+}
+
+function randomInt(min, max) {
+  const buf = new Uint32Array(1);
+  crypto.getRandomValues(buf);
+  return min + (buf[0] % (max - min + 1));
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function getClientIp(request) {
+  return (
+    request.headers.get('CF-Connecting-IP') ||
+    request.headers.get('X-Forwarded-For')?.split(',')[0]?.trim() ||
+    'unknown'
+  );
+}
+
+function computeRandomLockSeconds(failCount) {
+  if (failCount <= 1) return randomInt(5, 12);
+  if (failCount === 2) return randomInt(12, 28);
+  if (failCount === 3) return randomInt(30, 75);
+  return randomInt(90, 240);
+}
+
+async function ensureAuthAttemptsTable(db) {
+  if (authTableEnsured) return;
+  await db
+    .prepare(
+      `CREATE TABLE IF NOT EXISTS auth_attempts (
+        bucket_key TEXT PRIMARY KEY,
+        fail_count INTEGER NOT NULL DEFAULT 0,
+        locked_until INTEGER NOT NULL DEFAULT 0,
+        updated_at INTEGER NOT NULL DEFAULT 0
+      )`
+    )
+    .run();
+  authTableEnsured = true;
+}
+
+async function checkRateLimit(db, bucketKey) {
+  const now = Date.now();
+  const mem = memAttempts.get(bucketKey);
+  if (mem && mem.lockedUntil > now) {
+    const retryAfterSeconds = Math.max(1, Math.ceil((mem.lockedUntil - now) / 1000));
+    return { blocked: true, retryAfterSeconds, lockedUntil: mem.lockedUntil, failCount: mem.failCount };
+  }
+
+  try {
+    const row = await db
+      .prepare('SELECT fail_count, locked_until FROM auth_attempts WHERE bucket_key = ?')
+      .bind(bucketKey)
+      .first();
+    if (!row) return { blocked: false, failCount: 0 };
+    memAttempts.set(bucketKey, { failCount: row.fail_count, lockedUntil: row.locked_until });
+    if (row.locked_until > now) {
+      const retryAfterSeconds = Math.max(1, Math.ceil((row.locked_until - now) / 1000));
+      return { blocked: true, retryAfterSeconds, lockedUntil: row.locked_until, failCount: row.fail_count };
+    }
+    return { blocked: false, failCount: row.fail_count };
+  } catch {
+    await ensureAuthAttemptsTable(db);
+    return { blocked: false, failCount: 0 };
+  }
+}
+
+async function recordAuthFailure(db, bucketKey, prevFailCount = 0) {
+  const now = Date.now();
+  const nextFails = (prevFailCount || 0) + 1;
+  const cooldownSec = computeRandomLockSeconds(nextFails);
+  const lockedUntil = now + cooldownSec * 1000;
+  memAttempts.set(bucketKey, { failCount: nextFails, lockedUntil });
+
+  try {
+    await db
+      .prepare(
+        `INSERT INTO auth_attempts (bucket_key, fail_count, locked_until, updated_at)
+         VALUES (?, ?, ?, ?)
+         ON CONFLICT(bucket_key) DO UPDATE SET
+           fail_count = excluded.fail_count,
+           locked_until = excluded.locked_until,
+           updated_at = excluded.updated_at`
+      )
+      .bind(bucketKey, nextFails, lockedUntil, now)
+      .run();
+  } catch {
+    await ensureAuthAttemptsTable(db);
+    await db
+      .prepare(
+        `INSERT INTO auth_attempts (bucket_key, fail_count, locked_until, updated_at)
+         VALUES (?, ?, ?, ?)
+         ON CONFLICT(bucket_key) DO UPDATE SET
+           fail_count = excluded.fail_count,
+           locked_until = excluded.locked_until,
+           updated_at = excluded.updated_at`
+      )
+      .bind(bucketKey, nextFails, lockedUntil, now)
+      .run();
+  }
+
+  // Random server-side response delay to defeat automated scripts & timing attacks
+  await sleep(randomInt(700, 1800));
+  return { retryAfterSeconds: cooldownSec, lockedUntil, failCount: nextFails };
+}
+
+async function clearAuthFailures(db, bucketKey, hadFailures) {
+  memAttempts.delete(bucketKey);
+  if (!hadFailures) return;
+  try {
+    await db.prepare('DELETE FROM auth_attempts WHERE bucket_key = ?').bind(bucketKey).run();
+  } catch {
+    // Ignore if table doesn't exist
+  }
+}
+
+async function timingSafeStringEqual(a = '', b = '') {
+  const enc = new TextEncoder();
+  const [hashA, hashB] = await Promise.all([
+    crypto.subtle.digest('SHA-256', enc.encode(String(a))),
+    crypto.subtle.digest('SHA-256', enc.encode(String(b))),
+  ]);
+  const bytesA = new Uint8Array(hashA);
+  const bytesB = new Uint8Array(hashB);
+  let diff = 0;
+  for (let i = 0; i < bytesA.length; i += 1) {
+    diff |= bytesA[i] ^ bytesB[i];
+  }
+  return diff === 0;
 }
 
 function normalizePhone(phone = '') {
@@ -80,8 +214,28 @@ export default {
     const secret = env.ADMIN_PASSWORD || 'Piringpecah@4';
 
     try {
-      // 1. Activate license (Personal 1-device OR Multi-user Promo)
+      // 1. Activate license (Personal 1-device OR Multi-user Promo) with anti-brute-force lockout
       if (url.pathname === '/api/license/activate' && request.method === 'POST') {
+        if (!request.headers.get('content-type')?.includes('application/json')) {
+          return json({ valid: false, error: 'Permintaan tidak valid.' }, 400);
+        }
+
+        const bucketKey = `lic:${getClientIp(request)}`;
+        const limit = await checkRateLimit(env.DB, bucketKey);
+        if (limit.blocked) {
+          await sleep(randomInt(400, 900));
+          return json(
+            {
+              valid: false,
+              error: `Terlalu banyak percobaan salah. Tunggu ${limit.retryAfterSeconds} detik sebelum mencoba lagi.`,
+              retryAfterSeconds: limit.retryAfterSeconds,
+              lockedUntil: limit.lockedUntil,
+            },
+            429,
+            { 'Retry-After': String(limit.retryAfterSeconds) }
+          );
+        }
+
         const body = await request.json();
         const phone = normalizePhone(body.phone);
         const licenseKey = String(body.licenseKey || '').trim().toUpperCase();
@@ -99,16 +253,40 @@ export default {
           .first();
 
         if (!row) {
-          return json({ valid: false, error: 'License Key tidak ditemukan.' }, 404);
+          const penalty = await recordAuthFailure(env.DB, bucketKey, limit.failCount);
+          return json(
+            {
+              valid: false,
+              error: `License Key tidak ditemukan. Tunggu ${penalty.retryAfterSeconds} detik untuk coba lagi.`,
+              retryAfterSeconds: penalty.retryAfterSeconds,
+              lockedUntil: penalty.lockedUntil,
+            },
+            404
+          );
         }
         if (!row.is_active) {
-          return json({ valid: false, error: 'Lisensi ini sedang dinonaktifkan.' }, 403);
+          const penalty = await recordAuthFailure(env.DB, bucketKey, limit.failCount);
+          return json(
+            {
+              valid: false,
+              error: `Lisensi ini sedang dinonaktifkan. Tunggu ${penalty.retryAfterSeconds} detik.`,
+              retryAfterSeconds: penalty.retryAfterSeconds,
+              lockedUntil: penalty.lockedUntil,
+            },
+            403
+          );
         }
 
         const today = todayIso();
         if (today < row.start_date || today > row.end_date) {
+          const penalty = await recordAuthFailure(env.DB, bucketKey, limit.failCount);
           return json(
-            { valid: false, error: `Masa berlaku lisensi: ${row.start_date} s/d ${row.end_date}.` },
+            {
+              valid: false,
+              error: `Masa berlaku lisensi: ${row.start_date} s/d ${row.end_date}. Tunggu ${penalty.retryAfterSeconds} detik.`,
+              retryAfterSeconds: penalty.retryAfterSeconds,
+              lockedUntil: penalty.lockedUntil,
+            },
             403
           );
         }
@@ -123,7 +301,16 @@ export default {
         } else {
           // Personal license: phone must match & lock to 1 device
           if (row.phone !== phone) {
-            return json({ valid: false, error: 'Nomor HP tidak sesuai dengan License Key.' }, 403);
+            const penalty = await recordAuthFailure(env.DB, bucketKey, limit.failCount);
+            return json(
+              {
+                valid: false,
+                error: `Nomor HP tidak sesuai dengan License Key. Tunggu ${penalty.retryAfterSeconds} detik untuk coba lagi.`,
+                retryAfterSeconds: penalty.retryAfterSeconds,
+                lockedUntil: penalty.lockedUntil,
+              },
+              403
+            );
           }
           await env.DB.prepare(
             "UPDATE licenses SET active_device_id = ?, updated_at = datetime('now') WHERE id = ?"
@@ -131,6 +318,8 @@ export default {
             .bind(deviceId, row.id)
             .run();
         }
+
+        await clearAuthFailures(env.DB, bucketKey, limit.failCount > 0);
 
         const token = await signHmac(
           { key: row.license_key, deviceId, endDate: row.end_date, isPromo: row.is_promo === 1 },
@@ -148,8 +337,18 @@ export default {
         });
       }
 
-      // 2. Verify license against D1
+      // 2. Verify license against D1 (with flood protection against invalid-key scanning)
       if (url.pathname === '/api/license/verify' && request.method === 'POST') {
+        const bucketKey = `ver:${getClientIp(request)}`;
+        const limit = await checkRateLimit(env.DB, bucketKey);
+        if (limit.blocked) {
+          return json(
+            { valid: false, reason: 'rate_limited', retryAfterSeconds: limit.retryAfterSeconds },
+            429,
+            { 'Retry-After': String(limit.retryAfterSeconds) }
+          );
+        }
+
         const body = await request.json();
         const licenseKey = String(body.licenseKey || '').trim().toUpperCase();
         const deviceId = String(body.deviceId || '').trim();
@@ -164,7 +363,11 @@ export default {
           .bind(licenseKey)
           .first();
 
-        if (!row || !row.is_active) {
+        if (!row) {
+          await recordAuthFailure(env.DB, bucketKey, limit.failCount);
+          return json({ valid: false, reason: 'not_found' });
+        }
+        if (!row.is_active) {
           return json({ valid: false, reason: 'inactive' });
         }
         if (row.is_promo !== 1 && row.active_device_id !== deviceId) {
@@ -176,6 +379,8 @@ export default {
           return json({ valid: false, reason: 'expired' });
         }
 
+        await clearAuthFailures(env.DB, bucketKey, limit.failCount > 0);
+
         return json({
           valid: true,
           isPromo: row.is_promo === 1,
@@ -184,15 +389,47 @@ export default {
         });
       }
 
-      // 3. Admin Login
+      // 3. Admin Login with anti-brute-force randomized lockout & constant-time compare
       if (url.pathname === '/api/admin/login' && request.method === 'POST') {
+        if (!request.headers.get('content-type')?.includes('application/json')) {
+          return json({ ok: false, error: 'Permintaan tidak valid.' }, 400);
+        }
+
+        const bucketKey = `adm:${getClientIp(request)}`;
+        const limit = await checkRateLimit(env.DB, bucketKey);
+        if (limit.blocked) {
+          await sleep(randomInt(500, 1200));
+          return json(
+            {
+              ok: false,
+              error: `Terlalu banyak percobaan login salah. Tunggu ${limit.retryAfterSeconds} detik.`,
+              retryAfterSeconds: limit.retryAfterSeconds,
+              lockedUntil: limit.lockedUntil,
+            },
+            429,
+            { 'Retry-After': String(limit.retryAfterSeconds) }
+          );
+        }
+
         const body = await request.json();
         const email = String(body.email || '').trim().toLowerCase();
         const password = String(body.password || '');
 
-        if (email !== ADMIN_EMAIL || password !== secret) {
-          return json({ ok: false, error: 'Email atau password salah.' }, 401);
+        const passOk = await timingSafeStringEqual(password, secret);
+        if (email !== ADMIN_EMAIL || !passOk) {
+          const penalty = await recordAuthFailure(env.DB, bucketKey, limit.failCount);
+          return json(
+            {
+              ok: false,
+              error: `Email atau password salah. Tunggu ${penalty.retryAfterSeconds} detik untuk coba lagi.`,
+              retryAfterSeconds: penalty.retryAfterSeconds,
+              lockedUntil: penalty.lockedUntil,
+            },
+            401
+          );
         }
+
+        await clearAuthFailures(env.DB, bucketKey, limit.failCount > 0);
 
         const token = await signHmac(
           { role: 'admin', email: ADMIN_EMAIL, exp: Date.now() + 24 * 60 * 60 * 1000 },

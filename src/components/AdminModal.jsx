@@ -34,6 +34,15 @@ function addDaysIso(days) {
   return `${y}-${m}-${d}`;
 }
 
+function addDaysFrom(baseIso, days) {
+  const base = baseIso ? new Date(`${baseIso}T00:00:00`) : new Date();
+  const next = new Date(base.getTime() + days * 24 * 60 * 60 * 1000);
+  const y = next.getFullYear();
+  const m = String(next.getMonth() + 1).padStart(2, '0');
+  const d = String(next.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
 function getDaysRemaining(endDate, todayStr) {
   if (!endDate) return null;
   const end = new Date(`${endDate}T00:00:00`);
@@ -656,23 +665,54 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
                 </div>
               </div>
 
-              {isPromo && (
+              {isPromo ? (
                 <div className="flex flex-wrap items-center gap-2 mb-3">
                   <span className="text-xs font-bold text-amber-900">Durasi Promo Cepat:</span>
                   <button
                     type="button"
-                    onClick={() => setEndDate(addDaysIso(10))}
+                    onClick={() => {
+                      playPop();
+                      setEndDate(addDaysFrom(startDate || todayStr, 10));
+                    }}
                     className="rounded-full bg-amber-200 border border-amber-400 px-3 py-0.5 text-xs font-bold text-amber-950 hover:bg-amber-300 cursor-pointer"
                   >
                     10 Hari
                   </button>
                   <button
                     type="button"
-                    onClick={() => setEndDate(addDaysIso(25))}
+                    onClick={() => {
+                      playPop();
+                      setEndDate(addDaysFrom(startDate || todayStr, 25));
+                    }}
                     className="rounded-full bg-amber-200 border border-amber-400 px-3 py-0.5 text-xs font-bold text-amber-950 hover:bg-amber-300 cursor-pointer"
                   >
                     25 Hari
                   </button>
+                </div>
+              ) : (
+                <div className="flex flex-wrap items-center gap-2 mb-3">
+                  <span className="text-xs font-bold text-sky-900">Durasi Cepat:</span>
+                  {[
+                    { label: '3 Hari', days: 3 },
+                    { label: '30 Hari', days: 30 },
+                    { label: '1 Tahun', days: 365 },
+                  ].map((opt) => (
+                    <button
+                      key={opt.days}
+                      type="button"
+                      onClick={() => {
+                        playPop();
+                        setEndDate(addDaysFrom(startDate || todayStr, opt.days));
+                      }}
+                      className={`rounded-full border px-3 py-0.5 text-xs font-bold cursor-pointer ${
+                        endDate === addDaysFrom(startDate || todayStr, opt.days)
+                          ? 'bg-sky-600 border-sky-700 text-white'
+                          : 'bg-sky-100 border-sky-300 text-sky-900 hover:bg-sky-200'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
                 </div>
               )}
 
