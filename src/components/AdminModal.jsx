@@ -23,8 +23,7 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
   const headers = session
     ? {
         'Content-Type': 'application/json',
-        'X-Admin-Email': session.email,
-        'X-Admin-Password': session.password,
+        'X-Admin-Token': session.token,
       }
     : {};
 

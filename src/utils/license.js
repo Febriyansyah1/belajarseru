@@ -31,7 +31,7 @@ export function isLicenseUnlocked() {
   if (FREE_TRIAL_ALL_UNLOCKED) return true;
   if (getAdminSession()) return true;
   const lic = getStoredLicense();
-  if (!lic || !lic.valid) return false;
+  if (!lic || !lic.valid || !lic.token) return false;
   const today = new Date().toISOString().slice(0, 10);
   if (lic.startDate && today < lic.startDate) return false;
   if (lic.endDate && today > lic.endDate) return false;
@@ -52,6 +52,7 @@ export async function activateLicense(phone, licenseKey) {
 
   const saved = {
     valid: true,
+    token: data.token,
     phone: data.phone,
     licenseKey: data.licenseKey,
     startDate: data.startDate,
@@ -92,14 +93,13 @@ export async function verifyLicenseIfNeeded(force = false) {
     localStorage.setItem(LICENSE_KEY, JSON.stringify(updated));
     return { checked: true, valid: true };
   } catch {
-    // Offline: keep cached validity until online
     return { checked: false, valid: isLicenseUnlocked() };
   }
 }
 
 export function getAdminSession() {
   try {
-    const raw = localStorage.getItem(ADMIN_KEY);
+    const raw = sessionStorage.getItem(ADMIN_KEY);
     return raw ? JSON.parse(raw) : null;
   } catch {
     return null;
@@ -116,11 +116,11 @@ export async function adminLogin(email, password) {
   if (!res.ok || !data.ok) {
     throw new Error(data.error || 'Login admin gagal.');
   }
-  const session = { email: data.email, password };
-  localStorage.setItem(ADMIN_KEY, JSON.stringify(session));
+  const session = { email: data.email, token: data.token };
+  sessionStorage.setItem(ADMIN_KEY, JSON.stringify(session));
   return session;
 }
 
 export function adminLogout() {
-  localStorage.removeItem(ADMIN_KEY);
+  sessionStorage.removeItem(ADMIN_KEY);
 }

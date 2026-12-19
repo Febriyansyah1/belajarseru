@@ -1,4 +1,4 @@
-// Cloudflare Worker API + Static Assets Handler for BelajarSeru
+// Cloudflare Worker API (D1 + HMAC Token Auth) + Static Assets Handler
 
 const ADMIN_EMAIL = 'ffebriyansyah1@gmail.com';
 
@@ -24,28 +24,63 @@ function todayIso() {
   return new Date().toISOString().slice(0, 10);
 }
 
-function isAdminAuthorized(request, env) {
-  const email = (request.headers.get('X-Admin-Email') || '').trim().toLowerCase();
-  const pass = request.headers.get('X-Admin-Password') || '';
-  const expectedPass = env.ADMIN_PASSWORD || 'Piringpecah@4';
-  return email === ADMIN_EMAIL && pass === expectedPass;
+async function signHmac(payloadObj, secret) {
+  const payload = btoa(JSON.stringify(payloadObj));
+  const key = await crypto.subtle.importKey(
+    'raw',
+    new TextEncoder().encode(secret),
+    { name: 'HMAC', hash: 'SHA-256' },
+    false,
+    ['sign']
+  );
+  const sigBuf = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(payload));
+  const sig = btoa(String.fromCharCode(...new Uint8Array(sigBuf)));
+  return `${payload}.${sig}`;
+}
+
+async function verifyHmac(token, secret) {
+  try {
+    const [payload, sig] = String(token || '').split('.');
+    if (!payload || !sig) return null;
+    const key = await crypto.subtle.importKey(
+      'raw',
+      new TextEncoder().encode(secret),
+      { name: 'HMAC', hash: 'SHA-256' },
+      false,
+      ['verify']
+    );
+    const sigBytes = Uint8Array.from(atob(sig), (c) => c.charCodeAt(0));
+    const ok = await crypto.subtle.verify('HMAC', key, sigBytes, new TextEncoder().encode(payload));
+    if (!ok) return null;
+    return JSON.parse(atob(payload));
+  } catch {
+    return null;
+  }
+}
+
+async function isAdminAuthorized(request, env) {
+  const secret = env.ADMIN_PASSWORD || 'Piringpecah@4';
+  const token = request.headers.get('X-Admin-Token') || '';
+  const data = await verifyHmac(token, secret);
+  return Boolean(data && data.role === 'admin' && data.exp > Date.now());
 }
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // Non-API routes serve Vite static assets
     if (!url.pathname.startsWith('/api/')) {
       return env.ASSETS.fetch(request);
     }
 
     if (!env.DB) {
-      return json({ error: 'D1 database binding (DB) belum dikonfigurasi.' }, 500);
+      return json({ error: 'Database belum terhubung.' }, 500);
     }
 
+    const secret = env.ADMIN_PASSWORD || 'Piringpecah@4';
+
     try {
-      // 1. Activate license on a device (overwrites active_device_id -> kicks old device)
+      // 1. Activate license on a device (writes active_device_id to D1 -> kicks old device)
       if (url.pathname === '/api/license/activate' && request.method === 'POST') {
         const body = await request.json();
         const phone = normalizePhone(body.phone);
@@ -66,7 +101,7 @@ export default {
           return json({ valid: false, error: 'Nomor HP atau License Key tidak ditemukan.' }, 404);
         }
         if (!row.is_active) {
-          return json({ valid: false, error: 'Lisensi ini sedang dinonaktifkan oleh admin.' }, 403);
+          return json({ valid: false, error: 'Lisensi ini sedang dinonaktifkan.' }, 403);
         }
 
         const today = todayIso();
@@ -83,8 +118,14 @@ export default {
           .bind(deviceId, row.id)
           .run();
 
+        const token = await signHmac(
+          { key: row.license_key, deviceId, endDate: row.end_date },
+          secret
+        );
+
         return json({
           valid: true,
+          token,
           phone: row.phone,
           licenseKey: row.license_key,
           startDate: row.start_date,
@@ -92,7 +133,7 @@ export default {
         });
       }
 
-      // 2. Periodic license & single-device check (called every 3-5 days or manually)
+      // 2. Verify license & single-device lock directly against D1
       if (url.pathname === '/api/license/verify' && request.method === 'POST') {
         const body = await request.json();
         const licenseKey = String(body.licenseKey || '').trim().toUpperCase();
@@ -127,26 +168,29 @@ export default {
         });
       }
 
-      // 3. Admin Login check
+      // 3. Admin Login (returns signed HMAC session token, password never stored on frontend)
       if (url.pathname === '/api/admin/login' && request.method === 'POST') {
         const body = await request.json();
         const email = String(body.email || '').trim().toLowerCase();
         const password = String(body.password || '');
-        const expectedPass = env.ADMIN_PASSWORD || 'Piringpecah@4';
 
-        if (email !== ADMIN_EMAIL || password !== expectedPass) {
-          return json({ ok: false, error: 'Email atau password admin salah.' }, 401);
+        if (email !== ADMIN_EMAIL || password !== secret) {
+          return json({ ok: false, error: 'Email atau password salah.' }, 401);
         }
-        return json({ ok: true, email: ADMIN_EMAIL });
+
+        const token = await signHmac(
+          { role: 'admin', email: ADMIN_EMAIL, exp: Date.now() + 24 * 60 * 60 * 1000 },
+          secret
+        );
+        return json({ ok: true, email: ADMIN_EMAIL, token });
       }
 
-      // All routes below require Admin Auth
+      // Protected Admin Routes
       if (url.pathname.startsWith('/api/admin/')) {
-        if (!isAdminAuthorized(request, env)) {
+        if (!(await isAdminAuthorized(request, env))) {
           return json({ error: 'Unauthorized' }, 401);
         }
 
-        // List all users/licenses
         if (url.pathname === '/api/admin/licenses' && request.method === 'GET') {
           const { results } = await env.DB.prepare(
             'SELECT * FROM licenses ORDER BY id DESC'
@@ -154,7 +198,6 @@ export default {
           return json({ licenses: results || [] });
         }
 
-        // Create new license
         if (url.pathname === '/api/admin/licenses' && request.method === 'POST') {
           const body = await request.json();
           const phone = normalizePhone(body.phone);
@@ -176,7 +219,6 @@ export default {
           return json({ ok: true, licenseKey });
         }
 
-        // Update license (dates, status, or regenerate key)
         const match = url.pathname.match(/^\/api\/admin\/licenses\/(\d+)$/);
         if (match && request.method === 'PATCH') {
           const id = Number(match[1]);
@@ -192,22 +234,14 @@ export default {
             return json({ ok: true, licenseKey: newKey });
           }
 
-          const startDate = body.startDate;
-          const endDate = body.endDate;
-          const isActive = body.isActive !== undefined ? (body.isActive ? 1 : 0) : undefined;
-
           const existing = await env.DB.prepare('SELECT * FROM licenses WHERE id = ?').bind(id).first();
           if (!existing) return json({ error: 'User tidak ditemukan' }, 404);
 
+          const isActive = body.isActive !== undefined ? (body.isActive ? 1 : 0) : existing.is_active;
           await env.DB.prepare(
             "UPDATE licenses SET start_date = ?, end_date = ?, is_active = ?, updated_at = datetime('now') WHERE id = ?"
           )
-            .bind(
-              startDate ?? existing.start_date,
-              endDate ?? existing.end_date,
-              isActive ?? existing.is_active,
-              id
-            )
+            .bind(body.startDate ?? existing.start_date, body.endDate ?? existing.end_date, isActive, id)
             .run();
 
           return json({ ok: true });
