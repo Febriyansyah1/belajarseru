@@ -97,6 +97,7 @@ export default function PromoModal({ isOpen, onClose }) {
               >
                 <Sparkles className="w-5 h-5 animate-spin" style={{ animationDuration: '4s' }} />
                 Ambil Promo Rp 99.000 Sekarang!
+                <span className="text-xl animate-tap-finger" aria-hidden="true">👆</span>
               </button>
 
               <button

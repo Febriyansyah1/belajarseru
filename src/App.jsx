@@ -320,10 +320,11 @@ export default function App() {
             <button
               type="button"
               onClick={handleStartApp}
-              className="w-full sm:w-auto rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-8 px-10 py-4 text-white font-bold text-2xl flex items-center justify-center gap-3 mx-auto shadow-lg animate-bounce promo-shine active:translate-y-1 active:border-b-4 hover:scale-105 transition-all cursor-pointer"
+              className="w-full sm:w-auto rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-8 px-10 py-4 text-white font-bold text-2xl flex items-center justify-center gap-3 mx-auto shadow-lg animate-cta-bounce promo-shine active:translate-y-1 active:border-b-4 hover:scale-105 transition-all cursor-pointer"
             >
               <Play className="w-7 h-7 fill-white" />
               MULAI BELAJAR
+              <span className="text-2xl animate-tap-finger" aria-hidden="true">👆</span>
             </button>
 
             <div className="mt-5 inline-flex items-center gap-2 bg-amber-100/90 border-2 border-amber-300 rounded-2xl px-4 py-2 text-xs sm:text-sm font-bold text-amber-900">
@@ -352,6 +353,7 @@ export default function App() {
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-gradient-to-r from-amber-300 to-yellow-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:brightness-105 transition-all shadow-sm cursor-pointer animate-wiggle promo-shine"
                 >
                   🔥 Promo 1 Tahun Rp 99rb
+                  <span className="animate-tap-finger" aria-hidden="true">👆</span>
                 </button>
               )}
               <a
@@ -452,9 +454,16 @@ export default function App() {
                             : 'border-sky-400 animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 cursor-pointer'
                         }`}
                       >
-                        {isComingSoon && (
+                        {isComingSoon ? (
                           <span className="absolute top-3 right-3 bg-slate-200 text-slate-600 text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-slate-300">
                             Segera Hadir
+                          </span>
+                        ) : (
+                          <span
+                            className="absolute top-2.5 right-3 text-base animate-tap-finger"
+                            aria-hidden="true"
+                          >
+                            👆
                           </span>
                         )}
                         <div className="w-16 h-16 rounded-2xl bg-sky-100 border-2 border-sky-200 flex items-center justify-center text-4xl shrink-0 overflow-hidden">

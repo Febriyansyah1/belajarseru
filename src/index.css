@@ -102,16 +102,29 @@
   pointer-events: none;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .animate-bounce,
-  .animate-float-slow,
-  .animate-shake,
-  .animate-pop-in,
-  .animate-float-up-fade,
-  .animate-wiggle,
-  .animate-promo-cta,
-  .animate-promo-cta::after,
-  .promo-shine::after {
-    animation: none !important;
+@keyframes tapFinger {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
   }
+  50% {
+    transform: translate(-3px, -5px) scale(1.18);
+  }
+}
+
+.animate-tap-finger {
+  display: inline-block;
+  animation: tapFinger 1.1s ease-in-out infinite;
+}
+
+@keyframes ctaBounce {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-6px) scale(1.03);
+  }
+}
+
+.animate-cta-bounce {
+  animation: ctaBounce 1.25s ease-in-out infinite;
 }

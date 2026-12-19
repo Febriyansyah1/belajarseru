@@ -226,8 +226,11 @@ export default function EnglishMemoryArcade({ modules = [], childName = 'Teman',
                 setRound(1);
               }}
               style={{ animationDelay: `${(idx % 4) * 0.35}s` }}
-              className={`rounded-3xl border-4 border-b-8 ${g.color} p-5 text-left shadow-md animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all flex items-center gap-4 cursor-pointer`}
+              className={`relative rounded-3xl border-4 border-b-8 ${g.color} p-5 text-left shadow-md animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all flex items-center gap-4 cursor-pointer`}
             >
+              <span className="absolute top-2.5 right-3 text-base animate-tap-finger" aria-hidden="true">
+                👆
+              </span>
               <div className="w-14 h-14 rounded-2xl bg-white border-2 border-white flex items-center justify-center text-3xl shadow-xs shrink-0">
                 {g.icon}
               </div>
