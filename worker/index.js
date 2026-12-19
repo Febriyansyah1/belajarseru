@@ -1,4 +1,4 @@
-// Cloudflare Worker API (D1 + HMAC Token Auth) + Static Assets Handler
+// Cloudflare Worker API (D1 + Promo Multi-User + HMAC Token Auth) + Static Assets Handler
 
 const ADMIN_EMAIL = 'ffebriyansyah1@gmail.com';
 
@@ -13,11 +13,11 @@ function normalizePhone(phone = '') {
   return String(phone).replace(/[^0-9]/g, '');
 }
 
-function generateLicenseKey() {
+function generateLicenseKey(prefix = 'BS') {
   const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
   const part = (len) =>
     Array.from({ length: len }, () => chars[Math.floor(Math.random() * chars.length)]).join('');
-  return `BS-${part(4)}-${part(4)}`;
+  return `${prefix}-${part(4)}-${part(4)}`;
 }
 
 function todayIso() {
@@ -80,7 +80,7 @@ export default {
     const secret = env.ADMIN_PASSWORD || 'Piringpecah@4';
 
     try {
-      // 1. Activate license on a device (writes active_device_id to D1 -> kicks old device)
+      // 1. Activate license (Personal 1-device OR Multi-user Promo)
       if (url.pathname === '/api/license/activate' && request.method === 'POST') {
         const body = await request.json();
         const phone = normalizePhone(body.phone);
@@ -91,14 +91,15 @@ export default {
           return json({ valid: false, error: 'Nomor HP dan License Key wajib diisi.' }, 400);
         }
 
+        // First look up by key to check if it's a shared Promo License
         const row = await env.DB.prepare(
-          'SELECT * FROM licenses WHERE UPPER(license_key) = ? AND phone = ?'
+          'SELECT * FROM licenses WHERE UPPER(license_key) = ?'
         )
-          .bind(licenseKey, phone)
+          .bind(licenseKey)
           .first();
 
         if (!row) {
-          return json({ valid: false, error: 'Nomor HP atau License Key tidak ditemukan.' }, 404);
+          return json({ valid: false, error: 'License Key tidak ditemukan.' }, 404);
         }
         if (!row.is_active) {
           return json({ valid: false, error: 'Lisensi ini sedang dinonaktifkan.' }, 403);
@@ -112,28 +113,42 @@ export default {
           );
         }
 
-        await env.DB.prepare(
-          "UPDATE licenses SET active_device_id = ?, updated_at = datetime('now') WHERE id = ?"
-        )
-          .bind(deviceId, row.id)
-          .run();
+        if (row.is_promo === 1) {
+          // Multi-user promo: record claim in promo_claims for future leads dashboard
+          await env.DB.prepare(
+            'INSERT INTO promo_claims (phone, license_key, device_id) VALUES (?, ?, ?)'
+          )
+            .bind(phone, row.license_key, deviceId)
+            .run();
+        } else {
+          // Personal license: phone must match & lock to 1 device
+          if (row.phone !== phone) {
+            return json({ valid: false, error: 'Nomor HP tidak sesuai dengan License Key.' }, 403);
+          }
+          await env.DB.prepare(
+            "UPDATE licenses SET active_device_id = ?, updated_at = datetime('now') WHERE id = ?"
+          )
+            .bind(deviceId, row.id)
+            .run();
+        }
 
         const token = await signHmac(
-          { key: row.license_key, deviceId, endDate: row.end_date },
+          { key: row.license_key, deviceId, endDate: row.end_date, isPromo: row.is_promo === 1 },
           secret
         );
 
         return json({
           valid: true,
           token,
-          phone: row.phone,
+          isPromo: row.is_promo === 1,
+          phone,
           licenseKey: row.license_key,
           startDate: row.start_date,
           endDate: row.end_date,
         });
       }
 
-      // 2. Verify license & single-device lock directly against D1
+      // 2. Verify license against D1
       if (url.pathname === '/api/license/verify' && request.method === 'POST') {
         const body = await request.json();
         const licenseKey = String(body.licenseKey || '').trim().toUpperCase();
@@ -152,7 +167,7 @@ export default {
         if (!row || !row.is_active) {
           return json({ valid: false, reason: 'inactive' });
         }
-        if (row.active_device_id !== deviceId) {
+        if (row.is_promo !== 1 && row.active_device_id !== deviceId) {
           return json({ valid: false, reason: 'device_mismatch' });
         }
 
@@ -163,12 +178,13 @@ export default {
 
         return json({
           valid: true,
+          isPromo: row.is_promo === 1,
           startDate: row.start_date,
           endDate: row.end_date,
         });
       }
 
-      // 3. Admin Login (returns signed HMAC session token, password never stored on frontend)
+      // 3. Admin Login
       if (url.pathname === '/api/admin/login' && request.method === 'POST') {
         const body = await request.json();
         const email = String(body.email || '').trim().toLowerCase();
@@ -198,22 +214,39 @@ export default {
           return json({ licenses: results || [] });
         }
 
+        if (url.pathname === '/api/admin/leads' && request.method === 'GET') {
+          const { results } = await env.DB.prepare(
+            `SELECT pc.id, pc.phone, pc.license_key, pc.claimed_at
+             FROM promo_claims pc
+             WHERE pc.phone NOT IN (
+               SELECT phone FROM licenses WHERE is_promo = 0 AND is_active = 1
+             )
+             ORDER BY pc.id DESC`
+          ).all();
+          return json({ leads: results || [] });
+        }
+
         if (url.pathname === '/api/admin/licenses' && request.method === 'POST') {
           const body = await request.json();
-          const phone = normalizePhone(body.phone);
+          const isPromo = body.isPromo ? 1 : 0;
+          const phone = isPromo ? 'PROMO-ALL' : normalizePhone(body.phone);
           const email = String(body.email || '').trim();
           const startDate = String(body.startDate || todayIso());
           const endDate = String(body.endDate || '');
-          const licenseKey = String(body.licenseKey || generateLicenseKey()).trim().toUpperCase();
+          const licenseKey = String(
+            body.licenseKey || generateLicenseKey(isPromo ? 'PROMO' : 'BS')
+          )
+            .trim()
+            .toUpperCase();
 
-          if (!phone || !endDate) {
-            return json({ error: 'Nomor HP dan tanggal berakhir wajib diisi.' }, 400);
+          if ((!isPromo && !phone) || !endDate) {
+            return json({ error: 'Nomor HP (untuk personal) dan tanggal berakhir wajib diisi.' }, 400);
           }
 
           await env.DB.prepare(
-            'INSERT INTO licenses (phone, email, license_key, start_date, end_date) VALUES (?, ?, ?, ?, ?)'
+            'INSERT INTO licenses (phone, email, license_key, start_date, end_date, is_promo) VALUES (?, ?, ?, ?, ?, ?)'
           )
-            .bind(phone, email, licenseKey, startDate, endDate)
+            .bind(phone, email, licenseKey, startDate, endDate, isPromo)
             .run();
 
           return json({ ok: true, licenseKey });
@@ -225,7 +258,8 @@ export default {
           const body = await request.json();
 
           if (body.regenerateKey) {
-            const newKey = generateLicenseKey();
+            const existing = await env.DB.prepare('SELECT is_promo FROM licenses WHERE id = ?').bind(id).first();
+            const newKey = generateLicenseKey(existing?.is_promo === 1 ? 'PROMO' : 'BS');
             await env.DB.prepare(
               "UPDATE licenses SET license_key = ?, active_device_id = NULL, updated_at = datetime('now') WHERE id = ?"
             )
