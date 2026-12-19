@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m34",
+  "title": "Kebiasaan Baik",
+  "titleEn": "礼貌 (Lǐmào)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Kebiasaan Baik dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m34-1",
+      "en": "帮忙 Bāngmáng",
+      "idWord": "Menolong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    },
+    {
+      "id": "mandarin-m34-2",
+      "en": "分享 Fēnxiǎng",
+      "idWord": "Berbagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%81</text></svg>"
+    },
+    {
+      "id": "mandarin-m34-3",
+      "en": "微笑 Wēixiào",
+      "idWord": "Tersenyum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%8A</text></svg>"
+    },
+    {
+      "id": "mandarin-m34-4",
+      "en": "认真 Rènzhēn",
+      "idWord": "Rajin / Serius",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%9A</text></svg>"
+    },
+    {
+      "id": "mandarin-m34-5",
+      "en": "勇敢 Yǒnggǎn",
+      "idWord": "Berani",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%81</text></svg>"
+    },
+    {
+      "id": "mandarin-m34-6",
+      "en": "诚实 Chéngshí",
+      "idWord": "Jujur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%8E</text></svg>"
+    },
+    {
+      "id": "mandarin-m34-7",
+      "en": "卫生 Wèishēng",
+      "idWord": "Bersih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%BC</text></svg>"
+    },
+    {
+      "id": "mandarin-m34-8",
+      "en": "加油 Jiāyóu",
+      "idWord": "Semangat!",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%AA</text></svg>"
+    }
+  ]
+}

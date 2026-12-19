@@ -97,29 +97,46 @@ async function getAudioUrl(lang, text) {
   return `${AUDIO_CDN_BASE}/${langPrefix}/${hex}.mp3`;
 }
 
+const failedAudioUrls = new Set();
+
 function playCdnAudio(url, text, token, volume) {
+  if (failedAudioUrls.has(url)) return Promise.resolve(false);
+
   return new Promise((resolve) => {
     const audio = new Audio(url);
     audio.volume = volume;
     currentAudio = audio;
+    let settled = false;
+
+    const finish = (ok) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      if (!ok) {
+        failedAudioUrls.add(url);
+        if (currentAudio === audio) {
+          audio.pause();
+          currentAudio = null;
+        }
+      }
+      resolve(ok);
+    };
+
+    // Never make a child wait more than 800ms for network audio
+    const timer = setTimeout(() => finish(false), 800);
 
     audio.onplay = () => {
+      clearTimeout(timer);
       if (token === speechToken) notify(true, text);
     };
     audio.onended = () => {
       if (currentAudio === audio) currentAudio = null;
       if (token === speechToken) notify(false, '');
-      resolve(true);
+      finish(true);
     };
-    audio.onerror = () => {
-      if (currentAudio === audio) currentAudio = null;
-      resolve(false);
-    };
+    audio.onerror = () => finish(false);
 
-    audio.play().catch(() => {
-      if (currentAudio === audio) currentAudio = null;
-      resolve(false);
-    });
+    audio.play().catch(() => finish(false));
   });
 }
 

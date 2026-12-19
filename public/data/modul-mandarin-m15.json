@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m15",
+  "title": "Serangga Kecil",
+  "titleEn": "昆虫 (Kūnchóng)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Serangga Kecil dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m15-1",
+      "en": "蝴蝶 Húdié",
+      "idWord": "Kupu-kupu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%8B</text></svg>"
+    },
+    {
+      "id": "mandarin-m15-2",
+      "en": "蜜蜂 Mìfēng",
+      "idWord": "Lebah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%9D</text></svg>"
+    },
+    {
+      "id": "mandarin-m15-3",
+      "en": "蚂蚁 Mǎyǐ",
+      "idWord": "Semut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%9C</text></svg>"
+    },
+    {
+      "id": "mandarin-m15-4",
+      "en": "瓢虫 Piáochóng",
+      "idWord": "Kumbang Kepik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%9E</text></svg>"
+    },
+    {
+      "id": "mandarin-m15-5",
+      "en": "蜻蜓 Qīngtíng",
+      "idWord": "Capung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AA%B0</text></svg>"
+    },
+    {
+      "id": "mandarin-m15-6",
+      "en": "蜘蛛 Zhīzhū",
+      "idWord": "Laba-laba",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%95%B7%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m15-7",
+      "en": "蜗牛 Wōniú",
+      "idWord": "Siput",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%8C</text></svg>"
+    },
+    {
+      "id": "mandarin-m15-8",
+      "en": "毛毛虫 Máomáochóng",
+      "idWord": "Ulat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%9B</text></svg>"
+    }
+  ]
+}

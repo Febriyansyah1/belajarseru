@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m5",
+  "title": "Makanan Sehari-hari",
+  "titleEn": "食物 (Shíwù)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Makanan Sehari-hari dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m5-1",
+      "en": "米饭 Mǐfàn",
+      "idWord": "Nasi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%9A</text></svg>"
+    },
+    {
+      "id": "mandarin-m5-2",
+      "en": "面条 Miàntiáo",
+      "idWord": "Mi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%9C</text></svg>"
+    },
+    {
+      "id": "mandarin-m5-3",
+      "en": "面包 Miànbāo",
+      "idWord": "Roti",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%9E</text></svg>"
+    },
+    {
+      "id": "mandarin-m5-4",
+      "en": "鸡蛋 Jīdàn",
+      "idWord": "Telur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%9A</text></svg>"
+    },
+    {
+      "id": "mandarin-m5-5",
+      "en": "牛奶 Niúnǎi",
+      "idWord": "Susu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%9B</text></svg>"
+    },
+    {
+      "id": "mandarin-m5-6",
+      "en": "水 Shuǐ",
+      "idWord": "Air",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%A7</text></svg>"
+    },
+    {
+      "id": "mandarin-m5-7",
+      "en": "鱼 Yú",
+      "idWord": "Ikan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%9F</text></svg>"
+    },
+    {
+      "id": "mandarin-m5-8",
+      "en": "肉 Ròu",
+      "idWord": "Daging",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%96</text></svg>"
+    }
+  ]
+}

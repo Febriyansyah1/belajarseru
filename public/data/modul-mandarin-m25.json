@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m25",
+  "title": "Arah & Posisi",
+  "titleEn": "方向 (Fāngxiàng)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Arah & Posisi dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m25-1",
+      "en": "上 Shàng",
+      "idWord": "Atas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%AC%86%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m25-2",
+      "en": "下 Xià",
+      "idWord": "Bawah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%AC%87%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m25-3",
+      "en": "左 Zuǒ",
+      "idWord": "Kiri",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%AC%85%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m25-4",
+      "en": "右 Yòu",
+      "idWord": "Kanan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9E%A1%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m25-5",
+      "en": "前 Qián",
+      "idWord": "Depan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%AB</text></svg>"
+    },
+    {
+      "id": "mandarin-m25-6",
+      "en": "后 Hòu",
+      "idWord": "Belakang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%AC</text></svg>"
+    },
+    {
+      "id": "mandarin-m25-7",
+      "en": "里面 Lǐmiàn",
+      "idWord": "Di dalam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%A6</text></svg>"
+    },
+    {
+      "id": "mandarin-m25-8",
+      "en": "外面 Wàimiàn",
+      "idWord": "Di luar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%9E%EF%B8%8F</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m21",
+  "title": "Alat Musik",
+  "titleEn": "音乐 (Yīnyuè)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Alat Musik dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m21-1",
+      "en": "钢琴 Gāngqín",
+      "idWord": "Piano",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%B9</text></svg>"
+    },
+    {
+      "id": "mandarin-m21-2",
+      "en": "吉他 Jítā",
+      "idWord": "Gitar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%B8</text></svg>"
+    },
+    {
+      "id": "mandarin-m21-3",
+      "en": "小提琴 Xiǎotíqín",
+      "idWord": "Biola",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%BB</text></svg>"
+    },
+    {
+      "id": "mandarin-m21-4",
+      "en": "笛子 Dízi",
+      "idWord": "Seruling",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AA%88</text></svg>"
+    },
+    {
+      "id": "mandarin-m21-5",
+      "en": "唱歌 Chànggē",
+      "idWord": "Menyanyi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%A4</text></svg>"
+    },
+    {
+      "id": "mandarin-m21-6",
+      "en": "跳舞 Tiàowǔ",
+      "idWord": "Menari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%83</text></svg>"
+    },
+    {
+      "id": "mandarin-m21-7",
+      "en": "音乐 Yīnyuè",
+      "idWord": "Musik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%B5</text></svg>"
+    },
+    {
+      "id": "mandarin-m21-8",
+      "en": "铃铛 Língdang",
+      "idWord": "Lonceng",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%94</text></svg>"
+    }
+  ]
+}

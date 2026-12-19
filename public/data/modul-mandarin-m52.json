@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m52",
+  "title": "Cerita Pendek Mandarin",
+  "titleEn": "小故事 (Xiǎo gùshi)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Cerita Pendek Mandarin dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m52-1",
+      "en": "从前 Cóngqián",
+      "idWord": "Dahulu kala",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%B3</text></svg>"
+    },
+    {
+      "id": "mandarin-m52-2",
+      "en": "一只聪明的兔子 Yì zhī cōngming de tùzi",
+      "idWord": "Seekor kelinci cerdik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%B0</text></svg>"
+    },
+    {
+      "id": "mandarin-m52-3",
+      "en": "突然 Tūrán",
+      "idWord": "Tiba-tiba",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%A1</text></svg>"
+    },
+    {
+      "id": "mandarin-m52-4",
+      "en": "想出一个办法 Xiǎngchū yígè bànfǎ",
+      "idWord": "Menemukan sebuah ide",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%A1</text></svg>"
+    },
+    {
+      "id": "mandarin-m52-5",
+      "en": "大家一起合作 Dàjiā yìqǐ hézuò",
+      "idWord": "Semua bekerja sama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    },
+    {
+      "id": "mandarin-m52-6",
+      "en": "终于成功了 Zhōngyú chénggōng le",
+      "idWord": "Akhirnya berhasil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%86</text></svg>"
+    },
+    {
+      "id": "mandarin-m52-7",
+      "en": "学到重要道理 Xuédào zhòngyào dàolǐ",
+      "idWord": "Belajar pesan penting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%8E</text></svg>"
+    },
+    {
+      "id": "mandarin-m52-8",
+      "en": "快乐地生活 Kuàilè de shēnghuó",
+      "idWord": "Hidup dengan bahagia",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%88</text></svg>"
+    }
+  ]
+}

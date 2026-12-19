@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m17",
+  "title": "Perasaan Hati",
+  "titleEn": "心情 (Xīnqíng)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Perasaan Hati dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m17-1",
+      "en": "开心 Kāixīn",
+      "idWord": "Senang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%84</text></svg>"
+    },
+    {
+      "id": "mandarin-m17-2",
+      "en": "难过 Nánguò",
+      "idWord": "Sedih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%A2</text></svg>"
+    },
+    {
+      "id": "mandarin-m17-3",
+      "en": "生气 Shēngqì",
+      "idWord": "Marah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%A0</text></svg>"
+    },
+    {
+      "id": "mandarin-m17-4",
+      "en": "害怕 Hàipà",
+      "idWord": "Takut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%A8</text></svg>"
+    },
+    {
+      "id": "mandarin-m17-5",
+      "en": "惊讶 Jīngyà",
+      "idWord": "Terkejut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%AE</text></svg>"
+    },
+    {
+      "id": "mandarin-m17-6",
+      "en": "累 Lèi",
+      "idWord": "Lelah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%B4</text></svg>"
+    },
+    {
+      "id": "mandarin-m17-7",
+      "en": "爱 Ài",
+      "idWord": "Cinta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9D%A4%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m17-8",
+      "en": "笑 Xiào",
+      "idWord": "Tertawa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%82</text></svg>"
+    }
+  ]
+}

@@ -12,7 +12,10 @@ function shuffle(arr) {
   return copy;
 }
 
+const TOTAL_ROUNDS = 3;
+
 export default function MemoryMatch({ items = [], childName = 'Teman', onComplete }) {
+  const [round, setRound] = useState(1);
   const [cards, setCards] = useState([]);
   const [flipped, setFlipped] = useState([]);
   const [matched, setMatched] = useState([]);
@@ -20,27 +23,35 @@ export default function MemoryMatch({ items = [], childName = 'Teman', onComplet
   const [previewing, setPreviewing] = useState(true);
 
   useEffect(() => {
+    setRound(1);
+  }, [items]);
+
+  useEffect(() => {
     if (!items.length) return undefined;
     const picked = shuffle(items).slice(0, 3);
     const deck = shuffle([...picked, ...picked]).map((item, idx) => ({
       ...item,
-      uid: `${item.id}-${idx}`,
+      uid: `${item.id}-${round}-${idx}`,
     }));
     setCards(deck);
     setFlipped([]);
     setMatched([]);
     setLocked(true);
     setPreviewing(true);
-    speak(`${childName}, lihat dulu gambarnya ya!`, { lang: 'id-ID', rate: 0.95, pitch: 1.22 });
+    if (round === 1) {
+      speak(`${childName}, lihat dulu gambarnya ya!`, { lang: 'id-ID', rate: 0.95, pitch: 1.22 });
+    }
 
     const timer = setTimeout(() => {
       setPreviewing(false);
       setLocked(false);
-      speak(`Sekarang ${childName} cocokkan kartu kembar!`, { lang: 'id-ID', rate: 0.95, pitch: 1.22 });
+      if (round === 1) {
+        speak(`Sekarang ${childName} cocokkan kartu kembar!`, { lang: 'id-ID', rate: 0.95, pitch: 1.22 });
+      }
     }, 2200);
 
     return () => clearTimeout(timer);
-  }, [items, childName]);
+  }, [items, childName, round]);
 
   const handleFlip = async (card) => {
     if (locked || flipped.includes(card.uid) || matched.includes(card.id)) return;
@@ -66,8 +77,12 @@ export default function MemoryMatch({ items = [], childName = 'Teman', onComplet
 
         if (nextMatched.length === cards.length / 2) {
           setTimeout(() => {
-            if (onComplete) onComplete(3);
-          }, 1000);
+            if (round < TOTAL_ROUNDS) {
+              setRound((r) => r + 1);
+            } else if (onComplete) {
+              onComplete(3);
+            }
+          }, 900);
         }
       } else {
         playBoing();
@@ -83,7 +98,7 @@ export default function MemoryMatch({ items = [], childName = 'Teman', onComplet
     <div className="w-full max-w-xl mx-auto text-center">
       <div className="mb-4">
         <span className="inline-block bg-white/90 border-2 border-purple-300 rounded-full px-5 py-1.5 text-sm font-bold text-purple-700 shadow-xs">
-          🃏 Cocokkan Kartu Kembar ({matched.length}/{cards.length / 2 || 3})
+          🃏 Ronde {round}/{TOTAL_ROUNDS} • Cocokkan Kartu ({matched.length}/{cards.length / 2 || 3})
         </span>
       </div>
 

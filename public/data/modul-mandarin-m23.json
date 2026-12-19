@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m23",
+  "title": "Hari dalam Seminggu",
+  "titleEn": "星期 (Xīngqī)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Hari dalam Seminggu dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m23-1",
+      "en": "星期一 Xīngqīyī",
+      "idWord": "Senin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>1%EF%B8%8F%E2%83%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m23-2",
+      "en": "星期二 Xīngqīèr",
+      "idWord": "Selasa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>2%EF%B8%8F%E2%83%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m23-3",
+      "en": "星期三 Xīngqīsān",
+      "idWord": "Rabu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>3%EF%B8%8F%E2%83%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m23-4",
+      "en": "星期四 Xīngqīsì",
+      "idWord": "Kamis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>4%EF%B8%8F%E2%83%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m23-5",
+      "en": "星期五 Xīngqīwǔ",
+      "idWord": "Jumat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>5%EF%B8%8F%E2%83%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m23-6",
+      "en": "星期六 Xīngqīliù",
+      "idWord": "Sabtu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>6%EF%B8%8F%E2%83%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m23-7",
+      "en": "星期日 Xīngqīrì",
+      "idWord": "Minggu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>7%EF%B8%8F%E2%83%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m23-8",
+      "en": "今天 Jīntiān",
+      "idWord": "Hari ini",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%86</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m50",
+  "title": "Menjaga Lingkungan",
+  "titleEn": "环保 (Huánbǎo)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Menjaga Lingkungan dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m50-1",
+      "en": "保护环境 Bǎohù huánjìng",
+      "idWord": "Melindungi lingkungan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%BF</text></svg>"
+    },
+    {
+      "id": "mandarin-m50-2",
+      "en": "回收利用 Huíshōu lìyòng",
+      "idWord": "Daur ulang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%99%BB%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m50-3",
+      "en": "节约用水 Jiéyuē yòngshuǐ",
+      "idWord": "Menghemat air",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%A7</text></svg>"
+    },
+    {
+      "id": "mandarin-m50-4",
+      "en": "节约用电 Jiéyuē yòngdiàn",
+      "idWord": "Menghemat listrik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%A1</text></svg>"
+    },
+    {
+      "id": "mandarin-m50-5",
+      "en": "植树造林 Zhíshù zàolín",
+      "idWord": "Menanam pohon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%B1</text></svg>"
+    },
+    {
+      "id": "mandarin-m50-6",
+      "en": "减少塑料 Jiǎnshǎo sùliào",
+      "idWord": "Mengurangi plastik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9B%8D%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m50-7",
+      "en": "爱护动物 Àihù dòngwù",
+      "idWord": "Menyayangi hewan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%BC</text></svg>"
+    },
+    {
+      "id": "mandarin-m50-8",
+      "en": "绿色地球 Lǜsè dìqiú",
+      "idWord": "Bumi yang hijau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8E</text></svg>"
+    }
+  ]
+}

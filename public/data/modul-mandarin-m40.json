@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m40",
+  "title": "Di Taman Bermain",
+  "titleEn": "公园 (Gōngyuán)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Di Taman Bermain dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m40-1",
+      "en": "我们去公园 Wǒmen qù gōngyuán",
+      "idWord": "Kita pergi ke taman",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%B3</text></svg>"
+    },
+    {
+      "id": "mandarin-m40-2",
+      "en": "我喜欢滑梯 Wǒ xǐhuan huátī",
+      "idWord": "Saya suka perosotan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9B%9D</text></svg>"
+    },
+    {
+      "id": "mandarin-m40-3",
+      "en": "一起玩球 Yìqǐ wán qiú",
+      "idWord": "Main bola bersama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%BD</text></svg>"
+    },
+    {
+      "id": "mandarin-m40-4",
+      "en": "不要跑太快 Búyào pǎo tài kuài",
+      "idWord": "Jangan lari terlalu cepat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%83</text></svg>"
+    },
+    {
+      "id": "mandarin-m40-5",
+      "en": "小心一点 Xiǎoxīn yìdiǎn",
+      "idWord": "Hati-hati ya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%A0%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m40-6",
+      "en": "看那只鸟 Kàn nà zhī niǎo",
+      "idWord": "Lihat burung itu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%A6</text></svg>"
+    },
+    {
+      "id": "mandarin-m40-7",
+      "en": "花儿真香 Huār zhēn xiāng",
+      "idWord": "Bunganya harum sekali",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%BA</text></svg>"
+    },
+    {
+      "id": "mandarin-m40-8",
+      "en": "回家吧 Huíjiā ba",
+      "idWord": "Ayo pulang ke rumah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%A0</text></svg>"
+    }
+  ]
+}

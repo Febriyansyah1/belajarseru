@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m14",
+  "title": "Hewan Laut",
+  "titleEn": "海洋 (Hǎiyáng)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Hewan Laut dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m14-1",
+      "en": "鲸鱼 Jīngyú",
+      "idWord": "Paus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%8B</text></svg>"
+    },
+    {
+      "id": "mandarin-m14-2",
+      "en": "海豚 Hǎitún",
+      "idWord": "Lumba-lumba",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%AC</text></svg>"
+    },
+    {
+      "id": "mandarin-m14-3",
+      "en": "鲨鱼 Shāyú",
+      "idWord": "Hiu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%88</text></svg>"
+    },
+    {
+      "id": "mandarin-m14-4",
+      "en": "章鱼 Zhāngyú",
+      "idWord": "Gurita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%99</text></svg>"
+    },
+    {
+      "id": "mandarin-m14-5",
+      "en": "螃蟹 Pángxiè",
+      "idWord": "Kepiting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%80</text></svg>"
+    },
+    {
+      "id": "mandarin-m14-6",
+      "en": "海龟 Hǎiguī",
+      "idWord": "Penyu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%A2</text></svg>"
+    },
+    {
+      "id": "mandarin-m14-7",
+      "en": "虾 Xiā",
+      "idWord": "Udang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%90</text></svg>"
+    },
+    {
+      "id": "mandarin-m14-8",
+      "en": "贝壳 Bèiké",
+      "idWord": "Kerang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%9A</text></svg>"
+    }
+  ]
+}

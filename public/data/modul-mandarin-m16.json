@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m16",
+  "title": "Camilan Manis",
+  "titleEn": "零食 (Língshí)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Camilan Manis dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m16-1",
+      "en": "蛋糕 Dàngāo",
+      "idWord": "Kue",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%B0</text></svg>"
+    },
+    {
+      "id": "mandarin-m16-2",
+      "en": "冰淇淋 Bīngqílín",
+      "idWord": "Es Krim",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%A8</text></svg>"
+    },
+    {
+      "id": "mandarin-m16-3",
+      "en": "糖果 Tángguǒ",
+      "idWord": "Permen",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%AC</text></svg>"
+    },
+    {
+      "id": "mandarin-m16-4",
+      "en": "巧克力 Qiǎokèlì",
+      "idWord": "Cokelat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%AB</text></svg>"
+    },
+    {
+      "id": "mandarin-m16-5",
+      "en": "饼干 Bǐnggān",
+      "idWord": "Biskuit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%AA</text></svg>"
+    },
+    {
+      "id": "mandarin-m16-6",
+      "en": "甜甜圈 Tiántiánquān",
+      "idWord": "Donat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%A9</text></svg>"
+    },
+    {
+      "id": "mandarin-m16-7",
+      "en": "果汁 Guǒzhī",
+      "idWord": "Jus Buah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%83</text></svg>"
+    },
+    {
+      "id": "mandarin-m16-8",
+      "en": "蜂蜜 Fēngmì",
+      "idWord": "Madu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%AF</text></svg>"
+    }
+  ]
+}

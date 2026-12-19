@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m8",
+  "title": "Alam & Cuaca",
+  "titleEn": "自然 (Zìrán)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Alam & Cuaca dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m8-1",
+      "en": "树 Shù",
+      "idWord": "Pohon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%B3</text></svg>"
+    },
+    {
+      "id": "mandarin-m8-2",
+      "en": "花 Huā",
+      "idWord": "Bunga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%B8</text></svg>"
+    },
+    {
+      "id": "mandarin-m8-3",
+      "en": "草 Cǎo",
+      "idWord": "Rumput",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%BF</text></svg>"
+    },
+    {
+      "id": "mandarin-m8-4",
+      "en": "山 Shān",
+      "idWord": "Gunung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9B%B0%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m8-5",
+      "en": "河 Hé",
+      "idWord": "Sungai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%9E%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m8-6",
+      "en": "雨 Yǔ",
+      "idWord": "Hujan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%A7%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m8-7",
+      "en": "风 Fēng",
+      "idWord": "Angin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%A8</text></svg>"
+    },
+    {
+      "id": "mandarin-m8-8",
+      "en": "彩虹 Cǎihóng",
+      "idWord": "Pelangi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%88</text></svg>"
+    }
+  ]
+}

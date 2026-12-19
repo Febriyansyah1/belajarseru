@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m22",
+  "title": "Salam Dasar",
+  "titleEn": "问候 (Wènhòu)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Salam Dasar dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m22-1",
+      "en": "你好 Nǐhǎo",
+      "idWord": "Halo",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%8B</text></svg>"
+    },
+    {
+      "id": "mandarin-m22-2",
+      "en": "谢谢 Xièxie",
+      "idWord": "Terima kasih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%99%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m22-3",
+      "en": "对不起 Duìbuqǐ",
+      "idWord": "Maaf",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%99%87</text></svg>"
+    },
+    {
+      "id": "mandarin-m22-4",
+      "en": "再见 Zàijiàn",
+      "idWord": "Sampai jumpa",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%8B</text></svg>"
+    },
+    {
+      "id": "mandarin-m22-5",
+      "en": "早安 Zǎoān",
+      "idWord": "Selamat pagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%85</text></svg>"
+    },
+    {
+      "id": "mandarin-m22-6",
+      "en": "晚安 Wǎnān",
+      "idWord": "Selamat malam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%99</text></svg>"
+    },
+    {
+      "id": "mandarin-m22-7",
+      "en": "请 Qǐng",
+      "idWord": "Silakan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    },
+    {
+      "id": "mandarin-m22-8",
+      "en": "好 Hǎo",
+      "idWord": "Baik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%8D</text></svg>"
+    }
+  ]
+}

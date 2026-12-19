@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m30",
+  "title": "Kamar Tidur & Mandi",
+  "titleEn": "房间 (Fángjiān)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Kamar Tidur & Mandi dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m30-1",
+      "en": "枕头 Zhěntou",
+      "idWord": "Bantal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9B%8F%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m30-2",
+      "en": "被子 Bèizi",
+      "idWord": "Selimut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9B%8C</text></svg>"
+    },
+    {
+      "id": "mandarin-m30-3",
+      "en": "镜子 Jìngzi",
+      "idWord": "Cermin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AA%9E</text></svg>"
+    },
+    {
+      "id": "mandarin-m30-4",
+      "en": "肥皂 Féizào",
+      "idWord": "Sabun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%BC</text></svg>"
+    },
+    {
+      "id": "mandarin-m30-5",
+      "en": "牙刷 Yáshuā",
+      "idWord": "Sikat Gigi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AA%A5</text></svg>"
+    },
+    {
+      "id": "mandarin-m30-6",
+      "en": "毛巾 Máojīn",
+      "idWord": "Handuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%BB</text></svg>"
+    },
+    {
+      "id": "mandarin-m30-7",
+      "en": "浴缸 Yùgāng",
+      "idWord": "Bak Mandi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9B%81</text></svg>"
+    },
+    {
+      "id": "mandarin-m30-8",
+      "en": "梳子 Shūzi",
+      "idWord": "Sisir",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%87</text></svg>"
+    }
+  ]
+}

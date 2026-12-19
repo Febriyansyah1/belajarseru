@@ -90,7 +90,7 @@ export default function LearnGrid({ items = [], childName = 'Teman', isPhraseMod
       await speakSequence([
         { text: spokenText, lang: speechLang, rate: 0.85, pitch: 1.22 },
         { text: item.idWord, lang: 'id-ID', rate: 0.95, pitch: 1.22 },
-      ]);
+      ], 150);
     }
 
     setTimeout(() => {
@@ -152,7 +152,7 @@ export default function LearnGrid({ items = [], childName = 'Teman', isPhraseMod
                 isBouncing
                   ? 'scale-105 ring-4 ring-white'
                   : !isTapped && !isSpeaking
-                  ? 'animate-float-slow hover:scale-[1.03]'
+                  ? 'animate-wiggle hover:scale-[1.03]'
                   : 'hover:scale-[1.02]'
               } ${isSpeaking ? 'opacity-90 cursor-wait' : 'cursor-pointer'}`}
               style={!isTapped && !isSpeaking ? { animationDelay: `${(idx % 4) * 0.25}s` } : undefined}
@@ -171,7 +171,9 @@ export default function LearnGrid({ items = [], childName = 'Teman', isPhraseMod
                 <img
                   src={item.image}
                   alt={item.en}
-                  className="w-18 h-18 sm:w-22 sm:h-22 object-contain drop-shadow-sm"
+                  className={`w-18 h-18 sm:w-22 sm:h-22 object-contain drop-shadow-sm transition-all ${
+                    isTapped ? '' : 'grayscale opacity-70'
+                  }`}
                 />
               </div>
               <div className="text-center">

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m18",
+  "title": "Kata Kerja Dasar",
+  "titleEn": "动作 (Dòngzuò)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Kata Kerja Dasar dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m18-1",
+      "en": "走 Zǒu",
+      "idWord": "Berjalan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%B6</text></svg>"
+    },
+    {
+      "id": "mandarin-m18-2",
+      "en": "跑 Pǎo",
+      "idWord": "Berlari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%83</text></svg>"
+    },
+    {
+      "id": "mandarin-m18-3",
+      "en": "跳 Tiào",
+      "idWord": "Melompat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%98</text></svg>"
+    },
+    {
+      "id": "mandarin-m18-4",
+      "en": "吃 Chī",
+      "idWord": "Makan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%BD%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m18-5",
+      "en": "喝 Hē",
+      "idWord": "Minum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%A4</text></svg>"
+    },
+    {
+      "id": "mandarin-m18-6",
+      "en": "睡 Shuì",
+      "idWord": "Tidur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%B4</text></svg>"
+    },
+    {
+      "id": "mandarin-m18-7",
+      "en": "看 Kàn",
+      "idWord": "Melihat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%80</text></svg>"
+    },
+    {
+      "id": "mandarin-m18-8",
+      "en": "听 Tīng",
+      "idWord": "Mendengar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%82</text></svg>"
+    }
+  ]
+}

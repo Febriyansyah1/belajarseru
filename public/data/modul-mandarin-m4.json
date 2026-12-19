@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m4",
+  "title": "Anggota Tubuh",
+  "titleEn": "身体 (Shēntǐ)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Anggota Tubuh dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m4-1",
+      "en": "头 Tóu",
+      "idWord": "Kepala",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%97%A3%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m4-2",
+      "en": "眼睛 Yǎnjing",
+      "idWord": "Mata",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%80</text></svg>"
+    },
+    {
+      "id": "mandarin-m4-3",
+      "en": "鼻子 Bízi",
+      "idWord": "Hidung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%83</text></svg>"
+    },
+    {
+      "id": "mandarin-m4-4",
+      "en": "嘴巴 Zuǐba",
+      "idWord": "Mulut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%84</text></svg>"
+    },
+    {
+      "id": "mandarin-m4-5",
+      "en": "耳朵 Ěrduo",
+      "idWord": "Telinga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%82</text></svg>"
+    },
+    {
+      "id": "mandarin-m4-6",
+      "en": "手 Shǒu",
+      "idWord": "Tangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%8B</text></svg>"
+    },
+    {
+      "id": "mandarin-m4-7",
+      "en": "脚 Jiǎo",
+      "idWord": "Kaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%B6</text></svg>"
+    },
+    {
+      "id": "mandarin-m4-8",
+      "en": "头发 Tóufa",
+      "idWord": "Rambut",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%87</text></svg>"
+    }
+  ]
+}

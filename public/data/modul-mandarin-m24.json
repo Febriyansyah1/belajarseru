@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m24",
+  "title": "Waktu & Musim",
+  "titleEn": "时间 (Shíjiān)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Waktu & Musim dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m24-1",
+      "en": "早上 Zǎoshang",
+      "idWord": "Pagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%85</text></svg>"
+    },
+    {
+      "id": "mandarin-m24-2",
+      "en": "中午 Zhōngwǔ",
+      "idWord": "Siang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%98%80%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m24-3",
+      "en": "晚上 Wǎnshang",
+      "idWord": "Malam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%83</text></svg>"
+    },
+    {
+      "id": "mandarin-m24-4",
+      "en": "春天 Chūntiān",
+      "idWord": "Musim Semi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%B8</text></svg>"
+    },
+    {
+      "id": "mandarin-m24-5",
+      "en": "夏天 Xiàtiān",
+      "idWord": "Musim Panas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%96%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m24-6",
+      "en": "秋天 Qiūtiān",
+      "idWord": "Musim Gugur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%81</text></svg>"
+    },
+    {
+      "id": "mandarin-m24-7",
+      "en": "冬天 Dōngtiān",
+      "idWord": "Musim Dingin",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9D%84%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m24-8",
+      "en": "明天 Míngtiān",
+      "idWord": "Besok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%AD%EF%B8%8F</text></svg>"
+    }
+  ]
+}

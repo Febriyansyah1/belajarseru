@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m19",
+  "title": "Angka 9–10 & Nol",
+  "titleEn": "数字2 (Shùzì)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Angka 9–10 & Nol dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m19-1",
+      "en": "零 Líng",
+      "idWord": "Nol",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>0%EF%B8%8F%E2%83%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m19-2",
+      "en": "九 Jiǔ",
+      "idWord": "Sembilan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>9%EF%B8%8F%E2%83%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m19-3",
+      "en": "十 Shí",
+      "idWord": "Sepuluh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%9F</text></svg>"
+    },
+    {
+      "id": "mandarin-m19-4",
+      "en": "百 Bǎi",
+      "idWord": "Seratus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%AF</text></svg>"
+    },
+    {
+      "id": "mandarin-m19-5",
+      "en": "大 Dà",
+      "idWord": "Besar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%98</text></svg>"
+    },
+    {
+      "id": "mandarin-m19-6",
+      "en": "小 Xiǎo",
+      "idWord": "Kecil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%AD</text></svg>"
+    },
+    {
+      "id": "mandarin-m19-7",
+      "en": "多 Duō",
+      "idWord": "Banyak",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    },
+    {
+      "id": "mandarin-m19-8",
+      "en": "少 Shǎo",
+      "idWord": "Sedikit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    }
+  ]
+}

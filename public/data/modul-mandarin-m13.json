@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m13",
+  "title": "Alat Sekolah",
+  "titleEn": "学习 (Xuéxí)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Alat Sekolah dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m13-1",
+      "en": "书 Shū",
+      "idWord": "Buku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%96</text></svg>"
+    },
+    {
+      "id": "mandarin-m13-2",
+      "en": "笔 Bǐ",
+      "idWord": "Pena",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%96%8A%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m13-3",
+      "en": "铅笔 Qiānbǐ",
+      "idWord": "Pensil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%8F%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m13-4",
+      "en": "橡皮 Xiàngpí",
+      "idWord": "Penghapus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A9%B9</text></svg>"
+    },
+    {
+      "id": "mandarin-m13-5",
+      "en": "尺子 Chǐzi",
+      "idWord": "Penggaris",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m13-6",
+      "en": "剪刀 Jiǎndāo",
+      "idWord": "Gunting",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%82%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m13-7",
+      "en": "纸 Zhǐ",
+      "idWord": "Kertas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%84</text></svg>"
+    },
+    {
+      "id": "mandarin-m13-8",
+      "en": "黑板 Hēibǎn",
+      "idWord": "Papan Tulis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB</text></svg>"
+    }
+  ]
+}

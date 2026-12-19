@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m33",
+  "title": "Kata Ganti Orang",
+  "titleEn": "代词 (Dàicí)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Kata Ganti Orang dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m33-1",
+      "en": "我 Wǒ",
+      "idWord": "Saya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%99%8B</text></svg>"
+    },
+    {
+      "id": "mandarin-m33-2",
+      "en": "你 Nǐ",
+      "idWord": "Kamu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%89</text></svg>"
+    },
+    {
+      "id": "mandarin-m33-3",
+      "en": "他 Tā",
+      "idWord": "Dia (Laki-laki)",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%A6</text></svg>"
+    },
+    {
+      "id": "mandarin-m33-4",
+      "en": "她 Tā",
+      "idWord": "Dia (Perempuan)",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%A7</text></svg>"
+    },
+    {
+      "id": "mandarin-m33-5",
+      "en": "我们 Wǒmen",
+      "idWord": "Kami / Kita",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%AB</text></svg>"
+    },
+    {
+      "id": "mandarin-m33-6",
+      "en": "你们 Nǐmen",
+      "idWord": "Kalian",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%A5</text></svg>"
+    },
+    {
+      "id": "mandarin-m33-7",
+      "en": "他们 Tāmen",
+      "idWord": "Mereka",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%91%E2%80%8D%F0%9F%A4%9D%E2%80%8D%F0%9F%A7%91</text></svg>"
+    },
+    {
+      "id": "mandarin-m33-8",
+      "en": "大家 Dàjiā",
+      "idWord": "Semuanya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%89</text></svg>"
+    }
+  ]
+}

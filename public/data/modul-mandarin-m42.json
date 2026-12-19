@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m42",
+  "title": "Menanyakan Arah",
+  "titleEn": "问路 (Wènlù)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Menanyakan Arah dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m42-1",
+      "en": "请问洗手间在哪 Qǐngwèn xǐshǒujiān zài nǎ",
+      "idWord": "Permisi, di mana toilet?",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%BB</text></svg>"
+    },
+    {
+      "id": "mandarin-m42-2",
+      "en": "一直往前走 Yìzhí wǎng qián zǒu",
+      "idWord": "Jalan lurus ke depan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%AC%86%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m42-3",
+      "en": "向左转 Xiàng zuǒ zhuǎn",
+      "idWord": "Belok ke kiri",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%AC%85%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m42-4",
+      "en": "向右转 Xiàng yòu zhuǎn",
+      "idWord": "Belok ke kanan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9E%A1%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m42-5",
+      "en": "离这里很近 Lí zhèlǐ hěn jìn",
+      "idWord": "Sangat dekat dari sini",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%8D</text></svg>"
+    },
+    {
+      "id": "mandarin-m42-6",
+      "en": "离这里很远 Lí zhèlǐ hěn yuǎn",
+      "idWord": "Sangat jauh dari sini",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%97%BA%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m42-7",
+      "en": "怎么去学校 Zěnme qù xuéxiào",
+      "idWord": "Bagaimana cara ke sekolah?",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%AB</text></svg>"
+    },
+    {
+      "id": "mandarin-m42-8",
+      "en": "不客气 Bú kèqi",
+      "idWord": "Sama-sama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%8A</text></svg>"
+    }
+  ]
+}

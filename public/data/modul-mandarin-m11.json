@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m11",
+  "title": "Sayuran Segar",
+  "titleEn": "蔬菜 (Shūcài)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Sayuran Segar dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m11-1",
+      "en": "胡萝卜 Húluóbo",
+      "idWord": "Wortel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%95</text></svg>"
+    },
+    {
+      "id": "mandarin-m11-2",
+      "en": "番茄 Fānqié",
+      "idWord": "Tomat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%85</text></svg>"
+    },
+    {
+      "id": "mandarin-m11-3",
+      "en": "黄瓜 Huángguā",
+      "idWord": "Timun",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%92</text></svg>"
+    },
+    {
+      "id": "mandarin-m11-4",
+      "en": "玉米 Yùmǐ",
+      "idWord": "Jagung",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%BD</text></svg>"
+    },
+    {
+      "id": "mandarin-m11-5",
+      "en": "土豆 Tǔdòu",
+      "idWord": "Kentang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%94</text></svg>"
+    },
+    {
+      "id": "mandarin-m11-6",
+      "en": "洋葱 Yángcōng",
+      "idWord": "Bawang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%85</text></svg>"
+    },
+    {
+      "id": "mandarin-m11-7",
+      "en": "蘑菇 Mógu",
+      "idWord": "Jamur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%84</text></svg>"
+    },
+    {
+      "id": "mandarin-m11-8",
+      "en": "茄子 Qiézi",
+      "idWord": "Terong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%86</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m20",
+  "title": "Alat Makan",
+  "titleEn": "餐具 (Cānjù)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Alat Makan dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m20-1",
+      "en": "筷子 Kuàizi",
+      "idWord": "Sumpit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%A2</text></svg>"
+    },
+    {
+      "id": "mandarin-m20-2",
+      "en": "勺子 Sháozi",
+      "idWord": "Sendok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%84</text></svg>"
+    },
+    {
+      "id": "mandarin-m20-3",
+      "en": "叉子 Chāzi",
+      "idWord": "Garpu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%B4</text></svg>"
+    },
+    {
+      "id": "mandarin-m20-4",
+      "en": "碗 Wǎn",
+      "idWord": "Mangkuk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m20-5",
+      "en": "盘子 Pánzi",
+      "idWord": "Piring",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%BD%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m20-6",
+      "en": "杯子 Bēizi",
+      "idWord": "Gelas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%A4</text></svg>"
+    },
+    {
+      "id": "mandarin-m20-7",
+      "en": "锅 Guō",
+      "idWord": "Panci",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%B2</text></svg>"
+    },
+    {
+      "id": "mandarin-m20-8",
+      "en": "茶 Chá",
+      "idWord": "Teh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%B5</text></svg>"
+    }
+  ]
+}

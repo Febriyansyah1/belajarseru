@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m48",
+  "title": "Festival Musim Semi",
+  "titleEn": "春节 (Chūnjié)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Festival Musim Semi dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m48-1",
+      "en": "新年快乐 Xīnnián kuàilè",
+      "idWord": "Selamat Tahun Baru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%8A</text></svg>"
+    },
+    {
+      "id": "mandarin-m48-2",
+      "en": "红包 Hóngbāo",
+      "idWord": "Angpao merah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%A7</text></svg>"
+    },
+    {
+      "id": "mandarin-m48-3",
+      "en": "舞狮 Wǔshī",
+      "idWord": "Barongsai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A6%81</text></svg>"
+    },
+    {
+      "id": "mandarin-m48-4",
+      "en": "放烟花 Fàng yānhuā",
+      "idWord": "Menyalakan kembang api",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%86</text></svg>"
+    },
+    {
+      "id": "mandarin-m48-5",
+      "en": "贴春联 Tiē chūnlián",
+      "idWord": "Menempel syair musim semi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%AE</text></svg>"
+    },
+    {
+      "id": "mandarin-m48-6",
+      "en": "吃饺子 Chī jiǎozi",
+      "idWord": "Makan pangsit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%9F</text></svg>"
+    },
+    {
+      "id": "mandarin-m48-7",
+      "en": "团圆饭 Tuányuánfàn",
+      "idWord": "Makan malam keluarga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%B2</text></svg>"
+    },
+    {
+      "id": "mandarin-m48-8",
+      "en": "恭喜发财 Gōngxǐ fācái",
+      "idWord": "Semoga makmur dan sejahtera",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%B0</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m12",
+  "title": "Benda di Rumah",
+  "titleEn": "家里 (Jiālǐ)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Benda di Rumah dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m12-1",
+      "en": "门 Mén",
+      "idWord": "Pintu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%AA</text></svg>"
+    },
+    {
+      "id": "mandarin-m12-2",
+      "en": "窗户 Chuānghu",
+      "idWord": "Jendela",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AA%9F</text></svg>"
+    },
+    {
+      "id": "mandarin-m12-3",
+      "en": "桌子 Zhuōzi",
+      "idWord": "Meja",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AA%91</text></svg>"
+    },
+    {
+      "id": "mandarin-m12-4",
+      "en": "椅子 Yǐzi",
+      "idWord": "Kursi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AA%91</text></svg>"
+    },
+    {
+      "id": "mandarin-m12-5",
+      "en": "床 Chuáng",
+      "idWord": "Tempat Tidur",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9B%8F%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m12-6",
+      "en": "灯 Dēng",
+      "idWord": "Lampu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%A1</text></svg>"
+    },
+    {
+      "id": "mandarin-m12-7",
+      "en": "电视 Diànshì",
+      "idWord": "Televisi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%BA</text></svg>"
+    },
+    {
+      "id": "mandarin-m12-8",
+      "en": "钟 Zhōng",
+      "idWord": "Jam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%B0</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m6",
+  "title": "Bentuk Dasar",
+  "titleEn": "形状 (Xíngzhuàng)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Bentuk Dasar dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m6-1",
+      "en": "圆形 Yuánxíng",
+      "idWord": "Lingkaran",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%AD%95</text></svg>"
+    },
+    {
+      "id": "mandarin-m6-2",
+      "en": "方形 Fāngxíng",
+      "idWord": "Persegi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9F%A6</text></svg>"
+    },
+    {
+      "id": "mandarin-m6-3",
+      "en": "三角 Sānjiǎo",
+      "idWord": "Segitiga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%BA</text></svg>"
+    },
+    {
+      "id": "mandarin-m6-4",
+      "en": "星形 Xīngxíng",
+      "idWord": "Bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%AD%90</text></svg>"
+    },
+    {
+      "id": "mandarin-m6-5",
+      "en": "心形 Xīnxíng",
+      "idWord": "Hati",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9D%A4%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m6-6",
+      "en": "月亮 Yuèliang",
+      "idWord": "Bulan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%99</text></svg>"
+    },
+    {
+      "id": "mandarin-m6-7",
+      "en": "太阳 Tàiyáng",
+      "idWord": "Matahari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%98%80%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m6-8",
+      "en": "云 Yún",
+      "idWord": "Awan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%98%81%EF%B8%8F</text></svg>"
+    }
+  ]
+}

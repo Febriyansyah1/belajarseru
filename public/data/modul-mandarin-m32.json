@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m32",
+  "title": "Teknologi Sehari-hari",
+  "titleEn": "科技 (Kējì)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Teknologi Sehari-hari dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m32-1",
+      "en": "电脑 Diànnǎo",
+      "idWord": "Komputer",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%BB</text></svg>"
+    },
+    {
+      "id": "mandarin-m32-2",
+      "en": "手机 Shǒujī",
+      "idWord": "Ponsel",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%B1</text></svg>"
+    },
+    {
+      "id": "mandarin-m32-3",
+      "en": "相机 Xiàngjī",
+      "idWord": "Kamera",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%B7</text></svg>"
+    },
+    {
+      "id": "mandarin-m32-4",
+      "en": "耳机 Ěrjī",
+      "idWord": "Headphone",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%A7</text></svg>"
+    },
+    {
+      "id": "mandarin-m32-5",
+      "en": "打印机 Dǎyìnjī",
+      "idWord": "Printer",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%96%A8%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m32-6",
+      "en": "电池 Diànchí",
+      "idWord": "Baterai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%8B</text></svg>"
+    },
+    {
+      "id": "mandarin-m32-7",
+      "en": "网络 Wǎngluò",
+      "idWord": "Internet",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%90</text></svg>"
+    },
+    {
+      "id": "mandarin-m32-8",
+      "en": "视频 Shìpín",
+      "idWord": "Video",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%AC</text></svg>"
+    }
+  ]
+}

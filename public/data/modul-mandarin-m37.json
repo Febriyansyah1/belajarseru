@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m37",
+  "title": "Di Ruang Kelas",
+  "titleEn": "教室 (Jiàoshì)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Di Ruang Kelas dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m37-1",
+      "en": "请打开书 Qǐng dǎkāi shū",
+      "idWord": "Tolong buka buku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%96</text></svg>"
+    },
+    {
+      "id": "mandarin-m37-2",
+      "en": "请坐下 Qǐng zuòxià",
+      "idWord": "Silakan duduk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AA%91</text></svg>"
+    },
+    {
+      "id": "mandarin-m37-3",
+      "en": "举手回答 Jǔshǒu huídá",
+      "idWord": "Angkat tangan untuk menjawab",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%99%8B</text></svg>"
+    },
+    {
+      "id": "mandarin-m37-4",
+      "en": "听老师说 Tīng lǎoshī shuō",
+      "idWord": "Dengarkan guru bicara",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%82</text></svg>"
+    },
+    {
+      "id": "mandarin-m37-5",
+      "en": "我明白了 Wǒ míngbai le",
+      "idWord": "Saya mengerti",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%A1</text></svg>"
+    },
+    {
+      "id": "mandarin-m37-6",
+      "en": "我有问题 Wǒ yǒu wèntí",
+      "idWord": "Saya punya pertanyaan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9D%93</text></svg>"
+    },
+    {
+      "id": "mandarin-m37-7",
+      "en": "一起写字 Yìqǐ xiězì",
+      "idWord": "Menulis bersama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%8D%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m37-8",
+      "en": "下课了 Xiàkè le",
+      "idWord": "Kelas sudah selesai",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%94</text></svg>"
+    }
+  ]
+}

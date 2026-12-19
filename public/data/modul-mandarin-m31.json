@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m31",
+  "title": "Olahraga Anak",
+  "titleEn": "运动 (Yùndòng)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Olahraga Anak dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m31-1",
+      "en": "篮球 Lánqiú",
+      "idWord": "Basket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%80</text></svg>"
+    },
+    {
+      "id": "mandarin-m31-2",
+      "en": "羽毛球 Yǔmáoqiú",
+      "idWord": "Bulu Tangkis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%B8</text></svg>"
+    },
+    {
+      "id": "mandarin-m31-3",
+      "en": "乒乓球 Pīngpāngqiú",
+      "idWord": "Pingpong",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%93</text></svg>"
+    },
+    {
+      "id": "mandarin-m31-4",
+      "en": "跳绳 Tiàoshéng",
+      "idWord": "Lompat Tali",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%B8</text></svg>"
+    },
+    {
+      "id": "mandarin-m31-5",
+      "en": "滑冰 Huábīng",
+      "idWord": "Seluncur Es",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9B%B8%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m31-6",
+      "en": "爬山 Páshān",
+      "idWord": "Mendaki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%BE</text></svg>"
+    },
+    {
+      "id": "mandarin-m31-7",
+      "en": "网球 Wǎngqiú",
+      "idWord": "Tenis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%BE</text></svg>"
+    },
+    {
+      "id": "mandarin-m31-8",
+      "en": "金牌 Jīnpái",
+      "idWord": "Medali Emas",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%87</text></svg>"
+    }
+  ]
+}

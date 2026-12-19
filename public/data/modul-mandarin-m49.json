@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m49",
+  "title": "Sains & Antariksa",
+  "titleEn": "科学 (Kēxué)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Sains & Antariksa dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m49-1",
+      "en": "宇宙 Yǔzhòu",
+      "idWord": "Alam semesta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8C</text></svg>"
+    },
+    {
+      "id": "mandarin-m49-2",
+      "en": "地球 Dìqiú",
+      "idWord": "Bumi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8D</text></svg>"
+    },
+    {
+      "id": "mandarin-m49-3",
+      "en": "星星 Xīngxing",
+      "idWord": "Bintang-bintang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%A8</text></svg>"
+    },
+    {
+      "id": "mandarin-m49-4",
+      "en": "望远镜 Wàngyuǎnjìng",
+      "idWord": "Teleskop",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%AD</text></svg>"
+    },
+    {
+      "id": "mandarin-m49-5",
+      "en": "实验 Shíyàn",
+      "idWord": "Eksperimen",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%AA</text></svg>"
+    },
+    {
+      "id": "mandarin-m49-6",
+      "en": "发明 Fāmíng",
+      "idWord": "Penemuan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%A1</text></svg>"
+    },
+    {
+      "id": "mandarin-m49-7",
+      "en": "重力 Zhònglì",
+      "idWord": "Gravitasi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8D%8E</text></svg>"
+    },
+    {
+      "id": "mandarin-m49-8",
+      "en": "太阳能 Tàiyángnéng",
+      "idWord": "Energi surya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%98%80%EF%B8%8F</text></svg>"
+    }
+  ]
+}

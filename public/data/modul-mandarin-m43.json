@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m43",
+  "title": "Berbicara di Telepon",
+  "titleEn": "打电话 (Diànhuà)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Berbicara di Telepon dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m43-1",
+      "en": "喂你好 Wéi nǐhǎo",
+      "idWord": "Halo (di telepon)",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%9E</text></svg>"
+    },
+    {
+      "id": "mandarin-m43-2",
+      "en": "请问你是谁 Qǐngwèn nǐ shì shéi",
+      "idWord": "Maaf, dengan siapa ini?",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%97%A3%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m43-3",
+      "en": "等一下 Děng yíxià",
+      "idWord": "Tunggu sebentar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%B3</text></svg>"
+    },
+    {
+      "id": "mandarin-m43-4",
+      "en": "他不在家 Tā bú zài jiā",
+      "idWord": "Dia sedang tidak di rumah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%A0</text></svg>"
+    },
+    {
+      "id": "mandarin-m43-5",
+      "en": "一会儿见 Yíhuìr jiàn",
+      "idWord": "Sampai ketemu sebentar lagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%8B</text></svg>"
+    },
+    {
+      "id": "mandarin-m43-6",
+      "en": "听得见吗 Tīngdejiàn ma",
+      "idWord": "Apakah terdengar?",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%82</text></svg>"
+    },
+    {
+      "id": "mandarin-m43-7",
+      "en": "声音太小了 Shēngyīn tài xiǎo le",
+      "idWord": "Suaranya terlalu pelan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%89</text></svg>"
+    },
+    {
+      "id": "mandarin-m43-8",
+      "en": "再见拜拜 Zàijiàn bàibai",
+      "idWord": "Sampai jumpa bye-bye",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%8B</text></svg>"
+    }
+  ]
+}

@@ -20,6 +20,7 @@ import StoryLearn from './components/StoryLearn';
 import ReadingComp from './components/ReadingComp';
 import GrammarQuiz from './components/GrammarQuiz';
 import StoryOrder from './components/StoryOrder';
+import EnglishMemoryArcade from './components/EnglishMemoryArcade';
 import CelebrationScreen from './components/CelebrationScreen';
 import ParentReportModal from './components/ParentReportModal';
 import ProfileSetupModal from './components/ProfileSetupModal';
@@ -259,6 +260,12 @@ export default function App() {
             }
             categoriesMap.get(m.category).count += 1;
           });
+          categoriesMap.set('game-english', {
+            id: 'game-english',
+            title: 'Game English',
+            icon: '🎮',
+            count: modules.filter((m) => m.category === 'english' && !m.comingSoon).length,
+          });
           const categories = Array.from(categoriesMap.values());
           const categoryModules = modules.filter((m) => m.category === selectedCategory);
 
@@ -353,6 +360,11 @@ export default function App() {
                     );
                   })}
                 </div>
+              ) : selectedCategory === 'game-english' ? (
+                <EnglishMemoryArcade
+                  modules={modules}
+                  childName={profile?.name || 'Teman'}
+                />
               ) : (
                 (() => {
                   const levels = Array.from(

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m46",
+  "title": "Membuat Janji Teman",
+  "titleEn": "约朋友 (Yuē péngyou)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Membuat Janji Teman dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m46-1",
+      "en": "明天有空吗 Míngtiān yǒukòng ma",
+      "idWord": "Besok ada waktu luang?",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%86</text></svg>"
+    },
+    {
+      "id": "mandarin-m46-2",
+      "en": "几点见面 Jǐ diǎn jiànmiàn",
+      "idWord": "Ketemu jam berapa?",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8C%9A</text></svg>"
+    },
+    {
+      "id": "mandarin-m46-3",
+      "en": "下午三点吧 Xiàwǔ sān diǎn ba",
+      "idWord": "Jam tiga sore ya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%95%92</text></svg>"
+    },
+    {
+      "id": "mandarin-m46-4",
+      "en": "没问题 Méi wèntí",
+      "idWord": "Tidak masalah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%8C</text></svg>"
+    },
+    {
+      "id": "mandarin-m46-5",
+      "en": "一起写作业 Yìqǐ xiě zuòyè",
+      "idWord": "Kerjakan PR bersama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%9D</text></svg>"
+    },
+    {
+      "id": "mandarin-m46-6",
+      "en": "别迟到哦 Bié chídào o",
+      "idWord": "Jangan terlambat ya",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%B0</text></svg>"
+    },
+    {
+      "id": "mandarin-m46-7",
+      "en": "我准备好了 Wǒ zhǔnbèi hǎo le",
+      "idWord": "Saya sudah siap",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%92</text></svg>"
+    },
+    {
+      "id": "mandarin-m46-8",
+      "en": "我们是好朋友 Wǒmen shì hǎo péngyou",
+      "idWord": "Kita sahabat baik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m9",
+  "title": "Kendaraan",
+  "titleEn": "交通 (Jiāotōng)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Kendaraan dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m9-1",
+      "en": "汽车 Qìchē",
+      "idWord": "Mobil",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%97</text></svg>"
+    },
+    {
+      "id": "mandarin-m9-2",
+      "en": "公交车 Gōngjiāochē",
+      "idWord": "Bus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%8C</text></svg>"
+    },
+    {
+      "id": "mandarin-m9-3",
+      "en": "火车 Huǒchē",
+      "idWord": "Kereta",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%86</text></svg>"
+    },
+    {
+      "id": "mandarin-m9-4",
+      "en": "飞机 Fēijī",
+      "idWord": "Pesawat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%88%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m9-5",
+      "en": "船 Chuán",
+      "idWord": "Kapal",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9B%B5</text></svg>"
+    },
+    {
+      "id": "mandarin-m9-6",
+      "en": "自行车 Zìxíngchē",
+      "idWord": "Sepeda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%B2</text></svg>"
+    },
+    {
+      "id": "mandarin-m9-7",
+      "en": "卡车 Kǎchē",
+      "idWord": "Truk",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%9A</text></svg>"
+    },
+    {
+      "id": "mandarin-m9-8",
+      "en": "火箭 Huǒjiàn",
+      "idWord": "Roket",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%80</text></svg>"
+    }
+  ]
+}

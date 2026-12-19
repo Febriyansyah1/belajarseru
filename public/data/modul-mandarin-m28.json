@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m28",
+  "title": "Hobi Seru",
+  "titleEn": "爱好 (Àihào)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Hobi Seru dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m28-1",
+      "en": "画画 Huàhuà",
+      "idWord": "Menggambar",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%96%8D%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m28-2",
+      "en": "看书 Kànshū",
+      "idWord": "Membaca",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%96</text></svg>"
+    },
+    {
+      "id": "mandarin-m28-3",
+      "en": "游泳 Yóuyǒng",
+      "idWord": "Berenang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%8A</text></svg>"
+    },
+    {
+      "id": "mandarin-m28-4",
+      "en": "踢球 Tīqiú",
+      "idWord": "Main Bola",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%BD</text></svg>"
+    },
+    {
+      "id": "mandarin-m28-5",
+      "en": "骑车 Qíchē",
+      "idWord": "Bersepeda",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%B4</text></svg>"
+    },
+    {
+      "id": "mandarin-m28-6",
+      "en": "跑步 Pǎobù",
+      "idWord": "Berlari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%83</text></svg>"
+    },
+    {
+      "id": "mandarin-m28-7",
+      "en": "写字 Xiězì",
+      "idWord": "Menulis",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%8D%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m28-8",
+      "en": "玩游戏 Wán yóuxì",
+      "idWord": "Main Game",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%AE</text></svg>"
+    }
+  ]
+}

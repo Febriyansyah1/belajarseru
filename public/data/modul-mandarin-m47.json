@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m47",
+  "title": "Peribahasa Sederhana",
+  "titleEn": "成语 (Chéngyǔ)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Peribahasa Sederhana dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m47-1",
+      "en": "一心一意 Yìxīnyíyì",
+      "idWord": "Sepenuh hati dan fokus",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%AF</text></svg>"
+    },
+    {
+      "id": "mandarin-m47-2",
+      "en": "天天向上 Tiāntiān xiàngshàng",
+      "idWord": "Setiap hari makin maju",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%88</text></svg>"
+    },
+    {
+      "id": "mandarin-m47-3",
+      "en": "画龙点睛 Huàlóng diǎnjīng",
+      "idWord": "Sentuhan akhir yang sempurna",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%90%89</text></svg>"
+    },
+    {
+      "id": "mandarin-m47-4",
+      "en": "助人为乐 Zhùrén wéilè",
+      "idWord": "Senang menolong sesama",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    },
+    {
+      "id": "mandarin-m47-5",
+      "en": "半途而废 Bàntú érfèi",
+      "idWord": "Menyerah di tengah jalan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%A0%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m47-6",
+      "en": "坚持不懈 Jiānchí búxiè",
+      "idWord": "Pantang menyerah terus berusaha",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%AA</text></svg>"
+    },
+    {
+      "id": "mandarin-m47-7",
+      "en": "举一反三 Jǔyī fǎnsān",
+      "idWord": "Cepat memahami dari satu contoh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%A1</text></svg>"
+    },
+    {
+      "id": "mandarin-m47-8",
+      "en": "水滴石穿 Shuǐdī shíchuān",
+      "idWord": "Ketekunan menembus rintangan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%A7</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m10",
+  "title": "Mainan Lucu",
+  "titleEn": "玩具 (Wánjù)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Mainan Lucu dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m10-1",
+      "en": "玩具 Wánjù",
+      "idWord": "Mainan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%B8</text></svg>"
+    },
+    {
+      "id": "mandarin-m10-2",
+      "en": "球 Qiú",
+      "idWord": "Bola",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%BD</text></svg>"
+    },
+    {
+      "id": "mandarin-m10-3",
+      "en": "积木 Jīmù",
+      "idWord": "Balok",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%B1</text></svg>"
+    },
+    {
+      "id": "mandarin-m10-4",
+      "en": "风筝 Fēngzheng",
+      "idWord": "Layang-layang",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%AA%81</text></svg>"
+    },
+    {
+      "id": "mandarin-m10-5",
+      "en": "气球 Qìqiú",
+      "idWord": "Balon",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%88</text></svg>"
+    },
+    {
+      "id": "mandarin-m10-6",
+      "en": "鼓 Gǔ",
+      "idWord": "Drum",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A5%81</text></svg>"
+    },
+    {
+      "id": "mandarin-m10-7",
+      "en": "机器人 Jīqìrén",
+      "idWord": "Robot",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%96</text></svg>"
+    },
+    {
+      "id": "mandarin-m10-8",
+      "en": "拼图 Pīntú",
+      "idWord": "Puzzle",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%A9</text></svg>"
+    }
+  ]
+}

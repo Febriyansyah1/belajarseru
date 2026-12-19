@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m51",
+  "title": "Impian & Masa Depan",
+  "titleEn": "梦想 (Mèngxiǎng)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Impian & Masa Depan dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m51-1",
+      "en": "我的梦想 Wǒ de mèngxiǎng",
+      "idWord": "Mimpiku",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%9F</text></svg>"
+    },
+    {
+      "id": "mandarin-m51-2",
+      "en": "努力学习 Nǔlì xuéxí",
+      "idWord": "Belajar dengan giat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%9A</text></svg>"
+    },
+    {
+      "id": "mandarin-m51-3",
+      "en": "环游世界 Huányóu shìjiè",
+      "idWord": "Keliling dunia",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8D</text></svg>"
+    },
+    {
+      "id": "mandarin-m51-4",
+      "en": "成为科学家 Chéngwéi kēxuéjiā",
+      "idWord": "Menjadi ilmuwan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%AC</text></svg>"
+    },
+    {
+      "id": "mandarin-m51-5",
+      "en": "帮助别人 Bāngzhù biérén",
+      "idWord": "Membantu orang lain",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+    },
+    {
+      "id": "mandarin-m51-6",
+      "en": "相信自己 Xiāngxìn zìjǐ",
+      "idWord": "Percaya pada diri sendiri",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%AA</text></svg>"
+    },
+    {
+      "id": "mandarin-m51-7",
+      "en": "克服困难 Kèfú kùnnan",
+      "idWord": "Mengatasi kesulitan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9B%B0%EF%B8%8F</text></svg>"
+    },
+    {
+      "id": "mandarin-m51-8",
+      "en": "未来可期 Wèilái kěqī",
+      "idWord": "Masa depan yang cerah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%80</text></svg>"
+    }
+  ]
+}

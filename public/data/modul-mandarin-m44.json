@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m44",
+  "title": "Menjaga Kesehatan",
+  "titleEn": "健康 (Jiànkāng)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Menjaga Kesehatan dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m44-1",
+      "en": "你哪里不舒服 Nǐ nǎlǐ bù shūfu",
+      "idWord": "Bagian mana yang sakit?",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%92</text></svg>"
+    },
+    {
+      "id": "mandarin-m44-2",
+      "en": "我头疼 Wǒ tóuténg",
+      "idWord": "Kepala saya sakit",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%95</text></svg>"
+    },
+    {
+      "id": "mandarin-m44-3",
+      "en": "多喝热水 Duō hē rèshuǐ",
+      "idWord": "Banyak minum air hangat",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%98%95</text></svg>"
+    },
+    {
+      "id": "mandarin-m44-4",
+      "en": "要好好休息 Yào hǎohao xiūxi",
+      "idWord": "Harus istirahat yang cukup",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9B%8C</text></svg>"
+    },
+    {
+      "id": "mandarin-m44-5",
+      "en": "每天运动 Měitiān yùndòng",
+      "idWord": "Olahraga setiap hari",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%83</text></svg>"
+    },
+    {
+      "id": "mandarin-m44-6",
+      "en": "早睡早起 Zǎoshuì zǎoqǐ",
+      "idWord": "Tidur cepat bangun pagi",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%B0</text></svg>"
+    },
+    {
+      "id": "mandarin-m44-7",
+      "en": "祝你早日康复 Zhù nǐ zǎorì kāngfù",
+      "idWord": "Semoga cepat sembuh",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%90</text></svg>"
+    },
+    {
+      "id": "mandarin-m44-8",
+      "en": "我好多了 Wǒ hǎo duō le",
+      "idWord": "Saya sudah jauh lebih baik",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%84</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m3",
+  "title": "Keluarga Mandarin",
+  "titleEn": "家人 (Jiārén)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Keluarga Mandarin dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m3-1",
+      "en": "爸爸 Bàba",
+      "idWord": "Ayah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%A8</text></svg>"
+    },
+    {
+      "id": "mandarin-m3-2",
+      "en": "妈妈 Māma",
+      "idWord": "Ibu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%A9</text></svg>"
+    },
+    {
+      "id": "mandarin-m3-3",
+      "en": "哥哥 Gēge",
+      "idWord": "Kakak Laki-laki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%A6</text></svg>"
+    },
+    {
+      "id": "mandarin-m3-4",
+      "en": "姐姐 Jiějie",
+      "idWord": "Kakak Perempuan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%A7</text></svg>"
+    },
+    {
+      "id": "mandarin-m3-5",
+      "en": "弟弟 Dìdi",
+      "idWord": "Adik Laki-laki",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%92</text></svg>"
+    },
+    {
+      "id": "mandarin-m3-6",
+      "en": "妹妹 Mèimei",
+      "idWord": "Adik Perempuan",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%B6</text></svg>"
+    },
+    {
+      "id": "mandarin-m3-7",
+      "en": "爷爷 Yéye",
+      "idWord": "Kakek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%B4</text></svg>"
+    },
+    {
+      "id": "mandarin-m3-8",
+      "en": "奶奶 Nǎinai",
+      "idWord": "Nenek",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%B5</text></svg>"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mandarin-m1",
+  "title": "Warna Mandarin",
+  "titleEn": "颜色 (Yánsè)",
+  "lang": "zh-CN",
+  "introId": "Ayo belajar Warna Mandarin dalam bahasa Mandarin!",
+  "items": [
+    {
+      "id": "mandarin-m1-1",
+      "en": "红 Hóng",
+      "idWord": "Merah",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%B4</text></svg>"
+    },
+    {
+      "id": "mandarin-m1-2",
+      "en": "蓝 Lán",
+      "idWord": "Biru",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%B5</text></svg>"
+    },
+    {
+      "id": "mandarin-m1-3",
+      "en": "黄 Huáng",
+      "idWord": "Kuning",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9F%A1</text></svg>"
+    },
+    {
+      "id": "mandarin-m1-4",
+      "en": "绿 Lǜ",
+      "idWord": "Hijau",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9F%A2</text></svg>"
+    },
+    {
+      "id": "mandarin-m1-5",
+      "en": "橙 Chéng",
+      "idWord": "Jingga",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9F%A0</text></svg>"
+    },
+    {
+      "id": "mandarin-m1-6",
+      "en": "紫 Zǐ",
+      "idWord": "Ungu",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9F%A3</text></svg>"
+    },
+    {
+      "id": "mandarin-m1-7",
+      "en": "白 Bái",
+      "idWord": "Putih",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%AA</text></svg>"
+    },
+    {
+      "id": "mandarin-m1-8",
+      "en": "黑 Hēi",
+      "idWord": "Hitam",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9A%AB</text></svg>"
+    }
+  ]
+}
