@@ -27,6 +27,11 @@ export default function PromoModal({ isOpen, onClose }) {
 
         {step === 'offer' ? (
           <div>
+            <img
+              src="/assets/images/logo-appin.webp"
+              alt="Appin.id"
+              className="w-20 h-20 object-contain mx-auto mb-2 drop-shadow-xs"
+            />
             <div className="inline-flex items-center gap-1.5 bg-rose-100 border-2 border-rose-300 text-rose-700 text-xs font-bold px-3.5 py-1 rounded-full mb-3 animate-pulse">
               <Clock className="w-3.5 h-3.5" />
               🔥 PROMO SPESIAL HARI INI • HEMAT 75%
@@ -129,7 +134,7 @@ export default function PromoModal({ isOpen, onClose }) {
             <div className="flex flex-col gap-2.5">
               <a
                 href="/qris-appin.jpeg"
-                download="QRIS-Appin-BelajarSeru-99000.jpeg"
+                download="QRIS-Appin-99000.jpeg"
                 onClick={() => playPop()}
                 className="w-full rounded-full bg-sky-400 border-4 border-sky-600 border-b-8 py-2.5 text-white font-bold text-sm inline-flex items-center justify-center gap-2 shadow-md hover:bg-sky-300 active:translate-y-1 active:border-b-4"
               >

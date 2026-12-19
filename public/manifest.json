@@ -1,7 +1,7 @@
 {
-  "name": "BelajarSeru - Bahasa Inggris Anak",
-  "short_name": "BelajarSeru",
-  "description": "Aplikasi edukasi bahasa Inggris interaktif yang ceria untuk anak usia 0-12 tahun.",
+  "name": "Appin.id — Belajar & Bermain Anak",
+  "short_name": "Appin.id",
+  "description": "Aplikasi edukasi bahasa Inggris & Mandarin interaktif untuk anak usia 0-12 tahun.",
   "start_url": "/",
   "display": "fullscreen",
   "orientation": "portrait",
@@ -9,9 +9,9 @@
   "theme_color": "#38bdf8",
   "icons": [
     {
-      "src": "/assets/images/cat.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "/assets/images/logo-appin.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
       "purpose": "any maskable"
     }
   ]

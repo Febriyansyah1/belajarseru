@@ -34,7 +34,7 @@ export default function Header({
           </button>
         )}
 
-        {showHome && (
+        {showHome ? (
           <button
             type="button"
             onClick={onHome}
@@ -43,6 +43,12 @@ export default function Header({
           >
             <Home className="w-6 h-6" />
           </button>
+        ) : (
+          <img
+            src="/assets/images/logo-appin.webp"
+            alt="Appin.id"
+            className="w-11 h-11 object-contain drop-shadow-xs shrink-0"
+          />
         )}
 
         <div className="flex items-center gap-1.5 bg-amber-100 border-4 border-amber-400 border-b-8 rounded-full px-3.5 py-1.5 shadow-sm">

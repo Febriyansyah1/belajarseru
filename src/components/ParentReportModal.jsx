@@ -35,6 +35,30 @@ export default function ParentReportModal({
   const [adminPass, setAdminPass] = useState('');
   const [adminErr, setAdminErr] = useState('');
 
+  // Learned vocabulary filter/search/pagination
+  const [vocabFilter, setVocabFilter] = useState('all'); // 'all' | 'english' | 'mandarin'
+  const [vocabQuery, setVocabQuery] = useState('');
+  const [vocabPage, setVocabPage] = useState(1);
+
+  const filteredVocab = useMemo(() => {
+    const isMandarin = (w) => /[\u4e00-\u9fff]/.test(w);
+    const q = vocabQuery.trim().toLowerCase();
+    return (progress?.learnedWords || []).filter((w) => {
+      if (vocabFilter === 'mandarin' && !isMandarin(w)) return false;
+      if (vocabFilter === 'english' && isMandarin(w)) return false;
+      if (q && !w.toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }, [progress?.learnedWords, vocabFilter, vocabQuery]);
+
+  const VOCAB_PER_PAGE = 20;
+  const totalVocabPages = Math.max(1, Math.ceil(filteredVocab.length / VOCAB_PER_PAGE));
+  const safeVocabPage = Math.min(vocabPage, totalVocabPages);
+  const visibleVocab = filteredVocab.slice(
+    (safeVocabPage - 1) * VOCAB_PER_PAGE,
+    safeVocabPage * VOCAB_PER_PAGE
+  );
+
   const challenge = useMemo(() => {
     const a = 3 + Math.floor(Math.random() * 5);
     const b = 2 + Math.floor(Math.random() * 6);
@@ -152,20 +176,87 @@ export default function ParentReportModal({
             </div>
 
             {progress.learnedWords.length > 0 && (
-              <div className="mb-5">
-                <div className="text-xs font-bold text-slate-500 uppercase mb-2">
-                  Kosakata yang sudah dipelajari:
+              <div className="mb-5 bg-sky-50/60 border-2 border-sky-200 rounded-2xl p-3">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <div className="text-xs font-bold text-slate-600 uppercase">
+                    Kosakata yang sudah dipelajari ({progress.learnedWords.length} kata)
+                  </div>
+                  <div className="flex items-center gap-1">
+                    {[
+                      ['all', 'Semua'],
+                      ['english', 'English'],
+                      ['mandarin', 'Mandarin'],
+                    ].map(([id, label]) => (
+                      <button
+                        key={id}
+                        type="button"
+                        onClick={() => {
+                          setVocabFilter(id);
+                          setVocabPage(1);
+                        }}
+                        className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold border cursor-pointer ${
+                          vocabFilter === id
+                            ? 'bg-sky-500 border-sky-600 text-white'
+                            : 'bg-white border-sky-200 text-sky-700'
+                        }`}
+                      >
+                        {label}
+                      </button>
+                    ))}
+                  </div>
                 </div>
-                <div className="flex flex-wrap gap-1.5">
-                  {progress.learnedWords.map((w) => (
-                    <span
-                      key={w}
-                      className="bg-sky-100 text-sky-800 text-xs font-bold px-2.5 py-1 rounded-full border border-sky-300"
-                    >
-                      {w}
+
+                <input
+                  type="text"
+                  value={vocabQuery}
+                  onChange={(e) => {
+                    setVocabQuery(e.target.value);
+                    setVocabPage(1);
+                  }}
+                  placeholder="Cari kata..."
+                  className="w-full mb-2 rounded-xl border border-sky-200 bg-white px-3 py-1.5 text-xs font-semibold"
+                />
+
+                <div className="max-h-40 overflow-y-auto pr-1 flex flex-wrap gap-1.5">
+                  {visibleVocab.length === 0 ? (
+                    <span className="text-xs text-slate-400 font-semibold py-2">
+                      Tidak ada kata yang cocok.
                     </span>
-                  ))}
+                  ) : (
+                    visibleVocab.map((w) => (
+                      <span
+                        key={w}
+                        className="bg-white text-sky-800 text-xs font-bold px-2.5 py-1 rounded-full border border-sky-300"
+                      >
+                        {w}
+                      </span>
+                    ))
+                  )}
                 </div>
+
+                {totalVocabPages > 1 && (
+                  <div className="mt-2 pt-2 border-t border-sky-200/70 flex items-center justify-between text-[11px] font-bold text-sky-700">
+                    <button
+                      type="button"
+                      disabled={safeVocabPage <= 1}
+                      onClick={() => setVocabPage((p) => Math.max(1, p - 1))}
+                      className="px-2.5 py-1 rounded-lg bg-white border border-sky-200 disabled:opacity-40 cursor-pointer"
+                    >
+                      &lt; Sebelumnya
+                    </button>
+                    <span>
+                      Hal {safeVocabPage}/{totalVocabPages}
+                    </span>
+                    <button
+                      type="button"
+                      disabled={safeVocabPage >= totalVocabPages}
+                      onClick={() => setVocabPage((p) => Math.min(totalVocabPages, p + 1))}
+                      className="px-2.5 py-1 rounded-lg bg-white border border-sky-200 disabled:opacity-40 cursor-pointer"
+                    >
+                      Berikutnya &gt;
+                    </button>
+                  </div>
+                )}
               </div>
             )}
 

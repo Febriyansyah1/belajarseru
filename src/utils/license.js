@@ -1,8 +1,8 @@
 import { FREE_TRIAL_ALL_UNLOCKED } from '../config';
 
-const DEVICE_KEY = 'belajarseru_device_id';
-const LICENSE_KEY = 'belajarseru_license';
-const ADMIN_KEY = 'belajarseru_admin_session';
+const DEVICE_KEY = 'appin_device_id';
+const LICENSE_KEY = 'appin_license';
+const ADMIN_KEY = 'appin_admin_session';
 const VERIFY_INTERVAL_MS = 4 * 24 * 60 * 60 * 1000; // 4 hari sekali
 
 export function getDeviceId() {

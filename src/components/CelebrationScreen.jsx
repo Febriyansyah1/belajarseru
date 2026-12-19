@@ -1,5 +1,6 @@
 import React from 'react';
 import { Star, RotateCcw, Grid, ArrowRight } from 'lucide-react';
+import Mascot from './Mascot';
 
 export default function CelebrationScreen({
   starsEarned = 3,
@@ -12,7 +13,9 @@ export default function CelebrationScreen({
 }) {
   return (
     <div className="w-full max-w-md mx-auto bg-white/95 rounded-3xl border-4 border-amber-400 border-b-8 p-7 text-center shadow-xl animate-pop-in">
-      <div className="text-6xl mb-3">🎉</div>
+      <div className="flex justify-center mb-2">
+        <Mascot mood={starsEarned >= 3 ? 'celebrate' : 'proud'} size="xl" />
+      </div>
       <h2 className="text-3xl font-bold text-slate-800">Hebat Sekali, {childName}!</h2>
       <p className="text-slate-600 font-semibold mt-1">
         Kamu menyelesaikan modul <span className="text-sky-600 font-bold">{moduleTitle}</span>!

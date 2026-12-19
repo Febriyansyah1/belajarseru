@@ -64,6 +64,24 @@ export default function App() {
   const [adminSession, setAdminSession] = useState(() => getAdminSession());
   const [adminOpen, setAdminOpen] = useState(false);
   const [, setLicenseTick] = useState(0);
+  const [isIdle, setIsIdle] = useState(false);
+
+  useEffect(() => {
+    let idleTimer;
+    const resetIdle = () => {
+      setIsIdle(false);
+      clearTimeout(idleTimer);
+      idleTimer = setTimeout(() => setIsIdle(true), 15000);
+    };
+    resetIdle();
+    window.addEventListener('pointerdown', resetIdle);
+    window.addEventListener('keydown', resetIdle);
+    return () => {
+      clearTimeout(idleTimer);
+      window.removeEventListener('pointerdown', resetIdle);
+      window.removeEventListener('keydown', resetIdle);
+    };
+  }, []);
 
   useEffect(() => {
     verifyLicenseIfNeeded(false).then((res) => {
@@ -138,7 +156,7 @@ export default function App() {
       const updated = recordModuleCompletion(activeModule?.id || 'animals', earned, '🌟');
       setProgress(updated);
       setScreen('celebration');
-      if (!isLicenseUnlocked() || !localStorage.getItem('belajarseru_promo_seen')) {
+      if (!isLicenseUnlocked() || !localStorage.getItem('appin_promo_seen')) {
         setTimeout(() => setPromoOpen(true), 1800);
       }
     },
@@ -157,7 +175,7 @@ export default function App() {
     stopSpeech();
     playPop();
     setScreen('home');
-    if (fromPlay && (!isLicenseUnlocked() || !localStorage.getItem('belajarseru_promo_seen'))) {
+    if (fromPlay && (!isLicenseUnlocked() || !localStorage.getItem('appin_promo_seen'))) {
       setPromoOpen(true);
     }
   };
@@ -248,15 +266,21 @@ export default function App() {
       <main className="flex-1 w-full max-w-4xl mx-auto px-4 py-4 flex flex-col items-center justify-center z-10">
         {screen === 'start' && (
           <div className="text-center max-w-md mx-auto animate-pop-in">
-            <div className="flex justify-center mb-4">
-              <Mascot isSpeaking={isSpeaking} size="lg" />
+            <div className="flex justify-center mb-3">
+              <img
+                src="/assets/images/logo-appin.webp"
+                alt="Appin.id"
+                className={`w-40 h-40 sm:w-44 sm:h-44 object-contain drop-shadow-md transition-transform duration-300 ${
+                  isSpeaking ? 'animate-bounce' : 'animate-float-slow'
+                }`}
+              />
             </div>
             <div className="inline-flex items-center gap-1.5 bg-white/90 border-2 border-amber-300 rounded-full px-4 py-1 text-amber-700 font-bold text-sm mb-3 shadow-xs">
               <Sparkles className="w-4 h-4 text-amber-500" />
               Belajar Bahasa Lebih Seru!
             </div>
             <h1 className="text-5xl sm:text-6xl font-bold text-sky-600 drop-shadow-xs tracking-tight">
-              Belajar<span className="text-amber-500">Seru</span>
+              Appin<span className="text-amber-500">.id</span>
             </h1>
             <p className="text-slate-600 font-semibold text-lg mt-3 mb-4">
               Main, dengar, dan kuasai kosakata bahasa Inggris & Mandarin dengan cara yang ceria!
@@ -515,22 +539,51 @@ export default function App() {
                   <ArrowLeft className="w-3.5 h-3.5" />
                   Kembali
                 </button>
-                <Mascot isSpeaking={isSpeaking} />
+                <Mascot
+                  mood={
+                    isIdle
+                      ? 'sleepy'
+                      : mode === 'learn' || mode === 'auto'
+                      ? 'reading'
+                      : mode === 'quiz' || mode === 'reading-comp' || mode === 'grammar' || mode === 'fill'
+                      ? 'thinking'
+                      : 'cheer'
+                  }
+                  isSpeaking={isSpeaking}
+                />
                 <div>
                   <h2 className="text-xl font-bold text-slate-800 leading-tight">
                     {moduleData.title} ({moduleData.titleEn})
                   </h2>
                   <p className="text-xs font-semibold text-slate-500">
-                    {mode === 'learn'
+                    {activeModule?.level?.includes('Level 5')
+                      ? mode === 'learn'
+                        ? 'Baca dan dengarkan cerita pendek ini ya!'
+                        : mode === 'reading-comp'
+                        ? 'Jawab pertanyaan berdasarkan cerita tadi!'
+                        : mode === 'grammar'
+                        ? 'Pilih kata yang tepat untuk melengkapi kalimat!'
+                        : mode === 'story-order'
+                        ? 'Urutkan kalimat acak menjadi cerita yang runtut!'
+                        : 'Waktunya tantangan akhir! Semangat!'
+                      : mode === 'learn'
                       ? 'Ketuk semua gambar untuk mendengar suaranya!'
+                      : mode === 'memory'
+                      ? 'Cocokkan kartu gambar yang kembar ya!'
+                      : mode === 'auto'
+                      ? 'Dengarkan suara & lihat kartunya bergantian!'
+                      : mode === 'shadow'
+                      ? 'Tebak gambar dari bayangannya yang tepat!'
                       : mode === 'scramble'
                       ? 'Dengarkan dan susun hurufnya menjadi kata yang benar!'
                       : mode === 'sentence'
                       ? 'Susun potongan kata menjadi kalimat yang benar!'
                       : mode === 'fill'
                       ? 'Pilih kata yang tepat untuk melengkapi kalimat!'
+                      : mode === 'reply'
+                      ? 'Pilih balasan percakapan yang paling tepat!'
                       : mode === 'game'
-                      ? 'Tangkap hewan yang bergerak sesuai suara!'
+                      ? 'Tangkap gambar yang bergerak sesuai suara!'
                       : 'Dengarkan suara lalu pilih gambar yang tepat!'}
                   </p>
                 </div>
@@ -965,7 +1018,7 @@ export default function App() {
       <PromoModal
         isOpen={promoOpen}
         onClose={() => {
-          localStorage.setItem('belajarseru_promo_seen', '1');
+          localStorage.setItem('appin_promo_seen', '1');
           setPromoOpen(false);
         }}
       />

@@ -42,10 +42,10 @@ export async function requestWakeLock() {
 export function setupBackGuard(onBackAttempt) {
   if (typeof window === 'undefined') return () => {};
 
-  window.history.pushState({ belajarSeruGuard: true }, '');
+  window.history.pushState({ appinGuard: true }, '');
 
   const handlePopState = () => {
-    window.history.pushState({ belajarSeruGuard: true }, '');
+    window.history.pushState({ appinGuard: true }, '');
     if (onBackAttempt) onBackAttempt();
   };
 
