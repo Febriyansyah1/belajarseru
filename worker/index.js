@@ -207,21 +207,47 @@ export default {
           return json({ error: 'Unauthorized' }, 401);
         }
 
+        if (url.pathname === '/api/admin/overview' && request.method === 'GET') {
+          const [licRes, leadRes] = await env.DB.batch([
+            env.DB.prepare('SELECT * FROM licenses ORDER BY id DESC LIMIT 1000'),
+            env.DB.prepare(
+              `SELECT MAX(pc.id) AS id, pc.phone, MAX(pc.license_key) AS license_key,
+                      MAX(pc.claimed_at) AS claimed_at, COUNT(*) AS claim_count
+               FROM promo_claims pc
+               WHERE NOT EXISTS (
+                 SELECT 1 FROM licenses l
+                 WHERE l.phone = pc.phone AND l.is_promo = 0 AND l.is_active = 1
+               )
+               GROUP BY pc.phone
+               ORDER BY MAX(pc.id) DESC
+               LIMIT 500`
+            ),
+          ]);
+          return json({
+            licenses: licRes.results || [],
+            leads: leadRes.results || [],
+          });
+        }
+
         if (url.pathname === '/api/admin/licenses' && request.method === 'GET') {
           const { results } = await env.DB.prepare(
-            'SELECT * FROM licenses ORDER BY id DESC'
+            'SELECT * FROM licenses ORDER BY id DESC LIMIT 1000'
           ).all();
           return json({ licenses: results || [] });
         }
 
         if (url.pathname === '/api/admin/leads' && request.method === 'GET') {
           const { results } = await env.DB.prepare(
-            `SELECT pc.id, pc.phone, pc.license_key, pc.claimed_at
+            `SELECT MAX(pc.id) AS id, pc.phone, MAX(pc.license_key) AS license_key,
+                    MAX(pc.claimed_at) AS claimed_at, COUNT(*) AS claim_count
              FROM promo_claims pc
-             WHERE pc.phone NOT IN (
-               SELECT phone FROM licenses WHERE is_promo = 0 AND is_active = 1
+             WHERE NOT EXISTS (
+               SELECT 1 FROM licenses l
+               WHERE l.phone = pc.phone AND l.is_promo = 0 AND l.is_active = 1
              )
-             ORDER BY pc.id DESC`
+             GROUP BY pc.phone
+             ORDER BY MAX(pc.id) DESC
+             LIMIT 500`
           ).all();
           return json({ leads: results || [] });
         }
@@ -243,13 +269,13 @@ export default {
             return json({ error: 'Nomor HP (untuk personal) dan tanggal berakhir wajib diisi.' }, 400);
           }
 
-          await env.DB.prepare(
-            'INSERT INTO licenses (phone, email, license_key, start_date, end_date, is_promo) VALUES (?, ?, ?, ?, ?, ?)'
+          const inserted = await env.DB.prepare(
+            'INSERT INTO licenses (phone, email, license_key, start_date, end_date, is_promo) VALUES (?, ?, ?, ?, ?, ?) RETURNING *'
           )
             .bind(phone, email, licenseKey, startDate, endDate, isPromo)
-            .run();
+            .first();
 
-          return json({ ok: true, licenseKey });
+          return json({ ok: true, licenseKey, license: inserted });
         }
 
         const match = url.pathname.match(/^\/api\/admin\/licenses\/(\d+)$/);
@@ -259,26 +285,27 @@ export default {
 
           if (body.regenerateKey) {
             const existing = await env.DB.prepare('SELECT is_promo FROM licenses WHERE id = ?').bind(id).first();
-            const newKey = generateLicenseKey(existing?.is_promo === 1 ? 'PROMO' : 'BS');
-            await env.DB.prepare(
-              "UPDATE licenses SET license_key = ?, active_device_id = NULL, updated_at = datetime('now') WHERE id = ?"
+            if (!existing) return json({ error: 'User tidak ditemukan' }, 404);
+            const newKey = generateLicenseKey(existing.is_promo === 1 ? 'PROMO' : 'BS');
+            const updated = await env.DB.prepare(
+              "UPDATE licenses SET license_key = ?, active_device_id = NULL, updated_at = datetime('now') WHERE id = ? RETURNING *"
             )
               .bind(newKey, id)
-              .run();
-            return json({ ok: true, licenseKey: newKey });
+              .first();
+            return json({ ok: true, licenseKey: newKey, license: updated });
           }
 
           const existing = await env.DB.prepare('SELECT * FROM licenses WHERE id = ?').bind(id).first();
           if (!existing) return json({ error: 'User tidak ditemukan' }, 404);
 
           const isActive = body.isActive !== undefined ? (body.isActive ? 1 : 0) : existing.is_active;
-          await env.DB.prepare(
-            "UPDATE licenses SET start_date = ?, end_date = ?, is_active = ?, updated_at = datetime('now') WHERE id = ?"
+          const updated = await env.DB.prepare(
+            "UPDATE licenses SET start_date = ?, end_date = ?, is_active = ?, updated_at = datetime('now') WHERE id = ? RETURNING *"
           )
             .bind(body.startDate ?? existing.start_date, body.endDate ?? existing.end_date, isActive, id)
-            .run();
+            .first();
 
-          return json({ ok: true });
+          return json({ ok: true, license: updated });
         }
 
         if (match && request.method === 'DELETE') {
