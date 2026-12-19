@@ -488,6 +488,10 @@ export default function App() {
                         modules={filteredMods}
                         completedModules={progress.completedModules}
                         onSelectModule={handleSelectModule}
+                        onLockedClick={() => {
+                          playPop();
+                          setPromoOpen(true);
+                        }}
                       />
                     </div>
                   );

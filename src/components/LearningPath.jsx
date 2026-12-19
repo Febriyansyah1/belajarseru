@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Check, Play, ArrowLeft } from 'lucide-react';
+import { Check, Play, ArrowLeft, Lock } from 'lucide-react';
 import { isLicenseUnlocked } from '../utils/license';
 
 const OFFSETS = [
@@ -23,7 +23,7 @@ const CARD_COLORS = [
 
 const CHUNK_SIZE = 12;
 
-export default function LearningPath({ modules = [], completedModules = [], onSelectModule }) {
+export default function LearningPath({ modules = [], completedModules = [], onSelectModule, onLockedClick }) {
   const [selectedSeri, setSelectedSeri] = useState(null);
 
   // Group modules by level
@@ -78,11 +78,20 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
 
                   <button
                     type="button"
-                    disabled={isDisabled}
-                    onClick={() => !isDisabled && onSelectModule(mod)}
+                    disabled={mod.comingSoon}
+                    onClick={() => {
+                      if (mod.comingSoon) return;
+                      if (isLocked) {
+                        if (onLockedClick) onLockedClick(mod);
+                        return;
+                      }
+                      onSelectModule(mod);
+                    }}
                     className={`w-22 h-22 sm:w-24 sm:h-24 rounded-full border-4 border-b-8 flex flex-col items-center justify-center shadow-lg transition-all relative ${
-                      isDisabled
+                      mod.comingSoon
                         ? 'bg-slate-200 border-slate-400 opacity-70 cursor-not-allowed'
+                        : isLocked
+                        ? 'bg-slate-200 border-slate-400 opacity-85 hover:scale-105 cursor-pointer'
                         : isCompleted
                         ? 'bg-amber-300 border-amber-500 hover:scale-105 active:translate-y-1 active:border-b-4 cursor-pointer'
                         : isActive
@@ -96,7 +105,12 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
                       <span className="text-4xl">{mod.icon}</span>
                     )}
 
-                    {isCompleted && (
+                    {isLocked && !mod.comingSoon && (
+                      <span className="absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-amber-400 border-2 border-white text-amber-950 flex items-center justify-center shadow">
+                        <Lock className="w-3.5 h-3.5 stroke-[2.5]" />
+                      </span>
+                    )}
+                    {isCompleted && !isLocked && (
                       <span className="absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-emerald-500 border-2 border-white text-white flex items-center justify-center shadow">
                         <Check className="w-4 h-4 stroke-[3]" />
                       </span>
