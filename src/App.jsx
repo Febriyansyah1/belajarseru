@@ -349,7 +349,7 @@ export default function App() {
                     playPop();
                     setPromoOpen(true);
                   }}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-amber-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:bg-amber-200 transition-colors shadow-xs cursor-pointer"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-gradient-to-r from-amber-300 to-yellow-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:brightness-105 transition-all shadow-xs cursor-pointer animate-promo-cta"
                 >
                   🔥 Promo 1 Tahun Rp 99rb
                 </button>

@@ -15,96 +15,101 @@ export default function PromoModal({ isOpen, onClose }) {
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
-      <div className="w-full max-w-md bg-white rounded-3xl border-4 border-amber-400 border-b-8 p-5 sm:p-6 shadow-2xl animate-pop-in relative text-center max-h-[92vh] overflow-y-auto">
+    <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
+      <div className="w-full max-w-md bg-white rounded-3xl border-4 border-amber-400 border-b-8 shadow-2xl animate-pop-in relative text-center max-h-[92vh] flex flex-col overflow-hidden">
         <button
           type="button"
           onClick={handleClose}
           aria-label="Tutup promo"
-          className="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-slate-100 border-2 border-slate-300 flex items-center justify-center text-slate-600 hover:bg-slate-200 cursor-pointer"
+          className="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-slate-100 border-2 border-slate-300 flex items-center justify-center text-slate-600 hover:bg-slate-200 cursor-pointer"
         >
           <X className="w-5 h-5" />
         </button>
 
         {step === 'offer' ? (
-          <div>
-            <img
-              src="/assets/images/logo-appin.webp"
-              alt="Appin.id"
-              className="w-20 h-20 object-contain mx-auto mb-2 drop-shadow-xs"
-            />
-            <div className="inline-flex items-center gap-1.5 bg-rose-100 border-2 border-rose-300 text-rose-700 text-xs font-bold px-3.5 py-1 rounded-full mb-3 animate-pulse">
-              <Clock className="w-3.5 h-3.5" />
-              🔥 PROMO SPESIAL HARI INI • HEMAT 75%
+          <>
+            <div className="flex-1 overflow-y-auto px-5 sm:px-6 pt-5 pb-3">
+              <img
+                src="/assets/images/logo-appin.webp"
+                alt="Appin.id"
+                className="w-16 h-16 sm:w-18 sm:h-18 object-contain mx-auto mb-1.5 drop-shadow-xs"
+              />
+              <div className="inline-flex items-center gap-1.5 bg-rose-100 border-2 border-rose-300 text-rose-700 text-xs font-bold px-3.5 py-1 rounded-full mb-2.5 animate-pulse">
+                <Clock className="w-3.5 h-3.5" />
+                🔥 PROMO SPESIAL HARI INI • HEMAT 75%
+              </div>
+
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-800 leading-tight">
+                Buka Semua Akses Belajar <span className="text-sky-600">1 Tahun Penuh!</span>
+              </h2>
+              <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">
+                Investasi terbaik untuk tumbuh kembang bahasa & logika si kecil—lebih murah dari segelas kopi!
+              </p>
+
+              {/* Price Anchor Box */}
+              <div className="my-3 bg-gradient-to-br from-amber-50 to-orange-50 border-3 border-amber-300 rounded-2xl p-3 shadow-inner">
+                <div className="text-xs sm:text-sm font-bold text-slate-400 line-through">
+                  Rp 399.000 / tahun
+                </div>
+                <div className="flex items-baseline justify-center gap-1.5 mt-0.5">
+                  <span className="text-3xl sm:text-4xl font-extrabold text-emerald-600">
+                    Rp 99.000
+                  </span>
+                  <span className="text-xs font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">
+                    / 1 Tahun
+                  </span>
+                </div>
+                <div className="text-xs font-bold text-amber-800 mt-1">
+                  ✨ Cuma ~Rp 270 / hari • Sekali bayar, tanpa langganan bulanan!
+                </div>
+              </div>
+
+              {/* Benefits */}
+              <div className="text-left space-y-1.5 bg-sky-50/70 border-2 border-sky-200 rounded-2xl p-3">
+                <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                  <span><strong>Bahasa Inggris</strong> (1.800+ tema Level 1–5 + 8 Game Kreatif)</span>
+                </div>
+                <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                  <span><strong>Bahasa Mandarin</strong> (54+ tema Level 1–5 lengkap Hanzi & audio)</span>
+                </div>
+                <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                  <span><strong>Angka & Logika</strong> (Gratis semua update modul terbaru!)</span>
+                </div>
+                <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                  <ShieldCheck className="w-4 h-4 text-sky-500 shrink-0 mt-0.5" />
+                  <span>100% Tanpa Iklan • Aman untuk anak usia 0–12 tahun</span>
+                </div>
+              </div>
             </div>
 
-            <h2 className="text-2xl sm:text-3xl font-bold text-slate-800 leading-tight">
-              Buka Semua Akses Belajar <span className="text-sky-600">1 Tahun Penuh!</span>
-            </h2>
-            <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1.5">
-              Investasi terbaik untuk tumbuh kembang bahasa & logika si kecil—lebih murah dari segelas kopi!
-            </p>
+            {/* Pinned Always-Visible Animated CTA Footer */}
+            <div className="shrink-0 bg-gradient-to-t from-white via-white to-amber-50/40 border-t-2 border-amber-200 px-5 sm:px-6 pt-3 pb-4 shadow-[0_-8px_18px_-6px_rgba(251,191,36,0.22)]">
+              <button
+                type="button"
+                onClick={() => {
+                  playSparkle();
+                  setStep('qris');
+                }}
+                className="w-full rounded-full bg-gradient-to-r from-emerald-400 via-emerald-500 to-teal-500 border-4 border-emerald-700 border-b-8 py-3.5 text-white font-extrabold text-base sm:text-lg flex items-center justify-center gap-2 hover:brightness-105 active:translate-y-1 active:border-b-4 transition-all cursor-pointer animate-promo-cta"
+              >
+                <Sparkles className="w-5 h-5 animate-spin" style={{ animationDuration: '4s' }} />
+                Ambil Promo Rp 99.000 Sekarang!
+              </button>
 
-            {/* Price Anchor Box */}
-            <div className="my-4 bg-gradient-to-br from-amber-50 to-orange-50 border-3 border-amber-300 rounded-2xl p-4 shadow-inner">
-              <div className="text-sm font-bold text-slate-400 line-through">
-                Rp 399.000 / tahun
-              </div>
-              <div className="flex items-baseline justify-center gap-1.5 mt-0.5">
-                <span className="text-4xl sm:text-5xl font-extrabold text-emerald-600">
-                  Rp 99.000
-                </span>
-                <span className="text-xs font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">
-                  / 1 Tahun
-                </span>
-              </div>
-              <div className="text-xs font-bold text-amber-800 mt-1.5">
-                ✨ Cuma ~Rp 270 / hari • Sekali bayar, tanpa langganan bulanan!
-              </div>
+              <button
+                type="button"
+                onClick={handleClose}
+                className="mt-2.5 text-xs font-bold text-slate-400 hover:text-slate-600 cursor-pointer"
+              >
+                Nanti saja, lanjut coba gratis dulu
+              </button>
             </div>
-
-            {/* Benefits */}
-            <div className="text-left space-y-2 mb-5 bg-sky-50/70 border-2 border-sky-200 rounded-2xl p-3.5">
-              <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
-                <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
-                <span><strong>Bahasa Inggris</strong> (1.800+ tema Level 1–5 + 8 Game Kreatif)</span>
-              </div>
-              <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
-                <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
-                <span><strong>Bahasa Mandarin</strong> (54+ tema Level 1–5 lengkap Hanzi & audio)</span>
-              </div>
-              <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
-                <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
-                <span><strong>Angka & Logika</strong> (Gratis semua update modul terbaru!)</span>
-              </div>
-              <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
-                <ShieldCheck className="w-4 h-4 text-sky-500 shrink-0 mt-0.5" />
-                <span>100% Tanpa Iklan • Aman untuk anak usia 0–12 tahun</span>
-              </div>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => {
-                playSparkle();
-                setStep('qris');
-              }}
-              className="w-full rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-8 py-3.5 text-white font-bold text-base sm:text-lg flex items-center justify-center gap-2 shadow-lg hover:bg-emerald-300 active:translate-y-1 active:border-b-4 transition-all cursor-pointer"
-            >
-              <Sparkles className="w-5 h-5" />
-              Ambil Promo Rp 99.000 Sekarang!
-            </button>
-
-            <button
-              type="button"
-              onClick={handleClose}
-              className="mt-3 text-xs font-bold text-slate-400 hover:text-slate-600 cursor-pointer"
-            >
-              Nanti saja, lanjut coba gratis dulu
-            </button>
-          </div>
+          </>
         ) : (
-          <div>
+          <div className="flex-1 overflow-y-auto px-5 sm:px-6 py-5">
             <button
               type="button"
               onClick={() => {

@@ -62,12 +62,49 @@
   animation: wiggle 1.3s ease-in-out infinite;
 }
 
+@keyframes promoCta {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    box-shadow: 0 8px 20px -4px rgba(16, 185, 129, 0.45);
+  }
+  50% {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 14px 26px -4px rgba(16, 185, 129, 0.65);
+  }
+}
+
+@keyframes promoShine {
+  0% { transform: translateX(-140%) skewX(-20deg); }
+  45%, 100% { transform: translateX(240%) skewX(-20deg); }
+}
+
+.animate-promo-cta {
+  animation: promoCta 1.5s ease-in-out infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+.animate-promo-cta::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+  animation: promoShine 2.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-bounce,
   .animate-float-slow,
   .animate-shake,
   .animate-pop-in,
-  .animate-float-up-fade {
+  .animate-float-up-fade,
+  .animate-wiggle,
+  .animate-promo-cta,
+  .animate-promo-cta::after {
     animation: none !important;
   }
 }
