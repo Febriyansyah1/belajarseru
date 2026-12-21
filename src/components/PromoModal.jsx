@@ -73,8 +73,8 @@ export default function PromoModal({ isOpen, onClose, childName = 'Si Kecil' }) 
                 {isRenewalReminder
                   ? `Sayang sekali jika kebiasaan belajar seru ${childName} terhenti karena masa ${
                       storedLic?.isPromo ? 'promo gratis' : 'lisensi'
-                    } hampir habis. Amankan sekarang sebelum materi terkunci kembali!`
-                  : 'Investasi terbaik untuk tumbuh kembang bahasa & logika si kecil—lebih murah dari segelas kopi!'}
+                    } hampir habis. Materi akan terus kami update bersama tim pakar—amankan sekarang sebelum terkunci kembali!`
+                  : `Investasi terbaik untuk tumbuh kembang bahasa & logika ${childName}—lebih murah dari segelas kopi, dan materi akan terus di-update bersama tim pakar kami!`}
               </p>
 
               {isRenewalReminder && (
@@ -113,7 +113,11 @@ export default function PromoModal({ isOpen, onClose, childName = 'Si Kecil' }) 
                 </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
                   <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
-                  <span><strong>Angka & Logika</strong> (Gratis semua update modul terbaru!)</span>
+                  <span><strong>Angka, Logika &amp; Coding Anak</strong> (Gratis akses modul baru saat rilis!)</span>
+                </div>
+                <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-indigo-800 bg-indigo-50/80 border border-indigo-200 rounded-xl p-2">
+                  <Sparkles className="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" />
+                  <span><strong>Terus Update Bersama Tim Pakar:</strong> Kurikulum, kosakata &amp; game edukasi kami kembangkan rutin tanpa biaya tambahan!</span>
                 </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
                   <ShieldCheck className="w-4 h-4 text-sky-500 shrink-0 mt-0.5" />

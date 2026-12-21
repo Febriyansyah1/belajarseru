@@ -356,6 +356,9 @@ export default function App() {
                 <span className="bg-emerald-100 text-emerald-800 border-2 border-emerald-300 rounded-full px-3.5 py-1">
                   🛡️ Tanpa Iklan • Tanpa Install
                 </span>
+                <span className="bg-indigo-100 text-indigo-800 border-2 border-indigo-300 rounded-full px-3.5 py-1">
+                  🎓 Terus Update Bersama Tim Pakar
+                </span>
               </div>
             )}
             <button
