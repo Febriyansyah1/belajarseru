@@ -13,6 +13,8 @@ import {
   ChevronRight,
   Clock,
   ShoppingBag,
+  Copy,
+  Check,
 } from 'lucide-react';
 import { playPop, playDing } from '../utils/sfx';
 import { useModalViewport } from '../utils/useModalViewport';
@@ -94,6 +96,7 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
   const [editingId, setEditingId] = useState(null);
   const [editStart, setEditStart] = useState('');
   const [editEnd, setEditEnd] = useState('');
+  const [copiedId, setCopiedId] = useState(null);
 
   const getHeaders = useCallback(
     () =>
@@ -365,6 +368,50 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
     } catch (err) {
       setError(err.message);
     }
+  };
+
+  const handleCopyTutorial = async (lic) => {
+    playDing();
+    const phoneLine =
+      lic.is_promo === 1
+        ? '(isi nomor HP kakak yang aktif)'
+        : lic.phone;
+    const text = [
+      'Halo kak! Berikut tata cara aktivasi lisensi Appin.id (https://appin.id):',
+      '',
+      '1. Buka https://appin.id lalu klik Mulai Belajar',
+      '2. Klik menu Profil / Orang Tua (ikon orang di kanan atas)',
+      '3. Isi hasil hitungan singkat dengan benar supaya bisa lanjut ke input key license',
+      '4. Masukkan:',
+      `Nomor HP: ${phoneLine}`,
+      `License Key: ${lic.license_key}`,
+      '5. Klik Submit',
+      '6. Selesai! Semua materi & game sudah terbuka',
+      `Masa aktif: ${lic.start_date} s/d ${lic.end_date}`,
+      '',
+      'Semoga bermanfaat ya kak 😊',
+    ].join('\n');
+
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+      } else {
+        throw new Error('fallback');
+      }
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }
+    setCopiedId(lic.id);
+    setTimeout(() => {
+      setCopiedId((prev) => (prev === lic.id ? null : prev));
+    }, 2200);
   };
 
   return (
@@ -976,6 +1023,28 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
                         </div>
 
                         <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+                          <button
+                            type="button"
+                            onClick={() => handleCopyTutorial(lic)}
+                            title="Salin cara aktivasi & key untuk dikirim ke pembeli"
+                            className={`rounded-full border px-2.5 py-1 text-xs font-bold flex items-center gap-1 cursor-pointer transition-colors ${
+                              copiedId === lic.id
+                                ? 'bg-emerald-500 border-emerald-600 text-white'
+                                : 'bg-sky-50 border-sky-300 text-sky-700 hover:bg-sky-100'
+                            }`}
+                          >
+                            {copiedId === lic.id ? (
+                              <>
+                                <Check className="w-3 h-3" />
+                                Tersalin!
+                              </>
+                            ) : (
+                              <>
+                                <Copy className="w-3 h-3" />
+                                Copy
+                              </>
+                            )}
+                          </button>
                           <button
                             type="button"
                             onClick={() => handleToggleActive(lic)}
