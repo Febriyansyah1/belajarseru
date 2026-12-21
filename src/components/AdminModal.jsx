@@ -675,26 +675,27 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
               {isPromo ? (
                 <div className="flex flex-wrap items-center gap-2 mb-3">
                   <span className="text-xs font-bold text-amber-900">Durasi Promo Cepat:</span>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      playPop();
-                      setEndDate(addDaysFrom(startDate || todayStr, 10));
-                    }}
-                    className="rounded-full bg-amber-200 border border-amber-400 px-3 py-0.5 text-xs font-bold text-amber-950 hover:bg-amber-300 cursor-pointer"
-                  >
-                    10 Hari
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      playPop();
-                      setEndDate(addDaysFrom(startDate || todayStr, 25));
-                    }}
-                    className="rounded-full bg-amber-200 border border-amber-400 px-3 py-0.5 text-xs font-bold text-amber-950 hover:bg-amber-300 cursor-pointer"
-                  >
-                    25 Hari
-                  </button>
+                  {[
+                    { label: '3 Hari', days: 3 },
+                    { label: '10 Hari', days: 10 },
+                    { label: '25 Hari', days: 25 },
+                  ].map((opt) => (
+                    <button
+                      key={opt.days}
+                      type="button"
+                      onClick={() => {
+                        playPop();
+                        setEndDate(addDaysFrom(startDate || todayStr, opt.days));
+                      }}
+                      className={`rounded-full border px-3 py-0.5 text-xs font-bold cursor-pointer ${
+                        endDate === addDaysFrom(startDate || todayStr, opt.days)
+                          ? 'bg-amber-500 border-amber-700 text-white'
+                          : 'bg-amber-200 border-amber-400 text-amber-950 hover:bg-amber-300'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
                 </div>
               ) : (
                 <div className="flex flex-wrap items-center gap-2 mb-3">

@@ -27,15 +27,35 @@ export function clearStoredLicense() {
   localStorage.removeItem(LICENSE_KEY);
 }
 
+export function getLocalTodayIso() {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, '0');
+  const d = String(now.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
 export function isLicenseUnlocked() {
   if (FREE_TRIAL_ALL_UNLOCKED) return true;
   if (getAdminSession()) return true;
   const lic = getStoredLicense();
   if (!lic || !lic.valid || !lic.token) return false;
-  const today = new Date().toISOString().slice(0, 10);
+  const today = getLocalTodayIso();
   if (lic.startDate && today < lic.startDate) return false;
   if (lic.endDate && today > lic.endDate) return false;
   return true;
+}
+
+export function getLicenseRemainingDays() {
+  if (FREE_TRIAL_ALL_UNLOCKED || getAdminSession()) return null;
+  const lic = getStoredLicense();
+  if (!lic || !lic.valid || !lic.token || !lic.endDate) return null;
+  const today = getLocalTodayIso();
+  if (lic.startDate && today < lic.startDate) return null;
+  if (today > lic.endDate) return null;
+  const endMs = new Date(`${lic.endDate}T00:00:00`).getTime();
+  const todayMs = new Date(`${today}T00:00:00`).getTime();
+  return Math.round((endMs - todayMs) / (24 * 60 * 60 * 1000));
 }
 
 export async function activateLicense(phone, licenseKey) {
@@ -55,6 +75,7 @@ export async function activateLicense(phone, licenseKey) {
 
   const saved = {
     valid: true,
+    isPromo: Boolean(data.isPromo),
     token: data.token,
     phone: data.phone,
     licenseKey: data.licenseKey,

@@ -1,14 +1,17 @@
 import React, { useState } from 'react';
 import { X, Sparkles, CheckCircle2, ShieldCheck, Clock, ArrowLeft, Download } from 'lucide-react';
 import { playPop, playSparkle } from '../utils/sfx';
-import { isLicenseUnlocked } from '../utils/license';
+import { isLicenseUnlocked, getLicenseRemainingDays, getStoredLicense } from '../utils/license';
 import { useModalViewport } from '../utils/useModalViewport';
 
-export default function PromoModal({ isOpen, onClose }) {
+export default function PromoModal({ isOpen, onClose, childName = 'Si Kecil' }) {
   const [step, setStep] = useState('offer'); // 'offer' | 'qris'
   const { backdropStyle } = useModalViewport(isOpen);
+  const daysLeft = getLicenseRemainingDays();
+  const storedLic = getStoredLicense();
+  const isRenewalReminder = daysLeft !== null && daysLeft <= 1;
 
-  if (!isOpen || isLicenseUnlocked()) return null;
+  if (!isOpen || (isLicenseUnlocked() && !isRenewalReminder)) return null;
 
   const handleClose = () => {
     playPop();
@@ -39,17 +42,46 @@ export default function PromoModal({ isOpen, onClose }) {
                 alt="Appin.id"
                 className="w-16 h-16 sm:w-18 sm:h-18 object-contain mx-auto mb-1.5 drop-shadow-xs"
               />
-              <div className="inline-flex items-center gap-1.5 bg-rose-100 border-2 border-rose-300 text-rose-700 text-xs font-bold px-3.5 py-1 rounded-full mb-2.5 animate-pulse">
+              <div
+                className={`inline-flex items-center gap-1.5 border-2 text-xs font-bold px-3.5 py-1 rounded-full mb-2.5 animate-pulse ${
+                  isRenewalReminder
+                    ? 'bg-amber-100 border-amber-400 text-amber-900'
+                    : 'bg-rose-100 border-rose-300 text-rose-700'
+                }`}
+              >
                 <Clock className="w-3.5 h-3.5" />
-                🔥 PROMO SPESIAL HARI INI • HEMAT 75%
+                {isRenewalReminder
+                  ? daysLeft === 0
+                    ? '⏰ HARI TERAKHIR! AKSES BERAKHIR MALAM INI'
+                    : '⏰ TINGGAL 1 HARI LAGI! AKSES SEGERA TERKUNCI'
+                  : '🔥 PROMO SPESIAL HARI INI • HEMAT 75%'}
               </div>
 
               <h2 className="text-xl sm:text-2xl font-bold text-slate-800 leading-tight">
-                Buka Semua Akses Belajar <span className="text-sky-600">1 Tahun Penuh!</span>
+                {isRenewalReminder ? (
+                  <>
+                    Jangan Putus Semangat Belajar{' '}
+                    <span className="text-rose-600">{childName}</span> Besok!
+                  </>
+                ) : (
+                  <>
+                    Buka Semua Akses Belajar <span className="text-sky-600">1 Tahun Penuh!</span>
+                  </>
+                )}
               </h2>
               <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">
-                Investasi terbaik untuk tumbuh kembang bahasa & logika si kecil—lebih murah dari segelas kopi!
+                {isRenewalReminder
+                  ? `Sayang sekali jika kebiasaan belajar seru ${childName} terhenti karena masa ${
+                      storedLic?.isPromo ? 'promo gratis' : 'lisensi'
+                    } hampir habis. Amankan sekarang sebelum materi terkunci kembali!`
+                  : 'Investasi terbaik untuk tumbuh kembang bahasa & logika si kecil—lebih murah dari segelas kopi!'}
               </p>
+
+              {isRenewalReminder && (
+                <div className="mt-2.5 bg-rose-50 border-2 border-rose-200 rounded-2xl p-2.5 text-left text-xs font-bold text-rose-800">
+                  ⚠️ <strong>Besok akses otomatis terkunci:</strong> 1.800+ tema English, Mandarin, &amp; Game Kreatif tidak bisa dibuka lagi kecuali diperpanjang.
+                </div>
+              )}
 
               {/* Price Anchor Box */}
               <div className="my-3 bg-gradient-to-br from-amber-50 to-orange-50 border-3 border-amber-300 rounded-2xl p-3 shadow-inner">
@@ -101,7 +133,9 @@ export default function PromoModal({ isOpen, onClose }) {
                 className="w-full rounded-full bg-gradient-to-r from-emerald-400 via-emerald-500 to-teal-500 border-4 border-emerald-700 border-b-8 py-3.5 text-white font-extrabold text-base sm:text-lg flex items-center justify-center gap-2 hover:brightness-105 active:translate-y-1 active:border-b-4 transition-all cursor-pointer animate-promo-cta"
               >
                 <Sparkles className="w-5 h-5 animate-spin" style={{ animationDuration: '4s' }} />
-                Ambil Promo Rp 99.000 Sekarang!
+                {isRenewalReminder
+                  ? 'Perpanjang Rp 99.000 Sekarang!'
+                  : 'Ambil Promo Rp 99.000 Sekarang!'}
                 <span className="text-xl animate-tap-finger" aria-hidden="true">👆</span>
               </button>
 
@@ -110,7 +144,7 @@ export default function PromoModal({ isOpen, onClose }) {
                 onClick={handleClose}
                 className="mt-2.5 text-xs font-bold text-slate-400 hover:text-slate-600 cursor-pointer"
               >
-                Nanti saja, lanjut coba gratis dulu
+                {isRenewalReminder ? 'Nanti saja, ingatkan lagi besok' : 'Nanti saja, lanjut coba gratis dulu'}
               </button>
             </div>
           </>

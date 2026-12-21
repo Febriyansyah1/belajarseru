@@ -4,6 +4,7 @@ import {
   activateLicense,
   verifyLicenseIfNeeded,
   getStoredLicense,
+  getLicenseRemainingDays,
   adminLogin,
 } from '../utils/license';
 import { useModalViewport } from '../utils/useModalViewport';
@@ -354,6 +355,15 @@ export default function ParentReportModal({
               {storedLic?.valid ? (
                 <div className="text-xs font-semibold text-emerald-800 bg-white rounded-xl p-2.5 border border-emerald-200 mb-2">
                   ✅ Aktif ({storedLic.phone}) • Masa berlaku: <strong>{storedLic.startDate}</strong> s/d <strong>{storedLic.endDate}</strong>
+                  {(() => {
+                    const left = getLicenseRemainingDays();
+                    if (left === null || left > 1) return null;
+                    return (
+                      <div className="mt-1.5 text-rose-700 font-bold bg-rose-50 border border-rose-200 rounded-lg px-2 py-1">
+                        ⏰ {left === 0 ? 'Hari ini terakhir!' : 'Tinggal 1 hari lagi!'} Segera perpanjang agar akses belajar tidak terkunci besok.
+                      </div>
+                    );
+                  })()}
                 </div>
               ) : (
                 <p className="text-xs text-slate-600 mb-2">

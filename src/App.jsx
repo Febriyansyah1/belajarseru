@@ -29,6 +29,8 @@ import AdminModal from './components/AdminModal';
 import {
   verifyLicenseIfNeeded,
   isLicenseUnlocked,
+  getLicenseRemainingDays,
+  getLocalTodayIso,
   getAdminSession,
   adminLogout,
 } from './utils/license';
@@ -168,17 +170,35 @@ export default function App() {
     }
   };
 
+  const remainingDays = getLicenseRemainingDays();
+  const isLastDayReminder = remainingDays !== null && remainingDays <= 1;
+
+  const shouldShowAutoPromo = useCallback(() => {
+    if (!isLicenseUnlocked()) return true;
+    if (isLastDayReminder) {
+      return localStorage.getItem('appin_renewal_reminded_date') !== getLocalTodayIso();
+    }
+    return false;
+  }, [isLastDayReminder]);
+
+  useEffect(() => {
+    if (screen !== 'home' || !isLastDayReminder) return undefined;
+    if (localStorage.getItem('appin_renewal_reminded_date') === getLocalTodayIso()) return undefined;
+    const t = setTimeout(() => setPromoOpen(true), 1200);
+    return () => clearTimeout(t);
+  }, [screen, isLastDayReminder]);
+
   const handleQuizComplete = useCallback(
     (earned) => {
       setStarsEarned(earned);
       const updated = recordModuleCompletion(activeModule?.id || 'animals', earned, '🌟');
       setProgress(updated);
       setScreen('celebration');
-      if (!isLicenseUnlocked()) {
+      if (shouldShowAutoPromo()) {
         setTimeout(() => setPromoOpen(true), 1800);
       }
     },
-    [activeModule]
+    [activeModule, shouldShowAutoPromo]
   );
 
   const handleReplay = () => {
@@ -193,7 +213,7 @@ export default function App() {
     stopSpeech();
     playPop();
     setScreen('home');
-    if (fromPlay && !isLicenseUnlocked()) {
+    if (fromPlay && shouldShowAutoPromo()) {
       setPromoOpen(true);
     }
   };
@@ -266,15 +286,36 @@ export default function App() {
                 : null
             }
             onOpenPromo={
-              isLicenseUnlocked()
+              isLicenseUnlocked() && !isLastDayReminder
                 ? null
                 : () => {
                     playPop();
                     setPromoOpen(true);
                   }
             }
+            promoLabel={
+              isLastDayReminder
+                ? remainingDays === 0
+                  ? 'Habis Hr Ini!'
+                  : 'Sisa 1 Hr!'
+                : 'Langganan'
+            }
             onOpenParent={() => setParentOpen(true)}
           />
+          {isLastDayReminder && (
+            <div className="w-full max-w-xl mx-auto px-3 mb-1.5 z-20">
+              <button
+                type="button"
+                onClick={() => {
+                  playPop();
+                  setPromoOpen(true);
+                }}
+                className="w-full bg-gradient-to-r from-amber-200 via-orange-200 to-rose-200 border-2 border-rose-400 rounded-2xl px-4 py-1.5 text-center text-xs font-bold text-rose-900 shadow-xs hover:brightness-105 cursor-pointer animate-pulse"
+              >
+                ⏰ {remainingDays === 0 ? 'Hari Terakhir!' : 'Tinggal 1 Hari Lagi!'} Jangan biarkan akses belajar {profile?.name || 'si kecil'} terkunci besok → <strong>Perpanjang Rp 99rb 👆</strong>
+              </button>
+            </div>
+          )}
           {isBgmMuted && (
             <div className="w-full max-w-md mx-auto px-3 mb-1 z-20">
               <div className="bg-amber-100 border-2 border-amber-400 rounded-full px-4 py-1 text-center text-xs font-bold text-amber-900 shadow-xs">
@@ -343,7 +384,7 @@ export default function App() {
             </div>
 
             <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
-              {!isLicenseUnlocked() && (
+              {(!isLicenseUnlocked() || isLastDayReminder) && (
                 <button
                   type="button"
                   onClick={() => {
@@ -352,7 +393,9 @@ export default function App() {
                   }}
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-gradient-to-r from-amber-300 to-yellow-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:brightness-105 transition-all shadow-sm cursor-pointer animate-wiggle promo-shine"
                 >
-                  🔥 Promo 1 Tahun Rp 99rb
+                  {isLastDayReminder
+                    ? `⏰ ${remainingDays === 0 ? 'Hari Ini Terakhir!' : 'Sisa 1 Hari!'} Perpanjang Rp 99rb`
+                    : '🔥 Promo 1 Tahun Rp 99rb'}
                   <span className="animate-tap-finger" aria-hidden="true">👆</span>
                 </button>
               )}
@@ -1070,8 +1113,12 @@ export default function App() {
 
       <PromoModal
         isOpen={promoOpen}
+        childName={profile?.name || 'Si Kecil'}
         onClose={() => {
           localStorage.setItem('appin_promo_seen', '1');
+          if (isLastDayReminder) {
+            localStorage.setItem('appin_renewal_reminded_date', getLocalTodayIso());
+          }
           setPromoOpen(false);
         }}
       />

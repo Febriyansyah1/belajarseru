@@ -10,6 +10,7 @@ export default function Header({
   showBack = false,
   onBack,
   onOpenPromo,
+  promoLabel = 'Langganan',
   onOpenAdmin,
   onRepeatAudio,
   showAudioBtn = false,
@@ -102,7 +103,7 @@ export default function Header({
             className="h-11 rounded-full bg-gradient-to-r from-amber-300 to-rose-400 border-4 border-rose-500 border-b-8 px-3 flex items-center justify-center gap-1 text-white font-bold text-xs sm:text-sm animate-wiggle active:translate-y-1 active:border-b-4 transition-all shadow-md cursor-pointer"
           >
             <Crown className="w-4 h-4 fill-amber-100" />
-            <span className="hidden sm:inline">Langganan</span>
+            <span className="hidden sm:inline">{promoLabel}</span>
           </button>
         )}
 
