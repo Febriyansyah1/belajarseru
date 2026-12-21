@@ -70,6 +70,17 @@ export default function CelebrationScreen({
           </button>
         </div>
       </div>
+
+      <div className="mt-5 pt-3 border-t border-amber-200/70">
+        <a
+          href="https://www.instagram.com/appin.id"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1.5 text-xs font-bold text-pink-600 bg-pink-50 border border-pink-200 rounded-full px-4 py-1.5 hover:bg-pink-100 transition-colors"
+        >
+          📸 Yuk follow Instagram @appin.id untuk update modul terbaru!
+        </a>
+      </div>
     </div>
   );
 }

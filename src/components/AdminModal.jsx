@@ -390,6 +390,7 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
       `Masa aktif: ${lic.start_date} s/d ${lic.end_date}`,
       '',
       'Semoga bermanfaat ya kak 😊',
+      'Jangan lupa follow Instagram @appin.id (https://www.instagram.com/appin.id) untuk info update modul terbaru & promo khusus!',
     ].join('\n');
 
     try {
