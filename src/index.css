@@ -10,6 +10,32 @@
     -webkit-tap-highlight-color: transparent;
     user-select: none;
   }
+
+  input, textarea, select {
+    user-select: text;
+    -webkit-user-select: text;
+    touch-action: manipulation;
+  }
+}
+
+.modal-scroll {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 transparent;
+}
+
+.modal-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.modal-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 116, 139, 0.45);
+  border-radius: 9999px;
+}
+
+.modal-scroll::-webkit-scrollbar-track {
+  background: transparent;
 }
 
 @keyframes shake {

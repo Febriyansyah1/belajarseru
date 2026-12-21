@@ -225,7 +225,7 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
           </span>
         </div>
 
-        <div className="grid grid-cols-3 sm:grid-cols-5 gap-3 max-h-[440px] overflow-y-auto p-1">
+        <div className="grid grid-cols-3 sm:grid-cols-5 gap-3 max-h-[440px] overflow-y-auto modal-scroll overscroll-contain p-1">
           {category.items.map((t, idx) => {
             const isLocked = !unlocked && idx >= 2;
             return (

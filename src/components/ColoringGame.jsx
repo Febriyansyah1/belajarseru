@@ -78,7 +78,7 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
           </span>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-h-[420px] overflow-y-auto p-1">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-h-[420px] overflow-y-auto modal-scroll overscroll-contain p-1">
           {level.templates.map((t, idx) => {
             const isLocked = !unlocked && idx >= 2;
             return (

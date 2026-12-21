@@ -1,11 +1,12 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { X, Star, Award, BookOpen, RotateCcw, UserCog, KeyRound, ShieldCheck, RefreshCw } from 'lucide-react';
+import { X, Star, Award, BookOpen, RotateCcw, UserCog, KeyRound, ShieldCheck, RefreshCw, Download } from 'lucide-react';
 import {
   activateLicense,
   verifyLicenseIfNeeded,
   getStoredLicense,
   adminLogin,
 } from '../utils/license';
+import { useModalViewport } from '../utils/useModalViewport';
 
 export default function ParentReportModal({
   isOpen,
@@ -64,13 +65,41 @@ export default function ParentReportModal({
     });
   }, [progress?.learnedWords, vocabFilter, vocabQuery]);
 
-  const VOCAB_PER_PAGE = 20;
+  const VOCAB_PER_PAGE = 10;
   const totalVocabPages = Math.max(1, Math.ceil(filteredVocab.length / VOCAB_PER_PAGE));
   const safeVocabPage = Math.min(vocabPage, totalVocabPages);
   const visibleVocab = filteredVocab.slice(
     (safeVocabPage - 1) * VOCAB_PER_PAGE,
     safeVocabPage * VOCAB_PER_PAGE
   );
+
+  const { backdropStyle, handleFocusCapture } = useModalViewport(isOpen);
+
+  const handleExportVocab = () => {
+    const words = progress?.learnedWords || [];
+    if (words.length === 0) return;
+    const isMandarin = (w) => /[\u4e00-\u9fff]/.test(w);
+    const today = new Date().toISOString().slice(0, 10);
+    const childLabel = profile?.name || 'Anak';
+    const escapeCsv = (val) => `"${String(val ?? '').replace(/"/g, '""')}"`;
+    const rows = [
+      ['No', 'Kosakata', 'Bahasa', 'Nama Anak', 'Tanggal Export', 'Evaluasi Orang Tua']
+        .map(escapeCsv)
+        .join(','),
+      ...words.map((word, idx) =>
+        [idx + 1, word, isMandarin(word) ? 'Mandarin' : 'English', childLabel, today, '']
+          .map(escapeCsv)
+          .join(',')
+      ),
+    ];
+    const blob = new Blob([`\uFEFF${rows.join('\r\n')}`], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `kosakata-${childLabel.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${today}.csv`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
 
   const challenge = useMemo(() => {
     const a = 3 + Math.floor(Math.random() * 5);
@@ -100,8 +129,12 @@ export default function ParentReportModal({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
-      <div className="w-full max-w-md bg-white rounded-3xl border-4 border-sky-400 border-b-8 p-6 shadow-2xl animate-pop-in relative max-h-[92vh] overflow-y-auto overscroll-contain">
+    <div
+      style={backdropStyle}
+      onFocusCapture={handleFocusCapture}
+      className="fixed inset-x-0 top-0 h-dvh z-50 bg-slate-900/50 backdrop-blur-xs flex items-start justify-center p-3 sm:p-4 overflow-y-auto overscroll-contain modal-scroll"
+    >
+      <div className="my-auto w-full max-w-md bg-white rounded-3xl border-4 border-sky-400 border-b-8 p-5 sm:p-6 shadow-2xl animate-pop-in relative">
         <button
           type="button"
           onClick={handleClose}
@@ -192,31 +225,40 @@ export default function ParentReportModal({
               <div className="mb-5 bg-sky-50/60 border-2 border-sky-200 rounded-2xl p-3">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                   <div className="text-xs font-bold text-slate-600 uppercase">
-                    Kosakata yang sudah dipelajari ({progress.learnedWords.length} kata)
+                    Kosakata dipelajari ({progress.learnedWords.length})
                   </div>
-                  <div className="flex items-center gap-1">
-                    {[
-                      ['all', 'Semua'],
-                      ['english', 'English'],
-                      ['mandarin', 'Mandarin'],
-                    ].map(([id, label]) => (
-                      <button
-                        key={id}
-                        type="button"
-                        onClick={() => {
-                          setVocabFilter(id);
-                          setVocabPage(1);
-                        }}
-                        className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold border cursor-pointer ${
-                          vocabFilter === id
-                            ? 'bg-sky-500 border-sky-600 text-white'
-                            : 'bg-white border-sky-200 text-sky-700'
-                        }`}
-                      >
-                        {label}
-                      </button>
-                    ))}
-                  </div>
+                  <button
+                    type="button"
+                    onClick={handleExportVocab}
+                    className="inline-flex items-center gap-1 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-[11px] font-bold px-2.5 py-1 shadow-xs cursor-pointer"
+                  >
+                    <Download className="w-3 h-3" />
+                    Export All
+                  </button>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-1 mb-2">
+                  {[
+                    ['all', 'Semua'],
+                    ['english', 'English'],
+                    ['mandarin', 'Mandarin'],
+                  ].map(([id, label]) => (
+                    <button
+                      key={id}
+                      type="button"
+                      onClick={() => {
+                        setVocabFilter(id);
+                        setVocabPage(1);
+                      }}
+                      className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold border cursor-pointer ${
+                        vocabFilter === id
+                          ? 'bg-sky-500 border-sky-600 text-white'
+                          : 'bg-white border-sky-200 text-sky-700'
+                      }`}
+                    >
+                      {label}
+                    </button>
+                  ))}
                 </div>
 
                 <input
@@ -230,7 +272,7 @@ export default function ParentReportModal({
                   className="w-full mb-2 rounded-xl border border-sky-200 bg-white px-3 py-1.5 text-xs font-semibold"
                 />
 
-                <div className="max-h-40 overflow-y-auto pr-1 flex flex-wrap gap-1.5">
+                <div className="max-h-40 overflow-y-auto modal-scroll pr-1 flex flex-wrap gap-1.5">
                   {visibleVocab.length === 0 ? (
                     <span className="text-xs text-slate-400 font-semibold py-2">
                       Tidak ada kata yang cocok.
@@ -247,29 +289,27 @@ export default function ParentReportModal({
                   )}
                 </div>
 
-                {totalVocabPages > 1 && (
-                  <div className="mt-2 pt-2 border-t border-sky-200/70 flex items-center justify-between text-[11px] font-bold text-sky-700">
-                    <button
-                      type="button"
-                      disabled={safeVocabPage <= 1}
-                      onClick={() => setVocabPage((p) => Math.max(1, p - 1))}
-                      className="px-2.5 py-1 rounded-lg bg-white border border-sky-200 disabled:opacity-40 cursor-pointer"
-                    >
-                      &lt; Sebelumnya
-                    </button>
-                    <span>
-                      Hal {safeVocabPage}/{totalVocabPages}
-                    </span>
-                    <button
-                      type="button"
-                      disabled={safeVocabPage >= totalVocabPages}
-                      onClick={() => setVocabPage((p) => Math.min(totalVocabPages, p + 1))}
-                      className="px-2.5 py-1 rounded-lg bg-white border border-sky-200 disabled:opacity-40 cursor-pointer"
-                    >
-                      Berikutnya &gt;
-                    </button>
-                  </div>
-                )}
+                <div className="mt-2 pt-2 border-t border-sky-200/70 flex items-center justify-between text-[11px] font-bold text-sky-700">
+                  <button
+                    type="button"
+                    disabled={safeVocabPage <= 1}
+                    onClick={() => setVocabPage((p) => Math.max(1, p - 1))}
+                    className="px-2.5 py-1 rounded-lg bg-white border border-sky-200 disabled:opacity-40 cursor-pointer"
+                  >
+                    &lt; Prev
+                  </button>
+                  <span>
+                    Hal {safeVocabPage}/{totalVocabPages} • {filteredVocab.length} kata (10/hal)
+                  </span>
+                  <button
+                    type="button"
+                    disabled={safeVocabPage >= totalVocabPages}
+                    onClick={() => setVocabPage((p) => Math.min(totalVocabPages, p + 1))}
+                    className="px-2.5 py-1 rounded-lg bg-white border border-sky-200 disabled:opacity-40 cursor-pointer"
+                  >
+                    Next &gt;
+                  </button>
+                </div>
               </div>
             )}
 

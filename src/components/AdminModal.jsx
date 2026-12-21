@@ -15,6 +15,7 @@ import {
   ShoppingBag,
 } from 'lucide-react';
 import { playPop, playDing } from '../utils/sfx';
+import { useModalViewport } from '../utils/useModalViewport';
 
 const PAGE_SIZE = 10;
 
@@ -250,6 +251,8 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
     return filteredLeads.slice(start, start + PAGE_SIZE);
   }, [filteredLeads, safeLeadPage]);
 
+  const { backdropStyle, handleFocusCapture } = useModalViewport(isOpen && Boolean(session));
+
   if (!isOpen || !session) return null;
 
   const handleCreate = async (e) => {
@@ -365,8 +368,12 @@ export default function AdminModal({ isOpen, session, onClose, onLogout }) {
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
-      <div className="w-full max-w-3xl bg-white rounded-3xl border-4 border-indigo-400 border-b-8 p-5 sm:p-6 shadow-2xl animate-pop-in relative max-h-[92vh] overflow-y-auto overscroll-contain">
+    <div
+      style={backdropStyle}
+      onFocusCapture={handleFocusCapture}
+      className="fixed inset-x-0 top-0 h-dvh z-50 bg-slate-900/60 backdrop-blur-xs flex items-start justify-center p-3 sm:p-4 overflow-y-auto overscroll-contain modal-scroll"
+    >
+      <div className="my-auto w-full max-w-3xl bg-white rounded-3xl border-4 border-indigo-400 border-b-8 p-5 sm:p-6 shadow-2xl animate-pop-in relative">
         <button
           type="button"
           onClick={onClose}

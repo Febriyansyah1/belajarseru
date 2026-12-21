@@ -3,6 +3,7 @@ import { Check, Volume2, X } from 'lucide-react';
 import { playPop, playDing, playAnimalSound } from '../utils/sfx';
 import { speak, speakSequence, stopSpeech } from '../utils/speech';
 import { recordLearnedWord } from '../utils/progress';
+import { useModalViewport } from '../utils/useModalViewport';
 
 const PASTEL_COLORS = [
   'bg-amber-100 border-amber-400',
@@ -17,6 +18,7 @@ export default function LearnGrid({ items = [], childName = 'Teman', isPhraseMod
   const [tappedIds, setTappedIds] = useState([]);
   const [transitioning, setTransitioning] = useState(false);
   const completedRef = useRef(false);
+  const { backdropStyle } = useModalViewport(Boolean(doaModalItem));
 
   useEffect(() => {
     setTappedIds([]);
@@ -187,8 +189,11 @@ export default function LearnGrid({ items = [], childName = 'Teman', isPhraseMod
       </div>
 
       {doaModalItem && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="w-full max-w-lg bg-white rounded-3xl border-4 border-emerald-400 border-b-8 p-6 shadow-2xl animate-pop-in relative text-center max-h-[92vh] overflow-y-auto overscroll-contain">
+        <div
+          style={backdropStyle}
+          className="fixed inset-x-0 top-0 h-dvh z-50 bg-slate-900/50 backdrop-blur-xs flex items-start justify-center p-3 sm:p-4 overflow-y-auto overscroll-contain modal-scroll"
+        >
+          <div className="my-auto w-full max-w-lg bg-white rounded-3xl border-4 border-emerald-400 border-b-8 p-6 shadow-2xl animate-pop-in relative text-center">
             <button
               type="button"
               onClick={() => {

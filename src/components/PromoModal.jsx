@@ -2,9 +2,11 @@ import React, { useState } from 'react';
 import { X, Sparkles, CheckCircle2, ShieldCheck, Clock, ArrowLeft, Download } from 'lucide-react';
 import { playPop, playSparkle } from '../utils/sfx';
 import { isLicenseUnlocked } from '../utils/license';
+import { useModalViewport } from '../utils/useModalViewport';
 
 export default function PromoModal({ isOpen, onClose }) {
   const [step, setStep] = useState('offer'); // 'offer' | 'qris'
+  const { backdropStyle } = useModalViewport(isOpen);
 
   if (!isOpen || isLicenseUnlocked()) return null;
 
@@ -15,8 +17,11 @@ export default function PromoModal({ isOpen, onClose }) {
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
-      <div className="w-full max-w-md bg-white rounded-3xl border-4 border-amber-400 border-b-8 shadow-2xl animate-pop-in relative text-center max-h-[92vh] flex flex-col overflow-hidden">
+    <div
+      style={backdropStyle}
+      className="fixed inset-x-0 top-0 h-dvh z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4"
+    >
+      <div className="w-full max-w-md bg-white rounded-3xl border-4 border-amber-400 border-b-8 shadow-2xl animate-pop-in relative text-center max-h-full flex flex-col overflow-hidden">
         <button
           type="button"
           onClick={handleClose}
@@ -28,7 +33,7 @@ export default function PromoModal({ isOpen, onClose }) {
 
         {step === 'offer' ? (
           <>
-            <div className="flex-1 overflow-y-auto px-5 sm:px-6 pt-5 pb-3">
+            <div className="flex-1 overflow-y-auto modal-scroll overscroll-contain px-5 sm:px-6 pt-5 pb-3">
               <img
                 src="/assets/images/logo-appin.webp"
                 alt="Appin.id"
@@ -110,7 +115,7 @@ export default function PromoModal({ isOpen, onClose }) {
             </div>
           </>
         ) : (
-          <div className="flex-1 overflow-y-auto px-5 sm:px-6 py-5">
+          <div className="flex-1 overflow-y-auto modal-scroll overscroll-contain px-5 sm:px-6 py-5">
             <button
               type="button"
               onClick={() => {
