@@ -4,7 +4,8 @@ import { RotateCcw, Volume2 } from 'lucide-react';
 import { playPop, playDing, playBoing } from '../utils/sfx';
 import { speak, speakSequence, stopSpeech } from '../utils/speech';
 
-const PRAISES = ['Awesome!', 'Great job!', 'You are so smart!', 'Well done!'];
+const PRAISES_EN = ['Awesome!', 'Great job!', 'You are so smart!', 'Well done!'];
+const PRAISES_ZH = ['太棒了', '真聪明'];
 
 function shuffle(arr) {
   const copy = [...arr];
@@ -15,8 +16,11 @@ function shuffle(arr) {
   return copy;
 }
 
-export default function WordScramble({ items = [], childName = 'Teman', onComplete }) {
-  const eligible = items.filter((i) => /^[a-zA-Z]{2,7}$/.test(i.en.trim()));
+export default function WordScramble({ items = [], speechLang = 'en-US', childName = 'Teman', onComplete }) {
+  const isZh = speechLang === 'zh-CN';
+  const eligible = isZh
+    ? items.filter((i) => Array.from(String(i.en || '').split(' ')[0]).length >= 2)
+    : items.filter((i) => /^[a-zA-Z]{2,7}$/.test(i.en.trim()));
   const pool = eligible.length >= 3 ? eligible : items.slice(0, 3);
 
   const [questions, setQuestions] = useState([]);
@@ -31,22 +35,27 @@ export default function WordScramble({ items = [], childName = 'Teman', onComple
     if (!pool.length) return;
     setQuestions(shuffle(pool).slice(0, Math.min(4, pool.length)));
     setQIndex(0);
-  }, [items]);
+  }, [items, isZh]);
 
   const target = questions[qIndex] || null;
-  const targetWord = target ? target.en.trim().toUpperCase() : '';
+  const targetWord = target
+    ? isZh
+      ? String(target.en).split(' ')[0]
+      : target.en.trim().replace(/\s+/g, '').toUpperCase()
+    : '';
+  const targetChars = Array.from(targetWord);
 
   const playTargetWord2x = useCallback(() => {
-    if (!target) return;
+    if (!target || !targetWord) return;
     speakSequence([
-      { text: target.en, lang: 'en-US', rate: 0.82, pitch: 1.22 },
-      { text: target.en, lang: 'en-US', rate: 0.9, pitch: 1.22 },
+      { text: targetWord, lang: speechLang, rate: 0.82, pitch: 1.22 },
+      { text: targetWord, lang: speechLang, rate: 0.9, pitch: 1.22 },
     ]);
-  }, [target]);
+  }, [target, targetWord, speechLang]);
 
   useEffect(() => {
-    if (!targetWord) return undefined;
-    const letters = targetWord.split('').map((ch, idx) => ({ id: `${idx}-${ch}`, ch }));
+    if (!targetChars.length) return undefined;
+    const letters = targetChars.map((ch, idx) => ({ id: `${idx}-${ch}`, ch }));
     setTiles(shuffle(letters));
     setPickedIds([]);
     setShakeTileId(null);
@@ -58,9 +67,9 @@ export default function WordScramble({ items = [], childName = 'Teman', onComple
   }, [targetWord, playTargetWord2x]);
 
   const handlePickTile = async (tile) => {
-    if (isCompletedWord || pickedIds.includes(tile.id) || !targetWord) return;
+    if (isCompletedWord || pickedIds.includes(tile.id) || !targetChars.length) return;
 
-    const nextExpectedChar = targetWord[pickedIds.length];
+    const nextExpectedChar = targetChars[pickedIds.length];
     if (tile.ch !== nextExpectedChar) {
       setShakeTileId(tile.id);
       playBoing();
@@ -72,8 +81,8 @@ export default function WordScramble({ items = [], childName = 'Teman', onComple
     const nextPicked = [...pickedIds, tile.id];
     setPickedIds(nextPicked);
 
-    if (nextPicked.length < targetWord.length) {
-      speak(tile.ch, { lang: 'en-US', rate: 0.95, pitch: 1.25 });
+    if (nextPicked.length < targetChars.length) {
+      speak(tile.ch, { lang: speechLang, rate: 0.95, pitch: 1.25 });
       return;
     }
 
@@ -83,16 +92,17 @@ export default function WordScramble({ items = [], childName = 'Teman', onComple
     confetti({ particleCount: 55, spread: 65, origin: { y: 0.65 } });
 
     // Repetition: spell each letter with active highlight, then say word 2x + praise
-    for (let i = 0; i < targetWord.length; i += 1) {
+    for (let i = 0; i < targetChars.length; i += 1) {
       setActiveSpellIdx(i);
-      await speak(targetWord[i], { lang: 'en-US', rate: 0.9, pitch: 1.25 });
+      await speak(targetChars[i], { lang: speechLang, rate: 0.9, pitch: 1.25 });
     }
     setActiveSpellIdx(-1);
 
-    const praise = PRAISES[Math.floor(Math.random() * PRAISES.length)];
+    const praises = isZh ? PRAISES_ZH : PRAISES_EN;
+    const praise = praises[Math.floor(Math.random() * praises.length)];
     await speakSequence([
-      { text: target.en, lang: 'en-US', rate: 0.78, pitch: 1.22 },
-      { text: target.en, lang: 'en-US', rate: 0.92, pitch: 1.22 },
+      { text: targetWord, lang: speechLang, rate: 0.78, pitch: 1.22 },
+      { text: targetWord, lang: speechLang, rate: 0.92, pitch: 1.22 },
       { text: `${target.idWord}! ${praise} Yeay, ${childName} pintar sekali!`, lang: 'id-ID', rate: 0.98, pitch: 1.22 },
     ]);
 
@@ -130,8 +140,8 @@ export default function WordScramble({ items = [], childName = 'Teman', onComple
       </div>
 
       {/* Answer Slots */}
-      <div className="flex items-center justify-center gap-2 mb-6">
-        {targetWord.split('').map((_, idx) => {
+      <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 mb-6">
+        {targetChars.map((_, idx) => {
           const tileId = pickedIds[idx];
           const tile = tiles.find((t) => t.id === tileId);
           const isHighlighted = activeSpellIdx === idx;

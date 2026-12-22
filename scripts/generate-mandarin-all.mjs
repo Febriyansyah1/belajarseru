@@ -204,40 +204,64 @@ const MANDARIN_MODULES = [
 
   // Level 4 • Daily Conversation (9–10 Thn) — 6 tema
   ['Level 4 • Daily Conversation (9–10 Thn)', 'Seri 1', '🗣️', 'Berbelanja di Toko', '买东西 (Mǎi dōngxi)', '🛍️', [
-    ['这个多少钱 Zhège duōshao qián', 'Berapa harga ini?', '🏷️'], ['太贵了 Tài guì le', 'Terlalu mahal', '💰'],
-    ['便宜一点 Piányi yìdiǎn', 'Lebih murah sedikit', '🤝'], ['我要买这个 Wǒ yào mǎi zhège', 'Saya mau beli ini', '🛒'],
-    ['有别的颜色吗 Yǒu biéde yánsè ma', 'Ada warna lain?', '🎨'], ['给你钱 Gěi nǐ qián', 'Ini uangnya', '💵'],
-    ['谢谢光临 Xièxie guānglín', 'Terima kasih sudah berkunjung', '😊'], ['请给我袋子 Qǐng gěi wǒ dàizi', 'Tolong beri kantong', '🛍️'],
+    ['这个多少钱 Zhège duōshao qián', 'Berapa harga ini? — Harganya sepuluh yuan.', '🏷️', '十块钱 Shí kuài qián'],
+    ['太贵了 Tài guì le', 'Terlalu mahal — Bisa lebih murah sedikit.', '💰', '可以便宜一点 Kěyǐ piányi yìdiǎn'],
+    ['有大一点的吗 Yǒu dà yìdiǎn de ma', 'Ada yang lebih besar? — Ada, silakan lihat yang ini.', '👕', '有，请看这个 Yǒu, qǐng kàn zhège'],
+    ['我要买这个 Wǒ yào mǎi zhège', 'Saya mau beli ini — Baik, totalnya dua puluh yuan.', '🛒', '好的，一共二十块 Hǎode, yígòng èrshí kuài'],
+    ['有别的颜色吗 Yǒu biéde yánsè ma', 'Ada warna lain? — Ada warna merah dan biru.', '🎨', '有红色和蓝色 Yǒu hóngsè hé lánsè'],
+    ['给你钱 Gěi nǐ qián', 'Ini uangnya — Terima kasih, ini kembaliannya.', '💵', '谢谢，这是找零 Xièxie, zhè shì zhǎolíng'],
+    ['谢谢光临 Xièxie guānglín', 'Terima kasih sudah berkunjung — Sama-sama, sampai jumpa!', '😊', '不客气，再见 Bú kèqi, zàijiàn'],
+    ['请给我袋子 Qǐng gěi wǒ dàizi', 'Tolong beri kantong — Ini kantongnya, silakan.', '🛍️', '好的，给你 Hǎode, gěi nǐ'],
   ]],
   ['Level 4 • Daily Conversation (9–10 Thn)', 'Seri 1', '🗣️', 'Menanyakan Arah', '问路 (Wènlù)', '🗺️', [
-    ['请问洗手间在哪 Qǐngwèn xǐshǒujiān zài nǎ', 'Permisi, di mana toilet?', '🚻'], ['一直往前走 Yìzhí wǎng qián zǒu', 'Jalan lurus ke depan', '⬆️'],
-    ['向左转 Xiàng zuǒ zhuǎn', 'Belok ke kiri', '⬅️'], ['向右转 Xiàng yòu zhuǎn', 'Belok ke kanan', '➡️'],
-    ['离这里很近 Lí zhèlǐ hěn jìn', 'Sangat dekat dari sini', '📍'], ['离这里很远 Lí zhèlǐ hěn yuǎn', 'Sangat jauh dari sini', '🗺️'],
-    ['怎么去学校 Zěnme qù xuéxiào', 'Bagaimana cara ke sekolah?', '🏫'], ['不客气 Bú kèqi', 'Sama-sama', '😊'],
+    ['请问洗手间在哪 Qǐngwèn xǐshǒujiān zài nǎ', 'Permisi, di mana toilet? — Di sebelah kanan sana.', '🚻', '就在右边 Jiù zài yòubiān'],
+    ['一直往前走 Yìzhí wǎng qián zǒu', 'Jalan lurus ke depan — Baik, terima kasih banyak!', '⬆️', '好的，非常感谢 Hǎode, fēicháng gǎnxiè'],
+    ['请问怎么去公园 Qǐngwèn zěnme qù gōngyuán', 'Permisi, bagaimana ke taman? — Belok ke kiri di depan.', '⬅️', '前面向左转 Qiánmiàn xiàng zuǒ zhuǎn'],
+    ['向右转吗 Xiàng yòu zhuǎn ma', 'Belok ke kanan ya? — Benar, lalu jalan lurus.', '➡️', '对，然后直走 Duì, ránhòu zhí zǒu'],
+    ['离这里近吗 Lí zhèlǐ jìn ma', 'Apakah dekat dari sini? — Sangat dekat, jalan lima menit.', '📍', '很近，走五分钟 Hěn jìn, zǒu wǔ fēnzhōng'],
+    ['图书馆远不远 Túshūguǎn yuǎn bu yuǎn', 'Perpustakaan jauh tidak? — Tidak jauh, ada di seberang jalan.', '🗺️', '不远，在马路对面 Bù yuǎn, zài mǎlù duìmiàn'],
+    ['怎么去学校 Zěnme qù xuéxiào', 'Bagaimana cara ke sekolah? — Bisa naik bus nomor dua.', '🏫', '坐二路公交车 Zuò èr lù gōngjiāochē'],
+    ['谢谢你的帮忙 Xièxie nǐ de bāngmáng', 'Terima kasih bantuannya — Sama-sama!', '😊', '不客气 Bú kèqi'],
   ]],
   ['Level 4 • Daily Conversation (9–10 Thn)', 'Seri 1', '🗣️', 'Berbicara di Telepon', '打电话 (Diànhuà)', '📞', [
-    ['喂你好 Wéi nǐhǎo', 'Halo (di telepon)', '📞'], ['请问你是谁 Qǐngwèn nǐ shì shéi', 'Maaf, dengan siapa ini?', '🗣️'],
-    ['等一下 Děng yíxià', 'Tunggu sebentar', '⏳'], ['他不在家 Tā bú zài jiā', 'Dia sedang tidak di rumah', '🏠'],
-    ['一会儿见 Yíhuìr jiàn', 'Sampai ketemu sebentar lagi', '👋'], ['听得见吗 Tīngdejiàn ma', 'Apakah terdengar?', '👂'],
-    ['声音太小了 Shēngyīn tài xiǎo le', 'Suaranya terlalu pelan', '🔉'], ['再见拜拜 Zàijiàn bàibai', 'Sampai jumpa bye-bye', '👋'],
+    ['喂，你好 Wéi, nǐhǎo', 'Halo (di telepon) — Halo, siapa ini?', '📞', '你好，请问哪位 Nǐhǎo, qǐngwèn nǎ wèi'],
+    ['请问你是谁 Qǐngwèn nǐ shì shéi', 'Maaf, dengan siapa ini? — Saya adalah Xiaoming.', '🗣️', '我是小明 Wǒ shì Xiǎomíng'],
+    ['爸爸在家吗 Bàba zài jiā ma', 'Apakah ayah ada di rumah? — Tunggu sebentar, saya panggilkan.', '⏳', '等一下，我叫他 Děng yíxià, wǒ jiào tā'],
+    ['妈妈不在家 Māma bú zài jiā', 'Ibu sedang tidak di rumah — Baik, nanti saya telepon lagi.', '🏠', '好的，我晚点再打 Hǎode, wǒ wǎndiǎn zài dǎ'],
+    ['一会儿见 Yíhuìr jiàn', 'Sampai ketemu sebentar lagi — Oke, hati-hati di jalan!', '👋', '好的，路上小心 Hǎode, lùshang xiǎoxīn'],
+    ['听得见吗 Tīngdejiàn ma', 'Apakah terdengar? — Terdengar sangat jelas!', '👂', '听得很清楚 Tīngde hěn qīngchu'],
+    ['声音太小了 Shēngyīn tài xiǎo le', 'Suaranya terlalu pelan — Maaf, saya bicara lebih keras.', '🔉', '抱歉，我大声一点 Bàoqiàn, wǒ dàshēng yìdiǎn'],
+    ['再见拜拜 Zàijiàn bàibai', 'Sampai jumpa bye-bye — Bye-bye!', '👋', '拜拜 Bàibai'],
   ]],
   ['Level 4 • Daily Conversation (9–10 Thn)', 'Seri 1', '🗣️', 'Menjaga Kesehatan', '健康 (Jiànkāng)', '🩺', [
-    ['你哪里不舒服 Nǐ nǎlǐ bù shūfu', 'Bagian mana yang sakit?', '🤒'], ['我头疼 Wǒ tóuténg', 'Kepala saya sakit', '🤕'],
-    ['多喝热水 Duō hē rèshuǐ', 'Banyak minum air hangat', '☕'], ['要好好休息 Yào hǎohao xiūxi', 'Harus istirahat yang cukup', '🛌'],
-    ['每天运动 Měitiān yùndòng', 'Olahraga setiap hari', '🏃'], ['早睡早起 Zǎoshuì zǎoqǐ', 'Tidur cepat bangun pagi', '⏰'],
-    ['祝你早日康复 Zhù nǐ zǎorì kāngfù', 'Semoga cepat sembuh', '💐'], ['我好多了 Wǒ hǎo duō le', 'Saya sudah jauh lebih baik', '😄'],
+    ['你哪里不舒服 Nǐ nǎlǐ bù shūfu', 'Bagian mana yang sakit? — Perut saya agak sakit.', '🤒', '我肚子有点疼 Wǒ dùzi yǒudiǎn téng'],
+    ['我头疼 Wǒ tóuténg', 'Kepala saya sakit — Minum air hangat dan istirahat ya.', '🤕', '多喝热水休息吧 Duō hē rèshuǐ xiūxi ba'],
+    ['多喝热水 Duō hē rèshuǐ', 'Banyak minum air hangat — Baik dokter, terima kasih.', '☕', '好的医生，谢谢 Hǎode yīshēng, xièxie'],
+    ['要好好休息 Yào hǎohao xiūxi', 'Harus istirahat yang cukup — Saya akan tidur lebih awal.', '🛌', '我会早点睡觉 Wǒ huì zǎodiǎn shuìjiào'],
+    ['每天运动好吗 Měitiān yùndòng hǎo ma', 'Olahraga setiap hari bagus? — Sangat bagus untuk tubuh!', '🏃', '对身体很好 Duì shēntǐ hěn hǎo'],
+    ['记得早睡早起 Jìde zǎoshuì zǎoqǐ', 'Ingat tidur cepat bangun pagi — Oke, saya ingat!', '⏰', '好的，我记住了 Hǎode, wǒ jìzhù le'],
+    ['祝你早日康复 Zhù nǐ zǎorì kāngfù', 'Semoga cepat sembuh — Terima kasih banyak!', '💐', '非常感谢你 Fēicháng gǎnxiè nǐ'],
+    ['今天感觉好多了 Jīntiān gǎnjué hǎo duō le', 'Hari ini terasa jauh lebih baik — Bagus sekali!', '😄', '太好了 Tài hǎo le'],
   ]],
   ['Level 4 • Daily Conversation (9–10 Thn)', 'Seri 1', '🗣️', 'Rencana Liburan', '旅游 (Lǚyóu)', '✈️', [
-    ['周末去哪里 Zhōumò qù nǎlǐ', 'Akhir pekan mau ke mana?', '📅'], ['我想去海边 Wǒ xiǎng qù hǎibiān', 'Saya ingin ke pantai', '🏖️'],
-    ['我们坐飞机去 Wǒmen zuò fēijī qù', 'Kita pergi naik pesawat', '✈️'], ['记得带相机 Jìde dài xiàngjī', 'Ingat bawa kamera', '📷'],
-    ['这里风景真美 Zhèlǐ fēngjǐng zhēn měi', 'Pemandangan di sini indah sekali', '🏞️'], ['拍一张照片 Pāi yì zhāng zhàopiàn', 'Ayo ambil satu foto', '📸'],
-    ['玩得很开心 Wán de hěn kāixīn', 'Bermain sangat gembira', '🎉'], ['准备出发吧 Zhǔnbèi chūfā ba', 'Siap berangkat!', '🚀'],
+    ['周末去哪里 Zhōumò qù nǎlǐ', 'Akhir pekan mau ke mana? — Saya ingin pergi ke pantai.', '📅', '我想去海边 Wǒ xiǎng qù hǎibiān'],
+    ['怎么去海边 Zěnme qù hǎibiān', 'Bagaimana pergi ke pantai? — Kita pergi naik kereta.', '🚆', '我们坐火车去 Wǒmen zuò huǒchē qù'],
+    ['我们坐飞机去吧 Wǒmen zuò fēijī qù ba', 'Kita pergi naik pesawat yuk — Ide yang sangat bagus!', '✈️', '这个主意真好 Zhège zhǔyi zhēn hǎo'],
+    ['记得带相机 Jìde dài xiàngjī', 'Ingat bawa kamera — Sudah saya masukkan ke tas.', '📷', '我已经放进包里了 Wǒ yǐjīng fàngjìn bāo lǐ le'],
+    ['这里风景真美 Zhèlǐ fēngjǐng zhēn měi', 'Pemandangan di sini indah sekali — Iya, udaranya juga segar!', '🏞️', '是啊，空气也很清新 Shì a, kōngqì yě hěn qīngxīn'],
+    ['拍一张照片吧 Pāi yì zhāng zhàopiàn ba', 'Ayo ambil satu foto — Ayo senyum: satu, dua, tiga!', '📸', '笑一个：一二三 Xiào yígè: yī èr sān'],
+    ['你玩得开心吗 Nǐ wán de kāixīn ma', 'Apakah kamu senang bermain? — Saya sangat gembira!', '🎉', '我玩得非常开心 Wǒ wán de fēicháng kāixīn'],
+    ['准备出发吧 Zhǔnbèi chūfā ba', 'Siap berangkat! — Ayo berangkat sekarang!', '🚀', '现在就出发 Xiànzài jiù chūfā'],
   ]],
   ['Level 4 • Daily Conversation (9–10 Thn)', 'Seri 1', '🗣️', 'Membuat Janji Teman', '约朋友 (Yuē péngyou)', '🤝', [
-    ['明天有空吗 Míngtiān yǒukòng ma', 'Besok ada waktu luang?', '📆'], ['几点见面 Jǐ diǎn jiànmiàn', 'Ketemu jam berapa?', '⌚'],
-    ['下午三点吧 Xiàwǔ sān diǎn ba', 'Jam tiga sore ya', '🕒'], ['没问题 Méi wèntí', 'Tidak masalah', '👌'],
-    ['一起写作业 Yìqǐ xiě zuòyè', 'Kerjakan PR bersama', '📝'], ['别迟到哦 Bié chídào o', 'Jangan terlambat ya', '⏰'],
-    ['我准备好了 Wǒ zhǔnbèi hǎo le', 'Saya sudah siap', '🎒'], ['我们是好朋友 Wǒmen shì hǎo péngyou', 'Kita sahabat baik', '🤝'],
+    ['明天有空吗 Míngtiān yǒukòng ma', 'Besok ada waktu luang? — Ada, kenapa?', '📆', '有空，怎么了 Yǒukòng, zěnme le'],
+    ['几点见面 Jǐ diǎn jiànmiàn', 'Ketemu jam berapa? — Jam tiga sore saja ya.', '⌚', '下午三点吧 Xiàwǔ sān diǎn ba'],
+    ['在公园门口见面 Zài gōngyuán ménkǒu jiànmiàn', 'Ketemu di gerbang taman — Oke, tidak masalah!', '🌳', '没问题 Méi wèntí'],
+    ['一起写作业好吗 Yìqǐ xiě zuòyè hǎo ma', 'Kerjakan PR bersama yuk — Ayo, di rumah saya!', '📝', '好啊，来我家吧 Hǎo a, lái wǒ jiā ba'],
+    ['别迟到哦 Bié chídào o', 'Jangan terlambat ya — Tenang, saya datang tepat waktu.', '⏰', '放心，我会准时到 Fàngxīn, wǒ huì zhǔnshí dào'],
+    ['你准备好了吗 Nǐ zhǔnbèi hǎo le ma', 'Apakah kamu sudah siap? — Saya sudah siap!', '🎒', '我准备好了 Wǒ zhǔnbèi hǎo le'],
+    ['要不要喝果汁 Yào bu yào hē guǒzhī', 'Mau minum jus buah? — Boleh, terima kasih!', '🧃', '好的，谢谢你 Hǎode, xièxie nǐ'],
+    ['我们是好朋友 Wǒmen shì hǎo péngyou', 'Kita sahabat baik — Sahabat baik selamanya!', '🤝', '永远的好朋友 Yǒngyuǎn de hǎo péngyou'],
   ]],
 
   // Level 5 • Mahir (11–12 Thn) — 6 tema Mandarin
@@ -279,6 +303,27 @@ const MANDARIN_MODULES = [
   ]],
 ];
 
+const MANDARIN_LEVEL5_GRAMMAR = [
+  {
+    prompt: '我 ___ 每天努力学习。(Saya setiap hari belajar dengan giat)',
+    answer: '会 huì',
+    options: ['会 huì', '的 de', '吗 ma', '了 le'],
+    tip: 'Tips: "会 (huì)" menyatakan akan/bisa melakukan sesuatu dengan tekun.',
+  },
+  {
+    prompt: '我们一起保护美丽 ___ 地球。(Kita bersama menjaga bumi yang indah)',
+    answer: '的 de',
+    options: ['的 de', '吗 ma', '呢 ne', '不 bù'],
+    tip: 'Tips: "的 (de)" menghubungkan kata sifat (美丽) dengan kata benda (地球).',
+  },
+  {
+    prompt: '大家合作，终于成功 ___！(Semua bekerja sama, akhirnya berhasil!)',
+    answer: '了 le',
+    options: ['了 le', '吗 ma', '谁 shéi', '哪 nǎ'],
+    tip: 'Tips: "了 (le)" menandakan kejadian yang sudah berhasil terjadi.',
+  },
+];
+
 const modules = JSON.parse(fs.readFileSync(MODULES_PATH, 'utf8'));
 const existingIds = new Set(modules.map((m) => m.id));
 let added = 0;
@@ -294,12 +339,14 @@ MANDARIN_MODULES.forEach((mod, idx) => {
     titleEn: subtitle,
     lang: 'zh-CN',
     introId: `Ayo belajar ${title} dalam bahasa Mandarin!`,
-    items: rawItems.map(([en, idWord, emoji], iIdx) => ({
+    items: rawItems.map(([en, idWord, emoji, reply], iIdx) => ({
       id: `${id}-${iIdx + 1}`,
       en,
       idWord,
+      ...(reply ? { reply } : {}),
       image: emoji ? emojiSvg(emoji) : hanziSvg(en.split(' ')[0]),
     })),
+    ...(level.includes('Level 5') ? { grammar: MANDARIN_LEVEL5_GRAMMAR } : {}),
   };
 
   fs.writeFileSync(path.join(DATA_DIR, `modul-${id}.json`), JSON.stringify(jsonContent, null, 2));

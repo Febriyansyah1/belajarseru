@@ -1,0 +1,250 @@
+{
+  "id": "math-l3-25-half-past-hour",
+  "category": "math",
+  "levelNum": 3,
+  "series": "Seri 2",
+  "title": "Jam Setengah (01.30)",
+  "titleEn": "Half Past Hour",
+  "introId": "Ayo belajar Jam Setengah (01.30) dengan seru!",
+  "items": [
+    {
+      "id": "cl-0",
+      "en": "01.00",
+      "idWord": "Jam Satu Tepat",
+      "voiceHint": "Ini pukul Jam Satu Tepat!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%233b82f6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%95%90%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E01.00%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "cl-1",
+      "en": "02.00",
+      "idWord": "Jam Dua Tepat",
+      "voiceHint": "Ini pukul Jam Dua Tepat!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%233b82f6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%95%91%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E02.00%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "cl-2",
+      "en": "03.00",
+      "idWord": "Jam Tiga Tepat",
+      "voiceHint": "Ini pukul Jam Tiga Tepat!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%233b82f6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%95%92%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E03.00%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "cl-3",
+      "en": "06.00",
+      "idWord": "Jam Enam Tepat",
+      "voiceHint": "Ini pukul Jam Enam Tepat!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%233b82f6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%95%95%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E06.00%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "cl-4",
+      "en": "09.00",
+      "idWord": "Jam Sembilan Tepat",
+      "voiceHint": "Ini pukul Jam Sembilan Tepat!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%233b82f6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%95%98%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E09.00%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "cl-5",
+      "en": "12.00",
+      "idWord": "Jam Dua Belas",
+      "voiceHint": "Ini pukul Jam Dua Belas!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%233b82f6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%95%9B%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E12.00%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-l3-mul",
+      "type": "calc",
+      "question": "Ada 3 kelompok, masing-masing 2 ⏰. Totalnya?",
+      "voicePrompt": "Tiga kali 2 sama dengan berapa?",
+      "visualTokens": [
+        {
+          "text": "2",
+          "sub": "Isi"
+        },
+        {
+          "text": "✖️",
+          "bg": "bg-purple-100 border-purple-400"
+        },
+        {
+          "text": "3",
+          "sub": "Kelompok"
+        },
+        {
+          "text": "=",
+          "bg": "bg-emerald-100 border-emerald-400"
+        }
+      ],
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "6"
+        },
+        {
+          "id": "w1",
+          "label": "8"
+        },
+        {
+          "id": "w2",
+          "label": "5"
+        }
+      ]
+    },
+    {
+      "id": "act-l3-mys",
+      "type": "calc",
+      "question": "Tebak angka misterius: ? + 4 = 12",
+      "voicePrompt": "Angka berapa ditambah empat sama dengan dua belas?",
+      "visualTokens": [
+        {
+          "text": "?",
+          "bg": "bg-amber-100 border-amber-400"
+        },
+        {
+          "text": "+"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "="
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "hideQuestionBox": true,
+      "correctId": "8",
+      "options": [
+        {
+          "id": "8",
+          "label": "8"
+        },
+        {
+          "id": "6",
+          "label": "6"
+        },
+        {
+          "id": "16",
+          "label": "16"
+        }
+      ]
+    },
+    {
+      "id": "act-l3-pat",
+      "type": "pattern",
+      "question": "Pola loncat +3: 3, 6, 9, ...?",
+      "voicePrompt": "Tiga, enam, sembilan! Angka apa selanjutnya?",
+      "visualTokens": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "9"
+        }
+      ],
+      "correctId": "12",
+      "options": [
+        {
+          "id": "12",
+          "label": "12"
+        },
+        {
+          "id": "10",
+          "label": "10"
+        },
+        {
+          "id": "15",
+          "label": "15"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mq1",
+      "topic": "Perkalian",
+      "question": "Berapa hasil 2 × 4?",
+      "voicePrompt": "Berapa 2 dikali empat?",
+      "visualPrompt": "2 × 4 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "8"
+        },
+        {
+          "id": "w1",
+          "label": "10"
+        },
+        {
+          "id": "w2",
+          "label": "6"
+        },
+        {
+          "id": "w3",
+          "label": "6"
+        }
+      ]
+    },
+    {
+      "id": "mq2",
+      "topic": "Pembagian",
+      "question": "Berapa hasil 12 ÷ 3?",
+      "voicePrompt": "Dua belas dibagi tiga sama dengan berapa?",
+      "visualPrompt": "12 ÷ 3 = ?",
+      "correctId": "4",
+      "options": [
+        {
+          "id": "4",
+          "label": "4"
+        },
+        {
+          "id": "3",
+          "label": "3"
+        },
+        {
+          "id": "6",
+          "label": "6"
+        },
+        {
+          "id": "9",
+          "label": "9"
+        }
+      ]
+    },
+    {
+      "id": "mq3",
+      "topic": "Pecahan",
+      "question": "Satu kue dipotong 2 sama besar. Tiap bagian bernilai?",
+      "voicePrompt": "Satu kue dipotong dua sama besar. Tiap bagian disebut apa?",
+      "visualPrompt": "🎂 ÷ 2 = ?",
+      "correctId": "half",
+      "options": [
+        {
+          "id": "half",
+          "emoji": "🌓",
+          "label": "1/2 (Setengah)"
+        },
+        {
+          "id": "q",
+          "emoji": "🍰",
+          "label": "1/4 (Seperempat)"
+        },
+        {
+          "id": "two",
+          "emoji": "🎂",
+          "label": "2 Utuh"
+        },
+        {
+          "id": "zero",
+          "emoji": "0️⃣",
+          "label": "0"
+        }
+      ]
+    }
+  ]
+}

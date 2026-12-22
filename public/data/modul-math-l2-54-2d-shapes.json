@@ -1,0 +1,234 @@
+{
+  "id": "math-l2-54-2d-shapes",
+  "category": "math",
+  "levelNum": 2,
+  "series": "Seri 3",
+  "title": "Bangun Datar 2D",
+  "titleEn": "2D Shapes",
+  "introId": "Ayo belajar Bangun Datar 2D dengan seru!",
+  "items": [
+    {
+      "id": "sh-0",
+      "en": "Lingkaran",
+      "idWord": "Tidak punya sudut",
+      "voiceHint": "Ini Lingkaran! Tidak punya sudut!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%E2%AD%95%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3ELingkaran%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sh-1",
+      "en": "Segitiga",
+      "idWord": "Punya 3 sisi",
+      "voiceHint": "Ini Segitiga! Punya 3 sisi!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%94%BA%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3ESegitiga%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sh-2",
+      "en": "Persegi",
+      "idWord": "Punya 4 sisi sama",
+      "voiceHint": "Ini Persegi! Punya 4 sisi sama!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%9F%A6%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EPersegi%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sh-3",
+      "en": "Persegi Panjang",
+      "idWord": "Punya 4 sudut siku",
+      "voiceHint": "Ini Persegi Panjang! Punya 4 sudut siku!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%9F%A8%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EPersegi%20Panjang%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sh-4",
+      "en": "Bintang",
+      "idWord": "Bentuk bintang bersudut",
+      "voiceHint": "Ini Bintang! Bentuk bintang bersudut!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%E2%AD%90%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EBintang%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sh-5",
+      "en": "Belah Ketupat",
+      "idWord": "4 sisi miring sama",
+      "voiceHint": "Ini Belah Ketupat! 4 sisi miring sama!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%92%8E%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EBelah%20Ketupat%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-count",
+      "type": "tap-count",
+      "question": "Ketuk & hitung ada berapa 🟦?",
+      "voicePrompt": "Ayo ketuk semua gambar satu per satu, lalu pilih angkanya!",
+      "countItems": [
+        "🟦",
+        "🟦",
+        "🟦",
+        "🟦",
+        "🟦"
+      ],
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "5"
+        },
+        {
+          "id": "w1",
+          "label": "6"
+        },
+        {
+          "id": "w2",
+          "label": "4"
+        }
+      ]
+    },
+    {
+      "id": "act-calc",
+      "type": "calc",
+      "question": "3 🟦 ditambah 3 🟦 jadi berapa?",
+      "voicePrompt": "3 ditambah 3 sama dengan berapa?",
+      "visualTokens": [
+        {
+          "emoji": "🟦🟦🟦",
+          "sub": "3"
+        },
+        {
+          "text": "➕",
+          "bg": "bg-amber-100 border-amber-400"
+        },
+        {
+          "emoji": "🟦🟦🟦",
+          "sub": "3"
+        },
+        {
+          "text": "=",
+          "bg": "bg-emerald-100 border-emerald-400"
+        }
+      ],
+      "correctId": "ans",
+      "options": [
+        {
+          "id": "ans",
+          "label": "6"
+        },
+        {
+          "id": "w1",
+          "label": "8"
+        },
+        {
+          "id": "w2",
+          "label": "5"
+        }
+      ]
+    },
+    {
+      "id": "act-skip",
+      "type": "pattern",
+      "question": "Lanjutkan urutan angkanya!",
+      "voicePrompt": "Lihat urutan angkanya! Angka apa selanjutnya?",
+      "visualTokens": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "correctId": "8",
+      "options": [
+        {
+          "id": "8",
+          "label": "8"
+        },
+        {
+          "id": "7",
+          "label": "7"
+        },
+        {
+          "id": "10",
+          "label": "10"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mq1",
+      "topic": "Penjumlahan",
+      "question": "Berapa hasil 4 + 4?",
+      "voicePrompt": "Berapa 4 ditambah 4?",
+      "visualPrompt": "4 + 4 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "8"
+        },
+        {
+          "id": "w1",
+          "label": "9"
+        },
+        {
+          "id": "w2",
+          "label": "7"
+        },
+        {
+          "id": "w3",
+          "label": "10"
+        }
+      ]
+    },
+    {
+      "id": "mq2",
+      "topic": "Pengurangan",
+      "question": "Berapa hasil 8 - 2?",
+      "voicePrompt": "Berapa 8 dikurangi dua?",
+      "visualPrompt": "8 - 2 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "w1",
+          "label": "7"
+        },
+        {
+          "id": "ok",
+          "label": "6"
+        },
+        {
+          "id": "w2",
+          "label": "5"
+        },
+        {
+          "id": "w3",
+          "label": "10"
+        }
+      ]
+    },
+    {
+      "id": "mq3",
+      "topic": "Bandingkan",
+      "question": "Tanda apa yang tepat untuk 9 ___ 4?",
+      "voicePrompt": "Sembilan lebih besar atau lebih kecil dari empat?",
+      "visualPrompt": "9 ❓ 4",
+      "correctId": "gt",
+      "options": [
+        {
+          "id": "gt",
+          "label": "> (Lebih Besar)"
+        },
+        {
+          "id": "lt",
+          "label": "< (Lebih Kecil)"
+        },
+        {
+          "id": "eq",
+          "label": "= (Sama)"
+        },
+        {
+          "id": "plus",
+          "label": "+ (Tambah)"
+        }
+      ]
+    }
+  ]
+}

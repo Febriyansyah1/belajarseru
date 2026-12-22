@@ -30,7 +30,7 @@ const GRAMMAR_QUESTIONS = [
   },
 ];
 
-export default function GrammarQuiz({ questions, childName = 'Teman', onComplete }) {
+export default function GrammarQuiz({ questions, speechLang = 'en-US', childName = 'Teman', onComplete }) {
   const activeQuestions = Array.isArray(questions) && questions.length > 0 ? questions : GRAMMAR_QUESTIONS;
   const [qIndex, setQIndex] = useState(0);
   const [shakeOpt, setShakeOpt] = useState(null);
@@ -44,8 +44,12 @@ export default function GrammarQuiz({ questions, childName = 'Teman', onComplete
       setShowTip(true);
       playDing();
       confetti({ particleCount: 40, spread: 60, origin: { y: 0.65 } });
+      const spokenPrompt =
+        speechLang === 'zh-CN'
+          ? q.prompt.replace('___', q.answer).replace(/\s*\([^)]*\)/g, '').split(' ').filter((w) => /[\u4e00-\u9fff]/.test(w)).join('') || q.answer
+          : q.prompt.replace('___', q.answer);
       await speakSequence([
-        { text: q.prompt.replace('___', q.answer), lang: 'en-US', rate: 0.78 },
+        { text: spokenPrompt, lang: speechLang, rate: 0.78 },
         { text: `Tepat sekali, ${childName}!`, lang: 'id-ID', rate: 0.9 },
       ]);
       setTimeout(() => {

@@ -1,0 +1,229 @@
+{
+  "id": "math-l1-21-circle-triangle",
+  "category": "math",
+  "levelNum": 1,
+  "series": "Seri 2",
+  "title": "Lingkaran & Segitiga",
+  "titleEn": "Circle & Triangle",
+  "introId": "Ayo belajar Lingkaran & Segitiga dengan seru!",
+  "items": [
+    {
+      "id": "sh-0",
+      "en": "Lingkaran",
+      "idWord": "Tidak punya sudut",
+      "voiceHint": "Ini Lingkaran! Tidak punya sudut!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%E2%AD%95%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3ELingkaran%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sh-1",
+      "en": "Segitiga",
+      "idWord": "Punya 3 sisi",
+      "voiceHint": "Ini Segitiga! Punya 3 sisi!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%94%BA%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3ESegitiga%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sh-2",
+      "en": "Persegi",
+      "idWord": "Punya 4 sisi sama",
+      "voiceHint": "Ini Persegi! Punya 4 sisi sama!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%9F%A6%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EPersegi%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sh-3",
+      "en": "Persegi Panjang",
+      "idWord": "Punya 4 sudut siku",
+      "voiceHint": "Ini Persegi Panjang! Punya 4 sudut siku!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%9F%A8%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EPersegi%20Panjang%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sh-4",
+      "en": "Bintang",
+      "idWord": "Bentuk bintang bersudut",
+      "voiceHint": "Ini Bintang! Bentuk bintang bersudut!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%E2%AD%90%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EBintang%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sh-5",
+      "en": "Belah Ketupat",
+      "idWord": "4 sisi miring sama",
+      "voiceHint": "Ini Belah Ketupat! 4 sisi miring sama!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%92%8E%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EBelah%20Ketupat%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-count",
+      "type": "tap-count",
+      "question": "Ketuk & hitung ada berapa ⭕?",
+      "voicePrompt": "Ayo ketuk semua gambar satu per satu, lalu pilih angkanya!",
+      "countItems": [
+        "⭕",
+        "⭕",
+        "⭕",
+        "⭕",
+        "⭕"
+      ],
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "5"
+        },
+        {
+          "id": "w1",
+          "label": "6"
+        },
+        {
+          "id": "w2",
+          "label": "4"
+        }
+      ]
+    },
+    {
+      "id": "act-compare",
+      "type": "compare",
+      "hideQuestionBox": true,
+      "question": "Mana ⭕ yang LEBIH BANYAK?",
+      "voicePrompt": "Lihat gambarnya! Kelompok mana yang lebih banyak?",
+      "visualTokens": [
+        {
+          "emoji": "⭕",
+          "sub": "Bandingkan"
+        },
+        {
+          "text": "VS",
+          "bg": "bg-amber-100 border-amber-400"
+        }
+      ],
+      "correctId": "more",
+      "options": [
+        {
+          "id": "more",
+          "emoji": "⭕⭕⭕⭕",
+          "label": "4 (Lebih Banyak)"
+        },
+        {
+          "id": "less",
+          "emoji": "⭕⭕",
+          "label": "2 (Sedikit)"
+        }
+      ]
+    },
+    {
+      "id": "act-pat",
+      "type": "pattern",
+      "question": "Lanjutkan polanya! Gambar apa selanjutnya?",
+      "voicePrompt": "Lihat polanya! Gambar apa yang cocok di kotak tanda tanya?",
+      "visualTokens": [
+        {
+          "emoji": "⭕"
+        },
+        {
+          "emoji": "⭐"
+        },
+        {
+          "emoji": "⭕"
+        }
+      ],
+      "correctId": "star",
+      "options": [
+        {
+          "id": "star",
+          "emoji": "⭐"
+        },
+        {
+          "id": "obj",
+          "emoji": "⭕"
+        },
+        {
+          "id": "moon",
+          "emoji": "🌙"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mq1",
+      "topic": "Hitung 4",
+      "question": "Mana yang berjumlah 4?",
+      "voicePrompt": "Ketuk gambar yang jumlahnya 4!",
+      "visualPrompt": "4 = ?",
+      "correctId": "c1",
+      "options": [
+        {
+          "id": "c1",
+          "emoji": "⭕⭕⭕⭕",
+          "label": "4"
+        },
+        {
+          "id": "w1",
+          "emoji": "⭕⭕⭕⭕⭕⭕",
+          "label": "6"
+        },
+        {
+          "id": "w2",
+          "emoji": "⭕",
+          "label": "1"
+        },
+        {
+          "id": "w3",
+          "emoji": "⭕⭕⭕⭕⭕⭕⭕",
+          "label": "7"
+        }
+      ]
+    },
+    {
+      "id": "mq2",
+      "topic": "Lebih Banyak",
+      "question": "Mana kelompok yang PALING BANYAK?",
+      "voicePrompt": "Ketuk gambar yang paling banyak ya!",
+      "visualPrompt": "Mana terbanyak?",
+      "correctId": "most",
+      "options": [
+        {
+          "id": "a",
+          "emoji": "⭕"
+        },
+        {
+          "id": "most",
+          "emoji": "⭕⭕⭕⭕⭕"
+        },
+        {
+          "id": "b",
+          "emoji": "⭕⭕"
+        },
+        {
+          "id": "c",
+          "emoji": "⭕⭕⭕"
+        }
+      ]
+    },
+    {
+      "id": "mq3",
+      "topic": "Angka Sesuai",
+      "question": "Ada 5 ⭕, mana angkanya?",
+      "voicePrompt": "Hitung gambarnya lalu ketuk angka yang tepat!",
+      "visualPrompt": "⭕⭕⭕⭕⭕",
+      "correctId": "ans",
+      "options": [
+        {
+          "id": "ans",
+          "label": "5"
+        },
+        {
+          "id": "x1",
+          "label": "6"
+        },
+        {
+          "id": "x2",
+          "label": "4"
+        },
+        {
+          "id": "x3",
+          "label": "8"
+        }
+      ]
+    }
+  ]
+}

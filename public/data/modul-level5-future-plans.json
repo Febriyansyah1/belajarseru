@@ -12,5 +12,25 @@
     { "id": "never-give-up", "en": "Never give up", "idWord": "Jangan menyerah", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🔥</text></svg>" },
     { "id": "believe", "en": "Believe in yourself", "idWord": "Percaya pada dirimu", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>✨</text></svg>" },
     { "id": "keep-learning", "en": "Keep learning", "idWord": "Teruslah belajar", "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='90'>🎓</text></svg>" }
+  ],
+  "grammar": [
+    {
+      "prompt": "I ___ to be a scientist one day.",
+      "answer": "want",
+      "options": ["want", "wants", "wanting", "wanted"],
+      "tip": "Tips: Subjek 'I' berpasangan dengan kata kerja dasar 'want'."
+    },
+    {
+      "prompt": "She ___ reading adventure books.",
+      "answer": "likes",
+      "options": ["like", "likes", "liking", "liked"],
+      "tip": "Tips: Subjek 'She' memakai kata kerja berakhiran -s ('likes')."
+    },
+    {
+      "prompt": "We ___ do it if we never give up!",
+      "answer": "can",
+      "options": ["can", "is", "am", "was"],
+      "tip": "Tips: 'can' menyatakan keyakinan/kemampuan ('We can do it')."
+    }
   ]
 }

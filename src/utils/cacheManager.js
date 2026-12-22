@@ -1,10 +1,10 @@
 // Cache API manager to prefetch and store a full module (JSON + images) offline
 
-const CACHE_NAME = 'belajar-seru-modules-v2';
+const CACHE_NAME = 'belajar-seru-modules-v4';
 
 export async function cacheModule(moduleId, dataUrl, imageUrls = []) {
-  if (typeof window === 'undefined' || !('caches' in window)) {
-    return { ok: false, reason: 'Cache API not supported' };
+  if (import.meta.env.DEV || typeof window === 'undefined' || !('caches' in window)) {
+    return { ok: false, reason: 'Cache skipped' };
   }
 
   try {
@@ -29,7 +29,7 @@ export async function cacheModule(moduleId, dataUrl, imageUrls = []) {
 }
 
 export async function fetchCachedJson(url) {
-  if (typeof window !== 'undefined' && 'caches' in window) {
+  if (!import.meta.env.DEV && typeof window !== 'undefined' && 'caches' in window) {
     try {
       const cache = await caches.open(CACHE_NAME);
       const cached = await cache.match(url);

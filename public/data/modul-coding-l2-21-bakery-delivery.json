@@ -1,0 +1,385 @@
+{
+  "id": "coding-l2-21-bakery-delivery",
+  "category": "coding",
+  "levelNum": 2,
+  "series": "Seri 2",
+  "title": "Toko Roti Hangat",
+  "titleEn": "Bakery Delivery",
+  "introId": "Selamat datang di misi coding Toko Roti Hangat!",
+  "theme": {
+    "heroEmoji": "🛵",
+    "heroName": "Skuter",
+    "targetEmoji": "🥐",
+    "targetName": "Roti",
+    "obstacleEmoji": "🚧",
+    "collectibleEmoji": "⭐",
+    "bgGradient": "from-emerald-100 via-sky-50 to-teal-100"
+  },
+  "items": [
+    {
+      "id": "seq",
+      "en": "Sequence",
+      "idWord": "Urutan Langkah",
+      "emoji": "1️⃣2️⃣",
+      "sfxType": "right",
+      "voiceHint": "Urutan langkah! Skuter jalan satu demi satu.",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%9E%A1%EF%B8%8F%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3E1-2-3%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "loop2",
+      "en": "Loop 2x",
+      "idWord": "Ulangi 2 Kali",
+      "emoji": "🔁",
+      "sfxType": "sparkle",
+      "voiceHint": "Blok ulangi dua kali membuat langkah lebih singkat!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%237c3aed'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%94%81%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3Ex2%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "avoid",
+      "en": "Avoid Obstacle",
+      "idWord": "Hindari 🚧",
+      "emoji": "🚧",
+      "sfxType": "boing",
+      "voiceHint": "Hati-hati ada rintangan! Ayo belok menghindar!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fee2e2'%20stroke%3D'%23ef4444'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%9A%A7%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EHINDARI%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "star",
+      "en": "Bonus Star",
+      "idWord": "Ambil Bonus",
+      "emoji": "⭐",
+      "sfxType": "star",
+      "voiceHint": "Ambil bintang bonus di perjalanan!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef9c3'%20stroke%3D'%23eab308'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AD%90%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3E%2B1%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "play",
+      "en": "Run Code",
+      "idWord": "Jalankan Kode",
+      "emoji": "▶️",
+      "sfxType": "up",
+      "voiceHint": "Tekan tombol Play untuk menjalankan semua kodemu!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%96%B6%EF%B8%8F%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EPLAY%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "goal",
+      "en": "Roti",
+      "idWord": "Tujuan: Roti",
+      "emoji": "🥐",
+      "sfxType": "star",
+      "voiceHint": "Misi selesai saat Skuter tiba di Roti!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%23ec4899'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%A5%90%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EFINISH%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "logicChallenges": [
+    {
+      "id": "l2-seq-1",
+      "type": "sequence",
+      "question": "Susun rute: Kanan ➡️, Bawah ⬇️, lalu ambil 🥐!",
+      "voicePrompt": "Ayo susun urutan langkahnya: kanan, lalu bawah, lalu Roti!",
+      "expectedOrder": [
+        "r",
+        "d",
+        "goal"
+      ],
+      "steps": [
+        {
+          "id": "d",
+          "emoji": "⬇️",
+          "label": "Bawah"
+        },
+        {
+          "id": "goal",
+          "emoji": "🥐",
+          "label": "Roti"
+        },
+        {
+          "id": "r",
+          "emoji": "➡️",
+          "label": "Kanan"
+        }
+      ]
+    },
+    {
+      "id": "l2-loop-1",
+      "type": "pattern",
+      "question": "🔁 2x [➡️] sama dengan langkah mana?",
+      "voicePrompt": "Ulangi dua kali panah kanan! Hasilnya yang mana?",
+      "sequence": [
+        {
+          "emoji": "🔁",
+          "sub": "2x"
+        },
+        {
+          "emoji": "➡️"
+        }
+      ],
+      "correctId": "rr",
+      "options": [
+        {
+          "id": "rr",
+          "emoji": "➡️➡️",
+          "label": "2x Kanan",
+          "showLabel": true
+        },
+        {
+          "id": "uu",
+          "emoji": "⬆️⬆️",
+          "label": "2x Atas",
+          "showLabel": true
+        },
+        {
+          "id": "r",
+          "emoji": "➡️",
+          "label": "1x Kanan",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "l2-pat-2",
+      "type": "pattern",
+      "question": "Lanjutkan pola langkah robot!",
+      "voicePrompt": "Lihat pola langkahnya! Panah apa selanjutnya?",
+      "sequence": [
+        {
+          "emoji": "⬆️"
+        },
+        {
+          "emoji": "➡️"
+        },
+        {
+          "emoji": "⬆️"
+        }
+      ],
+      "correctId": "r",
+      "options": [
+        {
+          "id": "r",
+          "emoji": "➡️",
+          "label": "Kanan",
+          "showLabel": true
+        },
+        {
+          "id": "d",
+          "emoji": "⬇️",
+          "label": "Bawah",
+          "showLabel": true
+        },
+        {
+          "id": "l",
+          "emoji": "⬅️",
+          "label": "Kiri",
+          "showLabel": true
+        }
+      ]
+    }
+  ],
+  "mazes": [
+    {
+      "gridSize": 4,
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 3,
+        "c": 3
+      },
+      "obstacles": [
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 2
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "gridSize": 4,
+      "start": {
+        "r": 3,
+        "c": 0
+      },
+      "goal": {
+        "r": 0,
+        "c": 3
+      },
+      "obstacles": [
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 0
+        }
+      ]
+    },
+    {
+      "gridSize": 4,
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 3,
+        "c": 3
+      },
+      "obstacles": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 3,
+          "c": 2
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 2
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "topic": "Loop 2x",
+      "question": "Kode mana yang berarti 2 langkah ke kanan?",
+      "voicePrompt": "Kode mana yang berarti dua langkah ke kanan?",
+      "visualPrompt": "🔁 2x ➡️",
+      "correctId": "2r",
+      "options": [
+        {
+          "id": "2r",
+          "emoji": "➡️➡️",
+          "label": "2 Kanan",
+          "showLabel": true
+        },
+        {
+          "id": "2u",
+          "emoji": "⬆️⬆️",
+          "label": "2 Atas",
+          "showLabel": true
+        },
+        {
+          "id": "1r",
+          "emoji": "➡️",
+          "label": "1 Kanan",
+          "showLabel": true
+        },
+        {
+          "id": "rl",
+          "emoji": "➡️⬅️",
+          "label": "Kanan Kiri",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "topic": "Rute Aman",
+      "question": "Di kanan ada 🚧! Belok ke mana supaya aman?",
+      "voicePrompt": "Di kanan ada rintangan! Belok ke mana supaya aman?",
+      "visualPrompt": "🛵 🚧",
+      "correctId": "down",
+      "options": [
+        {
+          "id": "down",
+          "emoji": "⬇️",
+          "label": "Turun Bawah",
+          "showLabel": true
+        },
+        {
+          "id": "right",
+          "emoji": "➡️",
+          "label": "Tabrak Kanan",
+          "showLabel": true
+        },
+        {
+          "id": "stop",
+          "emoji": "🛑",
+          "label": "Diam Saja",
+          "showLabel": true
+        },
+        {
+          "id": "bug",
+          "emoji": "🐛",
+          "label": "Bug",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "topic": "Jalankan Kode",
+      "question": "Tombol apa untuk menjalankan susunan blok kode?",
+      "voicePrompt": "Tombol apa untuk menjalankan semua blok kode?",
+      "visualPrompt": "➡️ ⬇️ ➡️ ➔ ?",
+      "correctId": "play",
+      "options": [
+        {
+          "id": "play",
+          "emoji": "▶️",
+          "label": "Tombol Play",
+          "showLabel": true
+        },
+        {
+          "id": "trash",
+          "emoji": "🗑️",
+          "label": "Hapus",
+          "showLabel": true
+        },
+        {
+          "id": "lock",
+          "emoji": "🔒",
+          "label": "Kunci",
+          "showLabel": true
+        },
+        {
+          "id": "sleep",
+          "emoji": "💤",
+          "label": "Tidur",
+          "showLabel": true
+        }
+      ]
+    }
+  ]
+}

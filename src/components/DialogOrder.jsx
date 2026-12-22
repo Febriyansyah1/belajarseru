@@ -12,7 +12,12 @@ function shuffle(arr) {
   return copy;
 }
 
-export default function DialogOrder({ items = [], childName = 'Teman', onComplete }) {
+function formatSpoken(text, speechLang) {
+  if (!text) return '';
+  return speechLang === 'zh-CN' ? String(text).split(' ')[0] : String(text);
+}
+
+export default function DialogOrder({ items = [], speechLang = 'en-US', childName = 'Teman', onComplete }) {
   const [questions, setQuestions] = useState([]);
   const [qIndex, setQIndex] = useState(0);
   const [bubbles, setBubbles] = useState([]);
@@ -59,8 +64,8 @@ export default function DialogOrder({ items = [], childName = 'Teman', onComplet
       playDing();
       confetti({ particleCount: 40, spread: 60, origin: { y: 0.65 } });
       await speakSequence([
-        { text: target.en, lang: 'en-US', rate: 0.82 },
-        { text: target.reply || target.idWord, lang: 'en-US', rate: 0.82 },
+        { text: formatSpoken(target.en, speechLang), lang: speechLang, rate: 0.82 },
+        { text: formatSpoken(target.reply || target.idWord, speechLang), lang: target.reply ? speechLang : 'id-ID', rate: 0.82 },
         { text: `Pintar sekali, ${childName}!`, lang: 'id-ID', rate: 0.95 },
       ]);
       if (qIndex + 1 < questions.length) {

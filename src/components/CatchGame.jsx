@@ -21,7 +21,12 @@ function shuffleArray(arr) {
   return copy;
 }
 
-export default function CatchGame({ items = [], childName = 'Teman', isSpeaking = false, onComplete }) {
+function formatSpoken(text, speechLang) {
+  if (!text) return '';
+  return speechLang === 'zh-CN' ? String(text).split(' ')[0] : String(text);
+}
+
+export default function CatchGame({ items = [], speechLang = 'en-US', childName = 'Teman', isSpeaking = false, onComplete }) {
   const [targets, setTargets] = useState([]);
   const [round, setRound] = useState(0);
   const [visibleItems, setVisibleItems] = useState([]);
@@ -44,13 +49,16 @@ export default function CatchGame({ items = [], childName = 'Teman', isSpeaking 
     setShakeId(null);
 
     playSparkle();
+    const spoken = formatSpoken(currentTarget.en, speechLang);
     speakSequence([
-      { text: `Catch the ${currentTarget.en}!`, lang: 'en-US', rate: 0.88 },
+      ...(speechLang === 'zh-CN'
+        ? [{ text: spoken, lang: 'zh-CN', rate: 0.85 }]
+        : [{ text: `Catch the ${spoken}!`, lang: 'en-US', rate: 0.88 }]),
       { text: `${childName}, tangkap ${currentTarget.idWord.toLowerCase()} yang bergerak!`, lang: 'id-ID', rate: 0.98 },
     ]);
 
     return () => stopSpeech();
-  }, [currentTarget, items]);
+  }, [currentTarget, items, speechLang, childName]);
 
   const handleCatch = useCallback(
     async (item) => {
@@ -65,7 +73,9 @@ export default function CatchGame({ items = [], childName = 'Teman', isSpeaking 
           setTimeout(() => setRound((r) => r + 1), 900);
         } else {
           await speakSequence([
-            { text: 'Awesome!', lang: 'en-US', rate: 0.92 },
+            ...(speechLang === 'zh-CN'
+              ? [{ text: '太棒了', lang: 'zh-CN', rate: 0.9 }]
+              : [{ text: 'Awesome!', lang: 'en-US', rate: 0.92 }]),
             { text: `Hebat ${childName}! Sekarang kita main cocokkan kartu yuk!`, lang: 'id-ID', rate: 0.98 },
           ]);
           if (onComplete) onComplete();

@@ -14,7 +14,12 @@ function shuffle(arr) {
 
 const TOTAL_ROUNDS = 3;
 
-export default function MemoryMatch({ items = [], childName = 'Teman', onComplete }) {
+function formatSpoken(text, speechLang) {
+  if (!text) return '';
+  return speechLang === 'zh-CN' ? String(text).split(' ')[0] : String(text);
+}
+
+export default function MemoryMatch({ items = [], speechLang = 'en-US', childName = 'Teman', onComplete }) {
   const [round, setRound] = useState(1);
   const [cards, setCards] = useState([]);
   const [flipped, setFlipped] = useState([]);
@@ -59,7 +64,7 @@ export default function MemoryMatch({ items = [], childName = 'Teman', onComplet
     playPop();
     const nextFlipped = [...flipped, card.uid];
     setFlipped(nextFlipped);
-    speak(card.en, { lang: 'en-US', rate: 0.85, pitch: 1.22 });
+    speak(formatSpoken(card.en, speechLang), { lang: speechLang, rate: 0.85, pitch: 1.22 });
 
     if (nextFlipped.length === 2) {
       setLocked(true);

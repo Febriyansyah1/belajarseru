@@ -192,7 +192,7 @@ function playCdnAudio(url, text, token, volume) {
 
     const timer = setTimeout(() => {
       if (audio.readyState === 0) finish(false);
-    }, 2800);
+    }, 1200);
 
     audio.onplay = () => {
       clearTimeout(timer);

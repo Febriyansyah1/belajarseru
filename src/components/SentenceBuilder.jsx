@@ -13,14 +13,31 @@ function shuffle(arr) {
   return copy;
 }
 
-function buildSentence(item) {
+function buildSentence(item, speechLang) {
+  if (speechLang === 'zh-CN') {
+    return String(item.en || '').split(' ')[0];
+  }
   if (item.sentence) return item.sentence;
   const word = item.en.trim();
   if (word.includes(' ')) return word;
   return `This is ${word}`;
 }
 
-export default function SentenceBuilder({ items = [], childName = 'Teman', onComplete }) {
+function tokenizeSentence(sentence, speechLang) {
+  if (!sentence) return [];
+  if (speechLang === 'zh-CN') {
+    const chars = Array.from(sentence.replace(/\s+/g, ''));
+    if (chars.length <= 5) return chars;
+    const chunks = [];
+    for (let i = 0; i < chars.length; i += 2) {
+      chunks.push(chars.slice(i, i + 2).join(''));
+    }
+    return chunks;
+  }
+  return sentence.split(/\s+/);
+}
+
+export default function SentenceBuilder({ items = [], speechLang = 'en-US', childName = 'Teman', onComplete }) {
   const [questions, setQuestions] = useState([]);
   const [qIndex, setQIndex] = useState(0);
   const [tiles, setTiles] = useState([]);
@@ -35,25 +52,25 @@ export default function SentenceBuilder({ items = [], childName = 'Teman', onCom
   }, [items]);
 
   const target = questions[qIndex] || null;
-  const targetSentence = target ? buildSentence(target) : '';
-  const words = targetSentence ? targetSentence.split(/\s+/) : [];
+  const targetSentence = target ? buildSentence(target, speechLang) : '';
+  const words = tokenizeSentence(targetSentence, speechLang);
 
   const playSentence2x = useCallback(() => {
     if (!targetSentence) return;
-    const wordByWord = targetSentence.split(/\s+/).map((w) => ({
+    const wordByWord = words.map((w) => ({
       text: w,
-      lang: 'en-US',
+      lang: speechLang,
       rate: 0.75,
       pitch: 1.22,
     }));
     speakSequence(
       [
         ...wordByWord,
-        { text: targetSentence, lang: 'en-US', rate: 0.78, pitch: 1.22 },
+        { text: targetSentence, lang: speechLang, rate: 0.78, pitch: 1.22 },
       ],
       380
     );
-  }, [targetSentence]);
+  }, [targetSentence, speechLang, words.join('|')]);
 
   useEffect(() => {
     if (!targetSentence) return undefined;
@@ -83,7 +100,7 @@ export default function SentenceBuilder({ items = [], childName = 'Teman', onCom
     setPickedIds(nextPicked);
 
     if (nextPicked.length < words.length) {
-      speak(tile.word, { lang: 'en-US', rate: 0.92, pitch: 1.22 });
+      speak(tile.word, { lang: speechLang, rate: 0.92, pitch: 1.22 });
       return;
     }
 
@@ -92,8 +109,8 @@ export default function SentenceBuilder({ items = [], childName = 'Teman', onCom
     confetti({ particleCount: 40, spread: 60, origin: { y: 0.65 } });
 
     await speakSequence([
-      { text: targetSentence, lang: 'en-US', rate: 0.82, pitch: 1.22 },
-      { text: targetSentence, lang: 'en-US', rate: 0.92, pitch: 1.22 },
+      { text: targetSentence, lang: speechLang, rate: 0.82, pitch: 1.22 },
+      { text: targetSentence, lang: speechLang, rate: 0.92, pitch: 1.22 },
       { text: `Hebat sekali, ${childName}!`, lang: 'id-ID', rate: 0.98, pitch: 1.22 },
     ]);
 

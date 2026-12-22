@@ -1,0 +1,367 @@
+{
+  "id": "coding-l1-24-balloon-cloud",
+  "category": "coding",
+  "levelNum": 1,
+  "series": "Seri 2",
+  "title": "Balon ke Awan",
+  "titleEn": "Balloon Cloud",
+  "introId": "Ayo bermain coding gambar Balon ke Awan!",
+  "theme": {
+    "heroEmoji": "🎈",
+    "heroName": "Balon",
+    "targetEmoji": "☁️",
+    "targetName": "Awan",
+    "obstacleEmoji": "⚡",
+    "collectibleEmoji": "🌈",
+    "bgGradient": "from-sky-100 via-amber-50 to-emerald-100"
+  },
+  "items": [
+    {
+      "id": "up",
+      "en": "Up",
+      "idWord": "Panah Atas",
+      "emoji": "⬆️",
+      "sfxType": "up",
+      "voiceHint": "Panah ke atas! Balon naik ke atas!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%86%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "down",
+      "en": "Down",
+      "idWord": "Panah Bawah",
+      "emoji": "⬇️",
+      "sfxType": "down",
+      "voiceHint": "Panah ke bawah! Balon turun ke bawah!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%87%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "right",
+      "en": "Right",
+      "idWord": "Panah Kanan",
+      "emoji": "➡️",
+      "sfxType": "right",
+      "voiceHint": "Panah ke kanan! Balon jalan ke kanan!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%9E%A1%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "left",
+      "en": "Left",
+      "idWord": "Panah Kiri",
+      "emoji": "⬅️",
+      "sfxType": "left",
+      "voiceHint": "Panah ke kiri! Balon jalan ke kiri!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%23ec4899'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%85%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "hero",
+      "en": "Balon",
+      "idWord": "Balon",
+      "emoji": "🎈",
+      "sfxType": "sparkle",
+      "voiceHint": "Ini Balon! Ayo bantu Balon jalan!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%8E%88%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "target",
+      "en": "Awan",
+      "idWord": "Awan",
+      "emoji": "☁️",
+      "sfxType": "star",
+      "voiceHint": "Ini Awan! Tujuan Balon ke sini!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef9c3'%20stroke%3D'%23eab308'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%98%81%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "logicChallenges": [
+    {
+      "id": "l1-pat-1",
+      "type": "pattern",
+      "question": "Gambar apa selanjutnya?",
+      "voicePrompt": "Lihat polanya! Gambar apa yang cocok di kotak tanda tanya?",
+      "sequence": [
+        {
+          "emoji": "⬆️"
+        },
+        {
+          "emoji": "➡️"
+        },
+        {
+          "emoji": "⬆️"
+        }
+      ],
+      "correctId": "b",
+      "options": [
+        {
+          "id": "b",
+          "emoji": "➡️"
+        },
+        {
+          "id": "a",
+          "emoji": "⬆️"
+        },
+        {
+          "id": "c",
+          "emoji": "⬇️"
+        }
+      ]
+    },
+    {
+      "id": "l1-cause-1",
+      "type": "cause",
+      "question": "Balon mau ke kanan, pilih panah mana?",
+      "voicePrompt": "Balon mau jalan ke sebelah kanan! Ketuk panah ke kanan!",
+      "sequence": [
+        {
+          "emoji": "🎈"
+        }
+      ],
+      "correctId": "right",
+      "options": [
+        {
+          "id": "right",
+          "emoji": "➡️",
+          "label": "Kanan"
+        },
+        {
+          "id": "left",
+          "emoji": "⬅️",
+          "label": "Kiri"
+        },
+        {
+          "id": "up",
+          "emoji": "⬆️",
+          "label": "Atas"
+        }
+      ]
+    },
+    {
+      "id": "l1-cause-2",
+      "type": "cause",
+      "question": "Jika hujan turun, kita pakai apa?",
+      "voicePrompt": "Hujan turun! Pilih gambar payung ya!",
+      "sequence": [
+        {
+          "emoji": "🌧️"
+        }
+      ],
+      "correctId": "umb",
+      "options": [
+        {
+          "id": "umb",
+          "emoji": "☂️",
+          "label": "Payung"
+        },
+        {
+          "id": "rock",
+          "emoji": "⚡",
+          "label": "Batu"
+        },
+        {
+          "id": "ice",
+          "emoji": "🍦",
+          "label": "Es Krim"
+        }
+      ]
+    }
+  ],
+  "mazes": [
+    {
+      "gridSize": 3,
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 2,
+        "c": 2
+      },
+      "obstacles": [
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 2
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "gridSize": 3,
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 2,
+        "c": 2
+      },
+      "obstacles": [
+        {
+          "r": 1,
+          "c": 1
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 1
+        }
+      ]
+    },
+    {
+      "gridSize": 3,
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 2,
+        "c": 2
+      },
+      "obstacles": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 0
+        }
+      ],
+      "stars": [
+        {
+          "r": 1,
+          "c": 2
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "topic": "Panah Atas",
+      "question": "Mana panah ke ATAS?",
+      "voicePrompt": "Mana panah ke atas? Ayo ketuk gambarnya!",
+      "visualPrompt": "⬆️ ?",
+      "correctId": "up",
+      "options": [
+        {
+          "id": "up",
+          "emoji": "⬆️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%86%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "down",
+          "emoji": "⬇️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%87%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "left",
+          "emoji": "⬅️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%23ec4899'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%85%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "right",
+          "emoji": "➡️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%9E%A1%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "topic": "Panah Kanan",
+      "question": "Balon mau ke Awan di sebelah kanan!",
+      "voicePrompt": "Balon mau jalan ke kanan! Ketuk panah ke kanan!",
+      "visualPrompt": "🎈 ➔ ☁️",
+      "correctId": "right",
+      "options": [
+        {
+          "id": "left",
+          "emoji": "⬅️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%23ec4899'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%85%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "right",
+          "emoji": "➡️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%9E%A1%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "up",
+          "emoji": "⬆️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%86%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "down",
+          "emoji": "⬇️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%87%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "topic": "Pola Gambar",
+      "question": "Mana yang cocok untuk melanjutkan pola?",
+      "voicePrompt": "Lihat polanya! Mana gambar yang cocok?",
+      "visualPrompt": "🎈 ☁️ 🎈 ?",
+      "correctId": "target",
+      "options": [
+        {
+          "id": "target",
+          "emoji": "☁️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef9c3'%20stroke%3D'%23eab308'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%98%81%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "hero",
+          "emoji": "🎈",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%8E%88%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "obs",
+          "emoji": "⚡",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fee2e2'%20stroke%3D'%23ef4444'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%9A%A1%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "moon",
+          "emoji": "🌙",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0e7ff'%20stroke%3D'%236366f1'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%8C%99%3C%2Ftext%3E%3C%2Fsvg%3E"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "topic": "Panah Bawah",
+      "question": "Mana panah ke BAWAH?",
+      "voicePrompt": "Satu lagi! Mana panah ke bawah?",
+      "visualPrompt": "⬇️ ?",
+      "correctId": "down",
+      "options": [
+        {
+          "id": "up",
+          "emoji": "⬆️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%86%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "right",
+          "emoji": "➡️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%9E%A1%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "down",
+          "emoji": "⬇️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%87%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        },
+        {
+          "id": "left",
+          "emoji": "⬅️",
+          "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%23ec4899'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%AC%85%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+        }
+      ]
+    }
+  ]
+}

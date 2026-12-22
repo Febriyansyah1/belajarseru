@@ -8,49 +8,57 @@
     {
       "id": "mandarin-m45-1",
       "en": "周末去哪里 Zhōumò qù nǎlǐ",
-      "idWord": "Akhir pekan mau ke mana?",
+      "idWord": "Akhir pekan mau ke mana? — Saya ingin pergi ke pantai.",
+      "reply": "我想去海边 Wǒ xiǎng qù hǎibiān",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%85</text></svg>"
     },
     {
       "id": "mandarin-m45-2",
-      "en": "我想去海边 Wǒ xiǎng qù hǎibiān",
-      "idWord": "Saya ingin ke pantai",
-      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%96%EF%B8%8F</text></svg>"
+      "en": "怎么去海边 Zěnme qù hǎibiān",
+      "idWord": "Bagaimana pergi ke pantai? — Kita pergi naik kereta.",
+      "reply": "我们坐火车去 Wǒmen zuò huǒchē qù",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%86</text></svg>"
     },
     {
       "id": "mandarin-m45-3",
-      "en": "我们坐飞机去 Wǒmen zuò fēijī qù",
-      "idWord": "Kita pergi naik pesawat",
+      "en": "我们坐飞机去吧 Wǒmen zuò fēijī qù ba",
+      "idWord": "Kita pergi naik pesawat yuk — Ide yang sangat bagus!",
+      "reply": "这个主意真好 Zhège zhǔyi zhēn hǎo",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9C%88%EF%B8%8F</text></svg>"
     },
     {
       "id": "mandarin-m45-4",
       "en": "记得带相机 Jìde dài xiàngjī",
-      "idWord": "Ingat bawa kamera",
+      "idWord": "Ingat bawa kamera — Sudah saya masukkan ke tas.",
+      "reply": "我已经放进包里了 Wǒ yǐjīng fàngjìn bāo lǐ le",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%B7</text></svg>"
     },
     {
       "id": "mandarin-m45-5",
       "en": "这里风景真美 Zhèlǐ fēngjǐng zhēn měi",
-      "idWord": "Pemandangan di sini indah sekali",
+      "idWord": "Pemandangan di sini indah sekali — Iya, udaranya juga segar!",
+      "reply": "是啊，空气也很清新 Shì a, kōngqì yě hěn qīngxīn",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%9E%EF%B8%8F</text></svg>"
     },
     {
       "id": "mandarin-m45-6",
-      "en": "拍一张照片 Pāi yì zhāng zhàopiàn",
-      "idWord": "Ayo ambil satu foto",
+      "en": "拍一张照片吧 Pāi yì zhāng zhàopiàn ba",
+      "idWord": "Ayo ambil satu foto — Ayo senyum: satu, dua, tiga!",
+      "reply": "笑一个：一二三 Xiào yígè: yī èr sān",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%B8</text></svg>"
     },
     {
       "id": "mandarin-m45-7",
-      "en": "玩得很开心 Wán de hěn kāixīn",
-      "idWord": "Bermain sangat gembira",
+      "en": "你玩得开心吗 Nǐ wán de kāixīn ma",
+      "idWord": "Apakah kamu senang bermain? — Saya sangat gembira!",
+      "reply": "我玩得非常开心 Wǒ wán de fēicháng kāixīn",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%89</text></svg>"
     },
     {
       "id": "mandarin-m45-8",
       "en": "准备出发吧 Zhǔnbèi chūfā ba",
-      "idWord": "Siap berangkat!",
+      "idWord": "Siap berangkat! — Ayo berangkat sekarang!",
+      "reply": "现在就出发 Xiànzài jiù chūfā",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%80</text></svg>"
     }
   ]

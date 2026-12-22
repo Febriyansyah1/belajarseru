@@ -1,0 +1,232 @@
+{
+  "id": "math-l2-22-add-2",
+  "category": "math",
+  "levelNum": 2,
+  "series": "Seri 2",
+  "title": "Tambah +2 Buah",
+  "titleEn": "Add +2",
+  "introId": "Ayo belajar Tambah +2 Buah dengan seru!",
+  "items": [
+    {
+      "id": "add-1",
+      "en": "2 + 2 = 4",
+      "idWord": "2 ditambah 2 sama dengan 4",
+      "voiceHint": "2 ditambah 2 sama dengan 4!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E2%2B2%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%204%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "add-2",
+      "en": "3 + 3 = 6",
+      "idWord": "3 ditambah 3 sama dengan 6",
+      "voiceHint": "3 ditambah 3 sama dengan 6!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E3%2B3%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%206%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "add-3",
+      "en": "4 + 1 = 5",
+      "idWord": "4 ditambah 1 sama dengan 5",
+      "voiceHint": "4 ditambah 1 sama dengan 5!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E4%2B1%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%205%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "add-4",
+      "en": "5 + 2 = 7",
+      "idWord": "5 ditambah 2 sama dengan 7",
+      "voiceHint": "5 ditambah 2 sama dengan 7!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E5%2B2%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%207%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "add-5",
+      "en": "6 + 3 = 9",
+      "idWord": "6 ditambah 3 sama dengan 9",
+      "voiceHint": "6 ditambah 3 sama dengan 9!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E6%2B3%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%209%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "add-6",
+      "en": "7 + 1 = 8",
+      "idWord": "7 ditambah 1 sama dengan 8",
+      "voiceHint": "7 ditambah 1 sama dengan 8!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E7%2B1%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%208%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-count",
+      "type": "tap-count",
+      "question": "Ketuk & hitung ada berapa 🍌?",
+      "voicePrompt": "Ayo ketuk semua gambar satu per satu, lalu pilih angkanya!",
+      "countItems": [
+        "🍌",
+        "🍌",
+        "🍌"
+      ],
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "3"
+        },
+        {
+          "id": "w1",
+          "label": "4"
+        },
+        {
+          "id": "w2",
+          "label": "2"
+        }
+      ]
+    },
+    {
+      "id": "act-calc",
+      "type": "calc",
+      "question": "3 🍌 ditambah 1 🍌 jadi berapa?",
+      "voicePrompt": "3 ditambah 1 sama dengan berapa?",
+      "visualTokens": [
+        {
+          "emoji": "🍌🍌🍌",
+          "sub": "3"
+        },
+        {
+          "text": "➕",
+          "bg": "bg-amber-100 border-amber-400"
+        },
+        {
+          "emoji": "🍌",
+          "sub": "1"
+        },
+        {
+          "text": "=",
+          "bg": "bg-emerald-100 border-emerald-400"
+        }
+      ],
+      "correctId": "ans",
+      "options": [
+        {
+          "id": "ans",
+          "label": "4"
+        },
+        {
+          "id": "w1",
+          "label": "6"
+        },
+        {
+          "id": "w2",
+          "label": "3"
+        }
+      ]
+    },
+    {
+      "id": "act-skip",
+      "type": "pattern",
+      "question": "Lanjutkan urutan angkanya!",
+      "voicePrompt": "Lihat urutan angkanya! Angka apa selanjutnya?",
+      "visualTokens": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "correctId": "8",
+      "options": [
+        {
+          "id": "8",
+          "label": "8"
+        },
+        {
+          "id": "7",
+          "label": "7"
+        },
+        {
+          "id": "10",
+          "label": "10"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mq1",
+      "topic": "Penjumlahan",
+      "question": "Berapa hasil 4 + 2?",
+      "voicePrompt": "Berapa 4 ditambah 2?",
+      "visualPrompt": "4 + 2 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "6"
+        },
+        {
+          "id": "w1",
+          "label": "7"
+        },
+        {
+          "id": "w2",
+          "label": "5"
+        },
+        {
+          "id": "w3",
+          "label": "8"
+        }
+      ]
+    },
+    {
+      "id": "mq2",
+      "topic": "Pengurangan",
+      "question": "Berapa hasil 8 - 2?",
+      "voicePrompt": "Berapa 8 dikurangi dua?",
+      "visualPrompt": "8 - 2 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "w1",
+          "label": "7"
+        },
+        {
+          "id": "ok",
+          "label": "6"
+        },
+        {
+          "id": "w2",
+          "label": "5"
+        },
+        {
+          "id": "w3",
+          "label": "10"
+        }
+      ]
+    },
+    {
+      "id": "mq3",
+      "topic": "Bandingkan",
+      "question": "Tanda apa yang tepat untuk 9 ___ 4?",
+      "voicePrompt": "Sembilan lebih besar atau lebih kecil dari empat?",
+      "visualPrompt": "9 ❓ 4",
+      "correctId": "gt",
+      "options": [
+        {
+          "id": "gt",
+          "label": "> (Lebih Besar)"
+        },
+        {
+          "id": "lt",
+          "label": "< (Lebih Kecil)"
+        },
+        {
+          "id": "eq",
+          "label": "= (Sama)"
+        },
+        {
+          "id": "plus",
+          "label": "+ (Tambah)"
+        }
+      ]
+    }
+  ]
+}

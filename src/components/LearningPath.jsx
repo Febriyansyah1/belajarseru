@@ -72,7 +72,10 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
 
         <div className="flex flex-col items-center gap-6 py-2">
           {selectedSeri.mods.map((mod, idx) => {
-            const idxInLevel = ((selectedSeri.seriNum || 1) - 1) * CHUNK_SIZE + idx;
+            const idxInLevel =
+              typeof selectedSeri.startIdx === 'number'
+                ? selectedSeri.startIdx + idx
+                : ((selectedSeri.seriNum || 1) - 1) * CHUNK_SIZE + idx;
             const isCompleted = completedModules.includes(mod.id);
             const isActive = mod.id === firstUncompletedId;
             const isLocked = !mod.comingSoon && !unlocked && idxInLevel >= 2;
@@ -155,11 +158,37 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
     <div className="w-full max-w-4xl mx-auto space-y-6 pb-8">
       {rawLevels.map(([levelTitle, levelMods], lvlIdx) => {
         const chunks = [];
-        for (let i = 0; i < levelMods.length; i += CHUNK_SIZE) {
-          chunks.push({
-            seriNum: Math.floor(i / CHUNK_SIZE) + 1,
-            mods: levelMods.slice(i, i + CHUNK_SIZE),
+        const useExplicitSeries =
+          (levelMods[0]?.category === 'coding' || levelMods[0]?.category === 'math') &&
+          levelMods.every((m) => Boolean(m.series));
+
+        if (useExplicitSeries) {
+          const bySeri = new Map();
+          levelMods.forEach((m, modIdx) => {
+            if (!bySeri.has(m.series)) {
+              bySeri.set(m.series, { startIdx: modIdx, mods: [] });
+            }
+            bySeri.get(m.series).mods.push(m);
           });
+          let sNum = 1;
+          bySeri.forEach((val, key) => {
+            chunks.push({
+              seriNum: sNum,
+              seriLabel: key,
+              startIdx: val.startIdx,
+              mods: val.mods,
+            });
+            sNum += 1;
+          });
+        } else {
+          for (let i = 0; i < levelMods.length; i += CHUNK_SIZE) {
+            chunks.push({
+              seriNum: Math.floor(i / CHUNK_SIZE) + 1,
+              seriLabel: `Seri ${Math.floor(i / CHUNK_SIZE) + 1}`,
+              startIdx: i,
+              mods: levelMods.slice(i, i + CHUNK_SIZE),
+            });
+          }
         }
 
         return (
@@ -188,7 +217,8 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
                       setSelectedSeri({
                         levelTitle,
                         seriNum: chunk.seriNum,
-                        seriLabel: `Seri ${chunk.seriNum}`,
+                        startIdx: chunk.startIdx,
+                        seriLabel: chunk.seriLabel || `Seri ${chunk.seriNum}`,
                         mods: chunk.mods,
                       });
                     }}

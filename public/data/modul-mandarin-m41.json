@@ -8,49 +8,57 @@
     {
       "id": "mandarin-m41-1",
       "en": "这个多少钱 Zhège duōshao qián",
-      "idWord": "Berapa harga ini?",
+      "idWord": "Berapa harga ini? — Harganya sepuluh yuan.",
+      "reply": "十块钱 Shí kuài qián",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%B7%EF%B8%8F</text></svg>"
     },
     {
       "id": "mandarin-m41-2",
       "en": "太贵了 Tài guì le",
-      "idWord": "Terlalu mahal",
+      "idWord": "Terlalu mahal — Bisa lebih murah sedikit.",
+      "reply": "可以便宜一点 Kěyǐ piányi yìdiǎn",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%B0</text></svg>"
     },
     {
       "id": "mandarin-m41-3",
-      "en": "便宜一点 Piányi yìdiǎn",
-      "idWord": "Lebih murah sedikit",
-      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
+      "en": "有大一点的吗 Yǒu dà yìdiǎn de ma",
+      "idWord": "Ada yang lebih besar? — Ada, silakan lihat yang ini.",
+      "reply": "有，请看这个 Yǒu, qǐng kàn zhège",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%95</text></svg>"
     },
     {
       "id": "mandarin-m41-4",
       "en": "我要买这个 Wǒ yào mǎi zhège",
-      "idWord": "Saya mau beli ini",
+      "idWord": "Saya mau beli ini — Baik, totalnya dua puluh yuan.",
+      "reply": "好的，一共二十块 Hǎode, yígòng èrshí kuài",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9B%92</text></svg>"
     },
     {
       "id": "mandarin-m41-5",
       "en": "有别的颜色吗 Yǒu biéde yánsè ma",
-      "idWord": "Ada warna lain?",
+      "idWord": "Ada warna lain? — Ada warna merah dan biru.",
+      "reply": "有红色和蓝色 Yǒu hóngsè hé lánsè",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%A8</text></svg>"
     },
     {
       "id": "mandarin-m41-6",
       "en": "给你钱 Gěi nǐ qián",
-      "idWord": "Ini uangnya",
+      "idWord": "Ini uangnya — Terima kasih, ini kembaliannya.",
+      "reply": "谢谢，这是找零 Xièxie, zhè shì zhǎolíng",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%B5</text></svg>"
     },
     {
       "id": "mandarin-m41-7",
       "en": "谢谢光临 Xièxie guānglín",
-      "idWord": "Terima kasih sudah berkunjung",
+      "idWord": "Terima kasih sudah berkunjung — Sama-sama, sampai jumpa!",
+      "reply": "不客气，再见 Bú kèqi, zàijiàn",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%8A</text></svg>"
     },
     {
       "id": "mandarin-m41-8",
       "en": "请给我袋子 Qǐng gěi wǒ dàizi",
-      "idWord": "Tolong beri kantong",
+      "idWord": "Tolong beri kantong — Ini kantongnya, silakan.",
+      "reply": "好的，给你 Hǎode, gěi nǐ",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9B%8D%EF%B8%8F</text></svg>"
     }
   ]

@@ -3,7 +3,7 @@ import { Volume2, Eye, EyeOff, ArrowRight } from 'lucide-react';
 import { playPop, playDing } from '../utils/sfx';
 import { speak, stopSpeech } from '../utils/speech';
 
-export default function StoryLearn({ items = [], childName = 'Teman', onAllLearned }) {
+export default function StoryLearn({ items = [], speechLang = 'en-US', childName = 'Teman', onAllLearned }) {
   const storyItems = items.slice(0, 4);
   const [activeIdx, setActiveIdx] = useState(-1);
   const [showMeaning, setShowMeaning] = useState(false);
@@ -20,8 +20,11 @@ export default function StoryLearn({ items = [], childName = 'Teman', onAllLearn
     stopSpeech();
     for (let i = 0; i < storyItems.length; i += 1) {
       setActiveIdx(i);
-      const line = storyItems[i].sentence || `${storyItems[i].en} means ${storyItems[i].idWord}.`;
-      await speak(line, { lang: 'en-US', rate: 0.76, pitch: 1.2 });
+      const line =
+        speechLang === 'zh-CN'
+          ? String(storyItems[i].en || '').split(' ')[0]
+          : storyItems[i].sentence || `${storyItems[i].en} means ${storyItems[i].idWord}.`;
+      await speak(line, { lang: speechLang, rate: 0.76, pitch: 1.2 });
       await new Promise((r) => setTimeout(r, 500));
     }
     setActiveIdx(-1);

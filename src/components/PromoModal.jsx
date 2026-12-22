@@ -113,7 +113,11 @@ export default function PromoModal({ isOpen, onClose, childName = 'Si Kecil' }) 
                 </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
                   <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
-                  <span><strong>Angka, Logika &amp; Coding Anak</strong> (Gratis akses modul baru saat rilis!)</span>
+                  <span><strong>Angka &amp; Logika</strong> (240 tema Level Dasar–Kompleks + Game Berhitung!)</span>
+                </div>
+                <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                  <span><strong>Coding Anak</strong> (384 tema Level Dasar–Kompleks + 6 Game Robot D-Pad!)</span>
                 </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-indigo-800 bg-indigo-50/80 border border-indigo-200 rounded-xl p-2">
                   <Sparkles className="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" />

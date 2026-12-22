@@ -12,7 +12,7 @@ function shuffle(arr) {
   return copy;
 }
 
-export default function FillBlank({ items = [], childName = 'Teman', onComplete }) {
+export default function FillBlank({ items = [], speechLang = 'en-US', childName = 'Teman', onComplete }) {
   const [questions, setQuestions] = useState([]);
   const [qIndex, setQIndex] = useState(0);
   const [options, setOptions] = useState([]);
@@ -48,7 +48,11 @@ export default function FillBlank({ items = [], childName = 'Teman', onComplete 
       playDing();
       confetti({ particleCount: 40, spread: 60, origin: { y: 0.65 } });
       await speakSequence([
-        { text: `This is ${target.en}`, lang: 'en-US', rate: 0.88 },
+        {
+          text: speechLang === 'zh-CN' ? String(target.en).split(' ')[0] : `This is ${target.en}`,
+          lang: speechLang,
+          rate: 0.88,
+        },
         { text: `Keren ${childName}!`, lang: 'id-ID', rate: 0.98 },
       ]);
       if (qIndex + 1 < questions.length) {
@@ -76,7 +80,7 @@ export default function FillBlank({ items = [], childName = 'Teman', onComplete 
       <div className="bg-white rounded-3xl border-4 border-teal-400 border-b-8 p-5 mb-6 shadow-md">
         <img src={target.image} alt={target.en} className="w-20 h-20 mx-auto mb-2 object-contain" />
         <div className="text-xl sm:text-2xl font-bold text-slate-800">
-          This is{' '}
+          {speechLang === 'zh-CN' ? 'Pilih kalimat:' : 'This is'}{' '}
           <span
             className={`inline-block px-3 py-0.5 rounded-xl border-2 ${
               filled

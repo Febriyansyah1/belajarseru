@@ -1,0 +1,250 @@
+{
+  "id": "math-l3-16-multiply-by-4",
+  "category": "math",
+  "levelNum": 3,
+  "series": "Seri 1",
+  "title": "Perkalian 4 (×4)",
+  "titleEn": "Multiply by 4",
+  "introId": "Ayo belajar Perkalian 4 (×4) dengan seru!",
+  "items": [
+    {
+      "id": "mul-1",
+      "en": "4 × 1 = 4",
+      "idWord": "4 kali 1 sama dengan 4",
+      "voiceHint": "4 dikali 1 sama dengan 4!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E4%C3%971%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%204%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "mul-2",
+      "en": "4 × 2 = 8",
+      "idWord": "4 kali 2 sama dengan 8",
+      "voiceHint": "4 dikali 2 sama dengan 8!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E4%C3%972%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%208%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "mul-3",
+      "en": "4 × 3 = 12",
+      "idWord": "4 kali 3 sama dengan 12",
+      "voiceHint": "4 dikali 3 sama dengan 12!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E4%C3%973%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%2012%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "mul-4",
+      "en": "4 × 4 = 16",
+      "idWord": "4 kali 4 sama dengan 16",
+      "voiceHint": "4 dikali 4 sama dengan 16!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E4%C3%974%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%2016%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "mul-5",
+      "en": "4 × 5 = 20",
+      "idWord": "4 kali 5 sama dengan 20",
+      "voiceHint": "4 dikali 5 sama dengan 20!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E4%C3%975%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%2020%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "mul-6",
+      "en": "4 × 6 = 24",
+      "idWord": "4 kali 6 sama dengan 24",
+      "voiceHint": "4 dikali 6 sama dengan 24!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E4%C3%976%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E%3D%2024%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-l3-mul",
+      "type": "calc",
+      "question": "Ada 3 kelompok, masing-masing 4 🚗. Totalnya?",
+      "voicePrompt": "Tiga kali 4 sama dengan berapa?",
+      "visualTokens": [
+        {
+          "text": "4",
+          "sub": "Isi"
+        },
+        {
+          "text": "✖️",
+          "bg": "bg-purple-100 border-purple-400"
+        },
+        {
+          "text": "3",
+          "sub": "Kelompok"
+        },
+        {
+          "text": "=",
+          "bg": "bg-emerald-100 border-emerald-400"
+        }
+      ],
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "12"
+        },
+        {
+          "id": "w1",
+          "label": "14"
+        },
+        {
+          "id": "w2",
+          "label": "7"
+        }
+      ]
+    },
+    {
+      "id": "act-l3-mys",
+      "type": "calc",
+      "question": "Tebak angka misterius: ? + 4 = 12",
+      "voicePrompt": "Angka berapa ditambah empat sama dengan dua belas?",
+      "visualTokens": [
+        {
+          "text": "?",
+          "bg": "bg-amber-100 border-amber-400"
+        },
+        {
+          "text": "+"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "="
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "hideQuestionBox": true,
+      "correctId": "8",
+      "options": [
+        {
+          "id": "8",
+          "label": "8"
+        },
+        {
+          "id": "6",
+          "label": "6"
+        },
+        {
+          "id": "16",
+          "label": "16"
+        }
+      ]
+    },
+    {
+      "id": "act-l3-pat",
+      "type": "pattern",
+      "question": "Pola loncat +3: 3, 6, 9, ...?",
+      "voicePrompt": "Tiga, enam, sembilan! Angka apa selanjutnya?",
+      "visualTokens": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "9"
+        }
+      ],
+      "correctId": "12",
+      "options": [
+        {
+          "id": "12",
+          "label": "12"
+        },
+        {
+          "id": "10",
+          "label": "10"
+        },
+        {
+          "id": "15",
+          "label": "15"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mq1",
+      "topic": "Perkalian",
+      "question": "Berapa hasil 5 × 4?",
+      "voicePrompt": "Berapa 5 dikali empat?",
+      "visualPrompt": "5 × 4 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "20"
+        },
+        {
+          "id": "w1",
+          "label": "22"
+        },
+        {
+          "id": "w2",
+          "label": "9"
+        },
+        {
+          "id": "w3",
+          "label": "15"
+        }
+      ]
+    },
+    {
+      "id": "mq2",
+      "topic": "Pembagian",
+      "question": "Berapa hasil 12 ÷ 3?",
+      "voicePrompt": "Dua belas dibagi tiga sama dengan berapa?",
+      "visualPrompt": "12 ÷ 3 = ?",
+      "correctId": "4",
+      "options": [
+        {
+          "id": "4",
+          "label": "4"
+        },
+        {
+          "id": "3",
+          "label": "3"
+        },
+        {
+          "id": "6",
+          "label": "6"
+        },
+        {
+          "id": "9",
+          "label": "9"
+        }
+      ]
+    },
+    {
+      "id": "mq3",
+      "topic": "Pecahan",
+      "question": "Satu kue dipotong 2 sama besar. Tiap bagian bernilai?",
+      "voicePrompt": "Satu kue dipotong dua sama besar. Tiap bagian disebut apa?",
+      "visualPrompt": "🎂 ÷ 2 = ?",
+      "correctId": "half",
+      "options": [
+        {
+          "id": "half",
+          "emoji": "🌓",
+          "label": "1/2 (Setengah)"
+        },
+        {
+          "id": "q",
+          "emoji": "🍰",
+          "label": "1/4 (Seperempat)"
+        },
+        {
+          "id": "two",
+          "emoji": "🎂",
+          "label": "2 Utuh"
+        },
+        {
+          "id": "zero",
+          "emoji": "0️⃣",
+          "label": "0"
+        }
+      ]
+    }
+  ]
+}

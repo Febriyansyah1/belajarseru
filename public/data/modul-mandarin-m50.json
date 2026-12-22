@@ -53,5 +53,40 @@
       "idWord": "Bumi yang hijau",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%8E</text></svg>"
     }
+  ],
+  "grammar": [
+    {
+      "prompt": "我 ___ 每天努力学习。(Saya setiap hari belajar dengan giat)",
+      "answer": "会 huì",
+      "options": [
+        "会 huì",
+        "的 de",
+        "吗 ma",
+        "了 le"
+      ],
+      "tip": "Tips: \"会 (huì)\" menyatakan akan/bisa melakukan sesuatu dengan tekun."
+    },
+    {
+      "prompt": "我们一起保护美丽 ___ 地球。(Kita bersama menjaga bumi yang indah)",
+      "answer": "的 de",
+      "options": [
+        "的 de",
+        "吗 ma",
+        "呢 ne",
+        "不 bù"
+      ],
+      "tip": "Tips: \"的 (de)\" menghubungkan kata sifat (美丽) dengan kata benda (地球)."
+    },
+    {
+      "prompt": "大家合作，终于成功 ___！(Semua bekerja sama, akhirnya berhasil!)",
+      "answer": "了 le",
+      "options": [
+        "了 le",
+        "吗 ma",
+        "谁 shéi",
+        "哪 nǎ"
+      ],
+      "tip": "Tips: \"了 (le)\" menandakan kejadian yang sudah berhasil terjadi."
+    }
   ]
 }

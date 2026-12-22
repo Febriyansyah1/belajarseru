@@ -7,50 +7,58 @@
   "items": [
     {
       "id": "mandarin-m43-1",
-      "en": "喂你好 Wéi nǐhǎo",
-      "idWord": "Halo (di telepon)",
+      "en": "喂，你好 Wéi, nǐhǎo",
+      "idWord": "Halo (di telepon) — Halo, siapa ini?",
+      "reply": "你好，请问哪位 Nǐhǎo, qǐngwèn nǎ wèi",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%9E</text></svg>"
     },
     {
       "id": "mandarin-m43-2",
       "en": "请问你是谁 Qǐngwèn nǐ shì shéi",
-      "idWord": "Maaf, dengan siapa ini?",
+      "idWord": "Maaf, dengan siapa ini? — Saya adalah Xiaoming.",
+      "reply": "我是小明 Wǒ shì Xiǎomíng",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%97%A3%EF%B8%8F</text></svg>"
     },
     {
       "id": "mandarin-m43-3",
-      "en": "等一下 Děng yíxià",
-      "idWord": "Tunggu sebentar",
+      "en": "爸爸在家吗 Bàba zài jiā ma",
+      "idWord": "Apakah ayah ada di rumah? — Tunggu sebentar, saya panggilkan.",
+      "reply": "等一下，我叫他 Děng yíxià, wǒ jiào tā",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%B3</text></svg>"
     },
     {
       "id": "mandarin-m43-4",
-      "en": "他不在家 Tā bú zài jiā",
-      "idWord": "Dia sedang tidak di rumah",
+      "en": "妈妈不在家 Māma bú zài jiā",
+      "idWord": "Ibu sedang tidak di rumah — Baik, nanti saya telepon lagi.",
+      "reply": "好的，我晚点再打 Hǎode, wǒ wǎndiǎn zài dǎ",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%A0</text></svg>"
     },
     {
       "id": "mandarin-m43-5",
       "en": "一会儿见 Yíhuìr jiàn",
-      "idWord": "Sampai ketemu sebentar lagi",
+      "idWord": "Sampai ketemu sebentar lagi — Oke, hati-hati di jalan!",
+      "reply": "好的，路上小心 Hǎode, lùshang xiǎoxīn",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%8B</text></svg>"
     },
     {
       "id": "mandarin-m43-6",
       "en": "听得见吗 Tīngdejiàn ma",
-      "idWord": "Apakah terdengar?",
+      "idWord": "Apakah terdengar? — Terdengar sangat jelas!",
+      "reply": "听得很清楚 Tīngde hěn qīngchu",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%82</text></svg>"
     },
     {
       "id": "mandarin-m43-7",
       "en": "声音太小了 Shēngyīn tài xiǎo le",
-      "idWord": "Suaranya terlalu pelan",
+      "idWord": "Suaranya terlalu pelan — Maaf, saya bicara lebih keras.",
+      "reply": "抱歉，我大声一点 Bàoqiàn, wǒ dàshēng yìdiǎn",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%94%89</text></svg>"
     },
     {
       "id": "mandarin-m43-8",
       "en": "再见拜拜 Zàijiàn bàibai",
-      "idWord": "Sampai jumpa bye-bye",
+      "idWord": "Sampai jumpa bye-bye — Bye-bye!",
+      "reply": "拜拜 Bàibai",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%8B</text></svg>"
     }
   ]

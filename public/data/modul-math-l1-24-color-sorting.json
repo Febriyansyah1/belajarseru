@@ -1,0 +1,229 @@
+{
+  "id": "math-l1-24-color-sorting",
+  "category": "math",
+  "levelNum": 1,
+  "series": "Seri 2",
+  "title": "Kelompok Warna Cerah",
+  "titleEn": "Color Sorting",
+  "introId": "Ayo belajar Kelompok Warna Cerah dengan seru!",
+  "items": [
+    {
+      "id": "lg-0",
+      "en": "Kelompok Warna Cerah",
+      "idWord": "Konsep utama tema ini",
+      "voiceHint": "Kelompok Warna Cerah! Konsep utama tema ini!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%8E%A8%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EKelompok%20W%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "lg-1",
+      "en": "Contoh Benda",
+      "idWord": "Hitung dan amati polanya",
+      "voiceHint": "Contoh Benda! Hitung dan amati polanya!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%94%B4%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EContoh%20Ben%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "lg-2",
+      "en": "Amati Pola",
+      "idWord": "Lihat urutan dengan teliti",
+      "voiceHint": "Amati Pola! Lihat urutan dengan teliti!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%94%8D%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAmati%20Pola%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "lg-3",
+      "en": "Bandingkan",
+      "idWord": "Mana yang lebih besar atau sama?",
+      "voiceHint": "Bandingkan! Mana yang lebih besar atau sama?!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%E2%9A%96%EF%B8%8F%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EBandingkan%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "lg-4",
+      "en": "Hubungkan",
+      "idWord": "Cocokkan pasangan yang tepat",
+      "voiceHint": "Hubungkan! Cocokkan pasangan yang tepat!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%A7%A9%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EHubungkan%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "lg-5",
+      "en": "Siap Tantangan",
+      "idWord": "Ayo pecahkan teka-tekinya!",
+      "voiceHint": "Siap Tantangan! Ayo pecahkan teka-tekinya!!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%8F%86%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3ESiap%20Tanta%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-count",
+      "type": "tap-count",
+      "question": "Ketuk & hitung ada berapa 🔴?",
+      "voicePrompt": "Ayo ketuk semua gambar satu per satu, lalu pilih angkanya!",
+      "countItems": [
+        "🔴",
+        "🔴",
+        "🔴",
+        "🔴",
+        "🔴"
+      ],
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "5"
+        },
+        {
+          "id": "w1",
+          "label": "6"
+        },
+        {
+          "id": "w2",
+          "label": "4"
+        }
+      ]
+    },
+    {
+      "id": "act-compare",
+      "type": "compare",
+      "hideQuestionBox": true,
+      "question": "Mana 🔴 yang LEBIH BANYAK?",
+      "voicePrompt": "Lihat gambarnya! Kelompok mana yang lebih banyak?",
+      "visualTokens": [
+        {
+          "emoji": "🔴",
+          "sub": "Bandingkan"
+        },
+        {
+          "text": "VS",
+          "bg": "bg-amber-100 border-amber-400"
+        }
+      ],
+      "correctId": "more",
+      "options": [
+        {
+          "id": "more",
+          "emoji": "🔴🔴🔴🔴",
+          "label": "4 (Lebih Banyak)"
+        },
+        {
+          "id": "less",
+          "emoji": "🔴🔴",
+          "label": "2 (Sedikit)"
+        }
+      ]
+    },
+    {
+      "id": "act-pat",
+      "type": "pattern",
+      "question": "Lanjutkan polanya! Gambar apa selanjutnya?",
+      "voicePrompt": "Lihat polanya! Gambar apa yang cocok di kotak tanda tanya?",
+      "visualTokens": [
+        {
+          "emoji": "🔴"
+        },
+        {
+          "emoji": "⭐"
+        },
+        {
+          "emoji": "🔴"
+        }
+      ],
+      "correctId": "star",
+      "options": [
+        {
+          "id": "star",
+          "emoji": "⭐"
+        },
+        {
+          "id": "obj",
+          "emoji": "🔴"
+        },
+        {
+          "id": "moon",
+          "emoji": "🌙"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mq1",
+      "topic": "Hitung 4",
+      "question": "Mana yang berjumlah 4?",
+      "voicePrompt": "Ketuk gambar yang jumlahnya 4!",
+      "visualPrompt": "4 = ?",
+      "correctId": "c1",
+      "options": [
+        {
+          "id": "c1",
+          "emoji": "🔴🔴🔴🔴",
+          "label": "4"
+        },
+        {
+          "id": "w1",
+          "emoji": "🔴🔴🔴🔴🔴🔴",
+          "label": "6"
+        },
+        {
+          "id": "w2",
+          "emoji": "🔴",
+          "label": "1"
+        },
+        {
+          "id": "w3",
+          "emoji": "🔴🔴🔴🔴🔴🔴🔴",
+          "label": "7"
+        }
+      ]
+    },
+    {
+      "id": "mq2",
+      "topic": "Lebih Banyak",
+      "question": "Mana kelompok yang PALING BANYAK?",
+      "voicePrompt": "Ketuk gambar yang paling banyak ya!",
+      "visualPrompt": "Mana terbanyak?",
+      "correctId": "most",
+      "options": [
+        {
+          "id": "a",
+          "emoji": "🔴"
+        },
+        {
+          "id": "most",
+          "emoji": "🔴🔴🔴🔴🔴"
+        },
+        {
+          "id": "b",
+          "emoji": "🔴🔴"
+        },
+        {
+          "id": "c",
+          "emoji": "🔴🔴🔴"
+        }
+      ]
+    },
+    {
+      "id": "mq3",
+      "topic": "Angka Sesuai",
+      "question": "Ada 5 🔴, mana angkanya?",
+      "voicePrompt": "Hitung gambarnya lalu ketuk angka yang tepat!",
+      "visualPrompt": "🔴🔴🔴🔴🔴",
+      "correctId": "ans",
+      "options": [
+        {
+          "id": "ans",
+          "label": "5"
+        },
+        {
+          "id": "x1",
+          "label": "6"
+        },
+        {
+          "id": "x2",
+          "label": "4"
+        },
+        {
+          "id": "x3",
+          "label": "8"
+        }
+      ]
+    }
+  ]
+}

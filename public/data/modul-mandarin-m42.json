@@ -8,49 +8,57 @@
     {
       "id": "mandarin-m42-1",
       "en": "请问洗手间在哪 Qǐngwèn xǐshǒujiān zài nǎ",
-      "idWord": "Permisi, di mana toilet?",
+      "idWord": "Permisi, di mana toilet? — Di sebelah kanan sana.",
+      "reply": "就在右边 Jiù zài yòubiān",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9A%BB</text></svg>"
     },
     {
       "id": "mandarin-m42-2",
       "en": "一直往前走 Yìzhí wǎng qián zǒu",
-      "idWord": "Jalan lurus ke depan",
+      "idWord": "Jalan lurus ke depan — Baik, terima kasih banyak!",
+      "reply": "好的，非常感谢 Hǎode, fēicháng gǎnxiè",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%AC%86%EF%B8%8F</text></svg>"
     },
     {
       "id": "mandarin-m42-3",
-      "en": "向左转 Xiàng zuǒ zhuǎn",
-      "idWord": "Belok ke kiri",
+      "en": "请问怎么去公园 Qǐngwèn zěnme qù gōngyuán",
+      "idWord": "Permisi, bagaimana ke taman? — Belok ke kiri di depan.",
+      "reply": "前面向左转 Qiánmiàn xiàng zuǒ zhuǎn",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%AC%85%EF%B8%8F</text></svg>"
     },
     {
       "id": "mandarin-m42-4",
-      "en": "向右转 Xiàng yòu zhuǎn",
-      "idWord": "Belok ke kanan",
+      "en": "向右转吗 Xiàng yòu zhuǎn ma",
+      "idWord": "Belok ke kanan ya? — Benar, lalu jalan lurus.",
+      "reply": "对，然后直走 Duì, ránhòu zhí zǒu",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%9E%A1%EF%B8%8F</text></svg>"
     },
     {
       "id": "mandarin-m42-5",
-      "en": "离这里很近 Lí zhèlǐ hěn jìn",
-      "idWord": "Sangat dekat dari sini",
+      "en": "离这里近吗 Lí zhèlǐ jìn ma",
+      "idWord": "Apakah dekat dari sini? — Sangat dekat, jalan lima menit.",
+      "reply": "很近，走五分钟 Hěn jìn, zǒu wǔ fēnzhōng",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%8D</text></svg>"
     },
     {
       "id": "mandarin-m42-6",
-      "en": "离这里很远 Lí zhèlǐ hěn yuǎn",
-      "idWord": "Sangat jauh dari sini",
+      "en": "图书馆远不远 Túshūguǎn yuǎn bu yuǎn",
+      "idWord": "Perpustakaan jauh tidak? — Tidak jauh, ada di seberang jalan.",
+      "reply": "不远，在马路对面 Bù yuǎn, zài mǎlù duìmiàn",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%97%BA%EF%B8%8F</text></svg>"
     },
     {
       "id": "mandarin-m42-7",
       "en": "怎么去学校 Zěnme qù xuéxiào",
-      "idWord": "Bagaimana cara ke sekolah?",
+      "idWord": "Bagaimana cara ke sekolah? — Bisa naik bus nomor dua.",
+      "reply": "坐二路公交车 Zuò èr lù gōngjiāochē",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%AB</text></svg>"
     },
     {
       "id": "mandarin-m42-8",
-      "en": "不客气 Bú kèqi",
-      "idWord": "Sama-sama",
+      "en": "谢谢你的帮忙 Xièxie nǐ de bāngmáng",
+      "idWord": "Terima kasih bantuannya — Sama-sama!",
+      "reply": "不客气 Bú kèqi",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%8A</text></svg>"
     }
   ]

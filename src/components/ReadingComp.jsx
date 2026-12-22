@@ -12,7 +12,7 @@ function shuffle(arr) {
   return copy;
 }
 
-export default function ReadingComp({ items = [], childName = 'Teman', onComplete }) {
+export default function ReadingComp({ items = [], speechLang = 'en-US', childName = 'Teman', onComplete }) {
   const [questions, setQuestions] = useState([]);
   const [qIndex, setQIndex] = useState(0);
   const [options, setOptions] = useState([]);
@@ -42,7 +42,11 @@ export default function ReadingComp({ items = [], childName = 'Teman', onComplet
       setLocked(true);
       playDing();
       confetti({ particleCount: 40, spread: 60, origin: { y: 0.65 } });
-      await speakSequence([{ text: `Awesome ${childName}!`, lang: 'en-US', rate: 0.82 }]);
+      await speakSequence([
+        speechLang === 'zh-CN'
+          ? { text: `Hebat ${childName}!`, lang: 'id-ID', rate: 0.95 }
+          : { text: `Awesome ${childName}!`, lang: 'en-US', rate: 0.82 },
+      ]);
       if (qIndex + 1 < questions.length) {
         setQIndex((prev) => prev + 1);
       } else if (onComplete) {

@@ -12,7 +12,12 @@ function shuffle(arr) {
   return copy;
 }
 
-export default function ShadowMatch({ items = [], childName = 'Teman', onComplete }) {
+function formatSpoken(text, speechLang) {
+  if (!text) return '';
+  return speechLang === 'zh-CN' ? String(text).split(' ')[0] : String(text);
+}
+
+export default function ShadowMatch({ items = [], speechLang = 'en-US', childName = 'Teman', onComplete }) {
   const [questions, setQuestions] = useState([]);
   const [qIndex, setQIndex] = useState(0);
   const [options, setOptions] = useState([]);
@@ -34,13 +39,16 @@ export default function ShadowMatch({ items = [], childName = 'Teman', onComplet
     setLocked(false);
     setShakeId(null);
 
+    const spoken = formatSpoken(target.en, speechLang);
     speakSequence([
-      { text: `Find the shadow of ${target.en}!`, lang: 'en-US', rate: 0.88 },
+      ...(speechLang === 'zh-CN'
+        ? [{ text: spoken, lang: 'zh-CN', rate: 0.85 }]
+        : [{ text: `Find the shadow of ${spoken}!`, lang: 'en-US', rate: 0.88 }]),
       { text: `${childName}, cari bayangan ${target.idWord.toLowerCase()}!`, lang: 'id-ID', rate: 0.95 },
     ]);
 
     return () => stopSpeech();
-  }, [target, items, childName]);
+  }, [target, items, childName, speechLang]);
 
   const handlePick = (opt) => {
     if (locked || !target) return;

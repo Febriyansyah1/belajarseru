@@ -1,0 +1,225 @@
+{
+  "id": "math-l2-1-numbers-11-15",
+  "category": "math",
+  "levelNum": 2,
+  "series": "Seri 1",
+  "title": "Kenal Angka 11–15",
+  "titleEn": "Numbers 11-15",
+  "introId": "Ayo belajar Kenal Angka 11–15 dengan seru!",
+  "items": [
+    {
+      "id": "n-1",
+      "en": "11",
+      "idWord": "Sebelas (11 ⭐)",
+      "voiceHint": "Angka 11! Mari hitung: Sebelas!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E11%20%E2%AD%90%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%2011%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-2",
+      "en": "12",
+      "idWord": "Dua Belas (12 ⭐)",
+      "voiceHint": "Angka 12! Mari hitung: Dua Belas!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E12%20%E2%AD%90%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%2012%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-3",
+      "en": "13",
+      "idWord": "Tiga Belas (13 ⭐)",
+      "voiceHint": "Angka 13! Mari hitung: Tiga Belas!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E13%20%E2%AD%90%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%2013%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-4",
+      "en": "14",
+      "idWord": "Empat Belas (14 ⭐)",
+      "voiceHint": "Angka 14! Mari hitung: Empat Belas!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E14%20%E2%AD%90%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%2014%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-5",
+      "en": "15",
+      "idWord": "Lima Belas (15 ⭐)",
+      "voiceHint": "Angka 15! Mari hitung: Lima Belas!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'36'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E15%20%E2%AD%90%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%2015%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-count",
+      "type": "tap-count",
+      "question": "Ketuk & hitung ada berapa ⭐?",
+      "voicePrompt": "Ayo ketuk semua gambar satu per satu, lalu pilih angkanya!",
+      "countItems": [
+        "⭐",
+        "⭐",
+        "⭐"
+      ],
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "3"
+        },
+        {
+          "id": "w1",
+          "label": "4"
+        },
+        {
+          "id": "w2",
+          "label": "2"
+        }
+      ]
+    },
+    {
+      "id": "act-calc",
+      "type": "calc",
+      "question": "2 ⭐ ditambah 1 ⭐ jadi berapa?",
+      "voicePrompt": "2 ditambah 1 sama dengan berapa?",
+      "visualTokens": [
+        {
+          "emoji": "⭐⭐",
+          "sub": "2"
+        },
+        {
+          "text": "➕",
+          "bg": "bg-amber-100 border-amber-400"
+        },
+        {
+          "emoji": "⭐",
+          "sub": "1"
+        },
+        {
+          "text": "=",
+          "bg": "bg-emerald-100 border-emerald-400"
+        }
+      ],
+      "correctId": "ans",
+      "options": [
+        {
+          "id": "ans",
+          "label": "3"
+        },
+        {
+          "id": "w1",
+          "label": "5"
+        },
+        {
+          "id": "w2",
+          "label": "2"
+        }
+      ]
+    },
+    {
+      "id": "act-skip",
+      "type": "pattern",
+      "question": "Lanjutkan urutan angkanya!",
+      "voicePrompt": "Lihat urutan angkanya! Angka apa selanjutnya?",
+      "visualTokens": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "correctId": "8",
+      "options": [
+        {
+          "id": "8",
+          "label": "8"
+        },
+        {
+          "id": "7",
+          "label": "7"
+        },
+        {
+          "id": "10",
+          "label": "10"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mq1",
+      "topic": "Penjumlahan",
+      "question": "Berapa hasil 3 + 2?",
+      "voicePrompt": "Berapa 3 ditambah 2?",
+      "visualPrompt": "3 + 2 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "5"
+        },
+        {
+          "id": "w1",
+          "label": "6"
+        },
+        {
+          "id": "w2",
+          "label": "4"
+        },
+        {
+          "id": "w3",
+          "label": "7"
+        }
+      ]
+    },
+    {
+      "id": "mq2",
+      "topic": "Pengurangan",
+      "question": "Berapa hasil 7 - 2?",
+      "voicePrompt": "Berapa 7 dikurangi dua?",
+      "visualPrompt": "7 - 2 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "w1",
+          "label": "6"
+        },
+        {
+          "id": "ok",
+          "label": "5"
+        },
+        {
+          "id": "w2",
+          "label": "4"
+        },
+        {
+          "id": "w3",
+          "label": "9"
+        }
+      ]
+    },
+    {
+      "id": "mq3",
+      "topic": "Bandingkan",
+      "question": "Tanda apa yang tepat untuk 9 ___ 4?",
+      "voicePrompt": "Sembilan lebih besar atau lebih kecil dari empat?",
+      "visualPrompt": "9 ❓ 4",
+      "correctId": "gt",
+      "options": [
+        {
+          "id": "gt",
+          "label": "> (Lebih Besar)"
+        },
+        {
+          "id": "lt",
+          "label": "< (Lebih Kecil)"
+        },
+        {
+          "id": "eq",
+          "label": "= (Sama)"
+        },
+        {
+          "id": "plus",
+          "label": "+ (Tambah)"
+        }
+      ]
+    }
+  ]
+}

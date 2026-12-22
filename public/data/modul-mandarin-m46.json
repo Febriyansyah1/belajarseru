@@ -8,49 +8,57 @@
     {
       "id": "mandarin-m46-1",
       "en": "明天有空吗 Míngtiān yǒukòng ma",
-      "idWord": "Besok ada waktu luang?",
+      "idWord": "Besok ada waktu luang? — Ada, kenapa?",
+      "reply": "有空，怎么了 Yǒukòng, zěnme le",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%86</text></svg>"
     },
     {
       "id": "mandarin-m46-2",
       "en": "几点见面 Jǐ diǎn jiànmiàn",
-      "idWord": "Ketemu jam berapa?",
+      "idWord": "Ketemu jam berapa? — Jam tiga sore saja ya.",
+      "reply": "下午三点吧 Xiàwǔ sān diǎn ba",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8C%9A</text></svg>"
     },
     {
       "id": "mandarin-m46-3",
-      "en": "下午三点吧 Xiàwǔ sān diǎn ba",
-      "idWord": "Jam tiga sore ya",
-      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%95%92</text></svg>"
+      "en": "在公园门口见面 Zài gōngyuán ménkǒu jiànmiàn",
+      "idWord": "Ketemu di gerbang taman — Oke, tidak masalah!",
+      "reply": "没问题 Méi wèntí",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8C%B3</text></svg>"
     },
     {
       "id": "mandarin-m46-4",
-      "en": "没问题 Méi wèntí",
-      "idWord": "Tidak masalah",
-      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%91%8C</text></svg>"
-    },
-    {
-      "id": "mandarin-m46-5",
-      "en": "一起写作业 Yìqǐ xiě zuòyè",
-      "idWord": "Kerjakan PR bersama",
+      "en": "一起写作业好吗 Yìqǐ xiě zuòyè hǎo ma",
+      "idWord": "Kerjakan PR bersama yuk — Ayo, di rumah saya!",
+      "reply": "好啊，来我家吧 Hǎo a, lái wǒ jiā ba",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%93%9D</text></svg>"
     },
     {
-      "id": "mandarin-m46-6",
+      "id": "mandarin-m46-5",
       "en": "别迟到哦 Bié chídào o",
-      "idWord": "Jangan terlambat ya",
+      "idWord": "Jangan terlambat ya — Tenang, saya datang tepat waktu.",
+      "reply": "放心，我会准时到 Fàngxīn, wǒ huì zhǔnshí dào",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%B0</text></svg>"
     },
     {
-      "id": "mandarin-m46-7",
-      "en": "我准备好了 Wǒ zhǔnbèi hǎo le",
-      "idWord": "Saya sudah siap",
+      "id": "mandarin-m46-6",
+      "en": "你准备好了吗 Nǐ zhǔnbèi hǎo le ma",
+      "idWord": "Apakah kamu sudah siap? — Saya sudah siap!",
+      "reply": "我准备好了 Wǒ zhǔnbèi hǎo le",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8E%92</text></svg>"
+    },
+    {
+      "id": "mandarin-m46-7",
+      "en": "要不要喝果汁 Yào bu yào hē guǒzhī",
+      "idWord": "Mau minum jus buah? — Boleh, terima kasih!",
+      "reply": "好的，谢谢你 Hǎode, xièxie nǐ",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A7%83</text></svg>"
     },
     {
       "id": "mandarin-m46-8",
       "en": "我们是好朋友 Wǒmen shì hǎo péngyou",
-      "idWord": "Kita sahabat baik",
+      "idWord": "Kita sahabat baik — Sahabat baik selamanya!",
+      "reply": "永远的好朋友 Yǒngyuǎn de hǎo péngyou",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%9D</text></svg>"
     }
   ]

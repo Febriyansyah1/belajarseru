@@ -1,0 +1,250 @@
+{
+  "id": "math-l3-21-half-1-2",
+  "category": "math",
+  "levelNum": 3,
+  "series": "Seri 2",
+  "title": "Mengenal Setengah (1/2)",
+  "titleEn": "Half 1/2",
+  "introId": "Ayo belajar Mengenal Setengah (1/2) dengan seru!",
+  "items": [
+    {
+      "id": "fr-0",
+      "en": "1/2",
+      "idWord": "Setengah (1 dari 2 bagian)",
+      "voiceHint": "1/2, artinya Setengah (1 dari 2 bagian)!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%8C%93%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E1%2F2%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "fr-1",
+      "en": "1/3",
+      "idWord": "Sepertiga (1 dari 3 bagian)",
+      "voiceHint": "1/3, artinya Sepertiga (1 dari 3 bagian)!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%A5%A7%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E1%2F3%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "fr-2",
+      "en": "1/4",
+      "idWord": "Seperempat (1 dari 4 bagian)",
+      "voiceHint": "1/4, artinya Seperempat (1 dari 4 bagian)!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%8D%B0%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E1%2F4%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "fr-3",
+      "en": "2/4",
+      "idWord": "Dua per empat = Setengah",
+      "voiceHint": "2/4, artinya Dua per empat = Setengah!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%8D%95%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E2%2F4%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "fr-4",
+      "en": "3/4",
+      "idWord": "Tiga per empat",
+      "voiceHint": "3/4, artinya Tiga per empat!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%8E%82%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E3%2F4%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "fr-5",
+      "en": "1 Utuh",
+      "idWord": "Satu penuh",
+      "voiceHint": "1 Utuh, artinya Satu penuh!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%8C%95%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3E1%20Utuh%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-l3-mul",
+      "type": "calc",
+      "question": "Ada 3 kelompok, masing-masing 2 🍕. Totalnya?",
+      "voicePrompt": "Tiga kali 2 sama dengan berapa?",
+      "visualTokens": [
+        {
+          "text": "2",
+          "sub": "Isi"
+        },
+        {
+          "text": "✖️",
+          "bg": "bg-purple-100 border-purple-400"
+        },
+        {
+          "text": "3",
+          "sub": "Kelompok"
+        },
+        {
+          "text": "=",
+          "bg": "bg-emerald-100 border-emerald-400"
+        }
+      ],
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "6"
+        },
+        {
+          "id": "w1",
+          "label": "8"
+        },
+        {
+          "id": "w2",
+          "label": "5"
+        }
+      ]
+    },
+    {
+      "id": "act-l3-mys",
+      "type": "calc",
+      "question": "Tebak angka misterius: ? + 4 = 12",
+      "voicePrompt": "Angka berapa ditambah empat sama dengan dua belas?",
+      "visualTokens": [
+        {
+          "text": "?",
+          "bg": "bg-amber-100 border-amber-400"
+        },
+        {
+          "text": "+"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "="
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "hideQuestionBox": true,
+      "correctId": "8",
+      "options": [
+        {
+          "id": "8",
+          "label": "8"
+        },
+        {
+          "id": "6",
+          "label": "6"
+        },
+        {
+          "id": "16",
+          "label": "16"
+        }
+      ]
+    },
+    {
+      "id": "act-l3-pat",
+      "type": "pattern",
+      "question": "Pola loncat +3: 3, 6, 9, ...?",
+      "voicePrompt": "Tiga, enam, sembilan! Angka apa selanjutnya?",
+      "visualTokens": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "9"
+        }
+      ],
+      "correctId": "12",
+      "options": [
+        {
+          "id": "12",
+          "label": "12"
+        },
+        {
+          "id": "10",
+          "label": "10"
+        },
+        {
+          "id": "15",
+          "label": "15"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mq1",
+      "topic": "Perkalian",
+      "question": "Berapa hasil 2 × 4?",
+      "voicePrompt": "Berapa 2 dikali empat?",
+      "visualPrompt": "2 × 4 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "8"
+        },
+        {
+          "id": "w1",
+          "label": "10"
+        },
+        {
+          "id": "w2",
+          "label": "6"
+        },
+        {
+          "id": "w3",
+          "label": "6"
+        }
+      ]
+    },
+    {
+      "id": "mq2",
+      "topic": "Pembagian",
+      "question": "Berapa hasil 12 ÷ 3?",
+      "voicePrompt": "Dua belas dibagi tiga sama dengan berapa?",
+      "visualPrompt": "12 ÷ 3 = ?",
+      "correctId": "4",
+      "options": [
+        {
+          "id": "4",
+          "label": "4"
+        },
+        {
+          "id": "3",
+          "label": "3"
+        },
+        {
+          "id": "6",
+          "label": "6"
+        },
+        {
+          "id": "9",
+          "label": "9"
+        }
+      ]
+    },
+    {
+      "id": "mq3",
+      "topic": "Pecahan",
+      "question": "Satu kue dipotong 2 sama besar. Tiap bagian bernilai?",
+      "voicePrompt": "Satu kue dipotong dua sama besar. Tiap bagian disebut apa?",
+      "visualPrompt": "🎂 ÷ 2 = ?",
+      "correctId": "half",
+      "options": [
+        {
+          "id": "half",
+          "emoji": "🌓",
+          "label": "1/2 (Setengah)"
+        },
+        {
+          "id": "q",
+          "emoji": "🍰",
+          "label": "1/4 (Seperempat)"
+        },
+        {
+          "id": "two",
+          "emoji": "🎂",
+          "label": "2 Utuh"
+        },
+        {
+          "id": "zero",
+          "emoji": "0️⃣",
+          "label": "0"
+        }
+      ]
+    }
+  ]
+}

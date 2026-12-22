@@ -3,7 +3,13 @@ import { Volume2, Eye, EyeOff, Check } from 'lucide-react';
 import { playPop, playDing } from '../utils/sfx';
 import { speakSequence, stopSpeech } from '../utils/speech';
 
-export default function ConversationLearn({ items = [], childName = 'Teman', onAllLearned }) {
+function formatSpoken(text, speechLang) {
+  if (!text) return '';
+  if (speechLang === 'zh-CN') return String(text).split(' ')[0];
+  return String(text);
+}
+
+export default function ConversationLearn({ items = [], speechLang = 'en-US', childName = 'Teman', onAllLearned }) {
   const [tappedIds, setTappedIds] = useState([]);
   const [showMeaning, setShowMeaning] = useState(false);
   const [activeId, setActiveId] = useState(null);
@@ -23,13 +29,14 @@ export default function ConversationLearn({ items = [], childName = 'Teman', onA
     const nextTapped = tappedIds.includes(item.id) ? tappedIds : [...tappedIds, item.id];
     setTappedIds(nextTapped);
 
-    const lineA = item.en;
-    const lineB = item.reply || 'Yes, sure!';
+    const lineA = formatSpoken(item.en, speechLang);
+    const lineB = formatSpoken(item.reply || '', speechLang);
 
-    await speakSequence([
-      { text: lineA, lang: 'en-US', rate: 0.82, pitch: 1.22 },
-      { text: lineB, lang: 'en-US', rate: 0.82, pitch: 1.15 },
-    ]);
+    const seq = [{ text: lineA, lang: speechLang, rate: 0.82, pitch: 1.22 }];
+    if (lineB) {
+      seq.push({ text: lineB, lang: speechLang, rate: 0.82, pitch: 1.15 });
+    }
+    await speakSequence(seq);
 
     if (items.length > 0 && nextTapped.length === items.length && !doneRef.current) {
       doneRef.current = true;
@@ -83,9 +90,11 @@ export default function ConversationLearn({ items = [], childName = 'Teman', onA
                 <Volume2 className="w-4 h-4 text-sky-500 shrink-0" />
                 <span className="text-sm font-bold text-slate-800">A: "{item.en}"</span>
               </div>
-              <div className="bg-sky-50 border-2 border-sky-100 rounded-2xl px-3 py-1.5 text-sm font-bold text-sky-800">
-                B: "{item.reply || 'I am fine, thank you!'}"
-              </div>
+              {item.reply && (
+                <div className="bg-sky-50 border-2 border-sky-100 rounded-2xl px-3 py-1.5 text-sm font-bold text-sky-800">
+                  B: "{item.reply}"
+                </div>
+              )}
 
               {showMeaning && (
                 <div className="mt-2 text-xs font-semibold text-slate-500 italic">

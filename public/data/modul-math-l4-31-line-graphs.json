@@ -1,0 +1,242 @@
+{
+  "id": "math-l4-31-line-graphs",
+  "category": "math",
+  "levelNum": 4,
+  "series": "Seri 2",
+  "title": "Membaca Grafik Garis",
+  "titleEn": "Line Graphs",
+  "introId": "Ayo belajar Membaca Grafik Garis dengan seru!",
+  "items": [
+    {
+      "id": "lg-0",
+      "en": "Membaca Grafik Garis",
+      "idWord": "Konsep utama tema ini",
+      "voiceHint": "Membaca Grafik Garis! Konsep utama tema ini!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%93%88%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EMembaca%20Gr%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "lg-1",
+      "en": "Contoh Benda",
+      "idWord": "Hitung dan amati polanya",
+      "voiceHint": "Contoh Benda! Hitung dan amati polanya!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%93%88%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EContoh%20Ben%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "lg-2",
+      "en": "Amati Pola",
+      "idWord": "Lihat urutan dengan teliti",
+      "voiceHint": "Amati Pola! Lihat urutan dengan teliti!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%94%8D%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAmati%20Pola%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "lg-3",
+      "en": "Bandingkan",
+      "idWord": "Mana yang lebih besar atau sama?",
+      "voiceHint": "Bandingkan! Mana yang lebih besar atau sama?!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%E2%9A%96%EF%B8%8F%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EBandingkan%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "lg-4",
+      "en": "Hubungkan",
+      "idWord": "Cocokkan pasangan yang tepat",
+      "voiceHint": "Hubungkan! Cocokkan pasangan yang tepat!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%A7%A9%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EHubungkan%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "lg-5",
+      "en": "Siap Tantangan",
+      "idWord": "Ayo pecahkan teka-tekinya!",
+      "voiceHint": "Siap Tantangan! Ayo pecahkan teka-tekinya!!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%238b5cf6'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'54'%20font-weight%3D'bold'%20fill%3D'%230f172a'%3E%F0%9F%8F%86%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'84%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'18'%20font-weight%3D'bold'%20fill%3D'%23334155'%3ESiap%20Tanta%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-l4-alg",
+      "type": "calc",
+      "question": "Jika 📈 + 📈 = 6, berapa nilai 1 📈?",
+      "voicePrompt": "Jika dua 📈 bernilai 6, berapa nilai satu 📈?",
+      "visualTokens": [
+        {
+          "emoji": "📈"
+        },
+        {
+          "text": "+"
+        },
+        {
+          "emoji": "📈"
+        },
+        {
+          "text": "="
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "visualNote": "1 📈 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "3"
+        },
+        {
+          "id": "w1",
+          "label": "4"
+        },
+        {
+          "id": "w2",
+          "label": "6"
+        }
+      ]
+    },
+    {
+      "id": "act-l4-pemdas",
+      "type": "calc",
+      "question": "Hitung operasi campuran: 2 + (3 × 4) = ?",
+      "voicePrompt": "Kerjakan yang di dalam kurung dulu! Dua ditambah tiga kali empat berapa?",
+      "visualTokens": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "+"
+        },
+        {
+          "text": "(3 × 4)",
+          "bg": "bg-purple-100 border-purple-400"
+        },
+        {
+          "text": "="
+        }
+      ],
+      "correctId": "14",
+      "options": [
+        {
+          "id": "14",
+          "label": "14"
+        },
+        {
+          "id": "20",
+          "label": "20"
+        },
+        {
+          "id": "9",
+          "label": "9"
+        }
+      ]
+    },
+    {
+      "id": "act-l4-fibo",
+      "type": "pattern",
+      "question": "Deret Fibonacci: 1, 1, 2, 3, 5, ...?",
+      "voicePrompt": "Jumlahkan dua angka sebelumnya! Satu, satu, dua, tiga, lima, selanjutnya?",
+      "visualTokens": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "5"
+        }
+      ],
+      "correctId": "8",
+      "options": [
+        {
+          "id": "8",
+          "label": "8"
+        },
+        {
+          "id": "7",
+          "label": "7"
+        },
+        {
+          "id": "10",
+          "label": "10"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mq1",
+      "topic": "Operasi Campuran",
+      "question": "Berapa hasil 3 + 4 × 2?",
+      "voicePrompt": "Ingat perkalian didahulukan! Tiga ditambah empat kali dua?",
+      "visualPrompt": "3 + 4 × 2 = ?",
+      "correctId": "11",
+      "options": [
+        {
+          "id": "11",
+          "label": "11"
+        },
+        {
+          "id": "14",
+          "label": "14"
+        },
+        {
+          "id": "9",
+          "label": "9"
+        },
+        {
+          "id": "10",
+          "label": "10"
+        }
+      ]
+    },
+    {
+      "id": "mq2",
+      "topic": "Aljabar Visual",
+      "question": "Jika X + 7 = 15, berapa nilai X?",
+      "voicePrompt": "Jika X ditambah tujuh sama dengan lima belas, berapa X?",
+      "visualPrompt": "X + 7 = 15",
+      "correctId": "8",
+      "options": [
+        {
+          "id": "8",
+          "label": "8"
+        },
+        {
+          "id": "7",
+          "label": "7"
+        },
+        {
+          "id": "9",
+          "label": "9"
+        },
+        {
+          "id": "22",
+          "label": "22"
+        }
+      ]
+    },
+    {
+      "id": "mq3",
+      "topic": "Persentase",
+      "question": "50% dari 20 adalah?",
+      "voicePrompt": "Lima puluh persen atau setengah dari dua puluh berapa?",
+      "visualPrompt": "50% × 20 = ?",
+      "correctId": "10",
+      "options": [
+        {
+          "id": "10",
+          "label": "10"
+        },
+        {
+          "id": "5",
+          "label": "5"
+        },
+        {
+          "id": "15",
+          "label": "15"
+        },
+        {
+          "id": "20",
+          "label": "20"
+        }
+      ]
+    }
+  ]
+}

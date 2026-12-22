@@ -8,49 +8,57 @@
     {
       "id": "mandarin-m44-1",
       "en": "你哪里不舒服 Nǐ nǎlǐ bù shūfu",
-      "idWord": "Bagian mana yang sakit?",
+      "idWord": "Bagian mana yang sakit? — Perut saya agak sakit.",
+      "reply": "我肚子有点疼 Wǒ dùzi yǒudiǎn téng",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%92</text></svg>"
     },
     {
       "id": "mandarin-m44-2",
       "en": "我头疼 Wǒ tóuténg",
-      "idWord": "Kepala saya sakit",
+      "idWord": "Kepala saya sakit — Minum air hangat dan istirahat ya.",
+      "reply": "多喝热水休息吧 Duō hē rèshuǐ xiūxi ba",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%A4%95</text></svg>"
     },
     {
       "id": "mandarin-m44-3",
       "en": "多喝热水 Duō hē rèshuǐ",
-      "idWord": "Banyak minum air hangat",
+      "idWord": "Banyak minum air hangat — Baik dokter, terima kasih.",
+      "reply": "好的医生，谢谢 Hǎode yīshēng, xièxie",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%98%95</text></svg>"
     },
     {
       "id": "mandarin-m44-4",
       "en": "要好好休息 Yào hǎohao xiūxi",
-      "idWord": "Harus istirahat yang cukup",
+      "idWord": "Harus istirahat yang cukup — Saya akan tidur lebih awal.",
+      "reply": "我会早点睡觉 Wǒ huì zǎodiǎn shuìjiào",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%9B%8C</text></svg>"
     },
     {
       "id": "mandarin-m44-5",
-      "en": "每天运动 Měitiān yùndòng",
-      "idWord": "Olahraga setiap hari",
+      "en": "每天运动好吗 Měitiān yùndòng hǎo ma",
+      "idWord": "Olahraga setiap hari bagus? — Sangat bagus untuk tubuh!",
+      "reply": "对身体很好 Duì shēntǐ hěn hǎo",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%8F%83</text></svg>"
     },
     {
       "id": "mandarin-m44-6",
-      "en": "早睡早起 Zǎoshuì zǎoqǐ",
-      "idWord": "Tidur cepat bangun pagi",
+      "en": "记得早睡早起 Jìde zǎoshuì zǎoqǐ",
+      "idWord": "Ingat tidur cepat bangun pagi — Oke, saya ingat!",
+      "reply": "好的，我记住了 Hǎode, wǒ jìzhù le",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%E2%8F%B0</text></svg>"
     },
     {
       "id": "mandarin-m44-7",
       "en": "祝你早日康复 Zhù nǐ zǎorì kāngfù",
-      "idWord": "Semoga cepat sembuh",
+      "idWord": "Semoga cepat sembuh — Terima kasih banyak!",
+      "reply": "非常感谢你 Fēicháng gǎnxiè nǐ",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%92%90</text></svg>"
     },
     {
       "id": "mandarin-m44-8",
-      "en": "我好多了 Wǒ hǎo duō le",
-      "idWord": "Saya sudah jauh lebih baik",
+      "en": "今天感觉好多了 Jīntiān gǎnjué hǎo duō le",
+      "idWord": "Hari ini terasa jauh lebih baik — Bagus sekali!",
+      "reply": "太好了 Tài hǎo le",
       "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-size='84'>%F0%9F%98%84</text></svg>"
     }
   ]

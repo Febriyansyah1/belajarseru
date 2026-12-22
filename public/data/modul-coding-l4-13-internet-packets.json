@@ -1,0 +1,426 @@
+{
+  "id": "coding-l4-13-internet-packets",
+  "category": "coding",
+  "levelNum": 4,
+  "series": "Seri 2",
+  "title": "Paket Data Internet",
+  "titleEn": "Internet Packets",
+  "introId": "Selamat datang di misi coding Paket Data Internet!",
+  "theme": {
+    "heroEmoji": "💻",
+    "heroName": "Komputer",
+    "targetEmoji": "🖥️",
+    "targetName": "Server",
+    "obstacleEmoji": "🐛",
+    "collectibleEmoji": "⚡",
+    "bgGradient": "from-indigo-100 via-fuchsia-50 to-amber-100"
+  },
+  "items": [
+    {
+      "id": "func",
+      "en": "Function F1",
+      "idWord": "Paket Fungsi F1",
+      "emoji": "📦",
+      "sfxType": "sparkle",
+      "voiceHint": "Fungsi F1 menyimpan beberapa langkah sekaligus agar bisa dipanggil ulang!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%237c3aed'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%93%A6%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EF1%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "var",
+      "en": "Counter Variable",
+      "idWord": "Variabel Penghitung",
+      "emoji": "🔢",
+      "sfxType": "star",
+      "voiceHint": "Variabel menyimpan angka atau skor yang terus bertambah!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%94%A2%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3ESKOR%2B%2B%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "portal",
+      "en": "Teleport Portal",
+      "idWord": "Portal Teleportasi",
+      "emoji": "🌀",
+      "sfxType": "up",
+      "voiceHint": "Masuk portal biru untuk berpindah cepat ke portal pasangan!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%230284c7'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%8C%80%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EPORTAL%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "nested",
+      "en": "Nested Loop",
+      "idWord": "Loop Bersarang",
+      "emoji": "🧬",
+      "sfxType": "right",
+      "voiceHint": "Loop bersarang mengulang pola di dalam pola lain!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%23ec4899'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%A7%AC%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3ELOOP%2B%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "optimize",
+      "en": "Optimization",
+      "idWord": "Rute Terpendek",
+      "emoji": "⚡",
+      "sfxType": "left",
+      "voiceHint": "Programmer hebat mencari langkah paling singkat dan hemat energi!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%E2%9A%A1%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3ECEPAT%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "target",
+      "en": "Server",
+      "idWord": "Tujuan Server",
+      "emoji": "🖥️",
+      "sfxType": "star",
+      "voiceHint": "Gunakan fungsi dan portal untuk mencapai Server!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef9c3'%20stroke%3D'%23eab308'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%96%A5%EF%B8%8F%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EPRO%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "logicChallenges": [
+    {
+      "id": "l4-func-1",
+      "type": "pattern",
+      "question": "📦 F1 = [➡️ + ⬆️]. Jika panggil F1 dua kali?",
+      "visualNote": "F1 + F1 = ?",
+      "voicePrompt": "Jika fungsi F1 berisi kanan dan atas, lalu dipanggil dua kali, mana hasilnya?",
+      "sequence": [
+        {
+          "emoji": "📦",
+          "sub": "F1"
+        },
+        {
+          "emoji": "📦",
+          "sub": "F1"
+        }
+      ],
+      "correctId": "ans",
+      "options": [
+        {
+          "id": "ans",
+          "emoji": "➡️⬆️➡️⬆️",
+          "label": "2x Paket F1",
+          "showLabel": true
+        },
+        {
+          "id": "w1",
+          "emoji": "➡️➡️⬆️",
+          "label": "Salah Urutan",
+          "showLabel": true
+        },
+        {
+          "id": "w2",
+          "emoji": "⬅️⬇️⬅️⬇️",
+          "label": "Terbalik",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "l4-var-1",
+      "type": "cause",
+      "question": "Skor awal = 0. Ambil 3 ⚡, berapa Skor?",
+      "voicePrompt": "Skor awal nol. Setelah mengambil tiga bonus, berapa skor variabel sekarang?",
+      "sequence": [
+        {
+          "emoji": "🔢",
+          "sub": "SKOR=0"
+        },
+        {
+          "emoji": "⚡",
+          "sub": "+3"
+        }
+      ],
+      "correctId": "s3",
+      "options": [
+        {
+          "id": "s3",
+          "emoji": "3️⃣",
+          "label": "Skor = 3",
+          "showLabel": true
+        },
+        {
+          "id": "s1",
+          "emoji": "1️⃣",
+          "label": "Skor = 1",
+          "showLabel": true
+        },
+        {
+          "id": "s0",
+          "emoji": "0️⃣",
+          "label": "Skor = 0",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "l4-seq-1",
+      "type": "sequence",
+      "question": "Susun urutan menuju Server: Jalan ➡️, Masuk Portal 🌀, Tiba di 🖥️!",
+      "voicePrompt": "Susun urutannya: jalan ke kanan, masuk portal, lalu tiba di Server!",
+      "expectedOrder": [
+        "go",
+        "portal",
+        "win"
+      ],
+      "steps": [
+        {
+          "id": "portal",
+          "emoji": "🌀",
+          "label": "Masuk Portal"
+        },
+        {
+          "id": "win",
+          "emoji": "🖥️",
+          "label": "Tiba di Server"
+        },
+        {
+          "id": "go",
+          "emoji": "➡️",
+          "label": "Jalan"
+        }
+      ]
+    }
+  ],
+  "mazes": [
+    {
+      "gridSize": 5,
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 4,
+        "c": 4
+      },
+      "obstacles": [
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 0,
+          "c": 4
+        }
+      ]
+    },
+    {
+      "gridSize": 5,
+      "start": {
+        "r": 4,
+        "c": 0
+      },
+      "goal": {
+        "r": 0,
+        "c": 4
+      },
+      "obstacles": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 2
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 2
+        }
+      ],
+      "keyPos": {
+        "r": 0,
+        "c": 0
+      },
+      "gatePos": {
+        "r": 1,
+        "c": 4
+      }
+    },
+    {
+      "gridSize": 5,
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 4,
+        "c": 4
+      },
+      "obstacles": [
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 0
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 1
+        }
+      ],
+      "keyPos": {
+        "r": 4,
+        "c": 0
+      },
+      "gatePos": {
+        "r": 3,
+        "c": 4
+      },
+      "portalA": {
+        "r": 0,
+        "c": 4
+      },
+      "portalB": {
+        "r": 3,
+        "c": 0
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "topic": "Fungsi F1",
+      "question": "Mengapa programmer memakai Fungsi 📦 F1?",
+      "voicePrompt": "Mengapa programmer memakai paket fungsi F1?",
+      "visualPrompt": "📦 F1",
+      "correctId": "reuse",
+      "options": [
+        {
+          "id": "reuse",
+          "emoji": "🔁",
+          "label": "Dipakai Ulang & Rapi",
+          "showLabel": true
+        },
+        {
+          "id": "del",
+          "emoji": "🗑️",
+          "label": "Menghapus Game",
+          "showLabel": true
+        },
+        {
+          "id": "slow",
+          "emoji": "🐢",
+          "label": "Membuat Lambat",
+          "showLabel": true
+        },
+        {
+          "id": "off",
+          "emoji": "🔌",
+          "label": "Mematikan Layar",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "topic": "Variabel",
+      "question": "Blok mana yang cocok untuk menyimpan Skor game?",
+      "voicePrompt": "Blok mana yang berfungsi menyimpan skor di dalam game?",
+      "visualPrompt": "Skor = 10",
+      "correctId": "var",
+      "options": [
+        {
+          "id": "var",
+          "emoji": "🔢",
+          "label": "Variabel",
+          "showLabel": true
+        },
+        {
+          "id": "wall",
+          "emoji": "🧱",
+          "label": "Tembok",
+          "showLabel": true
+        },
+        {
+          "id": "portal",
+          "emoji": "🌀",
+          "label": "Portal",
+          "showLabel": true
+        },
+        {
+          "id": "bug",
+          "emoji": "🐛",
+          "label": "Bug",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "topic": "Optimasi",
+      "question": "Mana kode paling singkat untuk maju 4 langkah ke kanan?",
+      "voicePrompt": "Mana penulisan kode paling singkat untuk maju empat kali ke kanan?",
+      "visualPrompt": "➡️➡️➡️➡️ = ?",
+      "correctId": "opt",
+      "options": [
+        {
+          "id": "opt",
+          "emoji": "🔁",
+          "label": "Ulangi 4x [➡️]",
+          "showLabel": true
+        },
+        {
+          "id": "long",
+          "emoji": "⬆️⬇️",
+          "label": "Atas Bawah 4x",
+          "showLabel": true
+        },
+        {
+          "id": "one",
+          "emoji": "➡️",
+          "label": "1x Kanan Saja",
+          "showLabel": true
+        },
+        {
+          "id": "left",
+          "emoji": "⬅️",
+          "label": "Ulangi 4x [⬅️]",
+          "showLabel": true
+        }
+      ]
+    }
+  ]
+}

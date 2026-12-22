@@ -1,0 +1,246 @@
+{
+  "id": "math-l2-19-number-line-1-10",
+  "category": "math",
+  "levelNum": 2,
+  "series": "Seri 1",
+  "title": "Garis Bilangan 1–10",
+  "titleEn": "Number Line 1-10",
+  "introId": "Ayo belajar Garis Bilangan 1–10 dengan seru!",
+  "items": [
+    {
+      "id": "n-1",
+      "en": "1",
+      "idWord": "Satu (1 🐰)",
+      "voiceHint": "Angka 1! Mari hitung: Satu!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'64'%20y%3D'48'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'52'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'88%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'17'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%201%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-2",
+      "en": "2",
+      "idWord": "Dua (2 🐰)",
+      "voiceHint": "Angka 2! Mari hitung: Dua!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'42'%20y%3D'48'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'38'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'86'%20y%3D'48'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'38'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'88%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'17'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%202%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-3",
+      "en": "3",
+      "idWord": "Tiga (3 🐰)",
+      "voiceHint": "Angka 3! Mari hitung: Tiga!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'34'%20y%3D'48'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'29'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'64'%20y%3D'48'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'29'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'94'%20y%3D'48'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'29'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'88%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'17'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%203%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-4",
+      "en": "4",
+      "idWord": "Empat (4 🐰)",
+      "voiceHint": "Angka 4! Mari hitung: Empat!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'44'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'28'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'84'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'28'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'44'%20y%3D'65'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'28'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'84'%20y%3D'65'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'28'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'88%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'17'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%204%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-5",
+      "en": "5",
+      "idWord": "Lima (5 🐰)",
+      "voiceHint": "Angka 5! Mari hitung: Lima!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'34'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'25'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'64'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'25'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'94'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'25'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'48'%20y%3D'65'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'25'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'80'%20y%3D'65'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'25'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'88%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'17'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%205%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-6",
+      "en": "6",
+      "idWord": "Enam (6 🐰)",
+      "voiceHint": "Angka 6! Mari hitung: Enam!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0f2fe'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'34'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'24'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'64'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'24'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'94'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'24'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'34'%20y%3D'65'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'24'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'64'%20y%3D'65'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'24'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'94'%20y%3D'65'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'24'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'88%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'17'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%206%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-7",
+      "en": "7",
+      "idWord": "Tujuh (7 🐰)",
+      "voiceHint": "Angka 7! Mari hitung: Tujuh!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fce7f3'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'28'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'52'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'76'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'100'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'40'%20y%3D'64'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'64'%20y%3D'64'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'88'%20y%3D'64'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'88%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'17'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%207%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "n-8",
+      "en": "8",
+      "idWord": "Delapan (8 🐰)",
+      "voiceHint": "Angka 8! Mari hitung: Delapan!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2338bdf8'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'28'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'52'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'76'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'100'%20y%3D'34'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'28'%20y%3D'64'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'52'%20y%3D'64'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'76'%20y%3D'64'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'100'%20y%3D'64'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'21'%3E%F0%9F%90%B0%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'88%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'17'%20font-weight%3D'bold'%20fill%3D'%23334155'%3EAngka%208%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-count",
+      "type": "tap-count",
+      "question": "Ketuk & hitung ada berapa 🐰?",
+      "voicePrompt": "Ayo ketuk semua gambar satu per satu, lalu pilih angkanya!",
+      "countItems": [
+        "🐰",
+        "🐰",
+        "🐰"
+      ],
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "3"
+        },
+        {
+          "id": "w1",
+          "label": "4"
+        },
+        {
+          "id": "w2",
+          "label": "2"
+        }
+      ]
+    },
+    {
+      "id": "act-calc",
+      "type": "calc",
+      "question": "4 🐰 ditambah 1 🐰 jadi berapa?",
+      "voicePrompt": "4 ditambah 1 sama dengan berapa?",
+      "visualTokens": [
+        {
+          "emoji": "🐰🐰🐰🐰",
+          "sub": "4"
+        },
+        {
+          "text": "➕",
+          "bg": "bg-amber-100 border-amber-400"
+        },
+        {
+          "emoji": "🐰",
+          "sub": "1"
+        },
+        {
+          "text": "=",
+          "bg": "bg-emerald-100 border-emerald-400"
+        }
+      ],
+      "correctId": "ans",
+      "options": [
+        {
+          "id": "ans",
+          "label": "5"
+        },
+        {
+          "id": "w1",
+          "label": "7"
+        },
+        {
+          "id": "w2",
+          "label": "4"
+        }
+      ]
+    },
+    {
+      "id": "act-skip",
+      "type": "pattern",
+      "question": "Lanjutkan urutan angkanya!",
+      "voicePrompt": "Lihat urutan angkanya! Angka apa selanjutnya?",
+      "visualTokens": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "correctId": "8",
+      "options": [
+        {
+          "id": "8",
+          "label": "8"
+        },
+        {
+          "id": "7",
+          "label": "7"
+        },
+        {
+          "id": "10",
+          "label": "10"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mq1",
+      "topic": "Penjumlahan",
+      "question": "Berapa hasil 5 + 2?",
+      "voicePrompt": "Berapa 5 ditambah 2?",
+      "visualPrompt": "5 + 2 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "ok",
+          "label": "7"
+        },
+        {
+          "id": "w1",
+          "label": "8"
+        },
+        {
+          "id": "w2",
+          "label": "6"
+        },
+        {
+          "id": "w3",
+          "label": "9"
+        }
+      ]
+    },
+    {
+      "id": "mq2",
+      "topic": "Pengurangan",
+      "question": "Berapa hasil 9 - 2?",
+      "voicePrompt": "Berapa 9 dikurangi dua?",
+      "visualPrompt": "9 - 2 = ?",
+      "correctId": "ok",
+      "options": [
+        {
+          "id": "w1",
+          "label": "8"
+        },
+        {
+          "id": "ok",
+          "label": "7"
+        },
+        {
+          "id": "w2",
+          "label": "6"
+        },
+        {
+          "id": "w3",
+          "label": "11"
+        }
+      ]
+    },
+    {
+      "id": "mq3",
+      "topic": "Bandingkan",
+      "question": "Tanda apa yang tepat untuk 9 ___ 4?",
+      "voicePrompt": "Sembilan lebih besar atau lebih kecil dari empat?",
+      "visualPrompt": "9 ❓ 4",
+      "correctId": "gt",
+      "options": [
+        {
+          "id": "gt",
+          "label": "> (Lebih Besar)"
+        },
+        {
+          "id": "lt",
+          "label": "< (Lebih Kecil)"
+        },
+        {
+          "id": "eq",
+          "label": "= (Sama)"
+        },
+        {
+          "id": "plus",
+          "label": "+ (Tambah)"
+        }
+      ]
+    }
+  ]
+}

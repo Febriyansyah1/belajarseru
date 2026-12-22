@@ -21,6 +21,15 @@ import ReadingComp from './components/ReadingComp';
 import GrammarQuiz from './components/GrammarQuiz';
 import StoryOrder from './components/StoryOrder';
 import EnglishMemoryArcade from './components/EnglishMemoryArcade';
+import CodingLearnGrid from './components/coding/CodingLearnGrid';
+import CodingLogicGame from './components/coding/CodingLogicGame';
+import CodingMazeGame from './components/coding/CodingMazeGame';
+import CodingQuizGrid from './components/coding/CodingQuizGrid';
+import CodingArcade from './components/coding/CodingArcade';
+import MathLearnGrid from './components/math/MathLearnGrid';
+import MathInteractiveGame from './components/math/MathInteractiveGame';
+import MathBubbleCatchGame from './components/math/MathBubbleCatchGame';
+import MathQuizGrid from './components/math/MathQuizGrid';
 import CelebrationScreen from './components/CelebrationScreen';
 import ParentReportModal from './components/ParentReportModal';
 import ProfileSetupModal from './components/ProfileSetupModal';
@@ -156,7 +165,9 @@ export default function App() {
     setActiveModule(mod);
     try {
       const data = await fetchCachedJson(mod.dataUrl);
-      const imageUrls = (data.items || []).map((item) => item.image);
+      const imageUrls = (data.items || [])
+        .map((item) => item.image)
+        .filter((u) => u && !u.startsWith('data:'));
       cacheModule(mod.id, mod.dataUrl, imageUrls);
       setModuleData(data);
       setMode('learn');
@@ -433,13 +444,21 @@ export default function App() {
             icon: '🎮',
             count: modules.filter((m) => m.category === 'english' && !m.comingSoon).length,
           });
-          categoriesMap.set('coding', {
-            id: 'coding',
-            title: 'Coding Anak',
-            icon: '💻',
-            comingSoon: true,
-            count: 0,
+          categoriesMap.set('game-coding', {
+            id: 'game-coding',
+            title: 'Game Coding',
+            icon: '🤖',
+            count: 6,
           });
+          if (!categoriesMap.has('coding')) {
+            categoriesMap.set('coding', {
+              id: 'coding',
+              title: 'Coding Anak',
+              icon: '💻',
+              comingSoon: true,
+              count: 0,
+            });
+          }
           const categories = Array.from(categoriesMap.values());
           const categoryModules = modules.filter((m) => m.category === selectedCategory);
 
@@ -482,7 +501,7 @@ export default function App() {
               ) : !selectedCategory ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {categories.map((cat, idx) => {
-                    const isComingSoon = cat.id === 'math' || Boolean(cat.comingSoon);
+                    const isComingSoon = Boolean(cat.comingSoon);
                     return (
                       <button
                         key={cat.id}
@@ -530,11 +549,19 @@ export default function App() {
                             cat.icon
                           )}
                         </div>
-                        <div>
+                        <div className="pr-5 min-w-0">
                           <h3 className="text-xl font-bold text-slate-800">{cat.title}</h3>
                           <p className="text-xs font-bold text-sky-600 mt-0.5">
                             {isComingSoon
                               ? 'Segera Hadir'
+                              : cat.id === 'coding'
+                              ? `${cat.count} Tema • 4 Level (2–12 Thn)`
+                              : cat.id === 'math'
+                              ? `${cat.count} Tema • 4 Level • 12 Seri`
+                              : cat.id === 'game-coding'
+                              ? '6 Game Interaktif • Tombol Arah & Logika'
+                              : cat.id === 'game-english'
+                              ? '8 Game Kreatif • Memori & Mewarnai'
                               : `${cat.count} Tema • ${(cat.count * 8).toLocaleString('id-ID')}+ Kosakata`}
                           </p>
                         </div>
@@ -544,6 +571,15 @@ export default function App() {
                 </div>
               ) : selectedCategory === 'game-english' ? (
                 <EnglishMemoryArcade
+                  modules={modules}
+                  childName={profile?.name || 'Teman'}
+                  onLockedClick={() => {
+                    playPop();
+                    setPromoOpen(true);
+                  }}
+                />
+              ) : selectedCategory === 'game-coding' ? (
+                <CodingArcade
                   modules={modules}
                   childName={profile?.name || 'Teman'}
                   onLockedClick={() => {
@@ -647,7 +683,23 @@ export default function App() {
                     {moduleData.title} ({moduleData.titleEn})
                   </h2>
                   <p className="text-xs font-semibold text-slate-500">
-                    {activeModule?.level?.includes('Level 5')
+                    {activeModule?.category === 'coding'
+                      ? mode === 'learn'
+                        ? 'Ketuk semua gambar bergerak untuk mengenal kode!'
+                        : mode === 'coding-logic'
+                        ? 'Pilih gambar atau susun urutan logika yang tepat!'
+                        : mode === 'game'
+                        ? 'Tekan tombol Atas, Bawah, Kanan, Kiri untuk gerakkan karakter!'
+                        : 'Jawab tantangan coding dengan memilih gambar tepat!'
+                      : activeModule?.category === 'math'
+                      ? mode === 'learn'
+                        ? 'Ketuk semua angka & gambar untuk mengenalinya!'
+                        : mode === 'math-activity'
+                        ? 'Hitung gambar, lengkapi pola, atau pecahkan soal logika!'
+                        : mode === 'game'
+                        ? 'Tangkap angka atau gambar yang sesuai pertanyaan!'
+                        : 'Jawab kuis berhitung & logika untuk kumpulkan bintang!'
+                      : activeModule?.level?.includes('Level 5')
                       ? mode === 'learn'
                         ? 'Baca dan dengarkan cerita pendek ini ya!'
                         : mode === 'reading-comp'
@@ -697,7 +749,49 @@ export default function App() {
                   <BookOpen className="w-3.5 h-3.5" />
                   Belajar
                 </button>
-                {activeModule?.level?.includes('Level 5') ? (
+                {activeModule?.category === 'coding' ? (
+                  <button
+                    type="button"
+                    disabled={unlockedStage === 'learn'}
+                    onClick={() => {
+                      if (unlockedStage === 'learn') return;
+                      stopSpeech();
+                      playPop();
+                      setMode('coding-logic');
+                    }}
+                    className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all ${
+                      unlockedStage === 'learn'
+                        ? 'text-slate-400 opacity-60 cursor-not-allowed'
+                        : mode === 'coding-logic'
+                        ? 'bg-purple-400 text-white shadow-sm cursor-pointer'
+                        : 'text-sky-700/70 hover:text-sky-800 cursor-pointer'
+                    }`}
+                  >
+                    {unlockedStage === 'learn' ? <Lock className="w-3.5 h-3.5" /> : '🧩'}
+                    Logika
+                  </button>
+                ) : activeModule?.category === 'math' ? (
+                  <button
+                    type="button"
+                    disabled={unlockedStage === 'learn'}
+                    onClick={() => {
+                      if (unlockedStage === 'learn') return;
+                      stopSpeech();
+                      playPop();
+                      setMode('math-activity');
+                    }}
+                    className={`rounded-full px-3 py-1 text-xs sm:text-sm font-bold flex items-center gap-1 transition-all ${
+                      unlockedStage === 'learn'
+                        ? 'text-slate-400 opacity-60 cursor-not-allowed'
+                        : mode === 'math-activity'
+                        ? 'bg-emerald-400 text-white shadow-sm cursor-pointer'
+                        : 'text-sky-700/70 hover:text-sky-800 cursor-pointer'
+                    }`}
+                  >
+                    {unlockedStage === 'learn' ? <Lock className="w-3.5 h-3.5" /> : '🧮'}
+                    Latihan
+                  </button>
+                ) : activeModule?.level?.includes('Level 5') ? (
                   <>
                     <button
                       type="button"
@@ -936,10 +1030,100 @@ export default function App() {
               </div>
             </div>
 
-            {mode === 'learn' ? (
+            {activeModule?.category === 'coding' ? (
+              mode === 'learn' ? (
+                <CodingLearnGrid
+                  items={moduleData.items}
+                  levelNum={moduleData.levelNum || 1}
+                  childName={profile?.name || 'Teman'}
+                  onWordLearned={setProgress}
+                  onAllLearned={() => {
+                    setUnlockedStage('game');
+                    setMode('coding-logic');
+                  }}
+                />
+              ) : mode === 'coding-logic' ? (
+                <CodingLogicGame
+                  challenges={moduleData.logicChallenges || []}
+                  levelNum={moduleData.levelNum || 1}
+                  childName={profile?.name || 'Teman'}
+                  onComplete={() => {
+                    setMode('game');
+                  }}
+                />
+              ) : mode === 'game' ? (
+                <CodingMazeGame
+                  mazes={moduleData.mazes || []}
+                  theme={moduleData.theme || {}}
+                  levelNum={moduleData.levelNum || 1}
+                  childName={profile?.name || 'Teman'}
+                  onComplete={() => {
+                    setUnlockedStage('quiz');
+                    setQuizProgress(0);
+                    setMode('quiz');
+                  }}
+                />
+              ) : (
+                <CodingQuizGrid
+                  moduleData={moduleData}
+                  levelNum={moduleData.levelNum || 1}
+                  childName={profile?.name || 'Teman'}
+                  isSpeaking={isSpeaking}
+                  onProgressChange={setQuizProgress}
+                  onComplete={handleQuizComplete}
+                  onWordLearned={setProgress}
+                  repeatSignal={repeatSignal}
+                />
+              )
+            ) : activeModule?.category === 'math' ? (
+              mode === 'learn' ? (
+                <MathLearnGrid
+                  items={moduleData.items}
+                  levelNum={moduleData.levelNum || 1}
+                  childName={profile?.name || 'Teman'}
+                  onWordLearned={setProgress}
+                  onAllLearned={() => {
+                    setUnlockedStage('game');
+                    setMode('math-activity');
+                  }}
+                />
+              ) : mode === 'math-activity' ? (
+                <MathInteractiveGame
+                  activities={moduleData.activities || []}
+                  levelNum={moduleData.levelNum || 1}
+                  childName={profile?.name || 'Teman'}
+                  onComplete={() => {
+                    setMode('game');
+                  }}
+                />
+              ) : mode === 'game' ? (
+                <MathBubbleCatchGame
+                  items={moduleData.items}
+                  levelNum={moduleData.levelNum || 1}
+                  childName={profile?.name || 'Teman'}
+                  onComplete={() => {
+                    setUnlockedStage('quiz');
+                    setQuizProgress(0);
+                    setMode('quiz');
+                  }}
+                />
+              ) : (
+                <MathQuizGrid
+                  moduleData={moduleData}
+                  levelNum={moduleData.levelNum || 1}
+                  childName={profile?.name || 'Teman'}
+                  isSpeaking={isSpeaking}
+                  onProgressChange={setQuizProgress}
+                  onComplete={handleQuizComplete}
+                  onWordLearned={setProgress}
+                  repeatSignal={repeatSignal}
+                />
+              )
+            ) : mode === 'learn' ? (
               activeModule?.level?.includes('Level 5') ? (
                 <StoryLearn
                   items={moduleData.items}
+                  speechLang={moduleData.lang || 'en-US'}
                   childName={profile?.name || 'Teman'}
                   onAllLearned={() => {
                     setUnlockedStage('game');
@@ -949,6 +1133,7 @@ export default function App() {
               ) : activeModule?.level?.includes('Level 4') ? (
                 <ConversationLearn
                   items={moduleData.items}
+                  speechLang={moduleData.lang || 'en-US'}
                   childName={profile?.name || 'Teman'}
                   onAllLearned={() => {
                     setUnlockedStage('game');
@@ -976,18 +1161,21 @@ export default function App() {
             ) : mode === 'reading-comp' ? (
               <ReadingComp
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => setMode('grammar')}
               />
             ) : mode === 'grammar' ? (
               <GrammarQuiz
                 questions={moduleData.grammar}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => setMode('story-order')}
               />
             ) : mode === 'story-order' ? (
               <StoryOrder
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => {
                   setUnlockedStage('quiz');
@@ -998,18 +1186,21 @@ export default function App() {
             ) : mode === 'reply' ? (
               <QuickReply
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => setMode('dialog')}
               />
             ) : mode === 'dialog' ? (
               <DialogOrder
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => setMode('fill')}
               />
             ) : mode === 'auto' ? (
               <AutoFlashcard
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 onComplete={() => {
                   setMode('game');
                 }}
@@ -1017,6 +1208,7 @@ export default function App() {
             ) : mode === 'game' ? (
               <CatchGame
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 isSpeaking={isSpeaking}
                 onComplete={() => {
@@ -1026,6 +1218,7 @@ export default function App() {
             ) : mode === 'memory' ? (
               <MemoryMatch
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => {
                   setMode('shadow');
@@ -1034,6 +1227,7 @@ export default function App() {
             ) : mode === 'shadow' ? (
               <ShadowMatch
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => {
                   const isLevel1 = activeModule?.level?.includes('Level 1');
@@ -1049,6 +1243,7 @@ export default function App() {
             ) : mode === 'scramble' ? (
               <WordScramble
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => {
                   setUnlockedStage('quiz');
@@ -1059,6 +1254,7 @@ export default function App() {
             ) : mode === 'sentence' ? (
               <SentenceBuilder
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => {
                   setMode('fill');
@@ -1067,6 +1263,7 @@ export default function App() {
             ) : mode === 'fill' ? (
               <FillBlank
                 items={moduleData.items}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 onComplete={() => {
                   setUnlockedStage('quiz');
@@ -1077,6 +1274,7 @@ export default function App() {
             ) : (
               <QuizGrid
                 moduleData={moduleData}
+                speechLang={moduleData.lang || 'en-US'}
                 childName={profile?.name || 'Teman'}
                 isSpeaking={isSpeaking}
                 onProgressChange={setQuizProgress}

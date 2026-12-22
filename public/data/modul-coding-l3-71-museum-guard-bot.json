@@ -1,0 +1,413 @@
+{
+  "id": "coding-l3-71-museum-guard-bot",
+  "category": "coding",
+  "levelNum": 3,
+  "series": "Seri 4",
+  "title": "Robot Penjaga Museum",
+  "titleEn": "Museum Guard Bot",
+  "introId": "Selamat datang di misi coding Robot Penjaga Museum!",
+  "theme": {
+    "heroEmoji": "🤖",
+    "heroName": "GuardBot",
+    "targetEmoji": "🖼️",
+    "targetName": "Galeri",
+    "obstacleEmoji": "🚨",
+    "collectibleEmoji": "🔦",
+    "bgGradient": "from-purple-100 via-sky-50 to-indigo-100"
+  },
+  "items": [
+    {
+      "id": "if-else",
+      "en": "If / Else",
+      "idWord": "Logika Jika-Maka",
+      "emoji": "🔀",
+      "sfxType": "sparkle",
+      "voiceHint": "Logika jika maka! Jika ada rintangan, maka pilih jalan lain!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23ede9fe'%20stroke%3D'%237c3aed'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%94%80%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EJIKA%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "debug",
+      "en": "Debugging",
+      "idWord": "Cari & Perbaiki Bug",
+      "emoji": "🐛",
+      "sfxType": "boing",
+      "voiceHint": "Bug adalah kesalahan di kode! Ayo temukan dan perbaiki!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fee2e2'%20stroke%3D'%23ef4444'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%90%9B%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EDEBUG%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "key",
+      "en": "Key Variable",
+      "idWord": "Ambil Kunci",
+      "emoji": "🔑",
+      "sfxType": "star",
+      "voiceHint": "Ambil kunci dulu supaya pintu terkunci bisa terbuka!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23fef3c7'%20stroke%3D'%23f59e0b'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%94%91%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EKUNCI%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "gate",
+      "en": "Locked Gate",
+      "idWord": "Pintu Terkunci",
+      "emoji": "🚪",
+      "sfxType": "down",
+      "voiceHint": "Pintu hanya terbuka setelah kamu mengambil kunci!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23e0e7ff'%20stroke%3D'%236366f1'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%9A%AA%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EPINTU%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "sensor",
+      "en": "Sensor",
+      "idWord": "Sensor Pintar",
+      "emoji": "📡",
+      "sfxType": "right",
+      "voiceHint": "Sensor membantu GuardBot mendeteksi keadaan sekitar!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23cffafe'%20stroke%3D'%2306b6d4'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%93%A1%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3ESENSOR%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "goal",
+      "en": "Galeri",
+      "idWord": "Misi Galeri",
+      "emoji": "🖼️",
+      "sfxType": "star",
+      "voiceHint": "Selesaikan logika untuk membawa GuardBot ke Galeri!",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20128%20128'%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'116'%20height%3D'116'%20rx%3D'28'%20fill%3D'%23d1fae5'%20stroke%3D'%2310b981'%20stroke-width%3D'6'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'62'%3E%F0%9F%96%BC%EF%B8%8F%3C%2Ftext%3E%3Ctext%20x%3D'50%25'%20y%3D'82%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-size%3D'22'%20font-weight%3D'bold'%20fill%3D'%231e293b'%3EMISI%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "logicChallenges": [
+    {
+      "id": "l3-if-1",
+      "type": "cause",
+      "question": "JIKA di depan ada 🚨, MAKA GuardBot harus?",
+      "voicePrompt": "Jika di depan ada rintangan, maka GuardBot harus apa?",
+      "sequence": [
+        {
+          "emoji": "🚨",
+          "sub": "JIKA"
+        }
+      ],
+      "correctId": "turn",
+      "options": [
+        {
+          "id": "turn",
+          "emoji": "↪️",
+          "label": "Belok Hindari",
+          "showLabel": true
+        },
+        {
+          "id": "hit",
+          "emoji": "💥",
+          "label": "Tabrak Saja",
+          "showLabel": true
+        },
+        {
+          "id": "stop",
+          "emoji": "😴",
+          "label": "Tidur",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "l3-debug-1",
+      "type": "cause",
+      "question": "Ada Bug 🐛! Supaya ke KANAN 2x, ganti 🐛 dengan apa?",
+      "visualNote": "Perbaiki langkah yang salah!",
+      "voicePrompt": "Ada bug! Supaya jalan ke kanan dua kali, ganti bug dengan panah mana?",
+      "sequence": [
+        {
+          "emoji": "➡️"
+        },
+        {
+          "emoji": "🐛",
+          "sub": "SALAH"
+        }
+      ],
+      "correctId": "r",
+      "options": [
+        {
+          "id": "r",
+          "emoji": "➡️",
+          "label": "Ganti ➡️",
+          "showLabel": true
+        },
+        {
+          "id": "l",
+          "emoji": "⬅️",
+          "label": "Ganti ⬅️",
+          "showLabel": true
+        },
+        {
+          "id": "d",
+          "emoji": "⬇️",
+          "label": "Ganti ⬇️",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "l3-seq-1",
+      "type": "sequence",
+      "question": "Urutan dapat Galeri: Ambil Kunci 🔑, Buka Pintu 🔓, lalu 🖼️!",
+      "voicePrompt": "Susun urutannya: ambil kunci, buka pintu, lalu ambil Galeri!",
+      "expectedOrder": [
+        "key",
+        "gate",
+        "goal"
+      ],
+      "steps": [
+        {
+          "id": "gate",
+          "emoji": "🔓",
+          "label": "Buka Pintu"
+        },
+        {
+          "id": "goal",
+          "emoji": "🖼️",
+          "label": "Galeri"
+        },
+        {
+          "id": "key",
+          "emoji": "🔑",
+          "label": "Ambil Kunci"
+        }
+      ]
+    }
+  ],
+  "mazes": [
+    {
+      "gridSize": 5,
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 4,
+        "c": 4
+      },
+      "obstacles": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 2
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 2
+        }
+      ]
+    },
+    {
+      "gridSize": 5,
+      "start": {
+        "r": 4,
+        "c": 0
+      },
+      "goal": {
+        "r": 0,
+        "c": 4
+      },
+      "obstacles": [
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 1,
+          "c": 0
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 1
+        }
+      ],
+      "keyPos": {
+        "r": 0,
+        "c": 0
+      },
+      "gatePos": {
+        "r": 1,
+        "c": 4
+      }
+    },
+    {
+      "gridSize": 5,
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 4,
+        "c": 4
+      },
+      "obstacles": [
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
+          "c": 1
+        },
+        {
+          "r": 0,
+          "c": 4
+        }
+      ],
+      "keyPos": {
+        "r": 4,
+        "c": 0
+      },
+      "gatePos": {
+        "r": 3,
+        "c": 4
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "topic": "Jika-Maka",
+      "question": "JIKA lampu merah 🔴 menyala, MAKA?",
+      "voicePrompt": "Jika lampu merah menyala, maka robot harus apa?",
+      "visualPrompt": "🔴 ➔ ?",
+      "correctId": "stop",
+      "options": [
+        {
+          "id": "stop",
+          "emoji": "🛑",
+          "label": "Berhenti",
+          "showLabel": true
+        },
+        {
+          "id": "fast",
+          "emoji": "💨",
+          "label": "Ngebut",
+          "showLabel": true
+        },
+        {
+          "id": "jump",
+          "emoji": "🦘",
+          "label": "Lompat",
+          "showLabel": true
+        },
+        {
+          "id": "spin",
+          "emoji": "🌀",
+          "label": "Berputar",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "topic": "Debugging",
+      "question": "Apa arti Bug 🐛 dalam coding?",
+      "voicePrompt": "Apa arti bug dalam dunia coding?",
+      "visualPrompt": "🐛 = ?",
+      "correctId": "err",
+      "options": [
+        {
+          "id": "err",
+          "emoji": "🔧",
+          "label": "Kesalahan Kode",
+          "showLabel": true
+        },
+        {
+          "id": "cake",
+          "emoji": "🎂",
+          "label": "Kue Ulang Tahun",
+          "showLabel": true
+        },
+        {
+          "id": "star",
+          "emoji": "⭐",
+          "label": "Hadiah Bintang",
+          "showLabel": true
+        },
+        {
+          "id": "car",
+          "emoji": "🚗",
+          "label": "Mobil Cepat",
+          "showLabel": true
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "topic": "Kunci & Pintu",
+      "question": "Sebelum melewati pintu terkunci 🚪, ambil apa?",
+      "voicePrompt": "Sebelum membuka pintu terkunci, apa yang harus diambil dulu?",
+      "visualPrompt": "🚪 ➔ ?",
+      "correctId": "key",
+      "options": [
+        {
+          "id": "key",
+          "emoji": "🔑",
+          "label": "Kunci",
+          "showLabel": true
+        },
+        {
+          "id": "rock",
+          "emoji": "🪨",
+          "label": "Batu",
+          "showLabel": true
+        },
+        {
+          "id": "cloud",
+          "emoji": "☁️",
+          "label": "Awan",
+          "showLabel": true
+        },
+        {
+          "id": "leaf",
+          "emoji": "🍃",
+          "label": "Daun",
+          "showLabel": true
+        }
+      ]
+    }
+  ]
+}

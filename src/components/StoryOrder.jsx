@@ -12,7 +12,7 @@ function shuffle(arr) {
   return copy;
 }
 
-export default function StoryOrder({ items = [], childName = 'Teman', onComplete }) {
+export default function StoryOrder({ items = [], speechLang = 'en-US', childName = 'Teman', onComplete }) {
   const storySlice = items.slice(0, 3);
   const [tiles, setTiles] = useState([]);
   const [pickedIds, setPickedIds] = useState([]);
@@ -49,7 +49,11 @@ export default function StoryOrder({ items = [], childName = 'Teman', onComplete
       playDing();
       confetti({ particleCount: 40, spread: 60, origin: { y: 0.65 } });
       await speakSequence([
-        ...storySlice.map((s) => ({ text: s.sentence || s.en, lang: 'en-US', rate: 0.76 })),
+        ...storySlice.map((s) => ({
+          text: speechLang === 'zh-CN' ? String(s.en || '').split(' ')[0] : s.sentence || s.en,
+          lang: speechLang,
+          rate: 0.76,
+        })),
         { text: `Luar biasa, ${childName}!`, lang: 'id-ID', rate: 0.9 },
       ]);
       if (onComplete) onComplete(3);

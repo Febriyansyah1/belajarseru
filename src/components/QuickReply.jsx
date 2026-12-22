@@ -13,7 +13,12 @@ function shuffle(arr) {
   return copy;
 }
 
-export default function QuickReply({ items = [], childName = 'Teman', onComplete }) {
+function formatSpoken(text, speechLang) {
+  if (!text) return '';
+  return speechLang === 'zh-CN' ? String(text).split(' ')[0] : String(text);
+}
+
+export default function QuickReply({ items = [], speechLang = 'en-US', childName = 'Teman', onComplete }) {
   const [questions, setQuestions] = useState([]);
   const [qIndex, setQIndex] = useState(0);
   const [options, setOptions] = useState([]);
@@ -35,9 +40,9 @@ export default function QuickReply({ items = [], childName = 'Teman', onComplete
     setLocked(false);
     setShakeId(null);
 
-    speakSequence([{ text: target.en, lang: 'en-US', rate: 0.82, pitch: 1.22 }]);
+    speakSequence([{ text: formatSpoken(target.en, speechLang), lang: speechLang, rate: 0.82, pitch: 1.22 }]);
     return () => stopSpeech();
-  }, [target, items]);
+  }, [target, items, speechLang]);
 
   const handlePick = async (opt) => {
     if (locked || !target) return;
@@ -46,7 +51,7 @@ export default function QuickReply({ items = [], childName = 'Teman', onComplete
       playDing();
       confetti({ particleCount: 40, spread: 60, origin: { y: 0.65 } });
       await speakSequence([
-        { text: opt.reply || opt.idWord, lang: 'en-US', rate: 0.85, pitch: 1.2 },
+        { text: formatSpoken(opt.reply || opt.idWord, speechLang), lang: opt.reply ? speechLang : 'id-ID', rate: 0.85, pitch: 1.2 },
         { text: `Keren ${childName}!`, lang: 'id-ID', rate: 0.95 },
       ]);
       if (qIndex + 1 < questions.length) {
@@ -79,7 +84,7 @@ export default function QuickReply({ items = [], childName = 'Teman', onComplete
         </div>
         <button
           type="button"
-          onClick={() => speakSequence([{ text: target.en, lang: 'en-US', rate: 0.82 }])}
+          onClick={() => speakSequence([{ text: formatSpoken(target.en, speechLang), lang: speechLang, rate: 0.82 }])}
           className="w-11 h-11 rounded-full bg-emerald-400 border-3 border-emerald-600 text-white flex items-center justify-center shrink-0 cursor-pointer"
         >
           <Volume2 className="w-5 h-5" />

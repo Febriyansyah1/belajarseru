@@ -3,7 +3,12 @@ import { Play, Pause, ChevronLeft, ChevronRight, ArrowRight } from 'lucide-react
 import { playPop, playDing } from '../utils/sfx';
 import { speakSequence, stopSpeech } from '../utils/speech';
 
-export default function AutoFlashcard({ items = [], onComplete }) {
+function formatSpoken(text, speechLang) {
+  if (!text) return '';
+  return speechLang === 'zh-CN' ? String(text).split(' ')[0] : String(text);
+}
+
+export default function AutoFlashcard({ items = [], speechLang = 'en-US', onComplete }) {
   const [index, setIndex] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
 
@@ -13,11 +18,11 @@ export default function AutoFlashcard({ items = [], onComplete }) {
     if (!current) return undefined;
     playPop();
     speakSequence([
-      { text: current.en, lang: 'en-US', rate: 0.85, pitch: 1.22 },
+      { text: formatSpoken(current.en, speechLang), lang: speechLang, rate: 0.85, pitch: 1.22 },
       { text: current.idWord, lang: 'id-ID', rate: 0.95, pitch: 1.22 },
     ]);
     return () => stopSpeech();
-  }, [current]);
+  }, [current, speechLang]);
 
   useEffect(() => {
     if (!isPlaying || items.length === 0) return undefined;

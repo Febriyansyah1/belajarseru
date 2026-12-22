@@ -20,8 +20,14 @@ function shuffleArray(arr) {
   return copy;
 }
 
+function formatSpoken(text, speechLang) {
+  if (!text) return '';
+  return speechLang === 'zh-CN' ? String(text).split(' ')[0] : String(text);
+}
+
 export default function QuizGrid({
   moduleData,
+  speechLang = 'en-US',
   childName = 'Teman',
   isSpeaking = false,
   onProgressChange,
@@ -74,8 +80,13 @@ export default function QuizGrid({
         seq.push({ text: moduleData.introId, lang: 'id-ID', rate: 0.95 });
       }
       // Ulangi soal & perintah 2 kali agar anak mendengar dengan jelas
+      const spoken = formatSpoken(currentTarget.en, speechLang);
       for (let i = 0; i < 2; i += 1) {
-        seq.push({ text: `Where is the ${currentTarget.en}?`, lang: 'en-US', rate: 0.85 });
+        if (speechLang === 'zh-CN') {
+          seq.push({ text: spoken, lang: 'zh-CN', rate: 0.85 });
+        } else {
+          seq.push({ text: `Where is the ${spoken}?`, lang: 'en-US', rate: 0.85 });
+        }
         seq.push({
           text: `${childName}, di mana ${currentTarget.idWord.toLowerCase()}? Coba klik!`,
           lang: 'id-ID',
@@ -84,7 +95,7 @@ export default function QuizGrid({
       }
       await speakSequence(seq);
     },
-    [currentTarget, moduleData]
+    [currentTarget, moduleData, speechLang, childName]
   );
 
   // Speak question automatically on each new question
@@ -119,10 +130,12 @@ export default function QuizGrid({
       const updated = recordLearnedWord(currentTarget.en);
       if (onWordLearned) onWordLearned(updated);
 
-      const praises = ['Awesome!', 'Great job!', 'You are so smart!', 'Correct!'];
+      const praises = speechLang === 'zh-CN'
+        ? ['太棒了', '真聪明']
+        : ['Awesome!', 'Great job!', 'You are so smart!', 'Correct!'];
       const praise = praises[Math.floor(Math.random() * praises.length)];
       speakSequence([
-        { text: praise, lang: 'en-US', rate: 0.9 },
+        { text: praise, lang: speechLang, rate: 0.9 },
         { text: `Yeay, ${childName} pintar sekali!`, lang: 'id-ID', rate: 1.0 },
       ]);
 
@@ -142,7 +155,9 @@ export default function QuizGrid({
 
       await speakSequence([
         { text: `Belum tepat ${childName}, coba lagi ya!`, lang: 'id-ID', rate: 0.98 },
-        { text: `Where is the ${currentTarget.en}?`, lang: 'en-US', rate: 0.85 },
+        speechLang === 'zh-CN'
+          ? { text: formatSpoken(currentTarget.en, speechLang), lang: 'zh-CN', rate: 0.85 }
+          : { text: `Where is the ${currentTarget.en}?`, lang: 'en-US', rate: 0.85 },
       ]);
     }
   };
@@ -153,7 +168,8 @@ export default function QuizGrid({
     <div className="w-full max-w-2xl mx-auto">
       <div className="text-center mb-4">
         <p className="inline-block bg-white/90 border-3 border-sky-300 rounded-full px-5 py-1.5 text-lg sm:text-xl font-bold text-slate-800 shadow-sm">
-          Where is the <span className="text-sky-600">{currentTarget.en}</span>?
+          {speechLang === 'zh-CN' ? 'Di mana ' : 'Where is the '}
+          <span className="text-sky-600">{currentTarget.en}</span>?
         </p>
       </div>
 
