@@ -21,6 +21,7 @@ import {
   playCollectStar,
   playWinFanfare,
   playBoing,
+  playTrapHit,
   playSparkle,
 } from '../../utils/sfx';
 import { speak, stopSpeech } from '../../utils/speech';
@@ -45,6 +46,7 @@ function findNextStep(maze, startPos, hasKey) {
   const isBlocked = (r, c) => {
     if (r < 0 || c < 0 || r >= size || c >= size) return true;
     if ((maze.obstacles || []).some((o) => o.r === r && o.c === c)) return true;
+    if ((maze.traps || []).some((t) => t.r === r && t.c === c)) return true;
     if (maze.gatePos && !hasKey && maze.gatePos.r === r && maze.gatePos.c === c) return true;
     return false;
   };
@@ -92,6 +94,8 @@ export default function CodingMazeGame({
   const [isRunning, setIsRunning] = useState(false);
   const [isHopping, setIsHopping] = useState(false);
   const [isShaking, setIsShaking] = useState(false);
+  const [trapHitPos, setTrapHitPos] = useState(null);
+  const [trapBanner, setTrapBanner] = useState(false);
   const [roundWon, setRoundWon] = useState(false);
   const [showHint, setShowHint] = useState(levelNum === 1);
   const [f1Pattern, setF1Pattern] = useState(['right', 'down']);
@@ -111,6 +115,8 @@ export default function CodingMazeGame({
       setCodeQueue([]);
       setActiveExecIdx(-1);
       setIsRunning(false);
+      setTrapHitPos(null);
+      setTrapBanner(false);
       setRoundWon(false);
       setShowHint(levelNum === 1);
       if (nextMode) setControlMode(nextMode);
@@ -189,6 +195,41 @@ export default function CodingMazeGame({
       }
 
       let nextPos = { r: nr, c: nc };
+      const hitTrap = (maze.traps || []).some((t) => t.r === nr && t.c === nc);
+      if (hitTrap) {
+        const token = runTokenRef.current;
+        playTrapHit();
+        setPos(nextPos);
+        setTrapHitPos(nextPos);
+        setTrapBanner(true);
+        setIsShaking(true);
+        setShowHint(true);
+        speak('Ups! Kena jebakan! Kembali ke awal ya!', { lang: 'id-ID', rate: 1.0, pitch: 1.2 });
+        setTimeout(() => {
+          if (runTokenRef.current !== token) return;
+          setIsShaking(false);
+          setTrapHitPos(null);
+          setPos(maze.start);
+          setHasKey(false);
+          setCollectedStars([]);
+          setVisitedTiles([`${maze.start.r},${maze.start.c}`]);
+          setCodeQueue([]);
+        }, 520);
+        setTimeout(() => {
+          setTrapBanner(false);
+        }, 1800);
+        return {
+          ok: false,
+          hitTrap: true,
+          state: {
+            pos: maze.start,
+            hasKey: false,
+            stars: [],
+            visited: [`${maze.start.r},${maze.start.c}`],
+          },
+        };
+      }
+
       let nextHasKey = currentState.hasKey;
       const nextStars = [...currentState.stars];
       const nextVisited = [...currentState.visited, `${nr},${nc}`];
@@ -243,7 +284,7 @@ export default function CodingMazeGame({
 
   const handleDirectionPress = useCallback(
     (dir) => {
-      if (roundWon || isRunning || !maze) return;
+      if (roundWon || isRunning || trapHitPos || !maze) return;
       playDirectionSound(dir);
 
       if (editingF1) {
@@ -271,6 +312,7 @@ export default function CodingMazeGame({
     [
       roundWon,
       isRunning,
+      trapHitPos,
       maze,
       editingF1,
       controlMode,
@@ -323,8 +365,14 @@ export default function CodingMazeGame({
       const res = attemptSingleStep(dir, simState);
       simState = res.state;
       if (!res.ok) {
-        setIsRunning(false);
         setActiveExecIdx(-1);
+        if (res.hitTrap) {
+          setTimeout(() => {
+            if (token === runTokenRef.current) setIsRunning(false);
+          }, 540);
+          return;
+        }
+        setIsRunning(false);
         speak('Ups, nabrak rintangan! Coba ubah kodenya ya!', { lang: 'id-ID', rate: 0.98 });
         return;
       }
@@ -371,7 +419,9 @@ export default function CodingMazeGame({
   const heroEmoji = theme.heroEmoji || '🤖';
   const targetEmoji = theme.targetEmoji || '⭐';
   const obstacleEmoji = theme.obstacleEmoji || '🪨';
+  const trapEmoji = theme.trapEmoji || '💣';
   const collectibleEmoji = theme.collectibleEmoji || '🌟';
+  const hasTraps = (maze.traps || []).length > 0;
 
   const cellIconSize =
     size >= 5
@@ -485,6 +535,8 @@ export default function CodingMazeGame({
               const isHero = pos.r === r && pos.c === c;
               const isGoal = maze.goal.r === r && maze.goal.c === c;
               const isObstacle = (maze.obstacles || []).some((o) => o.r === r && o.c === c);
+              const isTrap = (maze.traps || []).some((t) => t.r === r && t.c === c);
+              const isTrapBurst = trapHitPos && samePos(trapHitPos, { r, c });
               const isStar =
                 (maze.stars || []).some((s) => s.r === r && s.c === c) &&
                 !collectedStars.includes(`${r},${c}`);
@@ -507,6 +559,10 @@ export default function CodingMazeGame({
                   className={`relative rounded-xl sm:rounded-2xl border-2 flex items-center justify-center transition-all select-none overflow-hidden ${
                     isObstacle
                       ? 'bg-slate-200/90 border-slate-400 shadow-inner'
+                      : isTrapBurst
+                      ? 'bg-rose-400 border-rose-600 scale-105 ring-2 ring-rose-300'
+                      : isTrap
+                      ? 'bg-rose-100/95 border-rose-400 shadow-inner'
                       : isSuggestedNext
                       ? 'bg-amber-200/95 border-amber-500 animate-glow-pulse ring-2 ring-amber-400'
                       : isGoal
@@ -529,6 +585,19 @@ export default function CodingMazeGame({
                     >
                       {obstacleEmoji}
                     </span>
+                  )}
+                  {isTrap && !isHero && (
+                    <>
+                      <span className="absolute top-0.5 left-1 text-[9px] sm:text-[10px] font-bold text-rose-600 pointer-events-none">
+                        ⚠️
+                      </span>
+                      <span
+                        className={`${cellIconSize} animate-pulse leading-none`}
+                        style={{ animationDelay: `${(r + c) * 0.2}s` }}
+                      >
+                        {isTrapBurst ? '💥' : trapEmoji}
+                      </span>
+                    </>
                   )}
                   {isPortal && !isHero && (
                     <span className={`${cellIconSize} animate-spin-slow leading-none`}>🌀</span>
@@ -559,7 +628,7 @@ export default function CodingMazeGame({
                           : 'animate-float-slow'
                       }`}
                     >
-                      {roundWon ? '🥳' : heroEmoji}
+                      {roundWon ? '🥳' : isTrapBurst ? '😵' : heroEmoji}
                     </span>
                   )}
                 </div>
@@ -570,6 +639,18 @@ export default function CodingMazeGame({
           {maze.keyPos && (
             <div className="mt-2.5 flex items-center gap-2 text-xs font-bold bg-white/85 rounded-full px-3 py-1 border border-amber-300 text-slate-700">
               <span>{hasKey ? '🔑 Kunci Terambil! Pintu 🔓 Terbuka!' : '🔒 Ambil Kunci 🔑 dulu untuk buka Pintu 🚪!'}</span>
+            </div>
+          )}
+
+          {trapBanner && (
+            <div className="mt-2.5 inline-flex items-center gap-1.5 bg-rose-500 text-white text-xs sm:text-sm font-extrabold px-4 py-1.5 rounded-full shadow-md animate-bounce">
+              💥 Kena Jebakan! Kembali ke posisi awal!
+            </div>
+          )}
+
+          {hasTraps && !trapBanner && (
+            <div className="mt-2.5 flex items-center gap-1.5 text-xs font-bold bg-rose-50/95 rounded-full px-3 py-1 border border-rose-300 text-rose-700">
+              <span>⚠️ Hindari {trapEmoji} Jebakan! Jika kena, kembali ke awal.</span>
             </div>
           )}
         </div>
@@ -587,7 +668,7 @@ export default function CodingMazeGame({
             {/* ATAS */}
             <button
               type="button"
-              disabled={isRunning || roundWon}
+              disabled={isRunning || roundWon || Boolean(trapHitPos)}
               onClick={() => handleDirectionPress('up')}
               aria-label="Atas"
               className={`relative h-16 sm:h-20 rounded-2xl border-4 border-b-8 ${DIR_META.up.bg} flex flex-col items-center justify-center shadow-md active:translate-y-1 active:border-b-4 transition-all cursor-pointer ${
@@ -607,7 +688,7 @@ export default function CodingMazeGame({
             {/* KIRI */}
             <button
               type="button"
-              disabled={isRunning || roundWon}
+              disabled={isRunning || roundWon || Boolean(trapHitPos)}
               onClick={() => handleDirectionPress('left')}
               aria-label="Kiri"
               className={`relative h-16 sm:h-20 rounded-2xl border-4 border-b-8 ${DIR_META.left.bg} flex flex-col items-center justify-center shadow-md active:translate-y-1 active:border-b-4 transition-all cursor-pointer ${
@@ -632,7 +713,7 @@ export default function CodingMazeGame({
             {/* KANAN */}
             <button
               type="button"
-              disabled={isRunning || roundWon}
+              disabled={isRunning || roundWon || Boolean(trapHitPos)}
               onClick={() => handleDirectionPress('right')}
               aria-label="Kanan"
               className={`relative h-16 sm:h-20 rounded-2xl border-4 border-b-8 ${DIR_META.right.bg} flex flex-col items-center justify-center shadow-md active:translate-y-1 active:border-b-4 transition-all cursor-pointer ${
@@ -653,7 +734,7 @@ export default function CodingMazeGame({
             {/* BAWAH */}
             <button
               type="button"
-              disabled={isRunning || roundWon}
+              disabled={isRunning || roundWon || Boolean(trapHitPos)}
               onClick={() => handleDirectionPress('down')}
               aria-label="Bawah"
               className={`relative h-16 sm:h-20 rounded-2xl border-4 border-b-8 ${DIR_META.down.bg} flex flex-col items-center justify-center shadow-md active:translate-y-1 active:border-b-4 transition-all cursor-pointer ${

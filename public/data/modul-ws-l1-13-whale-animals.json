@@ -1,0 +1,118 @@
+{
+  "id": "ws-l1-13-whale-animals",
+  "category": "worksheet",
+  "levelNum": 1,
+  "series": "Seri 2",
+  "title": "Titik Paus & Hewan",
+  "titleEn": "Whale & Animals",
+  "introId": "Ayo kerjakan lembar aktivitas Titik Paus & Hewan!",
+  "pages": [
+    {
+      "id": "p-dots-12",
+      "type": "connect-dots",
+      "title": "Hubungkan Titik 1–6",
+      "revealArt": "dots-whale",
+      "revealName": "Paus Biru",
+      "voicePrompt": "Hubungkan titik angka 1 sampai 6 untuk memunculkan gambar!",
+      "dots": [
+        {
+          "x": 50,
+          "y": 13
+        },
+        {
+          "x": 82,
+          "y": 34
+        },
+        {
+          "x": 79,
+          "y": 69
+        },
+        {
+          "x": 50,
+          "y": 83
+        },
+        {
+          "x": 21,
+          "y": 69
+        },
+        {
+          "x": 18,
+          "y": 34
+        }
+      ]
+    },
+    {
+      "id": "p-shadow-12",
+      "type": "shadow-line",
+      "title": "Tarik Garis ke Bayangannya",
+      "voicePrompt": "Tarik garis dari gambar hewan ke bayangan hitam yang cocok!",
+      "leftItems": [
+        {
+          "id": "lion",
+          "label": "Singa",
+          "artKey": "animal-lion"
+        },
+        {
+          "id": "giraffe",
+          "label": "Jerapah",
+          "artKey": "animal-giraffe"
+        },
+        {
+          "id": "elephant",
+          "label": "Gajah",
+          "artKey": "animal-elephant"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "giraffe",
+          "label": "Jerapah",
+          "artKey": "animal-giraffe"
+        },
+        {
+          "id": "elephant",
+          "label": "Gajah",
+          "artKey": "animal-elephant"
+        },
+        {
+          "id": "lion",
+          "label": "Singa",
+          "artKey": "animal-lion"
+        }
+      ]
+    },
+    {
+      "id": "p-match3-12",
+      "type": "match3-line",
+      "title": "Tarik Garis 3 Kue yang Sama",
+      "voicePrompt": "Tarik garis lurus menghubungkan 3 kue yang sama!",
+      "grid": [
+        [
+          "cake-matcha",
+          "cake-matcha",
+          "cake-matcha",
+          "cake-mango"
+        ],
+        [
+          "cake-berry",
+          "cake-strawberry",
+          "cake-mango",
+          "cake-berry"
+        ],
+        [
+          "cake-strawberry",
+          "cake-mango",
+          "cake-matcha",
+          "cake-berry"
+        ],
+        [
+          "cake-mango",
+          "cake-matcha",
+          "cake-berry",
+          "cake-berry"
+        ]
+      ],
+      "targetLines": 1
+    }
+  ]
+}

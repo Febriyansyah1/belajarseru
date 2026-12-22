@@ -12,6 +12,7 @@
     "targetEmoji": "📦",
     "targetName": "Kontainer",
     "obstacleEmoji": "🧱",
+    "trapEmoji": "💣",
     "collectibleEmoji": "🏷️",
     "bgGradient": "from-indigo-100 via-fuchsia-50 to-amber-100"
   },
@@ -205,6 +206,20 @@
           "c": 2
         }
       ],
+      "traps": [
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 4
+        },
+        {
+          "r": 3,
+          "c": 4
+        }
+      ],
       "stars": [
         {
           "r": 0,
@@ -242,6 +257,24 @@
         {
           "r": 1,
           "c": 0
+        }
+      ],
+      "traps": [
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 3,
+          "c": 0
+        },
+        {
+          "r": 3,
+          "c": 1
         }
       ],
       "stars": [
@@ -289,6 +322,24 @@
         {
           "r": 2,
           "c": 2
+        }
+      ],
+      "traps": [
+        {
+          "r": 3,
+          "c": 3
+        },
+        {
+          "r": 4,
+          "c": 1
+        },
+        {
+          "r": 4,
+          "c": 2
+        },
+        {
+          "r": 4,
+          "c": 3
         }
       ],
       "stars": [

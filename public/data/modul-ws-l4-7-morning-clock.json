@@ -1,0 +1,153 @@
+{
+  "id": "ws-l4-7-morning-clock",
+  "category": "worksheet",
+  "levelNum": 4,
+  "series": "Seri 1",
+  "title": "Jam Berapa Pagi Ini?",
+  "titleEn": "Morning Clock",
+  "introId": "Ayo kerjakan lembar aktivitas Jam Berapa Pagi Ini?!",
+  "pages": [
+    {
+      "id": "p-add-6",
+      "type": "story-add",
+      "title": "Cerita Hitung: Jam Berapa Pagi Ini?",
+      "subtitle": "Ketuk gambar untuk menghitung, lalu pilih jumlahnya!",
+      "heroArt": "bunny-kiko",
+      "heroName": "Kiko",
+      "voicePrompt": "Yuk bantu Kiko menghitung benda di Jam Berapa Pagi Ini?!",
+      "rows": [
+        {
+          "story": "Kiko punya 7 ☀️ lalu mendapat 8 ☀️ lagi. Berapa jumlahnya?",
+          "left": 7,
+          "right": 8,
+          "leftEmoji": "☀️",
+          "rightEmoji": "☀️",
+          "answer": 15,
+          "options": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "story": "Kiko punya 8 ⏰ lalu mendapat 10 ⏰ lagi. Berapa jumlahnya?",
+          "left": 8,
+          "right": 10,
+          "leftEmoji": "⏰",
+          "rightEmoji": "⏰",
+          "answer": 18,
+          "options": [
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "story": "Kiko punya 9 ☀️ lalu mendapat 12 ☀️ lagi. Berapa jumlahnya?",
+          "left": 9,
+          "right": 12,
+          "leftEmoji": "☀️",
+          "rightEmoji": "☀️",
+          "answer": 21,
+          "options": [
+            20,
+            21,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-circle-6",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Jam Berapa Pagi Ini?",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "⏰",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "emoji": "☀️",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "emoji": "⏰",
+          "count": 3,
+          "options": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "emoji": "☀️",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-clock-6",
+      "type": "clock-read",
+      "title": "Jam Berapa Sekarang?",
+      "voicePrompt": "Amati jarum jam lalu pilih waktu yang tepat!",
+      "clocks": [
+        {
+          "hour": 7,
+          "minute": 0,
+          "answer": "07.00",
+          "options": [
+            "07.00",
+            "07.30",
+            "08.00"
+          ]
+        },
+        {
+          "hour": 10,
+          "minute": 15,
+          "answer": "10.15",
+          "options": [
+            "10.15",
+            "10.45",
+            "11.15"
+          ]
+        },
+        {
+          "hour": 1,
+          "minute": 30,
+          "answer": "01.30",
+          "options": [
+            "01.00",
+            "01.30",
+            "02.30"
+          ]
+        },
+        {
+          "hour": 4,
+          "minute": 45,
+          "answer": "04.45",
+          "options": [
+            "04.15",
+            "04.45",
+            "05.45"
+          ]
+        }
+      ]
+    }
+  ]
+}

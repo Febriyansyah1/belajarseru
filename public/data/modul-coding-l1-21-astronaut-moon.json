@@ -12,6 +12,7 @@
     "targetEmoji": "🌙",
     "targetName": "Bulan",
     "obstacleEmoji": "🛸",
+    "trapEmoji": "💣",
     "collectibleEmoji": "⭐",
     "bgGradient": "from-sky-100 via-amber-50 to-emerald-100"
   },
@@ -184,6 +185,7 @@
           "c": 2
         }
       ],
+      "traps": [],
       "stars": [
         {
           "r": 0,
@@ -207,6 +209,7 @@
           "c": 1
         }
       ],
+      "traps": [],
       "stars": [
         {
           "r": 0,
@@ -234,6 +237,7 @@
           "c": 0
         }
       ],
+      "traps": [],
       "stars": [
         {
           "r": 1,

@@ -1,0 +1,118 @@
+{
+  "id": "ws-l1-15-matcha-bakery",
+  "category": "worksheet",
+  "levelNum": 1,
+  "series": "Seri 2",
+  "title": "Toko Kue Matcha",
+  "titleEn": "Matcha Bakery",
+  "introId": "Ayo kerjakan lembar aktivitas Toko Kue Matcha!",
+  "pages": [
+    {
+      "id": "p-dots-14",
+      "type": "connect-dots",
+      "title": "Hubungkan Titik 1–6",
+      "revealArt": "dots-dino",
+      "revealName": "Dino Hijau",
+      "voicePrompt": "Hubungkan titik angka 1 sampai 6 untuk memunculkan gambar!",
+      "dots": [
+        {
+          "x": 50,
+          "y": 13
+        },
+        {
+          "x": 82,
+          "y": 34
+        },
+        {
+          "x": 79,
+          "y": 69
+        },
+        {
+          "x": 50,
+          "y": 83
+        },
+        {
+          "x": 21,
+          "y": 69
+        },
+        {
+          "x": 18,
+          "y": 34
+        }
+      ]
+    },
+    {
+      "id": "p-shadow-14",
+      "type": "shadow-line",
+      "title": "Tarik Garis ke Bayangannya",
+      "voicePrompt": "Tarik garis dari gambar hewan ke bayangan hitam yang cocok!",
+      "leftItems": [
+        {
+          "id": "elephant",
+          "label": "Gajah",
+          "artKey": "animal-elephant"
+        },
+        {
+          "id": "squirrel",
+          "label": "Tupai",
+          "artKey": "animal-squirrel"
+        },
+        {
+          "id": "monkey",
+          "label": "Monyet",
+          "artKey": "animal-monkey"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "squirrel",
+          "label": "Tupai",
+          "artKey": "animal-squirrel"
+        },
+        {
+          "id": "monkey",
+          "label": "Monyet",
+          "artKey": "animal-monkey"
+        },
+        {
+          "id": "elephant",
+          "label": "Gajah",
+          "artKey": "animal-elephant"
+        }
+      ]
+    },
+    {
+      "id": "p-match3-14",
+      "type": "match3-line",
+      "title": "Tarik Garis 3 Kue yang Sama",
+      "voicePrompt": "Tarik garis lurus menghubungkan 3 kue yang sama!",
+      "grid": [
+        [
+          "cake-strawberry",
+          "cake-strawberry",
+          "cake-strawberry",
+          "cake-berry"
+        ],
+        [
+          "cake-mango",
+          "cake-matcha",
+          "cake-berry",
+          "cake-mango"
+        ],
+        [
+          "cake-matcha",
+          "cake-berry",
+          "cake-strawberry",
+          "cake-mango"
+        ],
+        [
+          "cake-berry",
+          "cake-strawberry",
+          "cake-mango",
+          "cake-mango"
+        ]
+      ],
+      "targetLines": 1
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "ws-l4-30-master-maze-pack",
+  "category": "worksheet",
+  "levelNum": 4,
+  "series": "Seri 3",
+  "title": "Juara Labirin Pintar",
+  "titleEn": "Master Maze Pack",
+  "introId": "Ayo kerjakan lembar aktivitas Juara Labirin Pintar!",
+  "pages": [
+    {
+      "id": "p-trace-29",
+      "type": "trace-curve",
+      "title": "Ikuti Jalur: Juara Labirin Pintar",
+      "heroArt": "maze-explorer",
+      "voicePrompt": "Ikuti jalur melengkung bersama pahlawan menuju tujuan!",
+      "waypoints": [
+        {
+          "x": 14,
+          "y": 28,
+          "icon": "🏆"
+        },
+        {
+          "x": 38,
+          "y": 76,
+          "icon": "🏆"
+        },
+        {
+          "x": 64,
+          "y": 28,
+          "icon": "🏆"
+        },
+        {
+          "x": 86,
+          "y": 72,
+          "icon": "🏆"
+        }
+      ],
+      "obstacles": [
+        {
+          "x": 36,
+          "y": 34,
+          "icon": "🔥"
+        },
+        {
+          "x": 62,
+          "y": 70,
+          "icon": "🔥"
+        }
+      ]
+    },
+    {
+      "id": "p-maze-29",
+      "type": "maze-draw",
+      "title": "Labirin: Juara Labirin Pintar",
+      "heroArt": "maze-explorer",
+      "targetEmoji": "🏆",
+      "targetName": "Juara Labirin Pintar",
+      "voicePrompt": "Tarik jalan atau ketuk kotak untuk melewati labirin Juara Labirin Pintar!",
+      "grid": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 5,
+        "c": 5
+      }
+    },
+    {
+      "id": "p-circle-29",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Juara Labirin Pintar",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "🏆",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "emoji": "🏆",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "emoji": "🏆",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "emoji": "🏆",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    }
+  ]
+}

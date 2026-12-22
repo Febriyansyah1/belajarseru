@@ -12,6 +12,7 @@
     "targetEmoji": "🎯",
     "targetName": "Target",
     "obstacleEmoji": "⚡",
+    "trapEmoji": "💣",
     "collectibleEmoji": "⭐",
     "bgGradient": "from-purple-100 via-sky-50 to-indigo-100"
   },
@@ -200,14 +201,24 @@
           "c": 2
         }
       ],
-      "stars": [
+      "traps": [
         {
           "r": 0,
           "c": 1
         },
         {
           "r": 0,
+          "c": 2
+        }
+      ],
+      "stars": [
+        {
+          "r": 0,
           "c": 4
+        },
+        {
+          "r": 1,
+          "c": 0
         }
       ]
     },
@@ -239,14 +250,28 @@
           "c": 2
         }
       ],
+      "traps": [
+        {
+          "r": 1,
+          "c": 1
+        },
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 3
+        }
+      ],
       "stars": [
         {
           "r": 0,
           "c": 3
         },
         {
-          "r": 1,
-          "c": 2
+          "r": 2,
+          "c": 4
         }
       ],
       "keyPos": {
@@ -284,6 +309,20 @@
         {
           "r": 1,
           "c": 0
+        }
+      ],
+      "traps": [
+        {
+          "r": 1,
+          "c": 4
+        },
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 2,
+          "c": 2
         }
       ],
       "stars": [

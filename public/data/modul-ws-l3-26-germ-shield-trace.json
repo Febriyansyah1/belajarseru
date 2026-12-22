@@ -1,0 +1,163 @@
+{
+  "id": "ws-l3-26-germ-shield-trace",
+  "category": "worksheet",
+  "levelNum": 3,
+  "series": "Seri 3",
+  "title": "Dokter Cegah Kuman",
+  "titleEn": "Germ Shield Trace",
+  "introId": "Ayo kerjakan lembar aktivitas Dokter Cegah Kuman!",
+  "pages": [
+    {
+      "id": "p-trace-25",
+      "type": "trace-curve",
+      "title": "Ikuti Jalur: Dokter Cegah Kuman",
+      "heroArt": "doctor-hero",
+      "voicePrompt": "Ikuti jalur melengkung bersama pahlawan menuju tujuan!",
+      "waypoints": [
+        {
+          "x": 14,
+          "y": 28,
+          "icon": "❤️"
+        },
+        {
+          "x": 38,
+          "y": 76,
+          "icon": "❤️"
+        },
+        {
+          "x": 64,
+          "y": 28,
+          "icon": "❤️"
+        },
+        {
+          "x": 86,
+          "y": 72,
+          "icon": "🏆"
+        }
+      ],
+      "obstacles": [
+        {
+          "x": 36,
+          "y": 34,
+          "icon": "🦠"
+        },
+        {
+          "x": 62,
+          "y": 70,
+          "icon": "🦠"
+        }
+      ]
+    },
+    {
+      "id": "p-maze-25",
+      "type": "maze-draw",
+      "title": "Labirin: Dokter Cegah Kuman",
+      "heroArt": "doctor-hero",
+      "targetEmoji": "❤️",
+      "targetName": "Dokter Cegah Kuman",
+      "voicePrompt": "Tarik jalan atau ketuk kotak untuk melewati labirin Dokter Cegah Kuman!",
+      "grid": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 5,
+        "c": 5
+      }
+    },
+    {
+      "id": "p-circle-25",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Dokter Cegah Kuman",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "🛡️",
+          "count": 9,
+          "options": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "emoji": "❤️",
+          "count": 2,
+          "options": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "emoji": "🛡️",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "emoji": "❤️",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    }
+  ]
+}

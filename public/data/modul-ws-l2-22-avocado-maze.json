@@ -1,0 +1,163 @@
+{
+  "id": "ws-l2-22-avocado-maze",
+  "category": "worksheet",
+  "levelNum": 2,
+  "series": "Seri 3",
+  "title": "Labirin Buah Alpukat",
+  "titleEn": "Avocado Maze",
+  "introId": "Ayo kerjakan lembar aktivitas Labirin Buah Alpukat!",
+  "pages": [
+    {
+      "id": "p-trace-21",
+      "type": "trace-curve",
+      "title": "Ikuti Jalur: Labirin Buah Alpukat",
+      "heroArt": "maze-explorer",
+      "voicePrompt": "Ikuti jalur melengkung bersama pahlawan menuju tujuan!",
+      "waypoints": [
+        {
+          "x": 14,
+          "y": 28,
+          "icon": "🥑"
+        },
+        {
+          "x": 38,
+          "y": 76,
+          "icon": "🥑"
+        },
+        {
+          "x": 64,
+          "y": 28,
+          "icon": "🥑"
+        },
+        {
+          "x": 86,
+          "y": 72,
+          "icon": "🏆"
+        }
+      ],
+      "obstacles": [
+        {
+          "x": 36,
+          "y": 34,
+          "icon": "🪨"
+        },
+        {
+          "x": 62,
+          "y": 70,
+          "icon": "🪨"
+        }
+      ]
+    },
+    {
+      "id": "p-maze-21",
+      "type": "maze-draw",
+      "title": "Labirin: Labirin Buah Alpukat",
+      "heroArt": "maze-explorer",
+      "targetEmoji": "🥑",
+      "targetName": "Labirin Buah Alpukat",
+      "voicePrompt": "Tarik jalan atau ketuk kotak untuk melewati labirin Labirin Buah Alpukat!",
+      "grid": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 5,
+        "c": 5
+      }
+    },
+    {
+      "id": "p-circle-21",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Labirin Buah Alpukat",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "🥑",
+          "count": 2,
+          "options": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "emoji": "🥑",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "emoji": "🥑",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "emoji": "🥑",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    }
+  ]
+}

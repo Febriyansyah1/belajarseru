@@ -12,6 +12,7 @@
     "targetEmoji": "⚡",
     "targetName": "Listrik",
     "obstacleEmoji": "☁️",
+    "trapEmoji": "💣",
     "collectibleEmoji": "🌟",
     "bgGradient": "from-purple-100 via-sky-50 to-indigo-100"
   },
@@ -200,6 +201,16 @@
           "c": 2
         }
       ],
+      "traps": [
+        {
+          "r": 1,
+          "c": 0
+        },
+        {
+          "r": 1,
+          "c": 3
+        }
+      ],
       "stars": [
         {
           "r": 0,
@@ -237,6 +248,20 @@
         {
           "r": 1,
           "c": 0
+        }
+      ],
+      "traps": [
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 2
         }
       ],
       "stars": [
@@ -284,6 +309,20 @@
         {
           "r": 2,
           "c": 2
+        }
+      ],
+      "traps": [
+        {
+          "r": 2,
+          "c": 1
+        },
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 2,
+          "c": 4
         }
       ],
       "stars": [

@@ -30,6 +30,7 @@ import MathLearnGrid from './components/math/MathLearnGrid';
 import MathInteractiveGame from './components/math/MathInteractiveGame';
 import MathBubbleCatchGame from './components/math/MathBubbleCatchGame';
 import MathQuizGrid from './components/math/MathQuizGrid';
+import WorksheetRunner from './components/worksheet/WorksheetRunner';
 import CelebrationScreen from './components/CelebrationScreen';
 import ParentReportModal from './components/ParentReportModal';
 import ProfileSetupModal from './components/ProfileSetupModal';
@@ -254,7 +255,10 @@ export default function App() {
           <Header
             stars={progress.stars}
             progressPercent={quizProgress}
-            showProgress={screen === 'module' && mode === 'quiz'}
+            showProgress={
+              screen === 'module' &&
+              (mode === 'quiz' || activeModule?.category === 'worksheet')
+            }
             showBack={screen !== 'start'}
             onBack={() => {
               stopSpeech();
@@ -448,7 +452,7 @@ export default function App() {
             id: 'game-coding',
             title: 'Game Coding',
             icon: '🤖',
-            count: 6,
+            count: 8,
           });
           if (!categoriesMap.has('coding')) {
             categoriesMap.set('coding', {
@@ -558,8 +562,10 @@ export default function App() {
                               ? `${cat.count} Tema • 4 Level (2–12 Thn)`
                               : cat.id === 'math'
                               ? `${cat.count} Tema • 4 Level • 12 Seri`
+                              : cat.id === 'worksheet'
+                              ? `${cat.count} Aktivitas • 4 Level • 12 Seri`
                               : cat.id === 'game-coding'
-                              ? '6 Game Interaktif • Tombol Arah & Logika'
+                              ? '8 Game Interaktif • Labirin, Garis & Logika'
                               : cat.id === 'game-english'
                               ? '8 Game Kreatif • Memori & Mewarnai'
                               : `${cat.count} Tema • ${(cat.count * 8).toLocaleString('id-ID')}+ Kosakata`}
@@ -699,6 +705,8 @@ export default function App() {
                         : mode === 'game'
                         ? 'Tangkap angka atau gambar yang sesuai pertanyaan!'
                         : 'Jawab kuis berhitung & logika untuk kumpulkan bintang!'
+                      : activeModule?.category === 'worksheet'
+                      ? 'Selesaikan seluruh halaman aktivitas interaktif di bawah ini!'
                       : activeModule?.level?.includes('Level 5')
                       ? mode === 'learn'
                         ? 'Baca dan dengarkan cerita pendek ini ya!'
@@ -732,7 +740,12 @@ export default function App() {
                 </div>
               </div>
 
-              <div className="flex flex-wrap justify-center bg-sky-100 p-1 rounded-2xl border-2 border-sky-300 gap-1">
+              {activeModule?.category === 'worksheet' ? (
+                <div className="bg-amber-100 border-2 border-amber-300 rounded-full px-4 py-1.5 text-xs sm:text-sm font-bold text-amber-900">
+                  ✏️ Aktivitas Interaktif
+                </div>
+              ) : (
+                <div className="flex flex-wrap justify-center bg-sky-100 p-1 rounded-2xl border-2 border-sky-300 gap-1">
                 <button
                   type="button"
                   onClick={() => {
@@ -1028,9 +1041,18 @@ export default function App() {
                   Kuis
                 </button>
               </div>
+              )}
             </div>
 
-            {activeModule?.category === 'coding' ? (
+            {activeModule?.category === 'worksheet' ? (
+              <WorksheetRunner
+                moduleData={moduleData}
+                levelNum={moduleData.levelNum || 1}
+                childName={profile?.name || 'Teman'}
+                onProgressChange={setQuizProgress}
+                onComplete={handleQuizComplete}
+              />
+            ) : activeModule?.category === 'coding' ? (
               mode === 'learn' ? (
                 <CodingLearnGrid
                   items={moduleData.items}

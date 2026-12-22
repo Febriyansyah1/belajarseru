@@ -450,6 +450,7 @@ function isMazeSolvable(maze) {
     [0, 1],
   ];
   const obsSet = new Set((maze.obstacles || []).map((o) => `${o.r},${o.c}`));
+  const trapSet = new Set((maze.traps || []).map((t) => `${t.r},${t.c}`));
 
   function canReach(from, to, hasKey) {
     const queue = [from];
@@ -461,7 +462,7 @@ function isMazeSolvable(maze) {
         let nr = curr.r + dr;
         let nc = curr.c + dc;
         if (nr < 0 || nc < 0 || nr >= size || nc >= size) continue;
-        if (obsSet.has(`${nr},${nc}`)) continue;
+        if (obsSet.has(`${nr},${nc}`) || trapSet.has(`${nr},${nc}`)) continue;
         if (maze.gatePos && !hasKey && maze.gatePos.r === nr && maze.gatePos.c === nc) continue;
         if (maze.portalA && maze.portalB) {
           if (nr === maze.portalA.r && nc === maze.portalA.c) {
@@ -551,6 +552,51 @@ function buildMazesForModule(levelNum, modIdx, themeMeta) {
     const obstacles = candidateObstacles.filter((o) => !occupied.has(`${o.r},${o.c}`));
     obstacles.forEach((o) => occupied.add(`${o.r},${o.c}`));
 
+    const baseMaze = {
+      gridSize: size,
+      start,
+      goal,
+      obstacles,
+      traps: [],
+      stars: [],
+      ...(keyPos ? { keyPos, gatePos } : {}),
+      ...(portalA ? { portalA, portalB } : {}),
+    };
+
+    if (!isMazeSolvable(baseMaze)) {
+      // Safe fallback guaranteed open path
+      baseMaze.obstacles = [];
+      delete baseMaze.gatePos;
+      delete baseMaze.keyPos;
+      delete baseMaze.portalA;
+      delete baseMaze.portalB;
+    }
+
+    // Add traps only on Level 2 (Menengah) to Level 4 (Kompleks), never on Level 1 (Dasar)
+    const traps = [];
+    if (levelNum >= 2) {
+      const desiredTraps =
+        levelNum === 2 ? (round === 0 ? 1 : 2) : levelNum === 3 ? (round === 0 ? 2 : 3) : round === 0 ? 3 : 4;
+      const allCells = [];
+      for (let r = 0; r < size; r += 1) {
+        for (let c = 0; c < size; c += 1) {
+          if (!occupied.has(`${r},${c}`)) {
+            allCells.push({ r, c });
+          }
+        }
+      }
+      const rotOffset = (modIdx * 5 + round * 3) % Math.max(1, allCells.length);
+      const rotatedCells = [...allCells.slice(rotOffset), ...allCells.slice(0, rotOffset)];
+      for (const cand of rotatedCells) {
+        if (traps.length >= desiredTraps) break;
+        const candidateMaze = { ...baseMaze, traps: [...traps, cand] };
+        if (isMazeSolvable(candidateMaze)) {
+          traps.push(cand);
+          occupied.add(`${cand.r},${cand.c}`);
+        }
+      }
+    }
+
     const stars = [];
     for (let r = 0; r < size && stars.length < (levelNum === 1 ? 1 : 2); r += 1) {
       for (let c = 0; c < size && stars.length < (levelNum === 1 ? 1 : 2); c += 1) {
@@ -561,26 +607,17 @@ function buildMazesForModule(levelNum, modIdx, themeMeta) {
     }
 
     const maze = {
-      gridSize: size,
-      start,
-      goal,
-      obstacles,
+      ...baseMaze,
+      traps,
       stars,
-      ...(keyPos ? { keyPos, gatePos } : {}),
-      ...(portalA ? { portalA, portalB } : {}),
     };
-
-    if (!isMazeSolvable(maze)) {
-      // Safe fallback guaranteed open path
-      maze.obstacles = [];
-      delete maze.gatePos;
-      delete maze.keyPos;
-      delete maze.portalA;
-      delete maze.portalB;
-    }
 
     mazes.push(maze);
   }
+
+  const TRAP_EMOJIS = ['💣', '🕳️', '⚡'];
+  const trapEmoji =
+    TRAP_EMOJIS.find((e) => e !== obstacleEmoji && e !== targetEmoji && e !== heroEmoji) || '⚠️';
 
   return {
     theme: {
@@ -589,6 +626,7 @@ function buildMazesForModule(levelNum, modIdx, themeMeta) {
       targetEmoji,
       targetName,
       obstacleEmoji,
+      trapEmoji,
       collectibleEmoji,
       bgGradient:
         levelNum === 1

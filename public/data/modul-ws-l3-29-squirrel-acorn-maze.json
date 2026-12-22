@@ -1,0 +1,163 @@
+{
+  "id": "ws-l3-29-squirrel-acorn-maze",
+  "category": "worksheet",
+  "levelNum": 3,
+  "series": "Seri 3",
+  "title": "Tupai Cari Kacang",
+  "titleEn": "Squirrel Acorn Maze",
+  "introId": "Ayo kerjakan lembar aktivitas Tupai Cari Kacang!",
+  "pages": [
+    {
+      "id": "p-trace-28",
+      "type": "trace-curve",
+      "title": "Ikuti Jalur: Tupai Cari Kacang",
+      "heroArt": "animal-squirrel",
+      "voicePrompt": "Ikuti jalur melengkung bersama pahlawan menuju tujuan!",
+      "waypoints": [
+        {
+          "x": 14,
+          "y": 76,
+          "icon": "🌰"
+        },
+        {
+          "x": 36,
+          "y": 26,
+          "icon": "🌰"
+        },
+        {
+          "x": 60,
+          "y": 74,
+          "icon": "🌰"
+        },
+        {
+          "x": 84,
+          "y": 26,
+          "icon": "🏆"
+        }
+      ],
+      "obstacles": [
+        {
+          "x": 36,
+          "y": 68,
+          "icon": "🦉"
+        },
+        {
+          "x": 62,
+          "y": 32,
+          "icon": "🦉"
+        }
+      ]
+    },
+    {
+      "id": "p-maze-28",
+      "type": "maze-draw",
+      "title": "Labirin: Tupai Cari Kacang",
+      "heroArt": "animal-squirrel",
+      "targetEmoji": "🌰",
+      "targetName": "Tupai Cari Kacang",
+      "voicePrompt": "Tarik jalan atau ketuk kotak untuk melewati labirin Tupai Cari Kacang!",
+      "grid": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 5,
+        "c": 5
+      }
+    },
+    {
+      "id": "p-circle-28",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Tupai Cari Kacang",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "🐿️",
+          "count": 3,
+          "options": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "emoji": "🌰",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "emoji": "🐿️",
+          "count": 7,
+          "options": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "emoji": "🌰",
+          "count": 9,
+          "options": [
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    }
+  ]
+}

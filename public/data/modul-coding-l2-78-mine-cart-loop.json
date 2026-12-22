@@ -12,6 +12,7 @@
     "targetEmoji": "💎",
     "targetName": "Kristal",
     "obstacleEmoji": "🦇",
+    "trapEmoji": "💣",
     "collectibleEmoji": "🔦",
     "bgGradient": "from-emerald-100 via-sky-50 to-teal-100"
   },
@@ -200,14 +201,20 @@
           "c": 2
         }
       ],
-      "stars": [
+      "traps": [
         {
           "r": 0,
           "c": 2
-        },
+        }
+      ],
+      "stars": [
         {
           "r": 1,
           "c": 1
+        },
+        {
+          "r": 2,
+          "c": 0
         }
       ]
     },
@@ -229,6 +236,16 @@
         {
           "r": 2,
           "c": 2
+        }
+      ],
+      "traps": [
+        {
+          "r": 1,
+          "c": 2
+        },
+        {
+          "r": 1,
+          "c": 3
         }
       ],
       "stars": [
@@ -263,6 +280,16 @@
         },
         {
           "r": 3,
+          "c": 2
+        }
+      ],
+      "traps": [
+        {
+          "r": 2,
+          "c": 0
+        },
+        {
+          "r": 2,
           "c": 2
         }
       ],

@@ -12,6 +12,7 @@
     "targetEmoji": "🏖️",
     "targetName": "Pantai",
     "obstacleEmoji": "🦀",
+    "trapEmoji": "💣",
     "collectibleEmoji": "🐚",
     "bgGradient": "from-emerald-100 via-sky-50 to-teal-100"
   },
@@ -196,6 +197,12 @@
           "c": 2
         }
       ],
+      "traps": [
+        {
+          "r": 1,
+          "c": 0
+        }
+      ],
       "stars": [
         {
           "r": 0,
@@ -203,7 +210,7 @@
         },
         {
           "r": 1,
-          "c": 0
+          "c": 3
         }
       ]
     },
@@ -229,6 +236,16 @@
         {
           "r": 3,
           "c": 2
+        }
+      ],
+      "traps": [
+        {
+          "r": 2,
+          "c": 2
+        },
+        {
+          "r": 2,
+          "c": 3
         }
       ],
       "stars": [
@@ -264,6 +281,16 @@
         {
           "r": 2,
           "c": 2
+        }
+      ],
+      "traps": [
+        {
+          "r": 2,
+          "c": 3
+        },
+        {
+          "r": 3,
+          "c": 0
         }
       ],
       "stars": [

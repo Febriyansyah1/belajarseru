@@ -1,0 +1,153 @@
+{
+  "id": "ws-l3-5-stars-moon",
+  "category": "worksheet",
+  "levelNum": 3,
+  "series": "Seri 1",
+  "title": "Bintang & Bulan Malam",
+  "titleEn": "Stars & Moon",
+  "introId": "Ayo kerjakan lembar aktivitas Bintang & Bulan Malam!",
+  "pages": [
+    {
+      "id": "p-add-4",
+      "type": "story-add",
+      "title": "Cerita Hitung: Bintang & Bulan Malam",
+      "subtitle": "Ketuk gambar untuk menghitung, lalu pilih jumlahnya!",
+      "heroArt": "bunny-kiko",
+      "heroName": "Kiko",
+      "voicePrompt": "Yuk bantu Kiko menghitung benda di Bintang & Bulan Malam!",
+      "rows": [
+        {
+          "story": "Kiko punya 5 🌙 lalu mendapat 6 🌙 lagi. Berapa jumlahnya?",
+          "left": 5,
+          "right": 6,
+          "leftEmoji": "🌙",
+          "rightEmoji": "🌙",
+          "answer": 11,
+          "options": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "story": "Kiko punya 6 ⭐ lalu mendapat 8 ⭐ lagi. Berapa jumlahnya?",
+          "left": 6,
+          "right": 8,
+          "leftEmoji": "⭐",
+          "rightEmoji": "⭐",
+          "answer": 14,
+          "options": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "story": "Kiko punya 7 🌙 lalu mendapat 1 🌙 lagi. Berapa jumlahnya?",
+          "left": 7,
+          "right": 1,
+          "leftEmoji": "🌙",
+          "rightEmoji": "🌙",
+          "answer": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-circle-4",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Bintang & Bulan Malam",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "⭐",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "emoji": "🌙",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "emoji": "⭐",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "emoji": "🌙",
+          "count": 3,
+          "options": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-clock-4",
+      "type": "clock-read",
+      "title": "Jam Berapa Sekarang?",
+      "voicePrompt": "Amati jarum jam lalu pilih waktu yang tepat!",
+      "clocks": [
+        {
+          "hour": 5,
+          "minute": 0,
+          "answer": "05.00",
+          "options": [
+            "05.00",
+            "05.30",
+            "06.00"
+          ]
+        },
+        {
+          "hour": 8,
+          "minute": 15,
+          "answer": "08.15",
+          "options": [
+            "08.15",
+            "08.45",
+            "09.15"
+          ]
+        },
+        {
+          "hour": 11,
+          "minute": 30,
+          "answer": "11.30",
+          "options": [
+            "11.00",
+            "11.30",
+            "12.30"
+          ]
+        },
+        {
+          "hour": 2,
+          "minute": 45,
+          "answer": "02.45",
+          "options": [
+            "02.15",
+            "02.45",
+            "03.45"
+          ]
+        }
+      ]
+    }
+  ]
+}

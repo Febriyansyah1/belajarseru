@@ -1,0 +1,153 @@
+{
+  "id": "ws-l1-9-party-balloons",
+  "category": "worksheet",
+  "levelNum": 1,
+  "series": "Seri 1",
+  "title": "Balon Pesta Ulang Tahun",
+  "titleEn": "Party Balloons",
+  "introId": "Ayo kerjakan lembar aktivitas Balon Pesta Ulang Tahun!",
+  "pages": [
+    {
+      "id": "p-add-8",
+      "type": "story-add",
+      "title": "Cerita Hitung: Balon Pesta Ulang Tahun",
+      "subtitle": "Ketuk gambar untuk menghitung, lalu pilih jumlahnya!",
+      "heroArt": "bunny-kiko",
+      "heroName": "Kiko",
+      "voicePrompt": "Yuk bantu Kiko menghitung benda di Balon Pesta Ulang Tahun!",
+      "rows": [
+        {
+          "story": "Kiko punya 3 🎂 lalu mendapat 1 🎂 lagi. Berapa jumlahnya?",
+          "left": 3,
+          "right": 1,
+          "leftEmoji": "🎂",
+          "rightEmoji": "🎂",
+          "answer": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "story": "Kiko punya 1 🎈 lalu mendapat 3 🎈 lagi. Berapa jumlahnya?",
+          "left": 1,
+          "right": 3,
+          "leftEmoji": "🎈",
+          "rightEmoji": "🎈",
+          "answer": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "story": "Kiko punya 2 🎂 lalu mendapat 2 🎂 lagi. Berapa jumlahnya?",
+          "left": 2,
+          "right": 2,
+          "leftEmoji": "🎂",
+          "rightEmoji": "🎂",
+          "answer": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-circle-8",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Balon Pesta Ulang Tahun",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "🎈",
+          "count": 2,
+          "options": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "emoji": "🎂",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "emoji": "🎈",
+          "count": 2,
+          "options": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "emoji": "🎂",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-clock-8",
+      "type": "clock-read",
+      "title": "Jam Berapa Sekarang?",
+      "voicePrompt": "Amati jarum jam lalu pilih waktu yang tepat!",
+      "clocks": [
+        {
+          "hour": 9,
+          "minute": 0,
+          "answer": "09.00",
+          "options": [
+            "09.00",
+            "09.30",
+            "10.00"
+          ]
+        },
+        {
+          "hour": 12,
+          "minute": 0,
+          "answer": "12.00",
+          "options": [
+            "01.00",
+            "12.00",
+            "12.30"
+          ]
+        },
+        {
+          "hour": 3,
+          "minute": 0,
+          "answer": "03.00",
+          "options": [
+            "03.00",
+            "03.30",
+            "04.00"
+          ]
+        },
+        {
+          "hour": 6,
+          "minute": 0,
+          "answer": "06.00",
+          "options": [
+            "06.00",
+            "06.30",
+            "07.00"
+          ]
+        }
+      ]
+    }
+  ]
+}

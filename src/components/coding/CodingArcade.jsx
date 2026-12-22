@@ -12,9 +12,13 @@ import { isLicenseUnlocked } from '../../utils/license';
 import { fetchCachedJson } from '../../utils/cacheManager';
 import CodingMazeGame from './CodingMazeGame';
 import CodingLogicGame from './CodingLogicGame';
+import CodingLabyrinthGame from './CodingLabyrinthGame';
+import CodingMatch3GridGame from './CodingMatch3GridGame';
 
 const ARCADE_GAMES = [
-  { id: 'maze', title: 'Labirin Robot', icon: '🤖', desc: 'Gerakkan karakter pakai tombol ⬆️⬇️⬅️➡️!', color: 'border-sky-400 bg-sky-50' },
+  { id: 'labyrinth', title: 'Game Labirin', icon: '🗺️', desc: 'Pilih gambar seru, tombol ⬆️⬇️⬅️➡️ & jebakan!', color: 'border-emerald-400 bg-emerald-50', isNew: true },
+  { id: 'match3', title: 'Tarik Garis 3 Kembar', icon: '🖍️', desc: 'Pilih gambar lucu & garis lurus 3 gambar yang sama!', color: 'border-pink-400 bg-pink-50', isNew: true },
+  { id: 'maze', title: 'Labirin Robot', icon: '🤖', desc: 'Tombol ⬆️⬇️⬅️➡️ & jebakan di level Menengah–Kompleks!', color: 'border-sky-400 bg-sky-50' },
   { id: 'pattern', title: 'Pola Ajaib', icon: '🧩', desc: 'Tebak gambar selanjutnya sesuai tema!', color: 'border-amber-400 bg-amber-50' },
   { id: 'bug', title: 'Tangkap Bug!', icon: '🐛', desc: 'Cari & perbaiki langkah salah di kode!', color: 'border-rose-400 bg-rose-50' },
   { id: 'ifelse', title: 'Logika Jika-Maka', icon: '🔀', desc: 'Pilih reaksi tepat sesuai kondisi!', color: 'border-emerald-400 bg-emerald-50' },
@@ -214,7 +218,7 @@ export default function CodingArcade({ modules = [], childName = 'Teman', onLock
   const activeModule = seriesModules[themeIdx] || seriesModules[0] || null;
 
   const loadThemeData = useCallback(async () => {
-    if (!selectedGame || !activeModule?.dataUrl) return;
+    if (!selectedGame || selectedGame === 'labyrinth' || selectedGame === 'match3' || !activeModule?.dataUrl) return;
     setLoadingTheme(true);
     try {
       const data = await fetchCachedJson(activeModule.dataUrl);
@@ -303,9 +307,15 @@ export default function CodingArcade({ modules = [], childName = 'Teman', onLock
               style={{ animationDelay: `${(idx % 4) * 0.35}s` }}
               className={`relative rounded-3xl border-4 border-b-8 ${g.color} p-5 text-left shadow-md animate-float-slow hover:scale-[1.03] active:translate-y-1 active:border-b-4 transition-all flex items-center gap-4 cursor-pointer`}
             >
-              <span className="absolute top-2.5 right-3 text-base animate-tap-finger pointer-events-none" aria-hidden="true">
-                👆
-              </span>
+              {g.isNew ? (
+                <span className="absolute top-2 right-3 bg-emerald-500 text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full shadow-xs animate-bounce pointer-events-none">
+                  BARU ✨
+                </span>
+              ) : (
+                <span className="absolute top-2.5 right-3 text-base animate-tap-finger pointer-events-none" aria-hidden="true">
+                  👆
+                </span>
+              )}
               <div className="w-14 h-14 rounded-2xl bg-white border-2 border-white flex items-center justify-center text-3xl shadow-xs shrink-0">
                 {g.icon}
               </div>
@@ -317,6 +327,32 @@ export default function CodingArcade({ modules = [], childName = 'Teman', onLock
           ))}
         </div>
       </div>
+    );
+  }
+
+  if (selectedGame === 'labyrinth') {
+    return (
+      <CodingLabyrinthGame
+        childName={childName}
+        onBack={() => {
+          playPop();
+          setSelectedGame(null);
+        }}
+        onLockedClick={onLockedClick}
+      />
+    );
+  }
+
+  if (selectedGame === 'match3') {
+    return (
+      <CodingMatch3GridGame
+        childName={childName}
+        onBack={() => {
+          playPop();
+          setSelectedGame(null);
+        }}
+        onLockedClick={onLockedClick}
+      />
     );
   }
 

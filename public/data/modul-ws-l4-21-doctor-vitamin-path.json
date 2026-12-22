@@ -1,0 +1,163 @@
+{
+  "id": "ws-l4-21-doctor-vitamin-path",
+  "category": "worksheet",
+  "levelNum": 4,
+  "series": "Seri 3",
+  "title": "Dokter & Vitamin Sehat",
+  "titleEn": "Doctor Vitamin Path",
+  "introId": "Ayo kerjakan lembar aktivitas Dokter & Vitamin Sehat!",
+  "pages": [
+    {
+      "id": "p-trace-20",
+      "type": "trace-curve",
+      "title": "Ikuti Jalur: Dokter & Vitamin Sehat",
+      "heroArt": "doctor-hero",
+      "voicePrompt": "Ikuti jalur melengkung bersama pahlawan menuju tujuan!",
+      "waypoints": [
+        {
+          "x": 14,
+          "y": 76,
+          "icon": "💊"
+        },
+        {
+          "x": 36,
+          "y": 26,
+          "icon": "💊"
+        },
+        {
+          "x": 60,
+          "y": 74,
+          "icon": "💊"
+        },
+        {
+          "x": 84,
+          "y": 26,
+          "icon": "🏆"
+        }
+      ],
+      "obstacles": [
+        {
+          "x": 36,
+          "y": 68,
+          "icon": "🦠"
+        },
+        {
+          "x": 62,
+          "y": 32,
+          "icon": "🦠"
+        }
+      ]
+    },
+    {
+      "id": "p-maze-20",
+      "type": "maze-draw",
+      "title": "Labirin: Dokter & Vitamin Sehat",
+      "heroArt": "doctor-hero",
+      "targetEmoji": "💊",
+      "targetName": "Dokter & Vitamin Sehat",
+      "voicePrompt": "Tarik jalan atau ketuk kotak untuk melewati labirin Dokter & Vitamin Sehat!",
+      "grid": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 5,
+        "c": 5
+      }
+    },
+    {
+      "id": "p-circle-20",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Dokter & Vitamin Sehat",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "🩺",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "emoji": "💊",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "emoji": "🩺",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "emoji": "💊",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    }
+  ]
+}

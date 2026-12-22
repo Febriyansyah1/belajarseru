@@ -1,0 +1,118 @@
+{
+  "id": "ws-l1-14-cat-shadows",
+  "category": "worksheet",
+  "levelNum": 1,
+  "series": "Seri 2",
+  "title": "Titik Kucing & Bayangan",
+  "titleEn": "Cat & Shadows",
+  "introId": "Ayo kerjakan lembar aktivitas Titik Kucing & Bayangan!",
+  "pages": [
+    {
+      "id": "p-dots-13",
+      "type": "connect-dots",
+      "title": "Hubungkan Titik 1–6",
+      "revealArt": "dots-cat",
+      "revealName": "Kucing Oren",
+      "voicePrompt": "Hubungkan titik angka 1 sampai 6 untuk memunculkan gambar!",
+      "dots": [
+        {
+          "x": 50,
+          "y": 17
+        },
+        {
+          "x": 79,
+          "y": 32
+        },
+        {
+          "x": 82,
+          "y": 67
+        },
+        {
+          "x": 50,
+          "y": 87
+        },
+        {
+          "x": 18,
+          "y": 67
+        },
+        {
+          "x": 21,
+          "y": 31
+        }
+      ]
+    },
+    {
+      "id": "p-shadow-13",
+      "type": "shadow-line",
+      "title": "Tarik Garis ke Bayangannya",
+      "voicePrompt": "Tarik garis dari gambar hewan ke bayangan hitam yang cocok!",
+      "leftItems": [
+        {
+          "id": "giraffe",
+          "label": "Jerapah",
+          "artKey": "animal-giraffe"
+        },
+        {
+          "id": "elephant",
+          "label": "Gajah",
+          "artKey": "animal-elephant"
+        },
+        {
+          "id": "squirrel",
+          "label": "Tupai",
+          "artKey": "animal-squirrel"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "elephant",
+          "label": "Gajah",
+          "artKey": "animal-elephant"
+        },
+        {
+          "id": "squirrel",
+          "label": "Tupai",
+          "artKey": "animal-squirrel"
+        },
+        {
+          "id": "giraffe",
+          "label": "Jerapah",
+          "artKey": "animal-giraffe"
+        }
+      ]
+    },
+    {
+      "id": "p-match3-13",
+      "type": "match3-line",
+      "title": "Tarik Garis 3 Kue yang Sama",
+      "voicePrompt": "Tarik garis lurus menghubungkan 3 kue yang sama!",
+      "grid": [
+        [
+          "cake-berry",
+          "cake-berry",
+          "cake-berry",
+          "cake-matcha"
+        ],
+        [
+          "cake-strawberry",
+          "cake-mango",
+          "cake-matcha",
+          "cake-strawberry"
+        ],
+        [
+          "cake-mango",
+          "cake-matcha",
+          "cake-berry",
+          "cake-strawberry"
+        ],
+        [
+          "cake-matcha",
+          "cake-berry",
+          "cake-strawberry",
+          "cake-strawberry"
+        ]
+      ],
+      "targetLines": 1
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "ws-l4-17-strawberry-line",
+  "category": "worksheet",
+  "levelNum": 4,
+  "series": "Seri 2",
+  "title": "Garis Kue Stroberi",
+  "titleEn": "Strawberry Line",
+  "introId": "Ayo kerjakan lembar aktivitas Garis Kue Stroberi!",
+  "pages": [
+    {
+      "id": "p-dots-16",
+      "type": "connect-dots",
+      "title": "Hubungkan Titik 1–12",
+      "revealArt": "dots-cat",
+      "revealName": "Kucing Oren",
+      "voicePrompt": "Hubungkan titik angka 1 sampai 12 untuk memunculkan gambar!",
+      "dots": [
+        {
+          "x": 50,
+          "y": 13
+        },
+        {
+          "x": 69,
+          "y": 21
+        },
+        {
+          "x": 79,
+          "y": 32
+        },
+        {
+          "x": 87,
+          "y": 50
+        },
+        {
+          "x": 79,
+          "y": 69
+        },
+        {
+          "x": 69,
+          "y": 79
+        },
+        {
+          "x": 50,
+          "y": 87
+        },
+        {
+          "x": 31,
+          "y": 79
+        },
+        {
+          "x": 21,
+          "y": 69
+        },
+        {
+          "x": 13,
+          "y": 50
+        },
+        {
+          "x": 21,
+          "y": 31
+        },
+        {
+          "x": 31,
+          "y": 21
+        }
+      ]
+    },
+    {
+      "id": "p-shadow-16",
+      "type": "shadow-line",
+      "title": "Tarik Garis ke Bayangannya",
+      "voicePrompt": "Tarik garis dari gambar hewan ke bayangan hitam yang cocok!",
+      "leftItems": [
+        {
+          "id": "monkey",
+          "label": "Monyet",
+          "artKey": "animal-monkey"
+        },
+        {
+          "id": "penguin",
+          "label": "Penguin",
+          "artKey": "animal-penguin"
+        },
+        {
+          "id": "lion",
+          "label": "Singa",
+          "artKey": "animal-lion"
+        },
+        {
+          "id": "giraffe",
+          "label": "Jerapah",
+          "artKey": "animal-giraffe"
+        },
+        {
+          "id": "elephant",
+          "label": "Gajah",
+          "artKey": "animal-elephant"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "penguin",
+          "label": "Penguin",
+          "artKey": "animal-penguin"
+        },
+        {
+          "id": "lion",
+          "label": "Singa",
+          "artKey": "animal-lion"
+        },
+        {
+          "id": "giraffe",
+          "label": "Jerapah",
+          "artKey": "animal-giraffe"
+        },
+        {
+          "id": "elephant",
+          "label": "Gajah",
+          "artKey": "animal-elephant"
+        },
+        {
+          "id": "monkey",
+          "label": "Monyet",
+          "artKey": "animal-monkey"
+        }
+      ]
+    },
+    {
+      "id": "p-match3-16",
+      "type": "match3-line",
+      "title": "Tarik Garis 3 Kue yang Sama",
+      "voicePrompt": "Tarik garis lurus menghubungkan 3 kue yang sama!",
+      "grid": [
+        [
+          "cake-matcha",
+          "cake-matcha",
+          "cake-matcha",
+          "cake-mango",
+          "cake-matcha"
+        ],
+        [
+          "cake-berry",
+          "cake-strawberry",
+          "cake-mango",
+          "cake-matcha",
+          "cake-berry"
+        ],
+        [
+          "cake-strawberry",
+          "cake-mango",
+          "cake-matcha",
+          "cake-berry",
+          "cake-berry"
+        ],
+        [
+          "cake-mango",
+          "cake-matcha",
+          "cake-berry",
+          "cake-strawberry",
+          "cake-berry"
+        ],
+        [
+          "cake-matcha",
+          "cake-berry",
+          "cake-strawberry",
+          "cake-mango",
+          "cake-matcha"
+        ]
+      ],
+      "targetLines": 2
+    }
+  ]
+}

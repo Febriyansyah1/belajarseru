@@ -1,0 +1,153 @@
+{
+  "id": "ws-l4-3-garden-flowers",
+  "category": "worksheet",
+  "levelNum": 4,
+  "series": "Seri 1",
+  "title": "Bunga di Taman Cerah",
+  "titleEn": "Garden Flowers",
+  "introId": "Ayo kerjakan lembar aktivitas Bunga di Taman Cerah!",
+  "pages": [
+    {
+      "id": "p-add-2",
+      "type": "story-add",
+      "title": "Cerita Hitung: Bunga di Taman Cerah",
+      "subtitle": "Ketuk gambar untuk menghitung, lalu pilih jumlahnya!",
+      "heroArt": "bunny-kiko",
+      "heroName": "Kiko",
+      "voicePrompt": "Yuk bantu Kiko menghitung benda di Bunga di Taman Cerah!",
+      "rows": [
+        {
+          "story": "Kiko punya 3 🌷 lalu mendapat 4 🌷 lagi. Berapa jumlahnya?",
+          "left": 3,
+          "right": 4,
+          "leftEmoji": "🌷",
+          "rightEmoji": "🌷",
+          "answer": 7,
+          "options": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "story": "Kiko punya 4 🌸 lalu mendapat 6 🌸 lagi. Berapa jumlahnya?",
+          "left": 4,
+          "right": 6,
+          "leftEmoji": "🌸",
+          "rightEmoji": "🌸",
+          "answer": 10,
+          "options": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "story": "Kiko punya 5 🌷 lalu mendapat 8 🌷 lagi. Berapa jumlahnya?",
+          "left": 5,
+          "right": 8,
+          "leftEmoji": "🌷",
+          "rightEmoji": "🌷",
+          "answer": 13,
+          "options": [
+            12,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-circle-2",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Bunga di Taman Cerah",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "🌸",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "emoji": "🌷",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "emoji": "🌸",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "emoji": "🌷",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-clock-2",
+      "type": "clock-read",
+      "title": "Jam Berapa Sekarang?",
+      "voicePrompt": "Amati jarum jam lalu pilih waktu yang tepat!",
+      "clocks": [
+        {
+          "hour": 3,
+          "minute": 0,
+          "answer": "03.00",
+          "options": [
+            "03.00",
+            "03.30",
+            "04.00"
+          ]
+        },
+        {
+          "hour": 6,
+          "minute": 15,
+          "answer": "06.15",
+          "options": [
+            "06.15",
+            "06.45",
+            "07.15"
+          ]
+        },
+        {
+          "hour": 9,
+          "minute": 30,
+          "answer": "09.30",
+          "options": [
+            "09.00",
+            "09.30",
+            "10.30"
+          ]
+        },
+        {
+          "hour": 12,
+          "minute": 45,
+          "answer": "12.45",
+          "options": [
+            "01.45",
+            "12.15",
+            "12.45"
+          ]
+        }
+      ]
+    }
+  ]
+}

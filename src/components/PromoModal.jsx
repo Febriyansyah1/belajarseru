@@ -119,6 +119,10 @@ export default function PromoModal({ isOpen, onClose, childName = 'Si Kecil' }) 
                   <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
                   <span><strong>Coding Anak</strong> (384 tema Level Dasar–Kompleks + 6 Game Robot D-Pad!)</span>
                 </div>
+                <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                  <span><strong>Worksheet Pintar</strong> (120 aktivitas modern: titik, labirin, jam &amp; bayangan!)</span>
+                </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-indigo-800 bg-indigo-50/80 border border-indigo-200 rounded-xl p-2">
                   <Sparkles className="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" />
                   <span><strong>Terus Update Bersama Tim Pakar:</strong> Kurikulum, kosakata &amp; game edukasi kami kembangkan rutin tanpa biaya tambahan!</span>

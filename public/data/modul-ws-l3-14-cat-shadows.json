@@ -1,0 +1,165 @@
+{
+  "id": "ws-l3-14-cat-shadows",
+  "category": "worksheet",
+  "levelNum": 3,
+  "series": "Seri 2",
+  "title": "Titik Kucing & Bayangan",
+  "titleEn": "Cat & Shadows",
+  "introId": "Ayo kerjakan lembar aktivitas Titik Kucing & Bayangan!",
+  "pages": [
+    {
+      "id": "p-dots-13",
+      "type": "connect-dots",
+      "title": "Hubungkan Titik 1–10",
+      "revealArt": "dots-cat",
+      "revealName": "Kucing Oren",
+      "voicePrompt": "Hubungkan titik angka 1 sampai 10 untuk memunculkan gambar!",
+      "dots": [
+        {
+          "x": 50,
+          "y": 17
+        },
+        {
+          "x": 69,
+          "y": 20
+        },
+        {
+          "x": 85,
+          "y": 40
+        },
+        {
+          "x": 81,
+          "y": 61
+        },
+        {
+          "x": 72,
+          "y": 77
+        },
+        {
+          "x": 50,
+          "y": 87
+        },
+        {
+          "x": 28,
+          "y": 77
+        },
+        {
+          "x": 19,
+          "y": 61
+        },
+        {
+          "x": 15,
+          "y": 40
+        },
+        {
+          "x": 31,
+          "y": 20
+        }
+      ]
+    },
+    {
+      "id": "p-shadow-13",
+      "type": "shadow-line",
+      "title": "Tarik Garis ke Bayangannya",
+      "voicePrompt": "Tarik garis dari gambar hewan ke bayangan hitam yang cocok!",
+      "leftItems": [
+        {
+          "id": "giraffe",
+          "label": "Jerapah",
+          "artKey": "animal-giraffe"
+        },
+        {
+          "id": "elephant",
+          "label": "Gajah",
+          "artKey": "animal-elephant"
+        },
+        {
+          "id": "squirrel",
+          "label": "Tupai",
+          "artKey": "animal-squirrel"
+        },
+        {
+          "id": "monkey",
+          "label": "Monyet",
+          "artKey": "animal-monkey"
+        },
+        {
+          "id": "penguin",
+          "label": "Penguin",
+          "artKey": "animal-penguin"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "elephant",
+          "label": "Gajah",
+          "artKey": "animal-elephant"
+        },
+        {
+          "id": "squirrel",
+          "label": "Tupai",
+          "artKey": "animal-squirrel"
+        },
+        {
+          "id": "monkey",
+          "label": "Monyet",
+          "artKey": "animal-monkey"
+        },
+        {
+          "id": "penguin",
+          "label": "Penguin",
+          "artKey": "animal-penguin"
+        },
+        {
+          "id": "giraffe",
+          "label": "Jerapah",
+          "artKey": "animal-giraffe"
+        }
+      ]
+    },
+    {
+      "id": "p-match3-13",
+      "type": "match3-line",
+      "title": "Tarik Garis 3 Kue yang Sama",
+      "voicePrompt": "Tarik garis lurus menghubungkan 3 kue yang sama!",
+      "grid": [
+        [
+          "cake-berry",
+          "cake-berry",
+          "cake-berry",
+          "cake-matcha",
+          "cake-berry"
+        ],
+        [
+          "cake-strawberry",
+          "cake-mango",
+          "cake-matcha",
+          "cake-berry",
+          "cake-strawberry"
+        ],
+        [
+          "cake-mango",
+          "cake-matcha",
+          "cake-berry",
+          "cake-strawberry",
+          "cake-strawberry"
+        ],
+        [
+          "cake-matcha",
+          "cake-berry",
+          "cake-strawberry",
+          "cake-mango",
+          "cake-strawberry"
+        ],
+        [
+          "cake-berry",
+          "cake-strawberry",
+          "cake-mango",
+          "cake-matcha",
+          "cake-berry"
+        ]
+      ],
+      "targetLines": 2
+    }
+  ]
+}

@@ -159,7 +159,9 @@ export default function LearningPath({ modules = [], completedModules = [], onSe
       {rawLevels.map(([levelTitle, levelMods], lvlIdx) => {
         const chunks = [];
         const useExplicitSeries =
-          (levelMods[0]?.category === 'coding' || levelMods[0]?.category === 'math') &&
+          (levelMods[0]?.category === 'coding' ||
+            levelMods[0]?.category === 'math' ||
+            levelMods[0]?.category === 'worksheet') &&
           levelMods.every((m) => Boolean(m.series));
 
         if (useExplicitSeries) {

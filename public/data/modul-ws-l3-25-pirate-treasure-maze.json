@@ -1,0 +1,163 @@
+{
+  "id": "ws-l3-25-pirate-treasure-maze",
+  "category": "worksheet",
+  "levelNum": 3,
+  "series": "Seri 3",
+  "title": "Labirin Harta Bajak Laut",
+  "titleEn": "Pirate Treasure Maze",
+  "introId": "Ayo kerjakan lembar aktivitas Labirin Harta Bajak Laut!",
+  "pages": [
+    {
+      "id": "p-trace-24",
+      "type": "trace-curve",
+      "title": "Ikuti Jalur: Labirin Harta Bajak Laut",
+      "heroArt": "maze-explorer",
+      "voicePrompt": "Ikuti jalur melengkung bersama pahlawan menuju tujuan!",
+      "waypoints": [
+        {
+          "x": 14,
+          "y": 76,
+          "icon": "💎"
+        },
+        {
+          "x": 36,
+          "y": 26,
+          "icon": "💎"
+        },
+        {
+          "x": 60,
+          "y": 74,
+          "icon": "💎"
+        },
+        {
+          "x": 84,
+          "y": 26,
+          "icon": "🏆"
+        }
+      ],
+      "obstacles": [
+        {
+          "x": 36,
+          "y": 68,
+          "icon": "💣"
+        },
+        {
+          "x": 62,
+          "y": 32,
+          "icon": "💣"
+        }
+      ]
+    },
+    {
+      "id": "p-maze-24",
+      "type": "maze-draw",
+      "title": "Labirin: Labirin Harta Bajak Laut",
+      "heroArt": "maze-explorer",
+      "targetEmoji": "💎",
+      "targetName": "Labirin Harta Bajak Laut",
+      "voicePrompt": "Tarik jalan atau ketuk kotak untuk melewati labirin Labirin Harta Bajak Laut!",
+      "grid": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 5,
+        "c": 5
+      }
+    },
+    {
+      "id": "p-circle-24",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Labirin Harta Bajak Laut",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "💎",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "emoji": "💎",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "emoji": "💎",
+          "count": 3,
+          "options": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "emoji": "💎",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    }
+  ]
+}

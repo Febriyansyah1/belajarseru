@@ -1,0 +1,153 @@
+{
+  "id": "ws-l2-10-summer-ice-cream",
+  "category": "worksheet",
+  "levelNum": 2,
+  "series": "Seri 1",
+  "title": "Es Krim Musim Panas",
+  "titleEn": "Summer Ice Cream",
+  "introId": "Ayo kerjakan lembar aktivitas Es Krim Musim Panas!",
+  "pages": [
+    {
+      "id": "p-add-9",
+      "type": "story-add",
+      "title": "Cerita Hitung: Es Krim Musim Panas",
+      "subtitle": "Ketuk gambar untuk menghitung, lalu pilih jumlahnya!",
+      "heroArt": "bunny-kiko",
+      "heroName": "Kiko",
+      "voicePrompt": "Yuk bantu Kiko menghitung benda di Es Krim Musim Panas!",
+      "rows": [
+        {
+          "story": "Kiko punya 5 🍒 lalu mendapat 1 🍒 lagi. Berapa jumlahnya?",
+          "left": 5,
+          "right": 1,
+          "leftEmoji": "🍒",
+          "rightEmoji": "🍒",
+          "answer": 6,
+          "options": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "story": "Kiko punya 1 🍦 lalu mendapat 3 🍦 lagi. Berapa jumlahnya?",
+          "left": 1,
+          "right": 3,
+          "leftEmoji": "🍦",
+          "rightEmoji": "🍦",
+          "answer": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "story": "Kiko punya 2 🍒 lalu mendapat 5 🍒 lagi. Berapa jumlahnya?",
+          "left": 2,
+          "right": 5,
+          "leftEmoji": "🍒",
+          "rightEmoji": "🍒",
+          "answer": 7,
+          "options": [
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-circle-9",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Es Krim Musim Panas",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "🍦",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "emoji": "🍒",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "emoji": "🍦",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "emoji": "🍒",
+          "count": 3,
+          "options": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-clock-9",
+      "type": "clock-read",
+      "title": "Jam Berapa Sekarang?",
+      "voicePrompt": "Amati jarum jam lalu pilih waktu yang tepat!",
+      "clocks": [
+        {
+          "hour": 10,
+          "minute": 0,
+          "answer": "10.00",
+          "options": [
+            "10.00",
+            "10.30",
+            "11.00"
+          ]
+        },
+        {
+          "hour": 1,
+          "minute": 30,
+          "answer": "01.30",
+          "options": [
+            "01.00",
+            "01.30",
+            "02.30"
+          ]
+        },
+        {
+          "hour": 4,
+          "minute": 0,
+          "answer": "04.00",
+          "options": [
+            "04.00",
+            "04.30",
+            "05.00"
+          ]
+        },
+        {
+          "hour": 7,
+          "minute": 30,
+          "answer": "07.30",
+          "options": [
+            "07.00",
+            "07.30",
+            "08.30"
+          ]
+        }
+      ]
+    }
+  ]
+}

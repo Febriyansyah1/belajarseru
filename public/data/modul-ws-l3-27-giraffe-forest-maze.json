@@ -1,0 +1,163 @@
+{
+  "id": "ws-l3-27-giraffe-forest-maze",
+  "category": "worksheet",
+  "levelNum": 3,
+  "series": "Seri 3",
+  "title": "Jelajah Hutan Jerapah",
+  "titleEn": "Giraffe Forest Maze",
+  "introId": "Ayo kerjakan lembar aktivitas Jelajah Hutan Jerapah!",
+  "pages": [
+    {
+      "id": "p-trace-26",
+      "type": "trace-curve",
+      "title": "Ikuti Jalur: Jelajah Hutan Jerapah",
+      "heroArt": "animal-giraffe",
+      "voicePrompt": "Ikuti jalur melengkung bersama pahlawan menuju tujuan!",
+      "waypoints": [
+        {
+          "x": 14,
+          "y": 76,
+          "icon": "🌿"
+        },
+        {
+          "x": 36,
+          "y": 26,
+          "icon": "🌿"
+        },
+        {
+          "x": 60,
+          "y": 74,
+          "icon": "🌿"
+        },
+        {
+          "x": 84,
+          "y": 26,
+          "icon": "🏆"
+        }
+      ],
+      "obstacles": [
+        {
+          "x": 36,
+          "y": 68,
+          "icon": "🪨"
+        },
+        {
+          "x": 62,
+          "y": 32,
+          "icon": "🪨"
+        }
+      ]
+    },
+    {
+      "id": "p-maze-26",
+      "type": "maze-draw",
+      "title": "Labirin: Jelajah Hutan Jerapah",
+      "heroArt": "animal-giraffe",
+      "targetEmoji": "🌿",
+      "targetName": "Jelajah Hutan Jerapah",
+      "voicePrompt": "Tarik jalan atau ketuk kotak untuk melewati labirin Jelajah Hutan Jerapah!",
+      "grid": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "start": {
+        "r": 0,
+        "c": 0
+      },
+      "goal": {
+        "r": 5,
+        "c": 5
+      }
+    },
+    {
+      "id": "p-circle-26",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Jelajah Hutan Jerapah",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "🦒",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "emoji": "🌿",
+          "count": 3,
+          "options": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "emoji": "🦒",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "emoji": "🌿",
+          "count": 7,
+          "options": [
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

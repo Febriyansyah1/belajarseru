@@ -1,0 +1,153 @@
+{
+  "id": "ws-l2-8-pond-fish",
+  "category": "worksheet",
+  "levelNum": 2,
+  "series": "Seri 1",
+  "title": "Ikan Warna di Kolam",
+  "titleEn": "Pond Fish",
+  "introId": "Ayo kerjakan lembar aktivitas Ikan Warna di Kolam!",
+  "pages": [
+    {
+      "id": "p-add-7",
+      "type": "story-add",
+      "title": "Cerita Hitung: Ikan Warna di Kolam",
+      "subtitle": "Ketuk gambar untuk menghitung, lalu pilih jumlahnya!",
+      "heroArt": "bunny-kiko",
+      "heroName": "Kiko",
+      "voicePrompt": "Yuk bantu Kiko menghitung benda di Ikan Warna di Kolam!",
+      "rows": [
+        {
+          "story": "Kiko punya 3 🫧 lalu mendapat 4 🫧 lagi. Berapa jumlahnya?",
+          "left": 3,
+          "right": 4,
+          "leftEmoji": "🫧",
+          "rightEmoji": "🫧",
+          "answer": 7,
+          "options": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "story": "Kiko punya 4 🐠 lalu mendapat 1 🐠 lagi. Berapa jumlahnya?",
+          "left": 4,
+          "right": 1,
+          "leftEmoji": "🐠",
+          "rightEmoji": "🐠",
+          "answer": 5,
+          "options": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "story": "Kiko punya 5 🫧 lalu mendapat 3 🫧 lagi. Berapa jumlahnya?",
+          "left": 5,
+          "right": 3,
+          "leftEmoji": "🫧",
+          "rightEmoji": "🫧",
+          "answer": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-circle-7",
+      "type": "circle-count",
+      "title": "Hitung & Lingkari: Ikan Warna di Kolam",
+      "voicePrompt": "Hitung jumlah gambar di setiap kotak, lalu ketuk angka yang tepat!",
+      "cards": [
+        {
+          "emoji": "🐠",
+          "count": 2,
+          "options": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "emoji": "🫧",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "emoji": "🐠",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "emoji": "🫧",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-clock-7",
+      "type": "clock-read",
+      "title": "Jam Berapa Sekarang?",
+      "voicePrompt": "Amati jarum jam lalu pilih waktu yang tepat!",
+      "clocks": [
+        {
+          "hour": 8,
+          "minute": 0,
+          "answer": "08.00",
+          "options": [
+            "08.00",
+            "08.30",
+            "09.00"
+          ]
+        },
+        {
+          "hour": 11,
+          "minute": 30,
+          "answer": "11.30",
+          "options": [
+            "11.00",
+            "11.30",
+            "12.30"
+          ]
+        },
+        {
+          "hour": 2,
+          "minute": 0,
+          "answer": "02.00",
+          "options": [
+            "02.00",
+            "02.30",
+            "03.00"
+          ]
+        },
+        {
+          "hour": 5,
+          "minute": 30,
+          "answer": "05.30",
+          "options": [
+            "05.00",
+            "05.30",
+            "06.30"
+          ]
+        }
+      ]
+    }
+  ]
+}
