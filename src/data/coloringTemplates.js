@@ -436,18 +436,34 @@ function buildKompleksParts(idx) {
   ];
 }
 
+const BANANA_DASAR_TEMPLATES = [
+  {
+    id: 'banana-cat',
+    title: 'Kucing Lucu (Cute Cat)',
+    imageUrl: '/assets/images/coloring/banana-cat.webp',
+  },
+  {
+    id: 'banana-dino',
+    title: 'Dinosaurus (Baby Dino)',
+    imageUrl: '/assets/images/coloring/banana-dino.webp',
+  },
+];
+
 export const COLORING_LEVELS = [
   {
     id: 'dasar',
     title: 'Dasar',
     icon: '🌱',
-    desc: '40 Gambar Mudah (4 Bagian)',
+    desc: '42 Gambar Mudah (Gratis 2 Gambar Lucu)',
     color: 'border-emerald-400 bg-emerald-50',
-    templates: DASAR_SUBJECTS.map(([idName, enName], idx) => ({
-      id: `dasar-${idx + 1}`,
-      title: `${idName} (${enName})`,
-      parts: buildDasarParts(idx),
-    })),
+    templates: [
+      ...BANANA_DASAR_TEMPLATES,
+      ...DASAR_SUBJECTS.map(([idName, enName], idx) => ({
+        id: `dasar-${idx + 1}`,
+        title: `${idName} (${enName})`,
+        parts: buildDasarParts(idx),
+      })),
+    ],
   },
   {
     id: 'menengah',

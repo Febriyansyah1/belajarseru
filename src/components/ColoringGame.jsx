@@ -1,6 +1,6 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import confetti from 'canvas-confetti';
-import { RotateCcw, ArrowLeft, Lock } from 'lucide-react';
+import { RotateCcw, ArrowLeft, Lock, Download, Sparkles } from 'lucide-react';
 import { playPop, playDing } from '../utils/sfx';
 import { speak, speakSequence } from '../utils/speech';
 import { COLORING_LEVELS } from '../data/coloringTemplates';
@@ -19,18 +19,178 @@ const PALETTE = [
   { name: 'White', idName: 'Putih', hex: '#ffffff' },
 ];
 
+function hexToRgb(hex) {
+  const clean = hex.replace('#', '');
+  return [
+    parseInt(clean.slice(0, 2), 16),
+    parseInt(clean.slice(2, 4), 16),
+    parseInt(clean.slice(4, 6), 16),
+  ];
+}
+
+function isOutlinePixel(origData, offset) {
+  const r = origData[offset];
+  const g = origData[offset + 1];
+  const b = origData[offset + 2];
+  return r < 115 && g < 115 && b < 115;
+}
+
 export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
   const [selectedLevelId, setSelectedLevelId] = useState(null);
   const [selectedTemplateIdx, setSelectedTemplateIdx] = useState(null);
   const [selectedColor, setSelectedColor] = useState(PALETTE[0]);
   const [fills, setFills] = useState({});
+  const [rasterTapCount, setRasterTapCount] = useState(0);
   const praisedRef = useRef(false);
+  const canvasRef = useRef(null);
+  const origPixelsRef = useRef(null);
   const unlocked = isLicenseUnlocked();
 
   const level = COLORING_LEVELS.find((l) => l.id === selectedLevelId);
   const template = level && selectedTemplateIdx !== null ? level.templates[selectedTemplateIdx] : null;
 
-  // Step 1: 3 Level Cards (Dasar, Menengah, Sulit)
+  const drawRasterTemplate = useCallback((url) => {
+    const canvas = canvasRef.current;
+    if (!canvas || !url) return;
+    const ctx = canvas.getContext('2d', { willReadFrequently: true });
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => {
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      origPixelsRef.current = new Uint8ClampedArray(
+        ctx.getImageData(0, 0, canvas.width, canvas.height).data
+      );
+    };
+    img.src = url;
+  }, []);
+
+  useEffect(() => {
+    if (template?.imageUrl) {
+      setRasterTapCount(0);
+      praisedRef.current = false;
+      drawRasterTemplate(template.imageUrl);
+    }
+  }, [template, drawRasterTemplate]);
+
+  const handleCanvasTap = (e) => {
+    const canvas = canvasRef.current;
+    const orig = origPixelsRef.current;
+    if (!canvas || !orig) return;
+
+    const rect = canvas.getBoundingClientRect();
+    const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+    const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+    const startX = Math.floor(((clientX - rect.left) / rect.width) * canvas.width);
+    const startY = Math.floor(((clientY - rect.top) / rect.height) * canvas.height);
+
+    const w = canvas.width;
+    const h = canvas.height;
+    if (startX < 0 || startX >= w || startY < 0 || startY >= h) return;
+
+    const startOffset = (startY * w + startX) * 4;
+    if (isOutlinePixel(orig, startOffset)) {
+      playPop();
+      return;
+    }
+
+    const ctx = canvas.getContext('2d', { willReadFrequently: true });
+    const imgData = ctx.getImageData(0, 0, w, h);
+    const data = imgData.data;
+
+    const [fillR, fillG, fillB] = hexToRgb(selectedColor.hex);
+    const targetR = data[startOffset];
+    const targetG = data[startOffset + 1];
+    const targetB = data[startOffset + 2];
+
+    if (
+      Math.abs(targetR - fillR) < 8 &&
+      Math.abs(targetG - fillG) < 8 &&
+      Math.abs(targetB - fillB) < 8
+    ) {
+      return;
+    }
+
+    playPop();
+    const tol = 46;
+    const visited = new Uint8Array(w * h);
+    const stack = new Int32Array(w * h);
+    let sp = 0;
+    stack[sp++] = startY * w + startX;
+    visited[startY * w + startX] = 1;
+
+    while (sp > 0) {
+      const idx = stack[--sp];
+      const off = idx * 4;
+
+      if (isOutlinePixel(orig, off)) continue;
+
+      const dr = Math.abs(data[off] - targetR);
+      const dg = Math.abs(data[off + 1] - targetG);
+      const db = Math.abs(data[off + 2] - targetB);
+      if (dr > tol || dg > tol || db > tol) continue;
+
+      data[off] = fillR;
+      data[off + 1] = fillG;
+      data[off + 2] = fillB;
+      data[off + 3] = 255;
+
+      const px = idx % w;
+      const py = (idx - px) / w;
+
+      if (px > 0) {
+        const n = idx - 1;
+        if (!visited[n]) { visited[n] = 1; stack[sp++] = n; }
+      }
+      if (px < w - 1) {
+        const n = idx + 1;
+        if (!visited[n]) { visited[n] = 1; stack[sp++] = n; }
+      }
+      if (py > 0) {
+        const n = idx - w;
+        if (!visited[n]) { visited[n] = 1; stack[sp++] = n; }
+      }
+      if (py < h - 1) {
+        const n = idx + w;
+        if (!visited[n]) { visited[n] = 1; stack[sp++] = n; }
+      }
+    }
+
+    ctx.putImageData(imgData, 0, 0);
+
+    const nextCount = rasterTapCount + 1;
+    setRasterTapCount(nextCount);
+    if (nextCount >= 5 && !praisedRef.current) {
+      praisedRef.current = true;
+      playDing();
+      confetti({ particleCount: 90, spread: 80, origin: { y: 0.6 } });
+      speak(`Pintar ${childName}!`, { lang: 'id-ID', rate: 1.0, pitch: 1.3 });
+    }
+  };
+
+  const handleSaveRasterJpg = () => {
+    const canvas = canvasRef.current;
+    if (!canvas || !template) return;
+    playPop();
+    const out = document.createElement('canvas');
+    out.width = 600;
+    out.height = 660;
+    const ctx = out.getContext('2d');
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, out.width, out.height);
+    ctx.drawImage(canvas, 0, 0, 600, 600);
+    ctx.fillStyle = '#334155';
+    ctx.font = 'bold 24px Fredoka, Nunito, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(`🎨 ${template.title} by ${childName}`, 300, 636);
+    const a = document.createElement('a');
+    a.href = out.toDataURL('image/jpeg', 0.92);
+    a.download = `mewarnai-${template.id}-${childName.toLowerCase()}.jpg`;
+    a.click();
+  };
+
+  // Step 1: 4 Level Cards (Dasar, Menengah, Sulit, Kompleks)
   if (!level) {
     return (
       <div className="w-full max-w-2xl mx-auto">
@@ -57,7 +217,7 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
     );
   }
 
-  // Step 2: 40 Picture Choices in Selected Level
+  // Step 2: Picture Choices in Selected Level
   if (!template) {
     return (
       <div className="w-full max-w-2xl mx-auto text-center">
@@ -93,6 +253,7 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
                   }
                   setSelectedTemplateIdx(idx);
                   setFills({});
+                  setRasterTapCount(0);
                   praisedRef.current = false;
                 }}
                 className={`relative rounded-2xl border-3 border-b-6 p-3 text-center shadow-sm hover:scale-[1.03] active:translate-y-0.5 transition-all cursor-pointer ${
@@ -106,23 +267,36 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
                     <Lock className="w-3 h-3 stroke-[2.5]" />
                   </span>
                 )}
-                <svg
-                  viewBox="0 0 300 260"
-                  className="w-24 h-20 mx-auto rounded-lg border border-slate-200 bg-slate-50"
-                >
-                  {t.parts.map((part) => {
-                    const Tag = part.type;
-                    return (
-                      <Tag
-                        key={part.id}
-                        {...part.props}
-                        fill="#ffffff"
-                        stroke="#334155"
-                        strokeWidth="4"
-                      />
-                    );
-                  })}
-                </svg>
+                {t.imageUrl ? (
+                  <>
+                    <img
+                      src={t.imageUrl}
+                      alt={t.title}
+                      className="w-24 h-24 mx-auto rounded-lg border border-slate-200 bg-white object-contain"
+                    />
+                    <div className="mt-1 text-[11px] font-bold text-slate-700 truncate">
+                      {t.title}
+                    </div>
+                  </>
+                ) : (
+                  <svg
+                    viewBox="0 0 300 260"
+                    className="w-24 h-20 mx-auto rounded-lg border border-slate-200 bg-slate-50"
+                  >
+                    {t.parts.map((part) => {
+                      const Tag = part.type;
+                      return (
+                        <Tag
+                          key={part.id}
+                          {...part.props}
+                          fill="#ffffff"
+                          stroke="#334155"
+                          strokeWidth="4"
+                        />
+                      );
+                    })}
+                  </svg>
+                )}
               </button>
             );
           })}
@@ -131,7 +305,8 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
     );
   }
 
-  const coloredCount = Object.keys(fills).length;
+  const isRaster = Boolean(template.imageUrl);
+  const coloredCount = isRaster ? rasterTapCount : Object.keys(fills).length;
 
   const handleColorPart = (partId) => {
     playPop();
@@ -148,7 +323,7 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
 
   return (
     <div className="w-full max-w-2xl mx-auto text-center">
-      <div className="mb-3 flex items-center justify-between">
+      <div className="mb-3 flex items-center justify-between gap-2">
         <button
           type="button"
           onClick={() => {
@@ -160,45 +335,72 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
           <ArrowLeft className="w-3.5 h-3.5" />
           Pilih Gambar
         </button>
-        <button
-          type="button"
-          onClick={() => {
-            playPop();
-            setFills({});
-            praisedRef.current = false;
-          }}
-          className="inline-flex items-center gap-1 rounded-full bg-slate-100 border-2 border-slate-300 px-3 py-1 text-xs font-bold text-slate-700 hover:bg-slate-200 cursor-pointer"
-        >
-          <RotateCcw className="w-3.5 h-3.5" />
-          Reset
-        </button>
+
+        <div className="flex items-center gap-2">
+          {isRaster && (
+            <button
+              type="button"
+              onClick={handleSaveRasterJpg}
+              className="inline-flex items-center gap-1 rounded-full bg-sky-400 border-2 border-sky-600 px-3 py-1 text-xs font-bold text-white hover:bg-sky-500 cursor-pointer"
+            >
+              <Download className="w-3.5 h-3.5" />
+              Simpan JPG
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={() => {
+              playPop();
+              setFills({});
+              setRasterTapCount(0);
+              praisedRef.current = false;
+              if (template.imageUrl) {
+                drawRasterTemplate(template.imageUrl);
+              }
+            }}
+            className="inline-flex items-center gap-1 rounded-full bg-slate-100 border-2 border-slate-300 px-3 py-1 text-xs font-bold text-slate-700 hover:bg-slate-200 cursor-pointer"
+          >
+            <RotateCcw className="w-3.5 h-3.5" />
+            Reset
+          </button>
+        </div>
       </div>
 
       <div className="bg-white/95 rounded-3xl border-4 border-pink-300 border-b-8 p-4 sm:p-5 shadow-md">
         <div className="text-sm sm:text-base font-bold text-slate-800 mb-3">
-          🎨 {template.title} ({coloredCount}/{template.parts.length})
+          🎨 {template.title} {isRaster ? `(${coloredCount} bagian diwarnai)` : `(${coloredCount}/${template.parts.length})`}
         </div>
 
         <div className="flex justify-center mb-4">
-          <svg
-            viewBox="0 0 300 260"
-            className="w-full max-w-[340px] h-auto rounded-2xl border-4 border-slate-200 bg-white shadow-inner cursor-pointer"
-          >
-            {template.parts.map((part) => {
-              const Tag = part.type;
-              return (
-                <Tag
-                  key={part.id}
-                  {...part.props}
-                  fill={fills[part.id] || '#f8fafc'}
-                  stroke="#334155"
-                  strokeWidth="3"
-                  onClick={() => handleColorPart(part.id)}
-                  className="transition-colors duration-150 hover:opacity-90"
-                />
-              );
-            })}
-          </svg>
+          {isRaster ? (
+            <canvas
+              ref={canvasRef}
+              width={600}
+              height={600}
+              onClick={handleCanvasTap}
+              className="w-full max-w-[340px] aspect-square rounded-2xl border-4 border-slate-200 bg-white shadow-inner cursor-pointer touch-manipulation"
+            />
+          ) : (
+            <svg
+              viewBox="0 0 300 260"
+              className="w-full max-w-[340px] h-auto rounded-2xl border-4 border-slate-200 bg-white shadow-inner cursor-pointer"
+            >
+              {template.parts.map((part) => {
+                const Tag = part.type;
+                return (
+                  <Tag
+                    key={part.id}
+                    {...part.props}
+                    fill={fills[part.id] || '#f8fafc'}
+                    stroke="#334155"
+                    strokeWidth="3"
+                    onClick={() => handleColorPart(part.id)}
+                    className="transition-colors duration-150 hover:opacity-90"
+                  />
+                );
+              })}
+            </svg>
+          )}
         </div>
 
         <p className="text-xs font-bold text-slate-500 mb-2">
@@ -231,6 +433,23 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
             );
           })}
         </div>
+
+        {isRaster && (
+          <div className="mt-4">
+            <button
+              type="button"
+              onClick={() => {
+                playDing();
+                confetti({ particleCount: 90, spread: 80, origin: { y: 0.6 } });
+                speak(`Pintar ${childName}!`, { lang: 'id-ID', rate: 1.0, pitch: 1.3 });
+              }}
+              className="rounded-full bg-emerald-400 border-4 border-emerald-600 border-b-6 px-6 py-2 text-white font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer hover:bg-emerald-300"
+            >
+              <Sparkles className="w-4 h-4" />
+              Selesai Mewarnai!
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );

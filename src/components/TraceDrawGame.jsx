@@ -24,7 +24,7 @@ const NUMBERS = '0123456789'.split('').map((num) => ({
 }));
 
 const FRUITS = [
-  { id: 'apple', en: 'Apple', idName: 'Apel', type: 'path', props: { d: 'M150 75 C115 65 75 95 75 145 C75 195 115 220 150 212 C185 220 225 195 225 145 C225 95 185 65 150 75 Z M150 75 L150 45 M150 58 Q185 38 190 62 Q165 72 150 58' } },
+  { id: 'apple', en: 'Apple', idName: 'Apel', imageUrl: '/assets/images/trace/banana-apple.webp' },
   { id: 'orange', en: 'Orange', idName: 'Jeruk', type: 'circle', props: { cx: 150, cy: 135, r: 72 } },
   { id: 'banana', en: 'Banana', idName: 'Pisang', type: 'path', props: { d: 'M75 170 Q150 230 225 90 Q195 145 75 170 Z' } },
   { id: 'watermelon', en: 'Watermelon', idName: 'Semangka', type: 'path', props: { d: 'M65 110 L235 110 A85 85 0 0 1 65 110 Z' } },
@@ -57,9 +57,9 @@ const ANIMALS = [
 ];
 
 const VEHICLES = [
+  { id: 'rocket', en: 'Rocket', idName: 'Roket', imageUrl: '/assets/images/trace/banana-rocket.webp' },
   { id: 'car', en: 'Car', idName: 'Mobil', type: 'path', props: { d: 'M55 165 L55 125 L95 125 L115 85 L185 85 L205 125 L245 125 L245 165 Z M95 165 A20 20 0 1 0 95 205 A20 20 0 1 0 95 165 M205 165 A20 20 0 1 0 205 205 A20 20 0 1 0 205 165' } },
   { id: 'boat', en: 'Boat', idName: 'Perahu', type: 'path', props: { d: 'M60 165 L240 165 L210 210 L90 210 Z M150 165 L150 55 L215 150 L150 150' } },
-  { id: 'rocket', en: 'Rocket', idName: 'Roket', type: 'path', props: { d: 'M120 85 L150 32 L180 85 L180 185 L120 185 Z M120 145 L88 195 L120 185 M180 145 L212 195 L180 185' } },
   { id: 'plane', en: 'Airplane', idName: 'Pesawat', type: 'path', props: { d: 'M55 130 L235 130 L250 115 L235 145 L55 145 Z M130 130 L165 65 L185 65 L165 130 M130 145 L165 205 L185 205 L165 145' } },
   { id: 'train', en: 'Train', idName: 'Kereta', type: 'path', props: { d: 'M60 110 L175 110 L175 175 L60 175 Z M175 80 L235 80 L235 175 L175 175 Z M85 110 L85 75 L110 75 L110 110' } },
   { id: 'balloon', en: 'Hot Air Balloon', idName: 'Balon Udara', type: 'path', props: { d: 'M150 35 C100 35 85 85 115 145 L185 145 C215 85 200 35 150 35 Z M125 145 L130 185 L170 185 L175 145 M130 185 L130 215 L170 215 L170 185' } },
@@ -83,7 +83,15 @@ const OBJECTS = [
   { id: 'key', en: 'Key', idName: 'Kunci', type: 'path', props: { d: 'M95 100 A35 35 0 1 0 95 170 A35 35 0 1 0 95 100 M130 135 L235 135 L235 165 M200 135 L200 160' } },
 ];
 
+const FEATURED_DRAWINGS = [
+  { id: 'banana-apple', en: 'Smiling Apple', idName: 'Apel Lucu', imageUrl: '/assets/images/trace/banana-apple.webp' },
+  { id: 'banana-rocket', en: 'Space Rocket', idName: 'Roket Angkasa', imageUrl: '/assets/images/trace/banana-rocket.webp' },
+  ...SHAPES.slice(0, 3),
+  ...ANIMALS.slice(0, 3),
+];
+
 const TRACE_CATEGORIES = [
+  { id: 'featured', title: 'Gambar Seru', icon: '🎨', desc: 'Mulai Jiplak Gambar Lucu!', color: 'border-pink-400 bg-pink-50', items: FEATURED_DRAWINGS },
   { id: 'numbers', title: 'Angka', icon: '🔢', desc: '0 sampai 9', color: 'border-sky-400 bg-sky-50', items: NUMBERS },
   { id: 'letters', title: 'Huruf', icon: '🔤', desc: 'A sampai Z (26 Huruf)', color: 'border-purple-400 bg-purple-50', items: LETTERS },
   { id: 'fruits', title: 'Buah', icon: '🍎', desc: '8 Gambar Buah', color: 'border-rose-400 bg-rose-50', items: FRUITS },
@@ -251,9 +259,17 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
                     <Lock className="w-3 h-3 stroke-[2.5]" />
                   </span>
                 )}
-                <svg viewBox="0 0 300 260" className="w-18 h-16 rounded-lg bg-slate-50 border border-slate-200">
-                  {renderDashedGuide(t, 7)}
-                </svg>
+                {t.imageUrl ? (
+                  <img
+                    src={t.imageUrl}
+                    alt={t.idName}
+                    className="w-18 h-18 rounded-lg bg-white border border-slate-200 object-contain"
+                  />
+                ) : (
+                  <svg viewBox="0 0 300 260" className="w-18 h-16 rounded-lg bg-slate-50 border border-slate-200">
+                    {renderDashedGuide(t, 7)}
+                  </svg>
+                )}
                 <span className="text-xs font-bold text-slate-800">{t.text || t.idName}</span>
               </button>
             );
@@ -324,22 +340,41 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
     const drawCanvas = canvasRef.current;
     if (!drawCanvas) return;
     playPop();
+    const imgH = tpl.imageUrl ? 600 : 520;
     const out = document.createElement('canvas');
     out.width = 600;
-    out.height = 580;
+    out.height = imgH + 60;
     const ctx = out.getContext('2d');
     ctx.fillStyle = '#ffffff';
     ctx.fillRect(0, 0, out.width, out.height);
-    ctx.drawImage(drawCanvas, 0, 0, 600, 520);
-    ctx.fillStyle = '#334155';
-    ctx.font = 'bold 26px Fredoka, Nunito, sans-serif';
-    ctx.textAlign = 'center';
-    ctx.fillText(`✏️ ${tpl.en} by ${childName}`, 300, 556);
 
-    const a = document.createElement('a');
-    a.href = out.toDataURL('image/jpeg', 0.92);
-    a.download = `trace-${tpl.id}-${childName.toLowerCase()}.jpg`;
-    a.click();
+    const finalize = () => {
+      ctx.drawImage(drawCanvas, 0, 0, 600, imgH);
+      ctx.fillStyle = '#334155';
+      ctx.font = 'bold 26px Fredoka, Nunito, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(`✏️ ${tpl.en} by ${childName}`, 300, imgH + 36);
+      const a = document.createElement('a');
+      a.href = out.toDataURL('image/jpeg', 0.92);
+      a.download = `trace-${tpl.id}-${childName.toLowerCase()}.jpg`;
+      a.click();
+    };
+
+    if (tpl.imageUrl) {
+      const bgImg = new Image();
+      bgImg.crossOrigin = 'anonymous';
+      bgImg.onload = () => {
+        ctx.save();
+        ctx.globalAlpha = 0.45;
+        ctx.drawImage(bgImg, 0, 0, 600, imgH);
+        ctx.restore();
+        finalize();
+      };
+      bgImg.onerror = finalize;
+      bgImg.src = tpl.imageUrl;
+    } else {
+      finalize();
+    }
   };
 
   return (
@@ -363,13 +398,21 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
 
       <div className="bg-white/95 rounded-3xl border-4 border-teal-300 border-b-8 p-4 sm:p-5 shadow-md">
         <div className="relative w-full max-w-[360px] mx-auto mb-4 rounded-2xl border-4 border-slate-200 bg-white shadow-inner overflow-hidden touch-none">
-          <svg viewBox="0 0 300 260" className="w-full h-auto pointer-events-none select-none block">
-            {renderDashedGuide(tpl, 6)}
-          </svg>
+          {tpl.imageUrl ? (
+            <img
+              src={tpl.imageUrl}
+              alt={tpl.idName}
+              className="w-full aspect-square object-contain pointer-events-none select-none block"
+            />
+          ) : (
+            <svg viewBox="0 0 300 260" className="w-full h-auto pointer-events-none select-none block">
+              {renderDashedGuide(tpl, 6)}
+            </svg>
+          )}
           <canvas
             ref={canvasRef}
             width={600}
-            height={520}
+            height={tpl.imageUrl ? 600 : 520}
             onMouseDown={startDraw}
             onMouseMove={draw}
             onMouseUp={stopDraw}
