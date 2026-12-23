@@ -621,6 +621,26 @@ export default function App() {
                               <rect width="60" height="40" fill="#DE2910" />
                               <polygon points="12,6 14,12 20,12 15,15 17,21 12,17 7,21 9,15 4,12 10,12" fill="#FFDE00" />
                             </svg>
+                          ) : ({
+                            math: '/assets/images/categories/cat-math.webp',
+                            worksheet: '/assets/images/categories/cat-worksheet.webp',
+                            coding: '/assets/images/categories/cat-coding.webp',
+                            'game-english': '/assets/images/categories/cat-game-english.webp',
+                            'game-coding': '/assets/images/categories/cat-game-coding.webp',
+                          }[cat.id]) ? (
+                            <img
+                              src={
+                                {
+                                  math: '/assets/images/categories/cat-math.webp',
+                                  worksheet: '/assets/images/categories/cat-worksheet.webp',
+                                  coding: '/assets/images/categories/cat-coding.webp',
+                                  'game-english': '/assets/images/categories/cat-game-english.webp',
+                                  'game-coding': '/assets/images/categories/cat-game-coding.webp',
+                                }[cat.id]
+                              }
+                              alt={cat.title}
+                              className="w-13 h-13 object-contain"
+                            />
                           ) : (
                             cat.icon
                           )}

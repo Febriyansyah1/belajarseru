@@ -449,6 +449,14 @@ const BANANA_DASAR_TEMPLATES = [
   },
 ];
 
+const BANANA_MENENGAH_TEMPLATES = [
+  {
+    id: 'banana-unicorn',
+    title: 'Unicorn & Pelangi (Rainbow Unicorn)',
+    imageUrl: '/assets/images/coloring/banana-unicorn.webp',
+  },
+];
+
 export const COLORING_LEVELS = [
   {
     id: 'dasar',
@@ -469,13 +477,16 @@ export const COLORING_LEVELS = [
     id: 'menengah',
     title: 'Menengah',
     icon: '🚀',
-    desc: '40 Gambar Seru (7 Bagian)',
+    desc: '41 Gambar Seru (7 Bagian)',
     color: 'border-amber-400 bg-amber-50',
-    templates: MENENGAH_SUBJECTS.map(([idName, enName], idx) => ({
-      id: `menengah-${idx + 1}`,
-      title: `${idName} (${enName})`,
-      parts: buildMenengahParts(idx),
-    })),
+    templates: [
+      ...BANANA_MENENGAH_TEMPLATES,
+      ...MENENGAH_SUBJECTS.map(([idName, enName], idx) => ({
+        id: `menengah-${idx + 1}`,
+        title: `${idName} (${enName})`,
+        parts: buildMenengahParts(idx),
+      })),
+    ],
   },
   {
     id: 'sulit',
