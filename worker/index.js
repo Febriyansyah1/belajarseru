@@ -6,10 +6,68 @@ const ADMIN_EMAIL = 'ffebriyansyah1@gmail.com';
 const memAttempts = new Map();
 let authTableEnsured = false;
 
+const SECURITY_HEADERS = {
+  'X-Content-Type-Options': 'nosniff',
+  'X-Frame-Options': 'DENY',
+  'Referrer-Policy': 'strict-origin-when-cross-origin',
+  'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=()',
+  'Cross-Origin-Opener-Policy': 'same-origin',
+  'Strict-Transport-Security': 'max-age=31536000; includeSubDomains',
+};
+
+function withSecurityHeaders(response, extraHeaders = {}) {
+  const headers = new Headers(response.headers);
+  Object.entries(SECURITY_HEADERS).forEach(([k, v]) => headers.set(k, v));
+  Object.entries(extraHeaders).forEach(([k, v]) => headers.set(k, v));
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
+
+function isBlockedAssetPath(pathname = '') {
+  let decoded = pathname;
+  try {
+    decoded = decodeURIComponent(pathname);
+  } catch {
+    return true;
+  }
+  if (decoded.includes('..') || decoded.includes('\\') || decoded.includes('\0')) {
+    return true;
+  }
+  // Block dotfiles & folders (.git, .env, .github, .vscode, .DS_Store, .gitkeep, etc.)
+  if (/\/\.[^/]+/i.test(decoded)) {
+    return true;
+  }
+  // Block internal directories & config files
+  if (/^\/(src|scripts|worker|node_modules)(\/|$)/i.test(decoded)) {
+    return true;
+  }
+  if (
+    /^\/(wrangler\.(jsonc?|toml)|package(-lock)?\.json|schema\.sql|vite\.config\.[jt]s|README\.md)$/i.test(
+      decoded
+    )
+  ) {
+    return true;
+  }
+  // Block source maps, SQL/env dumps, and uncompiled source files
+  if (/\.(map|sql|env|bak|old|orig|swp|log|jsx|tsx?|mjs|cjs|py|sh|php|aspx?)$/i.test(decoded)) {
+    return true;
+  }
+  return false;
+}
+
 function json(data, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(data), {
     status,
-    headers: { 'Content-Type': 'application/json', ...extraHeaders },
+    headers: {
+      'Content-Type': 'application/json',
+      'Cache-Control': 'no-store, no-cache, must-revalidate',
+      'X-Robots-Tag': 'noindex, nofollow',
+      ...SECURITY_HEADERS,
+      ...extraHeaders,
+    },
   });
 }
 
@@ -149,8 +207,11 @@ function normalizePhone(phone = '') {
 
 function generateLicenseKey(prefix = 'BS') {
   const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-  const part = (len) =>
-    Array.from({ length: len }, () => chars[Math.floor(Math.random() * chars.length)]).join('');
+  const part = (len) => {
+    const buf = new Uint32Array(len);
+    crypto.getRandomValues(buf);
+    return Array.from(buf, (n) => chars[n % chars.length]).join('');
+  };
   return `${prefix}-${part(4)}-${part(4)}`;
 }
 
@@ -192,8 +253,17 @@ async function verifyHmac(token, secret) {
   }
 }
 
+function getAdminPassword(env) {
+  return String(env?.ADMIN_PASSWORD || '');
+}
+
+function getTokenSecret(env) {
+  return String(env?.TOKEN_SECRET || env?.ADMIN_PASSWORD || '');
+}
+
 async function isAdminAuthorized(request, env) {
-  const secret = env.ADMIN_PASSWORD || 'Piringpecah@4';
+  const secret = getTokenSecret(env);
+  if (!secret) return false;
   const token = request.headers.get('X-Admin-Token') || '';
   const data = await verifyHmac(token, secret);
   return Boolean(data && data.role === 'admin' && data.exp > Date.now());
@@ -204,14 +274,39 @@ export default {
     const url = new URL(request.url);
 
     if (!url.pathname.startsWith('/api/')) {
-      return env.ASSETS.fetch(request);
+      if (isBlockedAssetPath(url.pathname)) {
+        return new Response('Not Found', {
+          status: 404,
+          headers: {
+            ...SECURITY_HEADERS,
+            'Cache-Control': 'no-store',
+            'X-Robots-Tag': 'noindex, nofollow',
+          },
+        });
+      }
+      const assetRes = await env.ASSETS.fetch(request);
+      const seoHeaders = {};
+      if (url.pathname === '/robots.txt') {
+        seoHeaders['Content-Type'] = 'text/plain; charset=utf-8';
+        seoHeaders['Cache-Control'] = 'public, max-age=3600';
+      } else if (url.pathname === '/sitemap.xml') {
+        seoHeaders['Content-Type'] = 'application/xml; charset=utf-8';
+        seoHeaders['Cache-Control'] = 'public, max-age=3600';
+      } else if (url.pathname.startsWith('/assets/')) {
+        seoHeaders['Cache-Control'] = 'public, max-age=31536000, immutable';
+      }
+      return withSecurityHeaders(assetRes, seoHeaders);
     }
 
     if (!env.DB) {
       return json({ error: 'Database belum terhubung.' }, 500);
     }
 
-    const secret = env.ADMIN_PASSWORD || 'Piringpecah@4';
+    const adminPassword = getAdminPassword(env);
+    const tokenSecret = getTokenSecret(env);
+    if (!adminPassword || !tokenSecret) {
+      return json({ error: 'Konfigurasi keamanan server belum lengkap.' }, 503);
+    }
 
     try {
       // 1. Activate license (Personal 1-device OR Multi-user Promo) with anti-brute-force lockout
@@ -323,7 +418,7 @@ export default {
 
         const token = await signHmac(
           { key: row.license_key, deviceId, endDate: row.end_date, isPromo: row.is_promo === 1 },
-          secret
+          tokenSecret
         );
 
         return json({
@@ -415,7 +510,7 @@ export default {
         const email = String(body.email || '').trim().toLowerCase();
         const password = String(body.password || '');
 
-        const passOk = await timingSafeStringEqual(password, secret);
+        const passOk = await timingSafeStringEqual(password, adminPassword);
         if (email !== ADMIN_EMAIL || !passOk) {
           const penalty = await recordAuthFailure(env.DB, bucketKey, limit.failCount);
           return json(
@@ -433,7 +528,7 @@ export default {
 
         const token = await signHmac(
           { role: 'admin', email: ADMIN_EMAIL, exp: Date.now() + 24 * 60 * 60 * 1000 },
-          secret
+          tokenSecret
         );
         return json({ ok: true, email: ADMIN_EMAIL, token });
       }
@@ -553,8 +648,8 @@ export default {
       }
 
       return json({ error: 'Not found' }, 404);
-    } catch (err) {
-      return json({ error: err.message || 'Internal Server Error' }, 500);
+    } catch {
+      return json({ error: 'Terjadi kesalahan pada server.' }, 500);
     }
   },
 };

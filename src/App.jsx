@@ -107,6 +107,24 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    let pageTitle = 'Appin.id — Aplikasi Belajar Bahasa Inggris & Mandarin Anak 0–12 Tahun';
+    if (screen === 'module' && activeModule?.title) {
+      pageTitle = `${activeModule.title} — Appin.id`;
+    } else if (screen === 'home') {
+      if (selectedCategory === 'english') {
+        pageTitle = 'Belajar Bahasa Inggris Anak Level 1–5 — Appin.id';
+      } else if (selectedCategory === 'mandarin') {
+        pageTitle = 'Belajar Bahasa Mandarin Anak (Hanzi & Pinyin) — Appin.id';
+      } else if (selectedCategory === 'game-english') {
+        pageTitle = 'Game Edukasi Kreatif Anak — Appin.id';
+      } else {
+        pageTitle = 'Pilih Kategori Belajar Anak — Appin.id';
+      }
+    }
+    document.title = pageTitle;
+  }, [screen, selectedCategory, activeModule]);
+
+  useEffect(() => {
     const onFsChange = () => setIsFullscreen(Boolean(document.fullscreenElement));
     document.addEventListener('fullscreenchange', onFsChange);
     return () => document.removeEventListener('fullscreenchange', onFsChange);
@@ -426,6 +444,60 @@ export default function App() {
                 📸 Ada kendala? Hubungi Instagram @appin.id
               </a>
             </div>
+
+            {/* Parent Info & Crawl-friendly Semantic SEO Highlights + FAQ */}
+            <section
+              aria-label="Informasi dan Tanya Jawab Appin.id"
+              className="mt-10 pt-6 border-t-2 border-sky-200/70 text-left space-y-4"
+            >
+              <div className="bg-white/85 border-2 border-sky-200 rounded-3xl p-4 shadow-xs">
+                <h2 className="text-base sm:text-lg font-bold text-slate-800 mb-2">
+                  🌟 Kenapa Orang Tua Memilih Appin.id?
+                </h2>
+                <ul className="space-y-1.5 text-xs sm:text-sm font-semibold text-slate-600">
+                  <li>✅ <strong>Bahasa Inggris (1.818 Tema Level 1–5):</strong> Dari huruf, kosakata, dialog harian, hingga cerita pendek &amp; tata bahasa.</li>
+                  <li>✅ <strong>Bahasa Mandarin (54 Tema Level 1–5):</strong> Lengkap karakter Hanzi, Pinyin, dan suara pelafalan jernih.</li>
+                  <li>✅ <strong>8 Game Edukatif Kreatif:</strong> Mewarnai Gambar, Jiplak &amp; Gambar, Rakit Karakter, Memori Kartu, Susun Huruf, Tebak Siluet, Tangkap Gambar, dan Kuis Suara.</li>
+                  <li>✅ <strong>Aman &amp; Terus Update:</strong> 100% bebas iklan, laporan kosakata orang tua + Export CSV, dan terus diperbarui bersama tim pakar kami.</li>
+                </ul>
+              </div>
+
+              <div className="bg-white/85 border-2 border-amber-200 rounded-3xl p-4 shadow-xs">
+                <h2 className="text-base sm:text-lg font-bold text-slate-800 mb-2.5">
+                  ❓ Tanya Jawab Orang Tua (FAQ)
+                </h2>
+                <div className="space-y-2 text-xs sm:text-sm">
+                  <details className="bg-amber-50/60 border border-amber-200 rounded-2xl p-2.5">
+                    <summary className="font-bold text-slate-800 cursor-pointer">
+                      Apakah Appin.id bisa langsung dipakai di HP tanpa install?
+                    </summary>
+                    <p className="mt-1.5 font-semibold text-slate-600">
+                      Ya, Appin.id langsung berjalan di browser HP Android, iPhone (Safari), tablet, maupun laptop tanpa perlu download atau install aplikasi tambahan.
+                    </p>
+                  </details>
+                  <details className="bg-amber-50/60 border border-amber-200 rounded-2xl p-2.5">
+                    <summary className="font-bold text-slate-800 cursor-pointer">
+                      Untuk usia berapa materi di Appin.id dirancang?
+                    </summary>
+                    <p className="mt-1.5 font-semibold text-slate-600">
+                      Materi disusun bertahap dari Level 1 hingga Level 5 untuk anak usia 0–12 tahun, mulai pengenalan huruf &amp; suara hingga percakapan dan cerita pendek.
+                    </p>
+                  </details>
+                  <details className="bg-amber-50/60 border border-amber-200 rounded-2xl p-2.5">
+                    <summary className="font-bold text-slate-800 cursor-pointer">
+                      Apakah bisa dicoba gratis dulu sebelum berlangganan?
+                    </summary>
+                    <p className="mt-1.5 font-semibold text-slate-600">
+                      Bisa! Di setiap level Bahasa Inggris, Bahasa Mandarin, dan Game Kreatif, tema pertama dan kedua terbuka gratis agar anak dan orang tua bisa mencoba terlebih dahulu.
+                    </p>
+                  </details>
+                </div>
+              </div>
+
+              <footer className="text-center text-[11px] font-semibold text-slate-500 pb-2">
+                © {new Date().getFullYear()} Appin.id — Belajar Bahasa Inggris &amp; Mandarin Anak Usia 0–12 Tahun
+              </footer>
+            </section>
           </div>
         )}
 

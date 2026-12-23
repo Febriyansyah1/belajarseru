@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://appin.id/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://appin.id/assets/images/og-appin.webp</image:loc>
+      <image:title>Appin.id — Belajar Bahasa Inggris &amp; Mandarin Anak</image:title>
+      <image:caption>Aplikasi edukasi interaktif bahasa Inggris, Mandarin, dan 8 game kreatif anak usia 0-12 tahun.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://appin.id/assets/images/logo-appin.webp</image:loc>
+      <image:title>Logo Maskot Appin.id</image:title>
+    </image:image>
+  </url>
+</urlset>
