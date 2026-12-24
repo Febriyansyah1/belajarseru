@@ -139,11 +139,14 @@ function buildThemeLogic(gameId, levelNum, modData, themeMod) {
     return [
       {
         id: 'bug-fix',
-        type: 'cause',
+        type: 'bug',
+        hero: { emoji: heroEmoji, sub: heroName, bg: 'bg-sky-50 border-sky-300' },
+        goal: { emoji: targetEmoji, sub: targetName, bg: 'bg-amber-50 border-amber-300' },
         question: `${heroName} mau ke KANAN 2x menuju ${targetEmoji}! Ganti 🐛 dengan apa?`,
-        visualNote: 'Perbaiki langkah yang salah!',
-        voicePrompt: `${heroName} mau ke kanan dua kali! Ganti bug dengan panah yang benar!`,
-        sequence: [{ emoji: '➡️' }, { emoji: '🐛', sub: 'SALAH' }],
+        visualNote: `Ganti kotak 🐛 supaya ${heroName} sampai ke ${targetName}!`,
+        voicePrompt: `${heroName} mau ke kanan dua kali menuju ${targetName}! Ganti bug dengan panah yang benar!`,
+        beforeSteps: [{ emoji: '➡️', sub: '1. Kanan' }],
+        bugLabel: '2. 🐛 SALAH',
         correctId: 'r',
         options: [
           { id: 'r', emoji: '➡️', label: 'Ganti ➡️', showLabel: true },
@@ -154,6 +157,8 @@ function buildThemeLogic(gameId, levelNum, modData, themeMod) {
       {
         id: 'bug-seq',
         type: 'sequence',
+        hero: { emoji: heroEmoji, sub: heroName, bg: 'bg-sky-50 border-sky-300' },
+        goal: { emoji: targetEmoji, sub: targetName, bg: 'bg-amber-50 border-amber-300' },
         question: `Susun rute ${heroName}: Kanan ➡️, Bawah ⬇️, ambil ${targetEmoji}!`,
         voicePrompt: `Susun urutan ${heroName}: kanan, bawah, lalu ${targetName}!`,
         expectedOrder: ['r', 'd', 'goal'],

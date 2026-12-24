@@ -173,9 +173,79 @@ export default function CodingLogicGame({
 
       {/* Puzzle Visual Stage */}
       <div className="bg-white/95 rounded-3xl border-4 border-purple-300 border-b-8 p-4 sm:p-6 shadow-lg mb-5">
-        {current.type === 'sequence' ? (
+        {current.type === 'bug' ? (
+          <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+            {current.hero && (
+              <>
+                <TokenTile token={current.hero} size={isToddler ? 'lg' : 'md'} />
+                <span className="text-lg sm:text-2xl font-extrabold text-slate-400">➔</span>
+              </>
+            )}
+
+            {(current.beforeSteps || []).map((tok, tIdx) => (
+              <React.Fragment key={tIdx}>
+                <TokenTile token={tok} size={isToddler ? 'lg' : 'md'} />
+                <span className="text-lg sm:text-2xl font-extrabold text-slate-400">➔</span>
+              </React.Fragment>
+            ))}
+
+            {/* Bug slot being replaced in-place */}
+            <div
+              className={`${
+                isToddler
+                  ? 'min-w-[82px] sm:min-w-[96px] min-h-[82px] sm:min-h-[96px]'
+                  : 'min-w-[70px] sm:min-w-[84px] min-h-[70px] sm:min-h-[84px]'
+              } px-2.5 py-1.5 rounded-2xl border-4 flex flex-col items-center justify-center overflow-hidden transition-all ${
+                solved
+                  ? 'bg-emerald-100 border-emerald-500 border-solid animate-pop-in'
+                  : 'bg-rose-50 border-rose-400 border-dashed animate-glow-pulse'
+              }`}
+            >
+              {solved ? (
+                (() => {
+                  const ans = current.options.find((o) => o.id === current.correctId);
+                  return (
+                    <>
+                      <VisualGlyph
+                        image={ans?.image}
+                        emoji={ans?.emoji}
+                        alt={ans?.label || ''}
+                        size={isToddler ? 'lg' : 'md'}
+                      />
+                      <span className="text-[11px] font-extrabold text-emerald-700 leading-none mt-1">
+                        BENAR!
+                      </span>
+                    </>
+                  );
+                })()
+              ) : (
+                <>
+                  <span className="text-2xl sm:text-3xl leading-none animate-bounce">❓</span>
+                  <span className="text-[10px] sm:text-[11px] font-extrabold text-rose-600 leading-none mt-1 whitespace-nowrap">
+                    {current.bugLabel || '🐛 SALAH'}
+                  </span>
+                </>
+              )}
+            </div>
+
+            {current.goal && (
+              <>
+                <span className="text-lg sm:text-2xl font-extrabold text-emerald-500 animate-pulse">
+                  ➔
+                </span>
+                <TokenTile token={current.goal} size={isToddler ? 'lg' : 'md'} pulse={solved} />
+              </>
+            )}
+          </div>
+        ) : current.type === 'sequence' ? (
           <div className="space-y-4">
             <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+              {current.hero && (
+                <>
+                  <TokenTile token={current.hero} size="md" />
+                  <span className="text-lg sm:text-xl font-bold text-slate-400">➔</span>
+                </>
+              )}
               {current.expectedOrder.map((expId, slotIdx) => {
                 const filled = seqPicked[slotIdx];
                 const isNextSlot = slotIdx === seqPicked.length;
