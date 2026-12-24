@@ -37,10 +37,12 @@ const FRUITS = [
 const SHAPES = [
   { id: 'circle', en: 'Circle', idName: 'Lingkaran', type: 'circle', props: { cx: 150, cy: 130, r: 78 } },
   { id: 'square', en: 'Square', idName: 'Persegi', type: 'rect', props: { x: 75, y: 55, width: 150, height: 150, rx: 12 } },
+  { id: 'star', en: 'Star', idName: 'Bintang', imageUrl: '/assets/images/trace/banana-star.webp' },
+  { id: 'circle', en: 'Circle', idName: 'Lingkaran', type: 'circle', props: { cx: 150, cy: 130, r: 78 } },
+  { id: 'square', en: 'Square', idName: 'Persegi', type: 'rect', props: { x: 75, y: 55, width: 150, height: 150, rx: 12 } },
   { id: 'triangle', en: 'Triangle', idName: 'Segitiga', type: 'polygon', props: { points: '150,40 235,205 65,205' } },
   { id: 'diamond', en: 'Diamond', idName: 'Berlian', type: 'polygon', props: { points: '150,35 230,130 150,225 70,130' } },
   { id: 'heart', en: 'Heart', idName: 'Hati', type: 'path', props: { d: 'M150 212 C150 212 60 155 60 95 C60 62 88 45 114 45 C134 45 145 58 150 70 C155 58 166 45 186 45 C212 45 240 62 240 95 C240 155 150 212 150 212 Z' } },
-  { id: 'star', en: 'Star', idName: 'Bintang', type: 'polygon', props: { points: '150,35 178,98 245,105 194,150 208,215 150,180 92,215 106,150 55,105 122,98' } },
   { id: 'moon', en: 'Moon', idName: 'Bulan Sabit', type: 'path', props: { d: 'M180 50 C115 55 85 110 105 165 C125 215 185 215 205 190 C155 195 130 155 135 110 C140 75 165 58 180 50 Z' } },
   { id: 'cloud', en: 'Cloud', idName: 'Awan', type: 'path', props: { d: 'M85 185 L215 185 C240 185 250 155 232 138 C236 108 205 88 180 102 C168 72 120 75 110 108 C82 108 65 135 72 160 C72 175 78 185 85 185 Z' } },
   { id: 'house', en: 'House', idName: 'Rumah', type: 'path', props: { d: 'M65 120 L150 45 L235 120 M85 120 L85 215 L215 215 L215 120 M132 215 L132 160 L168 160 L168 215' } },
@@ -48,8 +50,8 @@ const SHAPES = [
 ];
 
 const ANIMALS = [
+  { id: 'butterfly', en: 'Butterfly', idName: 'Kupu-Kupu', imageUrl: '/assets/images/trace/banana-butterfly.webp' },
   { id: 'fish', en: 'Fish', idName: 'Ikan', type: 'path', props: { d: 'M70 130 Q140 65 205 130 Q140 195 70 130 M205 130 L248 92 L248 168 Z' } },
-  { id: 'butterfly', en: 'Butterfly', idName: 'Kupu-Kupu', type: 'path', props: { d: 'M150 75 L150 185 M150 115 C110 60 55 85 75 135 C55 175 110 195 150 150 M150 115 C190 60 245 85 225 135 C245 175 190 195 150 150' } },
   { id: 'cat', en: 'Cat', idName: 'Kucing', type: 'path', props: { d: 'M90 100 L95 45 L130 78 L170 78 L205 45 L210 100 C225 145 205 205 150 205 C95 205 75 145 90 100 Z' } },
   { id: 'rabbit', en: 'Rabbit', idName: 'Kelinci', type: 'path', props: { d: 'M115 95 C100 35 125 30 135 90 M185 95 C200 35 175 30 165 90 M100 145 A50 50 0 1 0 200 145 A50 50 0 1 0 100 145' } },
   { id: 'bird', en: 'Bird', idName: 'Burung', type: 'path', props: { d: 'M80 145 Q130 80 195 105 L230 115 L200 135 Q180 185 115 180 L70 195 Z' } },
@@ -66,7 +68,7 @@ const VEHICLES = [
 ];
 
 const NATURE = [
-  { id: 'tree', en: 'Tree', idName: 'Pohon', type: 'path', props: { d: 'M135 215 L135 155 L165 155 L165 215 Z M85 155 L150 45 L215 155 Z' } },
+  { id: 'tree', en: 'Tree', idName: 'Pohon', imageUrl: '/assets/images/trace/banana-tree.webp' },
   { id: 'flower', en: 'Flower', idName: 'Bunga', type: 'path', props: { d: 'M150 105 A22 22 0 1 0 150 149 A22 22 0 1 0 150 105 M150 105 C130 60 170 60 150 105 M172 127 C215 107 215 147 172 127 M150 149 C170 195 130 195 150 149 M128 127 C85 147 85 107 128 127 M150 149 L150 225' } },
   { id: 'leaf', en: 'Leaf', idName: 'Daun', type: 'path', props: { d: 'M80 195 Q85 75 220 55 Q205 190 80 195 Z M80 195 L180 95' } },
   { id: 'mountain', en: 'Mountain', idName: 'Gunung', type: 'path', props: { d: 'M40 205 L120 65 L180 160 L215 105 L265 205 Z' } },
@@ -75,7 +77,7 @@ const NATURE = [
 ];
 
 const OBJECTS = [
-  { id: 'house', en: 'House', idName: 'Rumah', type: 'path', props: { d: 'M65 120 L150 45 L235 120 M85 120 L85 215 L215 215 L215 120 M132 215 L132 160 L168 160 L168 215' } },
+  { id: 'house', en: 'House', idName: 'Rumah', imageUrl: '/assets/images/trace/banana-house.webp' },
   { id: 'cup', en: 'Cup', idName: 'Cangkir', type: 'path', props: { d: 'M85 85 L195 85 L185 195 L95 195 Z M195 105 C235 105 235 160 188 160' } },
   { id: 'umbrella', en: 'Umbrella', idName: 'Payung', type: 'path', props: { d: 'M55 130 A95 85 0 0 1 245 130 Z M150 130 L150 205 C150 225 125 225 125 205' } },
   { id: 'gift', en: 'Gift Box', idName: 'Kotak Kado', type: 'path', props: { d: 'M75 95 L225 95 L225 210 L75 210 Z M150 95 L150 210 M75 145 L225 145' } },
@@ -86,8 +88,10 @@ const OBJECTS = [
 const FEATURED_DRAWINGS = [
   { id: 'banana-apple', en: 'Smiling Apple', idName: 'Apel Lucu', imageUrl: '/assets/images/trace/banana-apple.webp' },
   { id: 'banana-rocket', en: 'Space Rocket', idName: 'Roket Angkasa', imageUrl: '/assets/images/trace/banana-rocket.webp' },
-  ...SHAPES.slice(0, 3),
-  ...ANIMALS.slice(0, 3),
+  { id: 'banana-star', en: 'Smiling Star', idName: 'Bintang Ceria', imageUrl: '/assets/images/trace/banana-star.webp' },
+  { id: 'banana-butterfly', en: 'Butterfly', idName: 'Kupu-Kupu', imageUrl: '/assets/images/trace/banana-butterfly.webp' },
+  { id: 'banana-house', en: 'Cozy House', idName: 'Rumah Hangat', imageUrl: '/assets/images/trace/banana-house.webp' },
+  { id: 'banana-tree', en: 'Fluffy Tree', idName: 'Pohon Rindang', imageUrl: '/assets/images/trace/banana-tree.webp' },
 ];
 
 const TRACE_CATEGORIES = [

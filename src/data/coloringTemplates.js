@@ -455,6 +455,37 @@ const BANANA_MENENGAH_TEMPLATES = [
     title: 'Unicorn & Pelangi (Rainbow Unicorn)',
     imageUrl: '/assets/images/coloring/banana-unicorn.webp',
   },
+  {
+    id: 'banana-rocket-color',
+    title: 'Roket Angkasa (Space Rocket)',
+    imageUrl: '/assets/images/coloring/banana-rocket-color.webp',
+  },
+];
+
+const BANANA_SULIT_TEMPLATES = [
+  {
+    id: 'banana-castle',
+    title: 'Kastil Dongeng (Fairytale Castle)',
+    imageUrl: '/assets/images/coloring/banana-castle.webp',
+  },
+  {
+    id: 'banana-whale',
+    title: 'Paus Bawah Laut (Underwater Whale)',
+    imageUrl: '/assets/images/coloring/banana-whale.webp',
+  },
+];
+
+const BANANA_KOMPLEKS_TEMPLATES = [
+  {
+    id: 'banana-station',
+    title: 'Stasiun Antariksa (Space Station)',
+    imageUrl: '/assets/images/coloring/banana-station.webp',
+  },
+  {
+    id: 'banana-castle-kompleks',
+    title: 'Kerajaan Kastil (Royal Castle)',
+    imageUrl: '/assets/images/coloring/banana-castle.webp',
+  },
 ];
 
 export const COLORING_LEVELS = [
@@ -477,7 +508,7 @@ export const COLORING_LEVELS = [
     id: 'menengah',
     title: 'Menengah',
     icon: '🚀',
-    desc: '41 Gambar Seru (7 Bagian)',
+    desc: '42 Gambar Seru (Gratis 2 Gambar Lucu)',
     color: 'border-amber-400 bg-amber-50',
     templates: [
       ...BANANA_MENENGAH_TEMPLATES,
@@ -492,24 +523,30 @@ export const COLORING_LEVELS = [
     id: 'sulit',
     title: 'Sulit',
     icon: '🏆',
-    desc: '40 Gambar Detail (11 Bagian)',
+    desc: '42 Gambar Detail (Gratis 2 Gambar Lucu)',
     color: 'border-rose-400 bg-rose-50',
-    templates: SULIT_SUBJECTS.map(([idName, enName], idx) => ({
-      id: `sulit-${idx + 1}`,
-      title: `${idName} (${enName})`,
-      parts: buildSulitParts(idx),
-    })),
+    templates: [
+      ...BANANA_SULIT_TEMPLATES,
+      ...SULIT_SUBJECTS.map(([idName, enName], idx) => ({
+        id: `sulit-${idx + 1}`,
+        title: `${idName} (${enName})`,
+        parts: buildSulitParts(idx),
+      })),
+    ],
   },
   {
     id: 'kompleks',
     title: 'Kompleks',
     icon: '👑',
-    desc: '40 Gambar Ekstra Detail (14 Bagian)',
+    desc: '42 Gambar Ekstra Detail (Gratis 2 Gambar Lucu)',
     color: 'border-purple-400 bg-purple-50',
-    templates: KOMPLEKS_SUBJECTS.map(([idName, enName], idx) => ({
-      id: `kompleks-${idx + 1}`,
-      title: `${idName} (${enName})`,
-      parts: buildKompleksParts(idx),
-    })),
+    templates: [
+      ...BANANA_KOMPLEKS_TEMPLATES,
+      ...KOMPLEKS_SUBJECTS.map(([idName, enName], idx) => ({
+        id: `kompleks-${idx + 1}`,
+        title: `${idName} (${enName})`,
+        parts: buildKompleksParts(idx),
+      })),
+    ],
   },
 ];
