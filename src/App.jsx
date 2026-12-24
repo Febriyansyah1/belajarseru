@@ -639,7 +639,12 @@ export default function App() {
                   <div className="mb-4 bg-gradient-to-r from-amber-50 via-white to-emerald-50 border-3 border-amber-300 rounded-3xl p-3.5 shadow-xs">
                     <div className="flex items-center justify-between gap-2 mb-2">
                       <div className="text-xs sm:text-sm font-extrabold text-slate-800 flex items-center gap-1.5">
-                        <span>🎯 Misi Belajar Hari Ini</span>
+                        <img
+                          src="/assets/images/categories/mission-star.webp"
+                          alt="Misi"
+                          className="w-6 h-6 object-contain shrink-0"
+                        />
+                        <span>Misi Belajar Hari Ini</span>
                         <span className="text-[10px] font-extrabold bg-amber-200/80 text-amber-900 px-2 py-0.5 rounded-full">
                           {dailyMissions.completedIds.length}/3 Selesai
                         </span>
@@ -711,20 +716,9 @@ export default function App() {
                           </span>
                         )}
                         <div className="w-16 h-16 rounded-2xl bg-sky-100 border-2 border-sky-200 flex items-center justify-center text-4xl shrink-0 overflow-hidden">
-                          {cat.id === 'english' ? (
-                            <svg viewBox="0 0 60 40" className="w-12 h-8 rounded shadow-xs">
-                              <rect width="60" height="40" fill="#012169" />
-                              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" strokeWidth="7" />
-                              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" strokeWidth="4" />
-                              <path d="M30,0 V40 M0,20 H60" stroke="#fff" strokeWidth="10" />
-                              <path d="M30,0 V40 M0,20 H60" stroke="#C8102E" strokeWidth="6" />
-                            </svg>
-                          ) : cat.id === 'mandarin' ? (
-                            <svg viewBox="0 0 60 40" className="w-12 h-8 rounded shadow-xs">
-                              <rect width="60" height="40" fill="#DE2910" />
-                              <polygon points="12,6 14,12 20,12 15,15 17,21 12,17 7,21 9,15 4,12 10,12" fill="#FFDE00" />
-                            </svg>
-                          ) : ({
+                          {({
+                            english: '/assets/images/categories/cat-english.webp',
+                            mandarin: '/assets/images/categories/cat-mandarin.webp',
                             math: '/assets/images/categories/cat-math.webp',
                             worksheet: '/assets/images/categories/cat-worksheet.webp',
                             coding: '/assets/images/categories/cat-coding.webp',
@@ -735,6 +729,8 @@ export default function App() {
                             <img
                               src={
                                 {
+                                  english: '/assets/images/categories/cat-english.webp',
+                                  mandarin: '/assets/images/categories/cat-mandarin.webp',
                                   math: '/assets/images/categories/cat-math.webp',
                                   worksheet: '/assets/images/categories/cat-worksheet.webp',
                                   coding: '/assets/images/categories/cat-coding.webp',

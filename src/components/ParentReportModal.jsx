@@ -249,7 +249,11 @@ export default function ParentReportModal({
             <div className="mb-5 bg-gradient-to-br from-indigo-50/70 via-white to-sky-50/70 border-2 border-indigo-200 rounded-2xl p-3.5">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <h4 className="text-xs sm:text-sm font-extrabold text-indigo-900 flex items-center gap-1.5">
-                  <BarChart3 className="w-4 h-4 text-indigo-600" />
+                  <img
+                    src="/assets/images/categories/cert-badge.webp"
+                    alt="Rapor"
+                    className="w-6 h-6 object-contain shrink-0"
+                  />
                   Rapor Perkembangan {profile?.name || 'Si Kecil'}
                 </h4>
                 <button
