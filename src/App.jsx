@@ -431,22 +431,52 @@ export default function App() {
             <h1 className="text-5xl sm:text-6xl font-bold text-sky-600 drop-shadow-xs tracking-tight">
               Appin<span className="text-amber-500">.id</span>
             </h1>
-            <p className="text-slate-600 font-semibold text-lg mt-3 mb-4">
-              Main, dengar, dan kuasai kosakata bahasa Inggris & Mandarin dengan cara yang ceria!
+            <p className="text-slate-600 font-semibold text-base sm:text-lg mt-3 mb-4">
+              Main, dengar, dan kuasai kosakata bahasa Inggris &amp; Mandarin dengan cara yang ceria!
             </p>
-            {modules.length > 0 && (
-              <div className="mb-6 flex flex-wrap items-center justify-center gap-2 text-xs sm:text-sm font-bold">
-                <span className="bg-sky-100 text-sky-800 border-2 border-sky-300 rounded-full px-3.5 py-1">
-                  📚 {modules.length} Tema • {(modules.length * 8).toLocaleString('id-ID')}+ Kosakata
-                </span>
-                <span className="bg-emerald-100 text-emerald-800 border-2 border-emerald-300 rounded-full px-3.5 py-1">
-                  🛡️ Tanpa Iklan • Tanpa Install
-                </span>
-                <span className="bg-indigo-100 text-indigo-800 border-2 border-indigo-300 rounded-full px-3.5 py-1">
-                  🎓 Terus Update Bersama Tim Pakar
-                </span>
-              </div>
-            )}
+            <div className="mb-5 grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-left">
+              {[
+                {
+                  img: '/assets/images/categories/feat-languages.webp',
+                  title: 'Inggris & Mandarin',
+                  sub: `${modules.length > 0 ? `${(modules.length * 8).toLocaleString('id-ID')}+` : '14.900+'} Kosakata`,
+                  bg: 'bg-sky-50 border-sky-200',
+                },
+                {
+                  img: '/assets/images/categories/feat-logic.webp',
+                  title: 'Angka & Coding',
+                  sub: 'Usia 2–12 Tahun',
+                  bg: 'bg-amber-50 border-amber-200',
+                },
+                {
+                  img: '/assets/images/categories/feat-games.webp',
+                  title: 'Game & Puzzle',
+                  sub: '16 Puzzle + 16 Game',
+                  bg: 'bg-purple-50 border-purple-200',
+                },
+                {
+                  img: '/assets/images/categories/feat-safe.webp',
+                  title: 'Aman & Rapor',
+                  sub: 'Tanpa Iklan + Timer',
+                  bg: 'bg-emerald-50 border-emerald-200',
+                },
+              ].map((feat) => (
+                <div
+                  key={feat.title}
+                  className={`rounded-2xl border-2 ${feat.bg} p-2.5 flex items-center sm:flex-col sm:text-center gap-2 shadow-xs`}
+                >
+                  <img
+                    src={feat.img}
+                    alt={feat.title}
+                    className="w-11 h-11 sm:w-12 sm:h-12 object-contain shrink-0"
+                  />
+                  <div className="min-w-0">
+                    <div className="text-xs font-extrabold text-slate-800 leading-tight">{feat.title}</div>
+                    <div className="text-[10px] font-bold text-slate-600 mt-0.5">{feat.sub}</div>
+                  </div>
+                </div>
+              ))}
+            </div>
             <button
               type="button"
               onClick={handleStartApp}
