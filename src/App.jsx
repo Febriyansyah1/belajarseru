@@ -26,6 +26,7 @@ import CodingLogicGame from './components/coding/CodingLogicGame';
 import CodingMazeGame from './components/coding/CodingMazeGame';
 import CodingQuizGrid from './components/coding/CodingQuizGrid';
 import CodingArcade from './components/coding/CodingArcade';
+import PuzzleArcade from './components/PuzzleArcade';
 import MathLearnGrid from './components/math/MathLearnGrid';
 import MathInteractiveGame from './components/math/MathInteractiveGame';
 import MathBubbleCatchGame from './components/math/MathBubbleCatchGame';
@@ -526,6 +527,12 @@ export default function App() {
             icon: '🤖',
             count: 8,
           });
+          categoriesMap.set('game-puzzle', {
+            id: 'game-puzzle',
+            title: 'Game Puzzle',
+            icon: '🧩',
+            count: 12,
+          });
           if (!categoriesMap.has('coding')) {
             categoriesMap.set('coding', {
               id: 'coding',
@@ -627,6 +634,7 @@ export default function App() {
                             coding: '/assets/images/categories/cat-coding.webp',
                             'game-english': '/assets/images/categories/cat-game-english.webp',
                             'game-coding': '/assets/images/categories/cat-game-coding.webp',
+                            'game-puzzle': '/assets/images/categories/cat-puzzle.webp',
                           }[cat.id]) ? (
                             <img
                               src={
@@ -636,6 +644,7 @@ export default function App() {
                                   coding: '/assets/images/categories/cat-coding.webp',
                                   'game-english': '/assets/images/categories/cat-game-english.webp',
                                   'game-coding': '/assets/images/categories/cat-game-coding.webp',
+                                  'game-puzzle': '/assets/images/categories/cat-puzzle.webp',
                                 }[cat.id]
                               }
                               alt={cat.title}
@@ -658,6 +667,8 @@ export default function App() {
                               ? `${cat.count} Aktivitas • 4 Level • 12 Seri`
                               : cat.id === 'game-coding'
                               ? '8 Game Interaktif • Labirin, Garis & Logika'
+                              : cat.id === 'game-puzzle'
+                              ? '4 Tingkat • 12 Foto Real & Mode Putar'
                               : cat.id === 'game-english'
                               ? '8 Game Kreatif • Memori & Mewarnai'
                               : `${cat.count} Tema • ${(cat.count * 8).toLocaleString('id-ID')}+ Kosakata`}
@@ -679,6 +690,14 @@ export default function App() {
               ) : selectedCategory === 'game-coding' ? (
                 <CodingArcade
                   modules={modules}
+                  childName={profile?.name || 'Teman'}
+                  onLockedClick={() => {
+                    playPop();
+                    setPromoOpen(true);
+                  }}
+                />
+              ) : selectedCategory === 'game-puzzle' ? (
+                <PuzzleArcade
                   childName={profile?.name || 'Teman'}
                   onLockedClick={() => {
                     playPop();
