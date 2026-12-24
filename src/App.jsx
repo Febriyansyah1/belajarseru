@@ -93,6 +93,11 @@ export default function App() {
   });
   const [screenUnlockAnswer, setScreenUnlockAnswer] = useState('');
   const [screenUnlockErr, setScreenUnlockErr] = useState(false);
+  const screenChallenge = React.useMemo(() => {
+    const a = 6 + Math.floor(Math.random() * 4);
+    const b = 6 + Math.floor(Math.random() * 4);
+    return { a, b, answer: a * b };
+  }, [screenTimeLocked]);
 
   useEffect(() => {
     const syncMissions = () => setDailyMissions(getDailyMissionsState());
@@ -1593,7 +1598,7 @@ export default function App() {
             <form
               onSubmit={(e) => {
                 e.preventDefault();
-                if (screenUnlockAnswer.trim() === '14') {
+                if (Number(screenUnlockAnswer.trim()) === screenChallenge.answer) {
                   unlockScreenTimeToday();
                   setScreenTimeLocked(false);
                   setScreenUnlockAnswer('');
@@ -1605,7 +1610,7 @@ export default function App() {
               className="mt-4 bg-sky-50 border-2 border-sky-200 rounded-2xl p-3 text-left"
             >
               <div className="text-xs font-extrabold text-sky-900 mb-1">
-                🔒 Orang Tua: Tambah waktu hari ini? Jawab: 8 + 6 = ?
+                🔒 Orang Tua: Tambah waktu hari ini? Jawab: {screenChallenge.a} × {screenChallenge.b} = ?
               </div>
               <div className="flex gap-2">
                 <input

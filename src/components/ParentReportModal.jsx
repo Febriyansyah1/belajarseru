@@ -124,16 +124,16 @@ export default function ParentReportModal({
   };
 
   const challenge = useMemo(() => {
-    const a = 3 + Math.floor(Math.random() * 5);
-    const b = 2 + Math.floor(Math.random() * 6);
-    return { a, b, sum: a + b };
+    const a = 6 + Math.floor(Math.random() * 4);
+    const b = 6 + Math.floor(Math.random() * 4);
+    return { a, b, answer: a * b };
   }, [isOpen]);
 
   if (!isOpen) return null;
 
   const handleCheck = (e) => {
     e.preventDefault();
-    if (Number(answer.trim()) === challenge.sum) {
+    if (Number(answer.trim()) === challenge.answer) {
       setUnlocked(true);
       setError(false);
     } else {
@@ -176,7 +176,7 @@ export default function ParentReportModal({
               Jawab soal berikut untuk melihat laporan belajar anak:
             </p>
             <div className="text-2xl font-bold text-sky-700 bg-sky-50 border-2 border-sky-200 rounded-2xl py-3 mb-4">
-              {challenge.a} + {challenge.b} = ?
+              {challenge.a} × {challenge.b} = ?
             </div>
             <input
               type="number"
