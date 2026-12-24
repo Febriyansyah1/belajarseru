@@ -9,14 +9,14 @@ import BuildCharacterGame from './BuildCharacterGame';
 import TraceDrawGame from './TraceDrawGame';
 
 const GAMES = [
-  { id: 'memory', title: 'Memori Kartu', icon: '🃏', desc: 'Cocokkan kartu kembar!', color: 'border-indigo-400 bg-indigo-50' },
-  { id: 'catch', title: 'Tangkap Gambar', icon: '🎯', desc: 'Pilih gambar sesuai kata!', color: 'border-emerald-400 bg-emerald-50' },
-  { id: 'shadow', title: 'Tebak Siluet', icon: '👤', desc: 'Tebak gambar dari bayangannya!', color: 'border-amber-400 bg-amber-50' },
-  { id: 'scramble', title: 'Susun Huruf', icon: '🔤', desc: 'Susun huruf jadi kata!', color: 'border-rose-400 bg-rose-50' },
-  { id: 'quiz', title: 'Kuis Suara', icon: '⚡', desc: 'Dengar & pilih yang tepat!', color: 'border-sky-400 bg-sky-50' },
-  { id: 'coloring', title: 'Mewarnai Gambar', icon: '🎨', desc: 'Klik palet & warnai gambar!', color: 'border-pink-400 bg-pink-50' },
-  { id: 'character', title: 'Rakit Karakter', icon: '👾', desc: 'Dandan & rakit monster lucu!', color: 'border-purple-400 bg-purple-50' },
-  { id: 'trace', title: 'Jiplak & Gambar', icon: '✏️', desc: 'Coret ikuti garis putus-putus!', color: 'border-teal-400 bg-teal-50' },
+  { id: 'memory', title: 'Memori Kartu', icon: '🃏', image: '/assets/images/games/game-memory.webp', desc: 'Cocokkan kartu kembar!', color: 'border-indigo-400 bg-indigo-50' },
+  { id: 'catch', title: 'Tangkap Gambar', icon: '🎯', image: '/assets/images/games/game-catch.webp', desc: 'Pilih gambar sesuai kata!', color: 'border-emerald-400 bg-emerald-50' },
+  { id: 'shadow', title: 'Tebak Siluet', icon: '👤', image: '/assets/images/games/game-shadow.webp', desc: 'Tebak gambar dari bayangannya!', color: 'border-amber-400 bg-amber-50' },
+  { id: 'scramble', title: 'Susun Huruf', icon: '🔤', image: '/assets/images/games/game-scramble.webp', desc: 'Susun huruf jadi kata!', color: 'border-rose-400 bg-rose-50' },
+  { id: 'quiz', title: 'Kuis Suara', icon: '⚡', image: '/assets/images/games/game-quiz.webp', desc: 'Dengar & pilih yang tepat!', color: 'border-sky-400 bg-sky-50' },
+  { id: 'coloring', title: 'Mewarnai Gambar', icon: '🎨', image: '/assets/images/games/game-coloring.webp', desc: 'Klik palet & warnai gambar!', color: 'border-pink-400 bg-pink-50' },
+  { id: 'character', title: 'Rakit Karakter', icon: '👾', image: '/assets/images/games/game-character.webp', desc: 'Dandan & rakit monster lucu!', color: 'border-purple-400 bg-purple-50' },
+  { id: 'trace', title: 'Jiplak & Gambar', icon: '✏️', image: '/assets/images/games/game-trace.webp', desc: 'Coret ikuti garis putus-putus!', color: 'border-teal-400 bg-teal-50' },
 ];
 
 const TIERS = [
@@ -231,8 +231,12 @@ export default function EnglishMemoryArcade({ modules = [], childName = 'Teman',
               <span className="absolute top-2.5 right-3 text-base animate-tap-finger" aria-hidden="true">
                 👆
               </span>
-              <div className="w-14 h-14 rounded-2xl bg-white border-2 border-white flex items-center justify-center text-3xl shadow-xs shrink-0">
-                {g.icon}
+              <div className="w-14 h-14 rounded-2xl bg-white border-2 border-white flex items-center justify-center text-3xl shadow-xs shrink-0 overflow-hidden">
+                {g.image ? (
+                  <img src={g.image} alt={g.title} className="w-12 h-12 object-contain" />
+                ) : (
+                  g.icon
+                )}
               </div>
               <div>
                 <h3 className="text-lg font-bold text-slate-800">{g.title}</h3>

@@ -16,14 +16,14 @@ import CodingLabyrinthGame from './CodingLabyrinthGame';
 import CodingMatch3GridGame from './CodingMatch3GridGame';
 
 const ARCADE_GAMES = [
-  { id: 'labyrinth', title: 'Game Labirin', icon: '🗺️', desc: 'Pilih gambar seru, tombol ⬆️⬇️⬅️➡️ & jebakan!', color: 'border-emerald-400 bg-emerald-50', isNew: true },
-  { id: 'match3', title: 'Tarik Garis 3 Kembar', icon: '🖍️', desc: 'Pilih gambar lucu & garis lurus 3 gambar yang sama!', color: 'border-pink-400 bg-pink-50', isNew: true },
-  { id: 'maze', title: 'Labirin Robot', icon: '🤖', desc: 'Tombol ⬆️⬇️⬅️➡️ & jebakan di level Menengah–Kompleks!', color: 'border-sky-400 bg-sky-50' },
-  { id: 'pattern', title: 'Pola Ajaib', icon: '🧩', desc: 'Tebak gambar selanjutnya sesuai tema!', color: 'border-amber-400 bg-amber-50' },
-  { id: 'bug', title: 'Tangkap Bug!', icon: '🐛', desc: 'Cari & perbaiki langkah salah di kode!', color: 'border-rose-400 bg-rose-50' },
-  { id: 'ifelse', title: 'Logika Jika-Maka', icon: '🔀', desc: 'Pilih reaksi tepat sesuai kondisi!', color: 'border-emerald-400 bg-emerald-50' },
-  { id: 'loop', title: 'Mesin Loop', icon: '🔁', desc: 'Hitung perulangan blok & fungsi!', color: 'border-purple-400 bg-purple-50' },
-  { id: 'music', title: 'Kode Musik', icon: '🎵', desc: 'Susun blok nada bersama karakter tema!', color: 'border-pink-400 bg-pink-50' },
+  { id: 'labyrinth', title: 'Game Labirin', icon: '🗺️', image: '/assets/images/games/coding-labyrinth.webp', desc: 'Pilih gambar seru, tombol ⬆️⬇️⬅️➡️ & jebakan!', color: 'border-emerald-400 bg-emerald-50', isNew: true },
+  { id: 'match3', title: 'Tarik Garis 3 Kembar', icon: '🖍️', image: '/assets/images/games/coding-match3.webp', desc: 'Pilih gambar lucu & garis lurus 3 gambar yang sama!', color: 'border-pink-400 bg-pink-50', isNew: true },
+  { id: 'maze', title: 'Labirin Robot', icon: '🤖', image: '/assets/images/games/coding-maze.webp', desc: 'Tombol ⬆️⬇️⬅️➡️ & jebakan di level Menengah–Kompleks!', color: 'border-sky-400 bg-sky-50' },
+  { id: 'pattern', title: 'Pola Ajaib', icon: '🧩', image: '/assets/images/games/coding-pattern.webp', desc: 'Tebak gambar selanjutnya sesuai tema!', color: 'border-amber-400 bg-amber-50' },
+  { id: 'bug', title: 'Tangkap Bug!', icon: '🐛', image: '/assets/images/games/coding-bug.webp', desc: 'Cari & perbaiki langkah salah di kode!', color: 'border-rose-400 bg-rose-50' },
+  { id: 'ifelse', title: 'Logika Jika-Maka', icon: '🔀', image: '/assets/images/games/coding-ifelse.webp', desc: 'Pilih reaksi tepat sesuai kondisi!', color: 'border-emerald-400 bg-emerald-50' },
+  { id: 'loop', title: 'Mesin Loop', icon: '🔁', image: '/assets/images/games/coding-loop.webp', desc: 'Hitung perulangan blok & fungsi!', color: 'border-purple-400 bg-purple-50' },
+  { id: 'music', title: 'Kode Musik', icon: '🎵', image: '/assets/images/games/coding-music.webp', desc: 'Susun blok nada bersama karakter tema!', color: 'border-pink-400 bg-pink-50' },
 ];
 
 const TIERS = [
@@ -321,8 +321,12 @@ export default function CodingArcade({ modules = [], childName = 'Teman', onLock
                   👆
                 </span>
               )}
-              <div className="w-14 h-14 rounded-2xl bg-white border-2 border-white flex items-center justify-center text-3xl shadow-xs shrink-0">
-                {g.icon}
+              <div className="w-14 h-14 rounded-2xl bg-white border-2 border-white flex items-center justify-center text-3xl shadow-xs shrink-0 overflow-hidden">
+                {g.image ? (
+                  <img src={g.image} alt={g.title} className="w-12 h-12 object-contain" />
+                ) : (
+                  g.icon
+                )}
               </div>
               <div className="pr-5 min-w-0">
                 <h3 className="text-lg font-bold text-slate-800">{g.title}</h3>
