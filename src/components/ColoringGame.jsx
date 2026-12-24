@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import confetti from 'canvas-confetti';
-import { RotateCcw, ArrowLeft, Lock, Download, Sparkles } from 'lucide-react';
+import { RotateCcw, ArrowLeft, Lock, Download, Sparkles, Undo2 } from 'lucide-react';
 import { playPop, playDing } from '../utils/sfx';
 import { speak, speakSequence } from '../utils/speech';
 import { COLORING_LEVELS } from '../data/coloringTemplates';
@@ -40,10 +40,13 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
   const [selectedTemplateIdx, setSelectedTemplateIdx] = useState(null);
   const [selectedColor, setSelectedColor] = useState(PALETTE[0]);
   const [fills, setFills] = useState({});
+  const [fillHistory, setFillHistory] = useState([]);
   const [rasterTapCount, setRasterTapCount] = useState(0);
+  const [rasterUndoCount, setRasterUndoCount] = useState(0);
   const praisedRef = useRef(false);
   const canvasRef = useRef(null);
   const origPixelsRef = useRef(null);
+  const rasterHistoryRef = useRef([]);
   const unlocked = isLicenseUnlocked();
 
   const level = COLORING_LEVELS.find((l) => l.id === selectedLevelId);
@@ -69,6 +72,8 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
   useEffect(() => {
     if (template?.imageUrl) {
       setRasterTapCount(0);
+      rasterHistoryRef.current = [];
+      setRasterUndoCount(0);
       praisedRef.current = false;
       drawRasterTemplate(template.imageUrl);
     }
@@ -113,6 +118,11 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
     }
 
     playPop();
+    // Save snapshot for Undo (keep up to 25 steps)
+    const snapshot = ctx.getImageData(0, 0, w, h);
+    rasterHistoryRef.current = [...rasterHistoryRef.current.slice(-24), snapshot];
+    setRasterUndoCount(rasterHistoryRef.current.length);
+
     const tol = 46;
     const visited = new Uint8Array(w * h);
     const stack = new Int32Array(w * h);
@@ -253,7 +263,10 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
                   }
                   setSelectedTemplateIdx(idx);
                   setFills({});
+                  setFillHistory([]);
                   setRasterTapCount(0);
+                  rasterHistoryRef.current = [];
+                  setRasterUndoCount(0);
                   praisedRef.current = false;
                 }}
                 className={`relative rounded-2xl border-3 border-b-6 p-3 text-center shadow-sm hover:scale-[1.03] active:translate-y-0.5 transition-all cursor-pointer ${
@@ -307,9 +320,30 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
 
   const isRaster = Boolean(template.imageUrl);
   const coloredCount = isRaster ? rasterTapCount : Object.keys(fills).length;
+  const canUndo = isRaster ? rasterUndoCount > 0 : fillHistory.length > 0;
+
+  const handleUndo = () => {
+    if (!canUndo) return;
+    playPop();
+    if (isRaster) {
+      const canvas = canvasRef.current;
+      const prev = rasterHistoryRef.current.pop();
+      if (canvas && prev) {
+        const ctx = canvas.getContext('2d', { willReadFrequently: true });
+        ctx.putImageData(prev, 0, 0);
+        setRasterUndoCount(rasterHistoryRef.current.length);
+        setRasterTapCount((c) => Math.max(0, c - 1));
+      }
+    } else {
+      const prevFills = fillHistory[fillHistory.length - 1];
+      setFillHistory((h) => h.slice(0, -1));
+      setFills(prevFills || {});
+    }
+  };
 
   const handleColorPart = (partId) => {
     playPop();
+    setFillHistory((h) => [...h.slice(-24), fills]);
     const nextFills = { ...fills, [partId]: selectedColor.hex };
     setFills(nextFills);
 
@@ -349,10 +383,22 @@ export default function ColoringGame({ childName = 'Teman', onLockedClick }) {
           )}
           <button
             type="button"
+            disabled={!canUndo}
+            onClick={handleUndo}
+            className="inline-flex items-center gap-1 rounded-full bg-amber-100 border-2 border-amber-300 px-3 py-1 text-xs font-bold text-amber-900 hover:bg-amber-200 disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
+          >
+            <Undo2 className="w-3.5 h-3.5" />
+            Undo
+          </button>
+          <button
+            type="button"
             onClick={() => {
               playPop();
               setFills({});
+              setFillHistory([]);
               setRasterTapCount(0);
+              rasterHistoryRef.current = [];
+              setRasterUndoCount(0);
               praisedRef.current = false;
               if (template.imageUrl) {
                 drawRasterTemplate(template.imageUrl);

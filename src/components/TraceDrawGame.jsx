@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import confetti from 'canvas-confetti';
-import { RotateCcw, Sparkles, ArrowLeft, Download, ArrowRight, Lock } from 'lucide-react';
+import { RotateCcw, Sparkles, ArrowLeft, Download, ArrowRight, Lock, Undo2 } from 'lucide-react';
 import { playPop, playDing } from '../utils/sfx';
 import { speak, speakSequence } from '../utils/speech';
 import { isLicenseUnlocked } from '../utils/license';
@@ -160,7 +160,9 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
   const [brushSize, setBrushSize] = useState(10);
   const [isDrawing, setIsDrawing] = useState(false);
   const [doneDraw, setDoneDraw] = useState(false);
+  const [canUndo, setCanUndo] = useState(false);
   const canvasRef = useRef(null);
+  const strokeHistoryRef = useRef([]);
   const unlocked = isLicenseUnlocked();
 
   const category = TRACE_CATEGORIES.find((c) => c.id === catId);
@@ -171,6 +173,8 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
     ctx.clearRect(0, 0, canvas.width, canvas.height);
+    strokeHistoryRef.current = [];
+    setCanUndo(false);
     setDoneDraw(false);
   };
 
@@ -297,7 +301,10 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
   const startDraw = (e) => {
     const canvas = canvasRef.current;
     if (!canvas) return;
-    const ctx = canvas.getContext('2d');
+    const ctx = canvas.getContext('2d', { willReadFrequently: true });
+    const snapshot = ctx.getImageData(0, 0, canvas.width, canvas.height);
+    strokeHistoryRef.current = [...strokeHistoryRef.current.slice(-24), snapshot];
+    setCanUndo(true);
     const { x, y } = getPos(e);
     ctx.strokeStyle = brushColor.hex;
     ctx.lineWidth = brushSize;
@@ -306,6 +313,17 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
     ctx.beginPath();
     ctx.moveTo(x, y);
     setIsDrawing(true);
+  };
+
+  const handleUndo = () => {
+    const canvas = canvasRef.current;
+    if (!canvas || strokeHistoryRef.current.length === 0) return;
+    playPop();
+    const prev = strokeHistoryRef.current.pop();
+    const ctx = canvas.getContext('2d', { willReadFrequently: true });
+    ctx.putImageData(prev, 0, 0);
+    setCanUndo(strokeHistoryRef.current.length > 0);
+    setDoneDraw(false);
   };
 
   const draw = (e) => {
@@ -473,6 +491,15 @@ export default function TraceDrawGame({ childName = 'Teman', onLockedClick }) {
         </div>
 
         <div className="flex flex-wrap justify-center gap-2.5">
+          <button
+            type="button"
+            disabled={!canUndo}
+            onClick={handleUndo}
+            className="rounded-full bg-amber-100 border-2 border-amber-300 px-4 py-2 text-xs font-bold text-amber-900 inline-flex items-center gap-1 hover:bg-amber-200 disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
+          >
+            <Undo2 className="w-3.5 h-3.5" />
+            Undo
+          </button>
           <button
             type="button"
             onClick={() => {
