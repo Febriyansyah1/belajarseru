@@ -139,6 +139,30 @@ const PUZZLE_IMAGES = [
     category: 'Antariksa',
     image: '/assets/images/puzzle/puzzle-galaxy.webp',
   },
+  {
+    id: 'dino',
+    title: 'Dinosaurus Ceria',
+    category: 'Fantasi Anak',
+    image: '/assets/images/puzzle/puzzle-dino.webp',
+  },
+  {
+    id: 'astronaut',
+    title: 'Astronot & Roket',
+    category: 'Luar Angkasa',
+    image: '/assets/images/puzzle/puzzle-astronaut.webp',
+  },
+  {
+    id: 'unicorn',
+    title: 'Unicorn Pelangi',
+    category: 'Fantasi Anak',
+    image: '/assets/images/puzzle/puzzle-unicorn.webp',
+  },
+  {
+    id: 'underwater',
+    title: 'Lumba-Lumba Laut',
+    category: 'Bawah Laut',
+    image: '/assets/images/puzzle/puzzle-underwater.webp',
+  },
 ];
 
 const BEST_STORAGE_KEY = 'appin_puzzle_best_v1';
@@ -763,7 +787,7 @@ export default function PuzzleArcade({ childName = 'Teman', onLockedClick }) {
           <div className="bg-white/95 border-3 border-sky-200 rounded-3xl p-3.5 shadow-xs space-y-2.5">
             <div className="flex items-center justify-between">
               <h3 className="text-sm font-extrabold text-slate-800">
-                🖼️ Pilih Gambar Real (12 Foto)
+                🖼️ Pilih Gambar Puzzle ({PUZZLE_IMAGES.length} Gambar)
               </h3>
               {!unlocked && (
                 <span className="text-[10px] font-bold text-rose-600 bg-rose-50 border border-rose-200 px-2 py-0.5 rounded-full">

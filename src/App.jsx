@@ -583,7 +583,7 @@ export default function App() {
             id: 'game-puzzle',
             title: 'Game Puzzle',
             icon: '🧩',
-            count: 12,
+            count: 16,
           });
           if (!categoriesMap.has('coding')) {
             categoriesMap.set('coding', {
@@ -760,7 +760,7 @@ export default function App() {
                               : cat.id === 'game-coding'
                               ? '8 Game Interaktif • Labirin, Garis & Logika'
                               : cat.id === 'game-puzzle'
-                              ? '4 Tingkat • 12 Foto Real & Mode Putar'
+                              ? '4 Tingkat • 16 Gambar Seru & Mode Putar'
                               : cat.id === 'game-english'
                               ? '8 Game Kreatif • Memori & Mewarnai'
                               : `${cat.count} Tema • ${(cat.count * 8).toLocaleString('id-ID')}+ Kosakata`}
