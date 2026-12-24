@@ -17,6 +17,7 @@ import confetti from 'canvas-confetti';
 import Mascot from './Mascot';
 import { playPop, playDing, playWinFanfare } from '../utils/sfx';
 import { isLicenseUnlocked } from '../utils/license';
+import { markDailyMissionDone } from '../utils/childProgress';
 
 const DIFFICULTIES = [
   {
@@ -367,6 +368,8 @@ export default function PuzzleArcade({ childName = 'Teman', onLockedClick }) {
     setIsSolved(true);
     setSelectedSlot(null);
     playWinFanfare();
+    markDailyMissionDone('puzzle');
+    window.dispatchEvent(new Event('appin:missions-updated'));
     try {
       confetti({ particleCount: 70, spread: 65, origin: { y: 0.6 } });
     } catch {}

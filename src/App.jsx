@@ -27,6 +27,14 @@ import CodingMazeGame from './components/coding/CodingMazeGame';
 import CodingQuizGrid from './components/coding/CodingQuizGrid';
 import CodingArcade from './components/coding/CodingArcade';
 import PuzzleArcade from './components/PuzzleArcade';
+import {
+  DAILY_MISSION_TEMPLATES,
+  getDailyMissionsState,
+  markDailyMissionDone,
+  getScreenTimeState,
+  incrementScreenTimeMinute,
+  unlockScreenTimeToday,
+} from './utils/childProgress';
 import MathLearnGrid from './components/math/MathLearnGrid';
 import MathInteractiveGame from './components/math/MathInteractiveGame';
 import MathBubbleCatchGame from './components/math/MathBubbleCatchGame';
@@ -78,6 +86,39 @@ export default function App() {
   const [adminOpen, setAdminOpen] = useState(false);
   const [, setLicenseTick] = useState(0);
   const [isIdle, setIsIdle] = useState(false);
+  const [dailyMissions, setDailyMissions] = useState(() => getDailyMissionsState());
+  const [screenTimeLocked, setScreenTimeLocked] = useState(() => {
+    const st = getScreenTimeState();
+    return st.limitMinutes > 0 && st.usedMinutes >= st.limitMinutes && st.unlockedDate !== st.date;
+  });
+  const [screenUnlockAnswer, setScreenUnlockAnswer] = useState('');
+  const [screenUnlockErr, setScreenUnlockErr] = useState(false);
+
+  useEffect(() => {
+    const syncMissions = () => setDailyMissions(getDailyMissionsState());
+    window.addEventListener('appin:missions-updated', syncMissions);
+    return () => window.removeEventListener('appin:missions-updated', syncMissions);
+  }, []);
+
+  useEffect(() => {
+    if (screen === 'welcome' || showProfileSetup || parentOpen || adminOpen) return undefined;
+    const checkNow = () => {
+      const st = getScreenTimeState();
+      if (st.limitMinutes > 0 && st.usedMinutes >= st.limitMinutes && st.unlockedDate !== st.date) {
+        setScreenTimeLocked(true);
+      } else {
+        setScreenTimeLocked(false);
+      }
+    };
+    checkNow();
+    const timer = setInterval(() => {
+      const st = incrementScreenTimeMinute();
+      if (st.limitMinutes > 0 && st.usedMinutes >= st.limitMinutes && st.unlockedDate !== st.date) {
+        setScreenTimeLocked(true);
+      }
+    }, 60000);
+    return () => clearInterval(timer);
+  }, [screen, showProfileSetup, parentOpen, adminOpen]);
 
   useEffect(() => {
     let idleTimer;
@@ -224,6 +265,12 @@ export default function App() {
       setStarsEarned(earned);
       const updated = recordModuleCompletion(activeModule?.id || 'animals', earned, '🌟');
       setProgress(updated);
+      const cat = activeModule?.category;
+      if (cat === 'english') {
+        setDailyMissions(markDailyMissionDone('english'));
+      } else if (cat === 'math' || cat === 'coding' || cat === 'worksheet') {
+        setDailyMissions(markDailyMissionDone('logic'));
+      }
       setScreen('celebration');
       if (shouldShowAutoPromo()) {
         setTimeout(() => setPromoOpen(true), 1800);
@@ -582,7 +629,51 @@ export default function App() {
                   Menyiapkan modul...
                 </div>
               ) : !selectedCategory ? (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <>
+                  {/* Misi Belajar Harian (3 Langkah Terarah) */}
+                  <div className="mb-4 bg-gradient-to-r from-amber-50 via-white to-emerald-50 border-3 border-amber-300 rounded-3xl p-3.5 shadow-xs">
+                    <div className="flex items-center justify-between gap-2 mb-2">
+                      <div className="text-xs sm:text-sm font-extrabold text-slate-800 flex items-center gap-1.5">
+                        <span>🎯 Misi Belajar Hari Ini</span>
+                        <span className="text-[10px] font-extrabold bg-amber-200/80 text-amber-900 px-2 py-0.5 rounded-full">
+                          {dailyMissions.completedIds.length}/3 Selesai
+                        </span>
+                      </div>
+                      <span className="text-[11px] font-bold text-slate-500 hidden sm:inline">
+                        10 menit/hari untuk perkembangan optimal
+                      </span>
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                      {DAILY_MISSION_TEMPLATES.map((m) => {
+                        const done = dailyMissions.completedIds.includes(m.id);
+                        return (
+                          <button
+                            key={m.id}
+                            type="button"
+                            onClick={() => {
+                              playPop();
+                              setSelectedCategory(m.categoryId);
+                            }}
+                            className={`flex items-center gap-2.5 rounded-2xl border-2 px-3 py-2 text-left transition-all cursor-pointer ${
+                              done
+                                ? 'bg-emerald-100/80 border-emerald-400 text-emerald-900'
+                                : 'bg-white border-amber-200 hover:border-sky-400 text-slate-700'
+                            }`}
+                          >
+                            <span className="text-xl shrink-0">{done ? '✅' : m.icon}</span>
+                            <div className="min-w-0">
+                              <div className="text-xs font-extrabold truncate">{m.title}</div>
+                              <div className="text-[10px] font-semibold text-slate-500 truncate">
+                                {done ? 'Selesai hari ini!' : m.desc}
+                              </div>
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {categories.map((cat, idx) => {
                     const isComingSoon = Boolean(cat.comingSoon);
                     return (
@@ -677,7 +768,8 @@ export default function App() {
                       </button>
                     );
                   })}
-                </div>
+                  </div>
+                </>
               ) : selectedCategory === 'game-english' ? (
                 <EnglishMemoryArcade
                   modules={modules}
@@ -1483,6 +1575,63 @@ export default function App() {
           setLicenseTick((t) => t + 1);
         }}
       />
+
+      {screenTimeLocked && (
+        <div className="fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-4">
+          <div className="w-full max-w-md bg-white rounded-3xl border-4 border-sky-400 border-b-8 p-6 text-center shadow-2xl animate-pop-in">
+            <img
+              src="/assets/images/mascot/mascot-sleepy.webp"
+              alt="Istirahat Mata"
+              className="w-28 h-28 object-contain mx-auto mb-2"
+            />
+            <h3 className="text-xl font-extrabold text-slate-800">
+              Waktunya Istirahat Mata, {profile?.name || 'Teman'}! 😴
+            </h3>
+            <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1.5">
+              Batas waktu belajar harian yang diatur Orang Tua sudah tercapai. Yuk minum air putih dan istirahatkan mata sejenak!
+            </p>
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (screenUnlockAnswer.trim() === '14') {
+                  unlockScreenTimeToday();
+                  setScreenTimeLocked(false);
+                  setScreenUnlockAnswer('');
+                  setScreenUnlockErr(false);
+                } else {
+                  setScreenUnlockErr(true);
+                }
+              }}
+              className="mt-4 bg-sky-50 border-2 border-sky-200 rounded-2xl p-3 text-left"
+            >
+              <div className="text-xs font-extrabold text-sky-900 mb-1">
+                🔒 Orang Tua: Tambah waktu hari ini? Jawab: 8 + 6 = ?
+              </div>
+              <div className="flex gap-2">
+                <input
+                  type="number"
+                  inputMode="numeric"
+                  value={screenUnlockAnswer}
+                  onChange={(e) => setScreenUnlockAnswer(e.target.value)}
+                  placeholder="Jawaban..."
+                  className="flex-1 rounded-xl border-2 border-sky-200 bg-white px-3 py-1.5 text-sm font-bold"
+                />
+                <button
+                  type="submit"
+                  className="rounded-xl bg-sky-500 hover:bg-sky-600 text-white text-xs font-extrabold px-4 py-1.5 cursor-pointer"
+                >
+                  Buka
+                </button>
+              </div>
+              {screenUnlockErr && (
+                <p className="text-[11px] font-bold text-rose-600 mt-1">
+                  Jawaban belum tepat, coba lagi ya.
+                </p>
+              )}
+            </form>
+          </div>
+        </div>
+      )}
 
       {showProfileSetup && (
         <ProfileSetupModal

@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { X, Star, Award, BookOpen, RotateCcw, UserCog, KeyRound, ShieldCheck, RefreshCw, Download, AlertTriangle } from 'lucide-react';
+import { X, Star, Award, BookOpen, RotateCcw, UserCog, KeyRound, ShieldCheck, RefreshCw, Download, AlertTriangle, Clock, BarChart3, Sparkles } from 'lucide-react';
 import {
   activateLicense,
   verifyLicenseIfNeeded,
@@ -7,6 +7,12 @@ import {
   getLicenseRemainingDays,
   adminLogin,
 } from '../utils/license';
+import {
+  computeSkillReport,
+  downloadCertificatePng,
+  getScreenTimeState,
+  setScreenTimeLimit,
+} from '../utils/childProgress';
 import { useModalViewport } from '../utils/useModalViewport';
 
 export default function ParentReportModal({
@@ -35,6 +41,17 @@ export default function ParentReportModal({
   // Reset confirmation modal
   const [confirmResetOpen, setConfirmResetOpen] = useState(false);
   const [resetDoneMsg, setResetDoneMsg] = useState('');
+
+  // Screen time limit state
+  const [screenTime, setScreenTime] = useState(() => getScreenTimeState());
+
+  useEffect(() => {
+    if (isOpen) {
+      setScreenTime(getScreenTimeState());
+    }
+  }, [isOpen]);
+
+  const skillReport = useMemo(() => computeSkillReport(progress), [progress, isOpen]);
 
   // Admin login state
   const [showAdminLogin, setShowAdminLogin] = useState(false);
@@ -225,6 +242,90 @@ export default function ParentReportModal({
                   {progress.learnedWords.length}
                 </div>
                 <div className="text-xs font-bold text-sky-700">Kata Dikuasai</div>
+              </div>
+            </div>
+
+            {/* Rapor 5 Kecerdasan Anak + Sertifikat Prestasi */}
+            <div className="mb-5 bg-gradient-to-br from-indigo-50/70 via-white to-sky-50/70 border-2 border-indigo-200 rounded-2xl p-3.5">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h4 className="text-xs sm:text-sm font-extrabold text-indigo-900 flex items-center gap-1.5">
+                  <BarChart3 className="w-4 h-4 text-indigo-600" />
+                  Rapor Perkembangan {profile?.name || 'Si Kecil'}
+                </h4>
+                <button
+                  type="button"
+                  onClick={() =>
+                    downloadCertificatePng({
+                      childName: profile?.name || 'Si Kecil',
+                      stars: progress?.stars || 0,
+                      completedCount: progress?.completedModules?.length || 0,
+                      wordsCount: progress?.learnedWords?.length || 0,
+                    })
+                  }
+                  className="inline-flex items-center gap-1 rounded-full bg-amber-500 hover:bg-amber-600 text-white text-[11px] font-extrabold px-3 py-1 shadow-xs cursor-pointer"
+                >
+                  <Sparkles className="w-3 h-3" />
+                  Unduh Sertifikat PNG
+                </button>
+              </div>
+              <div className="space-y-2">
+                {skillReport.map((sk) => (
+                  <div key={sk.id}>
+                    <div className="flex items-center justify-between text-[11px] font-bold text-slate-700 mb-0.5">
+                      <span>{sk.label}</span>
+                      <span className="text-slate-500">
+                        {sk.detail} ({sk.scorePct}%)
+                      </span>
+                    </div>
+                    <div className="w-full h-2.5 bg-slate-200/80 rounded-full overflow-hidden">
+                      <div
+                        className={`h-full rounded-full bg-gradient-to-r ${sk.barClass} transition-all duration-500`}
+                        style={{ width: `${sk.scorePct}%` }}
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Kontrol Batas Waktu Layar (Screen Time) */}
+            <div className="mb-5 bg-amber-50/70 border-2 border-amber-200 rounded-2xl p-3.5">
+              <div className="flex items-center justify-between gap-2 mb-2">
+                <h4 className="text-xs sm:text-sm font-extrabold text-amber-900 flex items-center gap-1.5">
+                  <Clock className="w-4 h-4 text-amber-600" />
+                  Kontrol Waktu Layar Harian (Anti Kecanduan)
+                </h4>
+                <span className="text-[11px] font-bold text-amber-800 bg-white border border-amber-200 px-2 py-0.5 rounded-full">
+                  Terpakai: {screenTime.usedMinutes} mnt
+                </span>
+              </div>
+              <p className="text-[11px] font-semibold text-slate-600 mb-2">
+                Jika batas waktu tercapai, maskot Appin.id akan mengajak anak istirahat mata dengan ramah.
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {[
+                  { mins: 0, label: 'Tanpa Batas' },
+                  { mins: 15, label: '15 Menit' },
+                  { mins: 30, label: '30 Menit' },
+                  { mins: 45, label: '45 Menit' },
+                  { mins: 60, label: '60 Menit' },
+                ].map((opt) => (
+                  <button
+                    key={opt.mins}
+                    type="button"
+                    onClick={() => {
+                      const updated = setScreenTimeLimit(opt.mins);
+                      setScreenTime(updated);
+                    }}
+                    className={`px-2.5 py-1 rounded-xl text-[11px] font-bold border cursor-pointer transition-all ${
+                      screenTime.limitMinutes === opt.mins
+                        ? 'bg-amber-500 border-amber-600 text-white shadow-xs'
+                        : 'bg-white border-amber-200 text-amber-800 hover:bg-amber-100'
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
               </div>
             </div>
 

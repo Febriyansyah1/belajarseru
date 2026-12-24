@@ -117,11 +117,19 @@ export default function PromoModal({ isOpen, onClose, childName = 'Si Kecil' }) 
                 </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
                   <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
-                  <span><strong>Coding Anak</strong> (384 tema Level Dasar–Kompleks + 6 Game Robot D-Pad!)</span>
+                  <span><strong>Coding Anak &amp; 8 Game Coding</strong> (Labirin, Tarik Garis, Bug &amp; Logika)</span>
                 </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
                   <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
-                  <span><strong>Worksheet Pintar</strong> (120 aktivitas modern: titik, labirin, jam &amp; bayangan!)</span>
+                  <span><strong>Game Puzzle Foto Real (4 Tingkat)</strong> — Dari 2×2 anak hingga 5×5 untuk dewasa!</span>
+                </div>
+                <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                  <span><strong>Worksheet Pintar</strong> (120 aktivitas modern + Mewarnai &amp; Jiplak!)</span>
+                </div>
+                <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-xl p-2">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span><strong>Fitur Khusus Orang Tua:</strong> Rapor 5 Kecerdasan Anak, Sertifikat Prestasi PNG &amp; Kontrol Screen Time!</span>
                 </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-indigo-800 bg-indigo-50/80 border border-indigo-200 rounded-xl p-2">
                   <Sparkles className="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" />
@@ -129,7 +137,7 @@ export default function PromoModal({ isOpen, onClose, childName = 'Si Kecil' }) 
                 </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm font-bold text-slate-700">
                   <ShieldCheck className="w-4 h-4 text-sky-500 shrink-0 mt-0.5" />
-                  <span>100% Tanpa Iklan • Aman untuk anak usia 0–12 tahun</span>
+                  <span>100% Tanpa Iklan • Aman untuk anak usia 2–12 tahun</span>
                 </div>
               </div>
             </div>
