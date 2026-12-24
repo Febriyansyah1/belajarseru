@@ -700,7 +700,11 @@ export default function App() {
                                 : 'bg-white border-amber-200 hover:border-sky-400 text-slate-700'
                             }`}
                           >
-                            <span className="text-xl shrink-0">{done ? '✅' : m.icon}</span>
+                            <img
+                              src={done ? '/assets/images/categories/trophy-gold.webp' : m.image}
+                              alt={m.title}
+                              className="w-9 h-9 object-contain shrink-0"
+                            />
                             <div className="min-w-0">
                               <div className="text-xs font-extrabold truncate">{m.title}</div>
                               <div className="text-[10px] font-semibold text-slate-500 truncate">

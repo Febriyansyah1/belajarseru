@@ -34,8 +34,13 @@ export default function CelebrationScreen({
         ))}
       </div>
 
-      <div className="bg-amber-50 border-3 border-amber-200 rounded-2xl p-3 mb-6 text-amber-800 font-bold text-sm">
-        +{starsEarned} Bintang Emas & Stiker Baru Tersimpan! 🌟
+      <div className="bg-amber-50 border-3 border-amber-200 rounded-2xl p-3 mb-6 text-amber-800 font-bold text-sm flex items-center justify-center gap-2">
+        <img
+          src="/assets/images/categories/trophy-gold.webp"
+          alt="Piala"
+          className="w-8 h-8 object-contain shrink-0"
+        />
+        <span>+{starsEarned} Bintang Emas &amp; Stiker Baru Tersimpan!</span>
       </div>
 
       <div className="flex flex-col gap-3">

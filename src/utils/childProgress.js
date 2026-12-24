@@ -68,6 +68,7 @@ export const DAILY_MISSION_TEMPLATES = [
     desc: 'Tambah kosakata & pengucapan baru',
     categoryId: 'english',
     icon: '🇬🇧',
+    image: '/assets/images/categories/mission-english.webp',
   },
   {
     id: 'puzzle',
@@ -75,6 +76,7 @@ export const DAILY_MISSION_TEMPLATES = [
     desc: 'Latih fokus, memori visual & kesabaran',
     categoryId: 'game-puzzle',
     icon: '🧩',
+    image: '/assets/images/categories/mission-puzzle.webp',
   },
   {
     id: 'logic',
@@ -82,6 +84,7 @@ export const DAILY_MISSION_TEMPLATES = [
     desc: 'Asah berpikir runtut & pemecahan masalah',
     categoryId: 'game-coding',
     icon: '🤖',
+    image: '/assets/images/categories/mission-logic.webp',
   },
 ];
 
