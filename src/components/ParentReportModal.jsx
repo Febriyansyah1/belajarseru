@@ -124,8 +124,8 @@ export default function ParentReportModal({
   };
 
   const challenge = useMemo(() => {
-    const a = 6 + Math.floor(Math.random() * 4);
-    const b = 6 + Math.floor(Math.random() * 4);
+    const a = 2 + Math.floor(Math.random() * 4);
+    const b = 2 + Math.floor(Math.random() * 4);
     return { a, b, answer: a * b };
   }, [isOpen]);
 
