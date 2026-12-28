@@ -18,6 +18,7 @@ import Mascot from './Mascot';
 import { playPop, playDing, playWinFanfare } from '../utils/sfx';
 import { isLicenseUnlocked } from '../utils/license';
 import { markDailyMissionDone } from '../utils/childProgress';
+import { trackDemoCompleted } from '../utils/tracking';
 
 const DIFFICULTIES = [
   {
@@ -393,6 +394,7 @@ export default function PuzzleArcade({ childName = 'Teman', onLockedClick }) {
     setSelectedSlot(null);
     playWinFanfare();
     markDailyMissionDone('puzzle');
+    trackDemoCompleted(`puzzle_${difficulty.id}`);
     window.dispatchEvent(new Event('appin:missions-updated'));
     try {
       confetti({ particleCount: 70, spread: 65, origin: { y: 0.6 } });

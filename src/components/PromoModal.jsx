@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { X, Sparkles, CheckCircle2, ShieldCheck, Clock, ArrowLeft, Download } from 'lucide-react';
 import { playPop, playSparkle } from '../utils/sfx';
 import { isLicenseUnlocked, getLicenseRemainingDays, getStoredLicense } from '../utils/license';
+import { trackQrisStep } from '../utils/tracking';
 import { useModalViewport } from '../utils/useModalViewport';
 
 export default function PromoModal({ isOpen, onClose, childName = 'Si Kecil' }) {
@@ -148,6 +149,7 @@ export default function PromoModal({ isOpen, onClose, childName = 'Si Kecil' }) 
                 type="button"
                 onClick={() => {
                   playSparkle();
+                  trackQrisStep();
                   setStep('qris');
                 }}
                 className="w-full rounded-full bg-gradient-to-r from-emerald-400 via-emerald-500 to-teal-500 border-4 border-emerald-700 border-b-8 py-3.5 text-white font-extrabold text-base sm:text-lg flex items-center justify-center gap-2 hover:brightness-105 active:translate-y-1 active:border-b-4 transition-all cursor-pointer animate-promo-cta"

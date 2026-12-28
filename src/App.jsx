@@ -27,6 +27,13 @@ import CodingMazeGame from './components/coding/CodingMazeGame';
 import CodingQuizGrid from './components/coding/CodingQuizGrid';
 import CodingArcade from './components/coding/CodingArcade';
 import PuzzleArcade from './components/PuzzleArcade';
+import LandingQuickDemo from './components/LandingQuickDemo';
+import {
+  initMetaPixel,
+  trackStartLearning,
+  trackDemoCompleted,
+  trackPromoOpen,
+} from './utils/tracking';
 import {
   DAILY_MISSION_TEMPLATES,
   getDailyMissionsState,
@@ -93,6 +100,24 @@ export default function App() {
   });
   const [screenUnlockAnswer, setScreenUnlockAnswer] = useState('');
   const [screenUnlockErr, setScreenUnlockErr] = useState(false);
+  const [landingDemoDone, setLandingDemoDone] = useState(false);
+
+  useEffect(() => {
+    initMetaPixel();
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const coba = (params.get('coba') || params.get('try') || '').toLowerCase();
+      if (coba === 'langsung' || coba === '1' || coba === 'true' || coba === 'puzzle' || coba === 'game') {
+        if (!getProfile()) {
+          setProfile({ name: 'Teman', age: 5 });
+        }
+        setScreen('home');
+        if (coba === 'puzzle') setSelectedCategory('game-puzzle');
+        else if (coba === 'game') setSelectedCategory('game-english');
+        trackStartLearning(`url_param_${coba}`);
+      }
+    } catch {}
+  }, []);
   const screenChallenge = React.useMemo(() => {
     const a = 2 + Math.floor(Math.random() * 4);
     const b = 2 + Math.floor(Math.random() * 4);
@@ -197,6 +222,7 @@ export default function App() {
   const handleStartApp = async () => {
     playPop();
     startBgm();
+    trackStartLearning('start_button');
     await enterFullscreen();
     await requestWakeLock();
     if (!profile) {
@@ -276,9 +302,13 @@ export default function App() {
       } else if (cat === 'math' || cat === 'coding' || cat === 'worksheet') {
         setDailyMissions(markDailyMissionDone('logic'));
       }
+      trackDemoCompleted(`module_${cat || 'general'}`);
       setScreen('celebration');
       if (shouldShowAutoPromo()) {
-        setTimeout(() => setPromoOpen(true), 1800);
+        setTimeout(() => {
+          trackPromoOpen('auto_after_module');
+          setPromoOpen(true);
+        }, 1800);
       }
     },
     [activeModule, shouldShowAutoPromo]
@@ -376,6 +406,7 @@ export default function App() {
                 ? null
                 : () => {
                     playPop();
+                    trackPromoOpen('header_button');
                     setPromoOpen(true);
                   }
             }
@@ -414,27 +445,33 @@ export default function App() {
 
       <main className="flex-1 w-full max-w-4xl mx-auto px-4 py-4 flex flex-col items-center justify-center z-10">
         {screen === 'start' && (
-          <div className="text-center max-w-md mx-auto animate-pop-in">
-            <div className="flex justify-center mb-3">
+          <div className="text-center max-w-xl mx-auto animate-pop-in">
+            <div className="flex justify-center mb-2">
               <img
                 src="/assets/images/logo-appin.webp"
                 alt="Appin.id"
-                className={`w-40 h-40 sm:w-44 sm:h-44 object-contain drop-shadow-md transition-transform duration-300 ${
+                className={`w-28 h-28 sm:w-32 sm:h-32 object-contain drop-shadow-md transition-transform duration-300 ${
                   isSpeaking ? 'animate-bounce' : 'animate-float-slow'
                 }`}
               />
             </div>
-            <div className="inline-flex items-center gap-1.5 bg-white/90 border-2 border-amber-300 rounded-full px-4 py-1 text-amber-700 font-bold text-sm mb-3 shadow-xs">
-              <Sparkles className="w-4 h-4 text-amber-500" />
-              Belajar Bahasa Lebih Seru!
+            <div className="inline-flex items-center gap-1.5 bg-white/90 border-2 border-amber-300 rounded-full px-3.5 py-0.5 text-amber-700 font-bold text-xs sm:text-sm mb-2 shadow-xs">
+              <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+              Belajar Bahasa Inggris, Mandarin, Logika &amp; Puzzle Anak!
             </div>
-            <h1 className="text-5xl sm:text-6xl font-bold text-sky-600 drop-shadow-xs tracking-tight">
+            <h1 className="text-4xl sm:text-5xl font-bold text-sky-600 drop-shadow-xs tracking-tight">
               Appin<span className="text-amber-500">.id</span>
             </h1>
-            <p className="text-slate-600 font-semibold text-base sm:text-lg mt-3 mb-4">
-              Main, dengar, dan kuasai kosakata bahasa Inggris &amp; Mandarin dengan cara yang ceria!
+            <p className="text-slate-600 font-semibold text-sm sm:text-base mt-1.5 mb-3">
+              Coba langsung di bawah — ketuk kartunya untuk dengar suara &amp; main tanpa install!
             </p>
-            <div className="mb-5 grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-left">
+
+            {/* Above-the-fold "Aha! Moment" Interactive 10s Demo */}
+            <LandingQuickDemo
+              onDemoCompleted={() => setLandingDemoDone(true)}
+            />
+
+            <div className="mb-4 grid grid-cols-2 sm:grid-cols-4 gap-2 text-left">
               {[
                 {
                   img: '/assets/images/categories/feat-languages.webp',
@@ -503,18 +540,20 @@ export default function App() {
             </div>
 
             <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
-              {(!isLicenseUnlocked() || isLastDayReminder) && (
+              {(!isLicenseUnlocked() || isLastDayReminder) &&
+                (landingDemoDone || isLastDayReminder || Number(progress?.stars || 0) > 0 || (progress?.completedModules?.length || 0) > 0) && (
                 <button
                   type="button"
                   onClick={() => {
                     playPop();
+                    trackPromoOpen('start_contextual_promo');
                     setPromoOpen(true);
                   }}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-gradient-to-r from-amber-300 to-yellow-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:brightness-105 transition-all shadow-sm cursor-pointer animate-wiggle promo-shine"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-950 bg-gradient-to-r from-amber-300 to-yellow-300 border-2 border-amber-500 rounded-full px-4 py-1.5 hover:brightness-105 transition-all shadow-sm cursor-pointer animate-wiggle promo-shine animate-pop-in"
                 >
                   {isLastDayReminder
                     ? `⏰ ${remainingDays === 0 ? 'Hari Ini Terakhir!' : 'Sisa 1 Hari!'} Perpanjang Rp 99rb`
-                    : '🔥 Promo 1 Tahun Rp 99rb'}
+                    : '🔥 Buka Semua 1.800+ Tema — Rp 99rb/Tahun'}
                   <span className="animate-tap-finger" aria-hidden="true">👆</span>
                 </button>
               )}
